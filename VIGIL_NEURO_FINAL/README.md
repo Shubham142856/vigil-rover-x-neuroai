@@ -4,11 +4,24 @@ Drosophila Connectome-Informed NeuroAI for Autonomous Collision Avoidance, Direc
 
 The project studies whether biological wiring changes a rover’s ability to anticipate collisions, maintain heading through visual loss and choose a useful recovery action. PyBullet provides the rover benchmark. FlyGym provides a separate reference environment for selected fly behaviors.
 
+## Source guide
+
+| Subsystem | Entry points |
+| --- | --- |
+| Simulation and sensing | [Rover physics](rover_sim.py) · [World scenarios](real_world_env.py) · [Sensor model](real_sensor_model.py) |
+| Connectome and vision | [Connectome builder](build_connectome.py) · [T4/T5 motion vision](t4_t5_vision.py) · [Camera escape response](camera_escape.py) |
+| Heading and spatial memory | [Camera compass](camera_compass.py) · [Heading memory](heading_memory.py) · [Spatial belief](spatial_belief_v2.py) |
+| Closed-loop control | [Safety arbitration](safety_arbitrator_v2.py) · [Matched controller evaluation](p69_matched_eval.py) · [P7.0 threat-loop trial](p700_threat_loop_trial.py) |
+| Training and evaluation | [P7.0 Kaggle trainer](kaggle-p700-utility/train_p700.py) · [Evaluation metrics](evaluation_metrics_v2.py) · [Saved experiments](../runs/README.md) |
+| Visualization | [Research Studio builder](research_studio.py) · [Chicane replay case](chicane_studio_case.py) |
+
+The numbered scripts identify experiments. For example, `p699_` is phase P6.9.9 and `p700_` is P7.0. Tests sit beside the modules they exercise.
+
 ## Project files
 
-- [Research and implementation specification](NEURO_RESEARCH_PLAN.md) defines the circuit inputs, learning targets, engineering interfaces and comparison models. The [Word edition](VIGIL_ROVER_X_NeuroAI_Plan.docx) and [PDF edition](VIGIL_ROVER_X_NeuroAI_Plan.pdf) contain the same specification and a linked source index.
+- [Research and implementation specification](../docs/design/NEURO_RESEARCH_PLAN.md) defines the circuit inputs, learning targets, engineering interfaces and comparison models. The [Word edition](../docs/design/VIGIL_ROVER_X_NeuroAI_Plan.docx) and [PDF edition](../docs/design/VIGIL_ROVER_X_NeuroAI_Plan.pdf) contain the same specification and a linked source index.
 - [Milestone tracker](Implementation_Acceptance_Gates.csv) records the 20-week sequence, acceptance evidence and status (G02–G10 met; G01 historical 2D source unavailable).
-- [Research resources](Research_Resources.csv) indexes the literature, source data, access guidance and software. A catalog entry identifies where to obtain a resource.
+- [Research resources](../docs/design/Research_Resources.csv) indexes the literature, source data, access guidance and software. A catalog entry identifies where to obtain a resource.
 - [Graph extractor](extract_graph.py) pools directed synapse counts across rows for reviewed neuron IDs. [Extractor tests](test_extract.py) use synthetic input.
 - [Classical stopping baseline](baseline_policy.py) provides a partial M1 comparator for delivered camera and tactile observations. Its [tests](test_policy.py) exercise decision priorities. It has no navigation benchmark result.
 
