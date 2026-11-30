@@ -1,0 +1,13 @@
+{
+  "id": "shubhamraikwar142/vigil-rover-x-p700-closed-loop-utility",
+  "title": "Vigil Rover X P700 Closed Loop Utility",
+  "code_file": "train_p700.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": false,
+  "dataset_sources": ["shubhamraikwar142/vigil-rover-x-p700-utility-input"],
+  "competition_sources": [],
+  "kernel_sources": []
+}

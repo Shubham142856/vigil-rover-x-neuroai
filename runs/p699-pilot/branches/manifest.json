@@ -1,0 +1,138 @@
+{
+  "schema_version": "p69_targeted_v1",
+  "ctrl_hz": 20,
+  "cam_hz": 10,
+  "phys_hz": 120,
+  "feature_dim": 24,
+  "seq_len": 24,
+  "horizons_s": [
+    0.1,
+    0.3,
+    0.6,
+    1.2,
+    2.4
+  ],
+  "protected_exec_s": 0.30000000000000004,
+  "actions": [
+    "forward",
+    "slow",
+    "brake",
+    "left",
+    "right"
+  ],
+  "oracle_keys_in_inputs": 0,
+  "sensor_only_belief_provenance": true,
+  "world_split_leakage": 0,
+  "untouched_test_families": [],
+  "splits": {
+    "train": {
+      "independent_worlds": 20,
+      "episodes": 20,
+      "decision_states": 60,
+      "unmined_branches": 300,
+      "hard_mined_oversampled": 0,
+      "counterfactual_branches": 300,
+      "short_safe_long_danger_count": 32,
+      "risk_protected_pos": 15,
+      "risk_protected_rate": 0.05000000074505806,
+      "risk_continue_pos": [
+        0,
+        7,
+        20,
+        34,
+        47
+      ],
+      "risk_continue_rates": [
+        0.0,
+        0.023333333432674408,
+        0.06666667014360428,
+        0.1133333370089531,
+        0.15666666626930237
+      ],
+      "negative_delta_u_count": 16,
+      "positive_delta_u_count": 91,
+      "safe_recover_rate": 0.22333333333333333,
+      "families": {
+        "close_static": 4,
+        "close_occluded_hazard": 4,
+        "post_sweep": 4,
+        "shelf_clear": 4,
+        "open_rover": 4
+      },
+      "sha256": "a2d97bb464bfcff05d486e94d966b574dc9287287807745491ac933e5b7a7a60"
+    },
+    "val": {
+      "independent_worlds": 5,
+      "episodes": 5,
+      "decision_states": 15,
+      "unmined_branches": 75,
+      "hard_mined_oversampled": 0,
+      "counterfactual_branches": 75,
+      "short_safe_long_danger_count": 8,
+      "risk_protected_pos": 6,
+      "risk_protected_rate": 0.07999999821186066,
+      "risk_continue_pos": [
+        0,
+        2,
+        7,
+        11,
+        14
+      ],
+      "risk_continue_rates": [
+        0.0,
+        0.02666666731238365,
+        0.09333333373069763,
+        0.14666666090488434,
+        0.18666666746139526
+      ],
+      "negative_delta_u_count": 3,
+      "positive_delta_u_count": 28,
+      "safe_recover_rate": 0.25333333333333335,
+      "families": {
+        "close_static": 1,
+        "close_occluded_hazard": 1,
+        "post_sweep": 1,
+        "shelf_clear": 1,
+        "open_rover": 1
+      },
+      "sha256": "4e9a5b1e671374a4ad8d3d51f9d6c35c3392e07d3458621e0fa2bb249a32241d"
+    },
+    "test": {
+      "independent_worlds": 10,
+      "episodes": 10,
+      "decision_states": 30,
+      "unmined_branches": 150,
+      "hard_mined_oversampled": 0,
+      "counterfactual_branches": 150,
+      "short_safe_long_danger_count": 15,
+      "risk_protected_pos": 17,
+      "risk_protected_rate": 0.1133333370089531,
+      "risk_continue_pos": [
+        5,
+        11,
+        20,
+        27,
+        32
+      ],
+      "risk_continue_rates": [
+        0.03333333507180214,
+        0.07333333045244217,
+        0.13333334028720856,
+        0.18000000715255737,
+        0.2133333384990692
+      ],
+      "negative_delta_u_count": 6,
+      "positive_delta_u_count": 44,
+      "safe_recover_rate": 0.20666666666666667,
+      "families": {
+        "close_static": 2,
+        "close_occluded_hazard": 2,
+        "post_sweep": 2,
+        "shelf_clear": 2,
+        "open_rover": 2
+      },
+      "sha256": "f99c2c16048c5397958707ac3da5cea15b1092b07cbb91ddd6d23b9ebac61413"
+    }
+  },
+  "split_design": "Disjoint world seeds within the same five families."
+}

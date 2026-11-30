@@ -15,6 +15,7 @@ import numpy as np
 
 from blindspot_dataset import SectorBelief
 from compass_benchmark import load_compass_connectome
+from footprint_turn_checker import FootprintTurnChecker
 from ground_range_estimator import estimate_ground_contact_clearance
 from p6_closed_loop_pilot import run_p6_episode
 from safety_arbitrator_v2 import (
@@ -47,6 +48,28 @@ def _obs(t=0.5, contrast=0.2, brightness=0.5, healthy=True):
 
 
 class TestP69HeadingAndProtection(unittest.TestCase):
+    def test_refresh_preserves_visible_red_and_out_of_view_sightings(self):
+        checker = FootprintTurnChecker(check_approach=True, refresh_visible=True)
+        points = np.array([[0.6, 0.0], [0.6, 0.14], [0.12, 0.0]])
+        checker.sightings = [(0.0, points)]
+        mask = np.zeros((96, 128), dtype=bool)
+        mask[60:66, 61:66] = True
+        checker._refresh_visible(mask)
+        np.testing.assert_allclose(checker.sightings[0][1], points[[0, 2]])
+
+    def test_approach_trial_checks_braking_tail_without_blocking_clear_slow(self):
+        belief = {"sector_states": ["observed_free"] * 15, "sector_ages_s": [0.0] * 15}
+        obs = _obs()
+        integrity = ObservationIntegrityMonitor().step(obs, imu_enabled=False)
+        for enabled in (False, True):
+            checker = FootprintTurnChecker(check_approach=enabled)
+            checker.speed = 0.35
+            checker.sightings = [(0.5, np.array([[0.25, 0.0]]))]
+            allowed = checker.feasible_actions(("forward", "slow", "brake"), belief, obs, integrity, 0.35)
+            self.assertEqual(allowed["forward"][0], not enabled)
+            self.assertTrue(allowed["slow"][0])
+            self.assertTrue(allowed["brake"][0])
+
     def test_von_mises_bessel_roundtrip_accuracy(self):
         for k in (0.05, 0.5, 2.0, 10.0, 45.0, 200.0):
             r = _vm_mean_resultant(k)
@@ -170,6 +193,31 @@ class TestP69HeadingAndProtection(unittest.TestCase):
         self.assertEqual(a2, "left")
         # After max_explore_turn_streak=2, step 3 MUST pause/re-observe instead of spinning continuously
         self.assertIn(a3, ("slow", "brake"))
+
+    def test_threat_turn_limit_stops_turning_in_place(self):
+        from unittest.mock import patch
+        snap = {"camera_healthy": True, "sector_states": ["observed_free"] * 9, "sector_ages_s": [0.02] * 9,
+                "world_occupancy_probs": [0.5] * 30, "yaw_est_rad": 0.0, "heading_uncertainty_rad": 0.05,
+                "task_uncertainty": 0.10}
+        rep = IntegrityReport("healthy", True, 0.0, True, False, 0.0, 0.0, 0.0, False)
+        vis = {"raw_lplc2": 0.0, "residual_lplc2": 0.0, "residual_lc4": 0.0, "lateral_imbalance": 0.0}
+        m4 = {a: {"contact_prob": 0.0} for a in ("forward", "slow", "brake", "left", "right")}
+        m8 = {a: {"contact_prob": 0.0, "progress": 0.10 if a == "forward" else 0.0, "delta_u": 0.0,
+                  "recover_prob": 0.5} for a in m4}
+        # Default (0) keeps the archived behaviour: six turns in place. Limit 3: three turns, then the
+        # escape scores forward/slow/brake only; a translating command resets the counter.
+        for limit, expected in ((0, ["turn"] * 6), (3, ["turn"] * 3 + ["forward"] + ["turn"] * 2)):
+            cfg = ArbitrationConfig(threat_turn_limit=limit)
+            mon, prev, actions, reasons = BoundedExplorationMonitor(), "brake", [], []
+            with patch("safety_arbitrator_v2.fuse_biological_visual_threat", return_value=(True, "near_field", None)):
+                for _ in range(6):
+                    prev, reason = select_protected_action_p5(_obs(), snap, rep, vis, 0.0, m4, m8, prev,
+                                                              ActionFeasibilityChecker(), cfg, exploration_monitor=mon)
+                    actions.append("turn" if prev in ("left", "right") else prev)
+                    reasons.append(reason)
+            self.assertEqual(actions, expected, reasons)
+            if limit:
+                self.assertIn("threat_loop_forward", reasons[3])
 
     def test_contiguous_ipm_ignores_isolated_bottom_floor_crack(self):
         # Create scene with distant red target near horizon [24:36] and isolated dark strip on floor [88:91]

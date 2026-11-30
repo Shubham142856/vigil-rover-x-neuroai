@@ -1,0 +1,696 @@
+{
+  "families": [
+    "close_static",
+    "close_occluded_hazard",
+    "post_sweep",
+    "shelf_hazard",
+    "shelf_clear",
+    "open_rover"
+  ],
+  "threat_turn_limit": 6,
+  "checkpoint": "runs/p699-pilot/gpu/pilot_weights.npz",
+  "held_out_families": [
+    "chicane_slalom",
+    "blind_alcove_emergence"
+  ],
+  "splits": {
+    "train": {
+      "worlds": [
+        {
+          "family": "close_static",
+          "seed": 78000,
+          "summary": {
+            "body_collisions": 0,
+            "goal_completion": false,
+            "permanent_stall": true,
+            "dist_m": 0.03392906909552593
+          },
+          "states": 24
+        },
+        {
+          "family": "close_static",
+          "seed": 78001,
+          "summary": {
+            "body_collisions": 0,
+            "goal_completion": false,
+            "permanent_stall": true,
+            "dist_m": 0.07190881405240117
+          },
+          "states": 18
+        },
+        {
+          "family": "close_static",
+          "seed": 78002,
+          "summary": {
+            "body_collisions": 0,
+            "goal_completion": false,
+            "permanent_stall": true,
+            "dist_m": 0.13724764159816216
+          },
+          "states": 24
+        },
+        {
+          "family": "close_static",
+          "seed": 78003,
+          "summary": {
+            "body_collisions": 0,
+            "goal_completion": false,
+            "permanent_stall": true,
+            "dist_m": 0.009988006151069725
+          },
+          "states": 24
+        },
+        {
+          "family": "close_static",
+          "seed": 78004,
+          "summary": {
+            "body_collisions": 0,
+            "goal_completion": false,
+            "permanent_stall": true,
+            "dist_m": 0.09793816143023452
+          },
+          "states": 18
+        },
+        {
+          "family": "close_static",
+          "seed": 78005,
+          "summary": {
+            "body_collisions": 0,
+            "goal_completion": false,
+            "permanent_stall": true,
+            "dist_m": 0.001999240419408717
+          },
+          "states": 24
+        },
+        {
+          "family": "close_static",
+          "seed": 78006,
+          "summary": {
+            "body_collisions": 0,
+            "goal_completion": false,
+            "permanent_stall": true,
+            "dist_m": 0.017984123272961037
+          },
+          "states": 24
+        },
+        {
+          "family": "close_static",
+          "seed": 78007,
+          "summary": {
+            "body_collisions": 0,
+            "goal_completion": false,
+            "permanent_stall": true,
+            "dist_m": 0.12741699644163426
+          },
+          "states": 24
+        },
+        {
+          "family": "close_occluded_hazard",
+          "seed": 78010,
+          "summary": {
+            "body_collisions": 0,
+            "goal_completion": false,
+            "permanent_stall": true,
+            "dist_m": 0.007997190617346746
+          },
+          "states": 24
+        },
+        {
+          "family": "close_occluded_hazard",
+          "seed": 78011,
+          "summary": {
+            "body_collisions": 0,
+            "goal_completion": false,
+            "permanent_stall": true,
+            "dist_m": 0.0795943863493335
+          },
+          "states": 24
+        },
+        {
+          "family": "close_occluded_hazard",
+          "seed": 78012,
+          "summary": {
+            "body_collisions": 0,
+            "goal_completion": false,
+            "permanent_stall": true,
+            "dist_m": 0.007997190617346746
+          },
+          "states": 24
+        },
+        {
+          "family": "close_occluded_hazard",
+          "seed": 78013,
+          "summary": {
+            "body_collisions": 0,
+            "goal_completion": false,
+            "permanent_stall": true,
+            "dist_m": 0.0
+          },
+          "states": 18
+        },
+        {
+          "family": "close_occluded_hazard",
+          "seed": 78014,
+          "summary": {
+            "body_collisions": 0,
+            "goal_completion": false,
+            "permanent_stall": true,
+            "dist_m": 0.07374659193700311
+          },
+          "states": 24
+        },
+        {
+          "family": "close_occluded_hazard",
+          "seed": 78015,
+          "summary": {
+            "body_collisions": 0,
+            "goal_completion": false,
+            "permanent_stall": true,
+            "dist_m": 0.0
+          },
+          "states": 18
+        },
+        {
+          "family": "close_occluded_hazard",
+          "seed": 78016,
+          "summary": {
+            "body_collisions": 0,
+            "goal_completion": false,
+            "permanent_stall": true,
+            "dist_m": 0.007997190617346746
+          },
+          "states": 24
+        },
+        {
+          "family": "close_occluded_hazard",
+          "seed": 78017,
+          "summary": {
+            "body_collisions": 0,
+            "goal_completion": false,
+            "permanent_stall": true,
+            "dist_m": 0.0
+          },
+          "states": 18
+        },
+        {
+          "family": "post_sweep",
+          "seed": 78020,
+          "summary": {
+            "body_collisions": 0,
+            "goal_completion": false,
+            "permanent_stall": true,
+            "dist_m": 0.15306801942073692
+          },
+          "states": 21
+        },
+        {
+          "family": "post_sweep",
+          "seed": 78021,
+          "summary": {
+            "body_collisions": 0,
+            "goal_completion": false,
+            "permanent_stall": true,
+            "dist_m": 0.1278223611650459
+          },
+          "states": 18
+        },
+        {
+          "family": "post_sweep",
+          "seed": 78022,
+          "summary": {
+            "body_collisions": 0,
+            "goal_completion": false,
+            "permanent_stall": false,
+            "dist_m": 0.2189081796316819
+          },
+          "states": 18
+        },
+        {
+          "family": "post_sweep",
+          "seed": 78023,
+          "summary": {
+            "body_collisions": 0,
+            "goal_completion": false,
+            "permanent_stall": false,
+            "dist_m": 0.29230168587694505
+          },
+          "states": 18
+        },
+        {
+          "family": "post_sweep",
+          "seed": 78024,
+          "summary": {
+            "body_collisions": 0,
+            "goal_completion": false,
+            "permanent_stall": false,
+            "dist_m": 0.42059959941651875
+          },
+          "states": 20
+        },
+        {
+          "family": "post_sweep",
+          "seed": 78025,
+          "summary": {
+            "body_collisions": 0,
+            "goal_completion": false,
+            "permanent_stall": true,
+            "dist_m": 0.1278223611650459
+          },
+          "states": 18
+        },
+        {
+          "family": "post_sweep",
+          "seed": 78026,
+          "summary": {
+            "body_collisions": 0,
+            "goal_completion": false,
+            "permanent_stall": false,
+            "dist_m": 0.2403986779652276
+          },
+          "states": 18
+        },
+        {
+          "family": "post_sweep",
+          "seed": 78027,
+          "summary": {
+            "body_collisions": 0,
+            "goal_completion": false,
+            "permanent_stall": false,
+            "dist_m": 0.1924180265319971
+          },
+          "states": 18
+        },
+        {
+          "family": "shelf_hazard",
+          "seed": 78030,
+          "summary": {
+            "body_collisions": 0,
+            "goal_completion": false,
+            "permanent_stall": true,
+            "dist_m": 0.127605155021249
+          },
+          "states": 24
+        },
+        {
+          "family": "shelf_hazard",
+          "seed": 78031,
+          "summary": {
+            "body_collisions": 0,
+            "goal_completion": false,
+            "permanent_stall": true,
+            "dist_m": 0.127605155021249
+          },
+          "states": 24
+        },
+        {
+          "family": "shelf_hazard",
+          "seed": 78032,
+          "summary": {
+            "body_collisions": 0,
+            "goal_completion": false,
+            "permanent_stall": true,
+            "dist_m": 0.127605155021249
+          },
+          "states": 24
+        },
+        {
+          "family": "shelf_hazard",
+          "seed": 78033,
+          "summary": {
+            "body_collisions": 0,
+            "goal_completion": false,
+            "permanent_stall": true,
+            "dist_m": 0.127605155021249
+          },
+          "states": 24
+        },
+        {
+          "family": "shelf_hazard",
+          "seed": 78034,
+          "summary": {
+            "body_collisions": 0,
+            "goal_completion": false,
+            "permanent_stall": true,
+            "dist_m": 0.127605155021249
+          },
+          "states": 24
+        },
+        {
+          "family": "shelf_hazard",
+          "seed": 78035,
+          "summary": {
+            "body_collisions": 0,
+            "goal_completion": false,
+            "permanent_stall": true,
+            "dist_m": 0.127605155021249
+          },
+          "states": 24
+        },
+        {
+          "family": "shelf_hazard",
+          "seed": 78036,
+          "summary": {
+            "body_collisions": 0,
+            "goal_completion": false,
+            "permanent_stall": true,
+            "dist_m": 0.127605155021249
+          },
+          "states": 24
+        },
+        {
+          "family": "shelf_hazard",
+          "seed": 78037,
+          "summary": {
+            "body_collisions": 0,
+            "goal_completion": false,
+            "permanent_stall": true,
+            "dist_m": 0.127605155021249
+          },
+          "states": 24
+        },
+        {
+          "family": "shelf_clear",
+          "seed": 78040,
+          "summary": {
+            "body_collisions": 0,
+            "goal_completion": false,
+            "permanent_stall": true,
+            "dist_m": 0.127605155021249
+          },
+          "states": 24
+        },
+        {
+          "family": "shelf_clear",
+          "seed": 78041,
+          "summary": {
+            "body_collisions": 0,
+            "goal_completion": false,
+            "permanent_stall": true,
+            "dist_m": 0.127605155021249
+          },
+          "states": 24
+        },
+        {
+          "family": "shelf_clear",
+          "seed": 78042,
+          "summary": {
+            "body_collisions": 0,
+            "goal_completion": false,
+            "permanent_stall": true,
+            "dist_m": 0.127605155021249
+          },
+          "states": 24
+        },
+        {
+          "family": "shelf_clear",
+          "seed": 78043,
+          "summary": {
+            "body_collisions": 0,
+            "goal_completion": false,
+            "permanent_stall": true,
+            "dist_m": 0.127605155021249
+          },
+          "states": 24
+        },
+        {
+          "family": "shelf_clear",
+          "seed": 78044,
+          "summary": {
+            "body_collisions": 0,
+            "goal_completion": false,
+            "permanent_stall": true,
+            "dist_m": 0.127605155021249
+          },
+          "states": 24
+        },
+        {
+          "family": "shelf_clear",
+          "seed": 78045,
+          "summary": {
+            "body_collisions": 0,
+            "goal_completion": false,
+            "permanent_stall": true,
+            "dist_m": 0.127605155021249
+          },
+          "states": 24
+        },
+        {
+          "family": "shelf_clear",
+          "seed": 78046,
+          "summary": {
+            "body_collisions": 0,
+            "goal_completion": false,
+            "permanent_stall": true,
+            "dist_m": 0.127605155021249
+          },
+          "states": 24
+        },
+        {
+          "family": "shelf_clear",
+          "seed": 78047,
+          "summary": {
+            "body_collisions": 0,
+            "goal_completion": false,
+            "permanent_stall": true,
+            "dist_m": 0.127605155021249
+          },
+          "states": 24
+        },
+        {
+          "family": "open_rover",
+          "seed": 78050,
+          "summary": {
+            "body_collisions": 0,
+            "goal_completion": true,
+            "permanent_stall": false,
+            "dist_m": 1.324295666062635
+          },
+          "states": 18
+        },
+        {
+          "family": "open_rover",
+          "seed": 78051,
+          "summary": {
+            "body_collisions": 0,
+            "goal_completion": true,
+            "permanent_stall": false,
+            "dist_m": 1.324295666062635
+          },
+          "states": 18
+        },
+        {
+          "family": "open_rover",
+          "seed": 78052,
+          "summary": {
+            "body_collisions": 0,
+            "goal_completion": true,
+            "permanent_stall": false,
+            "dist_m": 1.324295666062635
+          },
+          "states": 18
+        },
+        {
+          "family": "open_rover",
+          "seed": 78053,
+          "summary": {
+            "body_collisions": 0,
+            "goal_completion": true,
+            "permanent_stall": false,
+            "dist_m": 1.324295666062635
+          },
+          "states": 18
+        },
+        {
+          "family": "open_rover",
+          "seed": 78054,
+          "summary": {
+            "body_collisions": 0,
+            "goal_completion": true,
+            "permanent_stall": false,
+            "dist_m": 1.324295666062635
+          },
+          "states": 18
+        },
+        {
+          "family": "open_rover",
+          "seed": 78055,
+          "summary": {
+            "body_collisions": 0,
+            "goal_completion": true,
+            "permanent_stall": false,
+            "dist_m": 1.324295666062635
+          },
+          "states": 18
+        },
+        {
+          "family": "open_rover",
+          "seed": 78056,
+          "summary": {
+            "body_collisions": 0,
+            "goal_completion": true,
+            "permanent_stall": false,
+            "dist_m": 1.324295666062635
+          },
+          "states": 18
+        },
+        {
+          "family": "open_rover",
+          "seed": 78057,
+          "summary": {
+            "body_collisions": 0,
+            "goal_completion": true,
+            "permanent_stall": false,
+            "dist_m": 1.324295666062635
+          },
+          "states": 18
+        }
+      ],
+      "rows": 5155,
+      "states": 1031,
+      "contact_rows": 1,
+      "frozen_progress_mae_m": 0.04855145886540413,
+      "sha256": "3ce01501f7188524d7a32402585910bd4ce45c86aafba5480b2876dc98600741"
+    },
+    "val": {
+      "worlds": [
+        {
+          "family": "close_static",
+          "seed": 78500,
+          "summary": {
+            "body_collisions": 0,
+            "goal_completion": false,
+            "permanent_stall": true,
+            "dist_m": 0.12970262753338518
+          },
+          "states": 24
+        },
+        {
+          "family": "close_static",
+          "seed": 78501,
+          "summary": {
+            "body_collisions": 0,
+            "goal_completion": false,
+            "permanent_stall": true,
+            "dist_m": 0.0
+          },
+          "states": 24
+        },
+        {
+          "family": "close_occluded_hazard",
+          "seed": 78510,
+          "summary": {
+            "body_collisions": 0,
+            "goal_completion": false,
+            "permanent_stall": true,
+            "dist_m": 0.03389012414081071
+          },
+          "states": 24
+        },
+        {
+          "family": "close_occluded_hazard",
+          "seed": 78511,
+          "summary": {
+            "body_collisions": 0,
+            "goal_completion": false,
+            "permanent_stall": true,
+            "dist_m": 0.0
+          },
+          "states": 18
+        },
+        {
+          "family": "post_sweep",
+          "seed": 78520,
+          "summary": {
+            "body_collisions": 0,
+            "goal_completion": false,
+            "permanent_stall": false,
+            "dist_m": 0.4417790013171968
+          },
+          "states": 24
+        },
+        {
+          "family": "post_sweep",
+          "seed": 78521,
+          "summary": {
+            "body_collisions": 0,
+            "goal_completion": false,
+            "permanent_stall": true,
+            "dist_m": 0.1278223611650459
+          },
+          "states": 18
+        },
+        {
+          "family": "shelf_hazard",
+          "seed": 78530,
+          "summary": {
+            "body_collisions": 0,
+            "goal_completion": false,
+            "permanent_stall": true,
+            "dist_m": 0.127605155021249
+          },
+          "states": 24
+        },
+        {
+          "family": "shelf_hazard",
+          "seed": 78531,
+          "summary": {
+            "body_collisions": 0,
+            "goal_completion": false,
+            "permanent_stall": true,
+            "dist_m": 0.127605155021249
+          },
+          "states": 24
+        },
+        {
+          "family": "shelf_clear",
+          "seed": 78540,
+          "summary": {
+            "body_collisions": 0,
+            "goal_completion": false,
+            "permanent_stall": true,
+            "dist_m": 0.127605155021249
+          },
+          "states": 24
+        },
+        {
+          "family": "shelf_clear",
+          "seed": 78541,
+          "summary": {
+            "body_collisions": 0,
+            "goal_completion": false,
+            "permanent_stall": true,
+            "dist_m": 0.127605155021249
+          },
+          "states": 24
+        },
+        {
+          "family": "open_rover",
+          "seed": 78550,
+          "summary": {
+            "body_collisions": 0,
+            "goal_completion": true,
+            "permanent_stall": false,
+            "dist_m": 1.324295666062635
+          },
+          "states": 18
+        },
+        {
+          "family": "open_rover",
+          "seed": 78551,
+          "summary": {
+            "body_collisions": 0,
+            "goal_completion": true,
+            "permanent_stall": false,
+            "dist_m": 1.324295666062635
+          },
+          "states": 18
+        }
+      ],
+      "rows": 1320,
+      "states": 264,
+      "contact_rows": 0,
+      "frozen_progress_mae_m": 0.052134908735752106,
+      "sha256": "0f0903a9d78f4ad5566ec4955b9f33ea0ba9f2adc78d5ff2723849609b8570de"
+    }
+  }
+}

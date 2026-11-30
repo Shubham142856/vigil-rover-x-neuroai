@@ -1,0 +1,48 @@
+{
+  "device": "Tesla T4",
+  "epochs": 50,
+  "unknown_sign_nodes": 5,
+  "models": {
+    "M3_GRU": {
+      "frozen_val_threshold": 0.4768596589565277,
+      "strict_zero_fp_val_threshold": 0.9907463788986206,
+      "test_brier": 0.027219261974096298,
+      "test_false_positive_rate": 0.0377906976744186,
+      "test_recall": 1.0,
+      "test_f1": 0.7111111111111111,
+      "test_progress_mae": 0.03836209326982498,
+      "test_recover_bce": 0.694994330406189
+    },
+    "M4_BioMasked": {
+      "frozen_val_threshold": 0.7864097356796265,
+      "strict_zero_fp_val_threshold": 0.999007523059845,
+      "test_brier": 0.032610055059194565,
+      "test_false_positive_rate": 0.03197674418604651,
+      "test_recall": 1.0,
+      "test_f1": 0.7441860465116279,
+      "test_progress_mae": 0.04059447720646858,
+      "test_recover_bce": 1.1500576734542847
+    },
+    "M5_Rewired": {
+      "frozen_val_threshold": 0.8636716604232788,
+      "strict_zero_fp_val_threshold": 0.986403226852417,
+      "test_brier": 0.05441341549158096,
+      "test_false_positive_rate": 0.03488372093023256,
+      "test_recall": 1.0,
+      "test_f1": 0.7272727272727273,
+      "test_progress_mae": 0.04059601575136185,
+      "test_recover_bce": 0.8251278400421143
+    },
+    "M8_NeuroCOVER_L": {
+      "frozen_val_threshold": 0.27681857347488403,
+      "strict_zero_fp_val_threshold": 0.9945874214172363,
+      "test_brier": 0.016571683809161186,
+      "test_false_positive_rate": 0.02616279069767442,
+      "test_recall": 1.0,
+      "test_f1": 0.7804878048780488,
+      "test_progress_mae": 0.04387744516134262,
+      "test_recover_bce": 0.13321395218372345
+    }
+  },
+  "source": "github:e65f848efcbc39d6d3a524f5aee3a7abdf5d0ecc"
+}

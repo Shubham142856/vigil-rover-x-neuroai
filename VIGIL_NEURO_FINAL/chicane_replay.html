@@ -1,0 +1,52 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Chicane 75004 · VIGIL Research Studio</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#101921;color:#e6eeee;font:16px/1.45 "Segoe UI",sans-serif}main{max-width:1150px;margin:auto;padding:22px}a{color:#82d8cb}h1{font-size:2rem;margin:.4em 0}h2{font-size:1.12rem}h3{font-size:.94rem}section{background:#17252f;padding:16px;border:1px solid #344854;border-radius:8px;margin:10px 0}button,select{font:inherit;padding:5px 9px;background:#243847;color:#fff;border:1px solid #55727b;border-radius:5px}button{cursor:pointer}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #88dcd0}input{width:100%;accent-color:#88dcd0}img{width:100%;max-width:300px;image-rendering:pixelated}table{width:100%;border-collapse:collapse;font-size:.87rem}td,th{padding:5px;text-align:left;border-bottom:1px solid #384b55}.cols{display:grid;grid-template-columns:1fr 1.5fr;gap:12px}.actions{display:flex;gap:6px;flex-wrap:wrap}.note{color:#afd0d0}canvas{width:100%;background:#0e1920}#map{max-width:680px}#sectors{display:flex;gap:2px}#sectors span{height:16px;flex:1;border:1px solid #81949f}#reason{overflow-wrap:anywhere} @media(max-width:750px){.cols{grid-template-columns:1fr}main{padding:10px}.scroll{overflow:auto}}
+</style>
+<main><a href="index.html">Research Studio</a><h1>Chicane collision replay</h1>
+<p>Seed 75004 · Kaggle utility pilot · refreshed footprint controller · 20 Hz</p>
+<section><div class="actions"><button id="prev">Previous</button><button id="play">Play</button><button id="next">Next</button><select id="jump" aria-label="Jump to decision"></select><strong id="tick"></strong></div>
+<input id="slider" aria-label="Decision step" type="range" min="0" value="0"><div id="reason"></div></section>
+<div class="cols"><section><h2>Rover observations</h2><img id="camera" alt="Delivered rover camera frame"><p id="obs"></p><h3>Egocentric sectors</h3><div id="sectors"></div><small>Green = free · coral = occupied · gray = uncertain</small>
+<h3>Modular recurrent core · seed 7</h3><canvas id="neural" width="340" height="70"></canvas><small id="activity"></small></section>
+<section class="scroll"><h2>Controller decision</h2><table><thead><tr><th>Action</th><th>Protected risk</th><th>Gate risk</th><th>Score</th><th>Feasibility / veto</th></tr></thead><tbody id="candidates"></tbody></table><p id="dist"></p>
+<h2>Evaluator replay</h2><select id="move" aria-label="Simulated maneuver"></select><canvas id="map" width="640" height="300"></canvas><small>Top view · orange obstacles · white recorded path · teal selected branch · arrow points along world +x</small><p id="outcome"></p></section></div>
+<section><h2>How to read this replay</h2><p>Each maneuver starts from the recorded pre-action state. Each named action runs for six ticks, followed by braking through 2.4 seconds. The real controller reconsiders its action every tick. A branch contact can therefore precede the recorded collision as a warning.</p><p>“Cleared first barrier” means the rover's rear passed the barrier's far x edge. Short branch results describe only the tested durations. Ground-truth paths and contact events appear in the evaluator view.</p></section></main>
+<script id="data" type="application/json">__REPLAY_DATA__</script>
+<script>
+const d=JSON.parse(document.getElementById("data").textContent), el=id=>document.getElementById(id);
+let i=d.impact,timer=null;const fmt=(x,n=3)=>Number.isFinite(x)?x.toFixed(n):"—";
+const option=(s,t,v)=>s.add(new Option(t,v));
+el("slider").max=d.frames.length-1;
+for(const [label,step] of [["Impact",d.impact],["First selected action with protected contact",d.first_unsafe],["Last contact-free brake",d.last_brake],["Last contact-free alternative",d.last_alternative[0]],["Start",0]])if(step!==null)option(el("jump"),label+" · "+step,step);
+const bypass=d.frames.flatMap(f=>Object.entries(f.branches).filter(([,b])=>b.clear_first && b.hit_tick===null).map(([move])=>({step:f.step,move}))).pop();
+if(bypass)option(el("jump"),"Contact-free first-barrier bypass · "+bypass.step,"bypass");
+function drawMap(f,b){
+ const c=el("map").getContext("2d"),x=v=>60+500*v,y=v=>150-500*v;c.clearRect(0,0,640,300);
+ c.fillStyle="#ce894e";for(const [lo,hi] of d.barriers)c.fillRect(x(lo[0]),y(hi[1]),500*(hi[0]-lo[0]),500*(hi[1]-lo[1]));
+ function line(points,color){c.beginPath();points.forEach(([a,z],j)=>j?c.lineTo(x(a),y(z)):c.moveTo(x(a),y(z)));c.strokeStyle=color;c.lineWidth=3;c.stroke()}
+ line(d.frames.slice(0,i+1).map(f=>f.position),"#edf3f1");if(b)line(b.path,"#51e2c6");
+ c.beginPath();c.arc(x(f.position[0]),y(f.position[1]),5,0,2*Math.PI);c.fillStyle="#fff";c.fill();
+ c.fillText("+x →",590,283);
+}
+function render(){
+ const f=d.frames[i];el("slider").value=i;el("tick").textContent="Step "+i+" / 79 · "+fmt(f.time,2)+" s";
+ el("camera").src="data:image/png;base64,"+f.camera;el("reason").textContent=f.action.toUpperCase()+" · "+f.reason+(i===d.impact?" · first recorded contact during this command":"");
+ el("obs").textContent="Frame age "+fmt(1000*f.age,0)+" ms · heading "+fmt(f.yaw*180/Math.PI,1)+"° · uncertainty "+fmt(f.uncertainty*180/Math.PI,1)+"°";
+ el("sectors").replaceChildren(...f.sectors.map(s=>{let a=document.createElement("span");a.title=s;a.style.background=s==="observed_free"?"#55aa92":s==="occupied"?"#ec967b":"#677883";return a}));
+ const c=el("neural").getContext("2d");c.clearRect(0,0,340,70);f.activity.forEach((v,k)=>{c.fillStyle=v<0?"#e9a080":"#63cfb5";c.fillRect(k*340/f.activity.length,35,Math.max(1,340/f.activity.length-1),-34*v)});
+ el("activity").textContent=f.activity.length?f.activity.length+" learned hidden-state values · fixed scale −1 to +1":"Model warm-up";
+ const table=el("candidates");table.replaceChildren();
+ for(const a of ["forward","slow","brake","left","right"]){const entry=f.candidates[a]||{}, row=table.insertRow();for(const v of [a,fmt(f.predictions?.[a]?.r_prot),fmt(entry.risk??entry.detour_risk??entry.followthrough_risk),fmt(entry.utility??entry.detour_score),entry.feasibility_reason||"Unscored"])row.insertCell().textContent=v}
+ const diag=Object.values(f.diagnostics)[0];el("dist").textContent=diag?"Camera clearance estimate "+fmt(diag.estimated_clearance_m)+" m · braking requirement "+fmt(diag.required_braking_distance_m)+" m":"";
+ const select=el("move"),prior=select.value;select.replaceChildren();for(const k of Object.keys(f.branches))option(select,k,k);
+ select.value=prior in f.branches?prior:f.action;const b=f.branches[select.value];drawMap(f,b);
+ el("outcome").textContent=b?((b.hit_tick===null?"Contact-free through 2.4 s":"Body contact at +"+fmt(b.hit_tick/20,2)+" s")+" · progress "+fmt(100*b.gain_m,1)+" cm · "+(b.clear_first?"cleared first barrier":"first barrier ahead or alongside")):"Branch probes end at the first collision.";
+}
+function stop(){clearInterval(timer);timer=null;el("play").textContent="Play"}
+function seek(n){stop();i=Math.max(0,Math.min(d.frames.length-1,Number(n)));render()}
+el("prev").onclick=()=>seek(i-1);el("next").onclick=()=>seek(i+1);el("slider").oninput=e=>seek(e.target.value);
+el("jump").onchange=e=>{if(e.target.value==="bypass"){seek(bypass.step);el("move").value=bypass.move;render()}else seek(e.target.value)};el("move").onchange=render;
+el("play").onclick=()=>{if(timer)return stop();if(i===79)i=0;el("play").textContent="Pause";timer=setInterval(()=>{i=Math.min(79,i+1);render();if(i===79)stop()},50)};
+render();
+</script></html>

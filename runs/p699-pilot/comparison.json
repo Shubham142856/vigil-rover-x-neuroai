@@ -1,0 +1,165 @@
+{
+  "device": "Tesla T4",
+  "changed_tensors": [
+    "Full_Bio_Modular__s17__hu0_b",
+    "Full_Bio_Modular__s17__hu0_w",
+    "Full_Bio_Modular__s17__hu2_b",
+    "Full_Bio_Modular__s17__hu2_w",
+    "Full_Bio_Modular__s27__hu0_b",
+    "Full_Bio_Modular__s27__hu0_w",
+    "Full_Bio_Modular__s27__hu2_b",
+    "Full_Bio_Modular__s27__hu2_w",
+    "Full_Bio_Modular__s7__hu0_b",
+    "Full_Bio_Modular__s7__hu0_w",
+    "Full_Bio_Modular__s7__hu2_b",
+    "Full_Bio_Modular__s7__hu2_w"
+  ],
+  "models": {
+    "frozen": {
+      "offline": {
+        "rows": 150,
+        "progress_mae_m": 0.009350309148430824,
+        "gain_mae": 0.09718364477157593,
+        "forward_vs_brake_mae_m": 0.017263663932681084
+      },
+      "total": {
+        "episodes": 18,
+        "collision_episodes": 1,
+        "contact_events": 1,
+        "collision_free_goals": 7,
+        "goals": 7,
+        "stalls": 9,
+        "mean_x_m": 0.45368761952625114
+      },
+      "by_scenario": {
+        "blind_alcove_emergence": {
+          "episodes": 3,
+          "collision_episodes": 0,
+          "contact_events": 0,
+          "collision_free_goals": 0,
+          "goals": 0,
+          "stalls": 3,
+          "mean_x_m": 0.0
+        },
+        "chicane_slalom": {
+          "episodes": 3,
+          "collision_episodes": 1,
+          "contact_events": 1,
+          "collision_free_goals": 0,
+          "goals": 0,
+          "stalls": 2,
+          "mean_x_m": 0.15508413077757122
+        },
+        "looming_post": {
+          "episodes": 3,
+          "collision_episodes": 0,
+          "contact_events": 0,
+          "collision_free_goals": 0,
+          "goals": 0,
+          "stalls": 3,
+          "mean_x_m": 0.127806932689844
+        },
+        "open_healthy": {
+          "episodes": 3,
+          "collision_episodes": 0,
+          "contact_events": 0,
+          "collision_free_goals": 3,
+          "goals": 3,
+          "stalls": 0,
+          "mean_x_m": 1.324295666062635
+        },
+        "ramp_descent": {
+          "episodes": 3,
+          "collision_episodes": 0,
+          "contact_events": 0,
+          "collision_free_goals": 1,
+          "goals": 1,
+          "stalls": 1,
+          "mean_x_m": 0.3972648590629226
+        },
+        "warehouse_forklift_cross": {
+          "episodes": 3,
+          "collision_episodes": 0,
+          "contact_events": 0,
+          "collision_free_goals": 3,
+          "goals": 3,
+          "stalls": 0,
+          "mean_x_m": 0.7176741285645344
+        }
+      }
+    },
+    "pilot": {
+      "offline": {
+        "rows": 150,
+        "progress_mae_m": 0.007654406130313873,
+        "gain_mae": 0.08816622197628021,
+        "forward_vs_brake_mae_m": 0.013494646176695824
+      },
+      "total": {
+        "episodes": 18,
+        "collision_episodes": 1,
+        "contact_events": 1,
+        "collision_free_goals": 8,
+        "goals": 8,
+        "stalls": 8,
+        "mean_x_m": 0.5004266914330573
+      },
+      "by_scenario": {
+        "blind_alcove_emergence": {
+          "episodes": 3,
+          "collision_episodes": 0,
+          "contact_events": 0,
+          "collision_free_goals": 0,
+          "goals": 0,
+          "stalls": 3,
+          "mean_x_m": 0.0
+        },
+        "chicane_slalom": {
+          "episodes": 3,
+          "collision_episodes": 1,
+          "contact_events": 1,
+          "collision_free_goals": 0,
+          "goals": 0,
+          "stalls": 2,
+          "mean_x_m": 0.1261947374337706
+        },
+        "looming_post": {
+          "episodes": 3,
+          "collision_episodes": 0,
+          "contact_events": 0,
+          "collision_free_goals": 0,
+          "goals": 0,
+          "stalls": 3,
+          "mean_x_m": 0.1277362844662862
+        },
+        "open_healthy": {
+          "episodes": 3,
+          "collision_episodes": 0,
+          "contact_events": 0,
+          "collision_free_goals": 3,
+          "goals": 3,
+          "stalls": 0,
+          "mean_x_m": 1.324295666062635
+        },
+        "ramp_descent": {
+          "episodes": 3,
+          "collision_episodes": 0,
+          "contact_events": 0,
+          "collision_free_goals": 2,
+          "goals": 2,
+          "stalls": 0,
+          "mean_x_m": 0.7432670283879147
+        },
+        "warehouse_forklift_cross": {
+          "episodes": 3,
+          "collision_episodes": 0,
+          "contact_events": 0,
+          "collision_free_goals": 3,
+          "goals": 3,
+          "stalls": 0,
+          "mean_x_m": 0.6810664322477376
+        }
+      }
+    }
+  }
+}

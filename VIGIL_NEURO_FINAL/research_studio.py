@@ -313,8 +313,16 @@ render();
 </script>
 </body>
 </html>"""
-    (out_dir / "index.html").write_text(html, encoding="utf-8")
     manifest = {"replays_verified": verification, "studio_html": str(out_dir / "index.html")}
+    case_path = runs_dir / "p699-pilot/chicane_75004.json"
+    if case_path.exists():
+        case = json.loads(case_path.read_text(encoding="utf-8"))
+        template = Path(__file__).with_name("chicane_replay.html").read_text(encoding="utf-8")
+        detail = template.replace("__REPLAY_DATA__", json.dumps(case, allow_nan=False).replace("<", "\\u003c"))
+        (out_dir / "chicane-75004.html").write_text(detail, encoding="utf-8")
+        html = html.replace("</h1>", '</h1><p><a style="color:#80d8c7" href="chicane-75004.html">Inspect chicane collision · seed 75004</a></p>', 1)
+        manifest["chicane_case"] = {"file": "chicane-75004.html", "impact_step": case["impact"]}
+    (out_dir / "index.html").write_text(html, encoding="utf-8")
     (out_dir / "manifest.json").write_text(json.dumps(manifest, indent=2))
     return manifest
 

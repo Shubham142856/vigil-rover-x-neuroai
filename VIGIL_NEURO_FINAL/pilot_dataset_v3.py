@@ -128,7 +128,7 @@ def rollout_multi_horizon_branches(sim, actions: List[str], initial_belief: Fact
                     b.update(obs, world_yaw_rad=ev["yaw_rad"])
                 c_now = _true_min_clearance_m(sim)
                 min_clear = min(min_clear, c_now)
-                if ev["body_contact"] and ttc is None:
+                if ttc is None and (ev["body_contact"] or ev["body_contact_events"] > init_eval["body_contact_events"]):
                     hit = True
                     ttc = float(step_i * DT_CTRL_S)
                 if obs["whisker_left"] or obs["whisker_right"]:
@@ -170,7 +170,7 @@ def rollout_multi_horizon_branches(sim, actions: List[str], initial_belief: Fact
                     ev = sim.evaluator()
                     if step_i <= 12 or step_i % 2 == 0 or ev["body_contact"]:
                         min_clear = min(min_clear, _true_min_clearance_m(sim))
-                    if ev["body_contact"] and ttc is None:
+                    if ttc is None and (ev["body_contact"] or ev["body_contact_events"] > init_eval["body_contact_events"]):
                         hit = True
                         ttc = float(step_i * DT_CTRL_S)
                     if obs["whisker_left"] or obs["whisker_right"]:

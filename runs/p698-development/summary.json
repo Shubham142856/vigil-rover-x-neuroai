@@ -1,0 +1,34 @@
+{
+  "layouts": 6,
+  "braking_states": 5,
+  "turns": {
+    "left": {
+      "approved": 11,
+      "contact": 2,
+      "selected": 8,
+      "selected_contact": 2
+    },
+    "right": {
+      "approved": 11,
+      "contact": 0,
+      "selected": 3,
+      "selected_contact": 0
+    }
+  },
+  "braking_means": {
+    "forward": {
+      "predicted_progress_vs_brake": 0.020771734837293228,
+      "measured_progress_vs_brake": 0.07714711551467965,
+      "predicted_gain_vs_brake": 0.3630628110229951,
+      "measured_gain_vs_brake": 0.0013216424784397774,
+      "protected_contacts": 0
+    },
+    "slow": {
+      "predicted_progress_vs_brake": -0.006622454775205231,
+      "measured_progress_vs_brake": 0.03125421455424008,
+      "predicted_gain_vs_brake": 0.010976668662174765,
+      "measured_gain_vs_brake": 0.0006608212392198887,
+      "protected_contacts": 0
+    }
+  }
+}

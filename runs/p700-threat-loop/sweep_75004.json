@@ -1,0 +1,392 @@
+[
+  {
+    "scenario": "chicane_slalom",
+    "x_m": 0.37405125234173925,
+    "y_m": -0.11069744526864676,
+    "dist_m": 0.39008750783308677,
+    "body_collisions": 0,
+    "whisker_contacts": 0,
+    "goal_completion": false,
+    "collision_free_goal_completion": false,
+    "collision_free_timeout": true,
+    "appropriate_abstention": false,
+    "unnecessary_abstention": false,
+    "permanent_stall": false,
+    "info_recovery_delta_u": 0.2781760063426566,
+    "path_efficiency": 0.37405125234173925,
+    "action_switches": 18,
+    "recovery_latency_steps": 8,
+    "outage_steps": 0,
+    "config": "P69_Full_Bio_Modular",
+    "seed": 75004,
+    "suite": "reserved",
+    "limit": 6,
+    "layout": null,
+    "wall_s": 4.966065199999775,
+    "loop_escapes": 28,
+    "first_contact_step": null,
+    "actions": "rrrrrrrrffflffffffffffllffffffffllrrrrllbbbbbbbbbbbflllllrbbbbbslrrrrlbbbbbbbbbb",
+    "escapes": [
+      {
+        "step": 40,
+        "action": "brake",
+        "scores": {
+          "forward": {
+            "risk": 0.5007,
+            "progress": 0.1139,
+            "information": 0.112,
+            "utility": -0.5753,
+            "feasible": true,
+            "why": "swept_clear_d_stop=0.06m"
+          },
+          "slow": {
+            "risk": 0.0035,
+            "progress": 0.0081,
+            "information": -0.0138,
+            "utility": -0.1252,
+            "feasible": true,
+            "why": "bounded_cautious_advance"
+          },
+          "brake": {
+            "risk": 0.0001,
+            "progress": 0.0716,
+            "information": -0.0101,
+            "utility": -0.0287,
+            "feasible": true,
+            "why": "passive_stop_always_feasible"
+          }
+        }
+      },
+      {
+        "step": 41,
+        "action": "brake",
+        "scores": {
+          "forward": {
+            "risk": 0.0903,
+            "progress": 0.0941,
+            "information": 0.0357,
+            "utility": -0.0146,
+            "feasible": true,
+            "why": "swept_clear_d_stop=0.06m"
+          },
+          "slow": {
+            "risk": 0.0026,
+            "progress": 0.1052,
+            "information": -0.0279,
+            "utility": -0.0409,
+            "feasible": true,
+            "why": "bounded_cautious_advance"
+          },
+          "brake": {
+            "risk": 0.0002,
+            "progress": 0.1271,
+            "information": -0.0054,
+            "utility": 0.1214,
+            "feasible": true,
+            "why": "passive_stop_always_feasible"
+          }
+        }
+      },
+      {
+        "step": 42,
+        "action": "brake",
+        "scores": {
+          "forward": {
+            "risk": 0.0481,
+            "progress": 0.0494,
+            "information": 0.0529,
+            "utility": 0.0254,
+            "feasible": true,
+            "why": "swept_clear_d_stop=0.06m"
+          },
+          "slow": {
+            "risk": 0.0042,
+            "progress": 0.0823,
+            "information": -0.0307,
+            "utility": -0.0692,
+            "feasible": true,
+            "why": "bounded_cautious_advance"
+          },
+          "brake": {
+            "risk": 0.0003,
+            "progress": 0.1079,
+            "information": -0.0318,
+            "utility": 0.0757,
+            "feasible": true,
+            "why": "passive_stop_always_feasible"
+          }
+        }
+      },
+      {
+        "step": 43,
+        "action": "brake",
+        "scores": {
+          "forward": {
+            "risk": 0.0888,
+            "progress": 0.0661,
+            "information": 0.0526,
+            "utility": -0.0234,
+            "feasible": true,
+            "why": "swept_clear_d_stop=0.06m"
+          },
+          "slow": {
+            "risk": 0.0023,
+            "progress": 0.0996,
+            "information": -0.0454,
+            "utility": -0.0634,
+            "feasible": true,
+            "why": "bounded_cautious_advance"
+          },
+          "brake": {
+            "risk": 0.0002,
+            "progress": 0.1317,
+            "information": -0.0273,
+            "utility": 0.1039,
+            "feasible": true,
+            "why": "passive_stop_always_feasible"
+          }
+        }
+      },
+      {
+        "step": 44,
+        "action": "brake",
+        "scores": {
+          "forward": {
+            "risk": 0.0877,
+            "progress": 0.0329,
+            "information": 0.0262,
+            "utility": -0.0812,
+            "feasible": true,
+            "why": "swept_clear_d_stop=0.06m"
+          },
+          "slow": {
+            "risk": 0.0012,
+            "progress": 0.0694,
+            "information": -0.0544,
+            "utility": -0.1009,
+            "feasible": true,
+            "why": "bounded_cautious_advance"
+          },
+          "brake": {
+            "risk": 0.0001,
+            "progress": 0.1126,
+            "information": -0.0404,
+            "utility": 0.0719,
+            "feasible": true,
+            "why": "passive_stop_always_feasible"
+          }
+        }
+      },
+      {
+        "step": 45,
+        "action": "brake",
+        "scores": {
+          "forward": {
+            "risk": 0.2956,
+            "progress": -0.0499,
+            "information": -0.1467,
+            "utility": -0.6696,
+            "feasible": true,
+            "why": "swept_clear_d_stop=0.06m"
+          },
+          "slow": {
+            "risk": 0.0018,
+            "progress": 0.0457,
+            "information": -0.1227,
+            "utility": -0.1938,
+            "feasible": true,
+            "why": "bounded_cautious_advance"
+          },
+          "brake": {
+            "risk": 0.0001,
+            "progress": 0.1217,
+            "information": -0.1024,
+            "utility": 0.0193,
+            "feasible": true,
+            "why": "passive_stop_always_feasible"
+          }
+        }
+      },
+      {
+        "step": 46,
+        "action": "brake",
+        "scores": {
+          "forward": {
+            "risk": 0.3775,
+            "progress": -0.1319,
+            "information": 0.0021,
+            "utility": -0.7338,
+            "feasible": true,
+            "why": "swept_clear_d_stop=0.06m"
+          },
+          "slow": {
+            "risk": 0.0033,
+            "progress": -0.0506,
+            "information": -0.0797,
+            "utility": -0.2496,
+            "feasible": true,
+            "why": "bounded_cautious_advance"
+          },
+          "brake": {
+            "risk": 0.0004,
+            "progress": 0.0131,
+            "information": -0.0597,
+            "utility": -0.0473,
+            "feasible": true,
+            "why": "passive_stop_always_feasible"
+          }
+        }
+      },
+      {
+        "step": 47,
+        "action": "brake",
+        "scores": {
+          "forward": {
+            "risk": 0.4438,
+            "progress": -0.1761,
+            "information": 0.0496,
+            "utility": -0.8366,
+            "feasible": true,
+            "why": "swept_clear_d_stop=0.06m"
+          },
+          "slow": {
+            "risk": 0.0075,
+            "progress": -0.117,
+            "information": -0.0251,
+            "utility": -0.2681,
+            "feasible": true,
+            "why": "bounded_cautious_advance"
+          },
+          "brake": {
+            "risk": 0.0008,
+            "progress": -0.0451,
+            "information": -0.0127,
+            "utility": -0.059,
+            "feasible": true,
+            "why": "passive_stop_always_feasible"
+          }
+        }
+      },
+      {
+        "step": 48,
+        "action": "brake",
+        "scores": {
+          "forward": {
+            "risk": 0.0721,
+            "progress": -0.1489,
+            "information": 0.0423,
+            "utility": -0.2221,
+            "feasible": true,
+            "why": "swept_clear_d_stop=0.06m"
+          },
+          "slow": {
+            "risk": 0.0054,
+            "progress": -0.0454,
+            "information": -0.0333,
+            "utility": -0.2013,
+            "feasible": true,
+            "why": "bounded_cautious_advance"
+          },
+          "brake": {
+            "risk": 0.0004,
+            "progress": -0.0074,
+            "information": -0.036,
+            "utility": -0.0441,
+            "feasible": true,
+            "why": "passive_stop_always_feasible"
+          }
+        }
+      },
+      {
+        "step": 49,
+        "action": "brake",
+        "scores": {
+          "forward": {
+            "risk": 0.0021,
+            "progress": 0.0135,
+            "information": -0.0296,
+            "utility": -0.0194,
+            "feasible": true,
+            "why": "swept_clear_d_stop=0.06m"
+          },
+          "slow": {
+            "risk": 0.0002,
+            "progress": 0.1369,
+            "information": -0.0968,
+            "utility": -0.0743,
+            "feasible": true,
+            "why": "bounded_cautious_advance"
+          },
+          "brake": {
+            "risk": 0.0,
+            "progress": 0.1387,
+            "information": -0.0735,
+            "utility": 0.0651,
+            "feasible": true,
+            "why": "passive_stop_always_feasible"
+          }
+        }
+      },
+      {
+        "step": 50,
+        "action": "brake",
+        "scores": {
+          "forward": {
+            "risk": 0.0005,
+            "progress": -0.0172,
+            "information": 0.0336,
+            "utility": 0.0157,
+            "feasible": true,
+            "why": "swept_clear_d_stop=0.06m"
+          },
+          "slow": {
+            "risk": 0.0011,
+            "progress": 0.0578,
+            "information": -0.0414,
+            "utility": -0.0994,
+            "feasible": true,
+            "why": "bounded_cautious_advance"
+          },
+          "brake": {
+            "risk": 0.0001,
+            "progress": 0.083,
+            "information": -0.0589,
+            "utility": 0.0239,
+            "feasible": true,
+            "why": "passive_stop_always_feasible"
+          }
+        }
+      },
+      {
+        "step": 51,
+        "action": "forward",
+        "scores": {
+          "forward": {
+            "risk": 0.0005,
+            "progress": 0.0101,
+            "information": 0.0569,
+            "utility": 0.0663,
+            "feasible": true,
+            "why": "swept_clear_d_stop=0.06m"
+          },
+          "slow": {
+            "risk": 0.001,
+            "progress": 0.0563,
+            "information": -0.0526,
+            "utility": -0.1118,
+            "feasible": true,
+            "why": "bounded_cautious_advance"
+          },
+          "brake": {
+            "risk": 0.0,
+            "progress": 0.0876,
+            "information": -0.0603,
+            "utility": 0.0273,
+            "feasible": true,
+            "why": "passive_stop_always_feasible"
+          }
+        }
+      }
+    ]
+  }
+]

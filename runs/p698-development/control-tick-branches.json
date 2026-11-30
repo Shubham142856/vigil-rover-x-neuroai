@@ -1,0 +1,1512 @@
+[
+  {
+    "seed": 41000,
+    "posts": [
+      [
+        0.375,
+        -0.045,
+        0.035
+      ],
+      [
+        0.655,
+        0.105,
+        0.035
+      ]
+    ],
+    "episode": {
+      "scenario": "offset_posts",
+      "x_m": 0.0,
+      "y_m": 0.0,
+      "dist_m": 0.0,
+      "body_collisions": 0,
+      "whisker_contacts": 0,
+      "goal_completion": false,
+      "collision_free_goal_completion": false,
+      "collision_free_timeout": false,
+      "appropriate_abstention": false,
+      "unnecessary_abstention": false,
+      "permanent_stall": true,
+      "info_recovery_delta_u": 0.38945852161933325,
+      "path_efficiency": 0.0,
+      "action_switches": 10,
+      "recovery_latency_steps": 80,
+      "outage_steps": 0,
+      "config": "P69_Full_Bio_Modular",
+      "seed": 41000,
+      "suite": "development"
+    },
+    "samples": [
+      {
+        "step": 8,
+        "kind": "detour",
+        "action": "right",
+        "candidates": {
+          "forward": {
+            "predicted_progress_vs_brake": 0.10231463994949117,
+            "measured_progress_vs_brake": 0.06629821944988991,
+            "predicted_gain_vs_brake": 0.4184148184807383,
+            "measured_gain_vs_brake": 0.0,
+            "protected_contact": false
+          },
+          "slow": {
+            "predicted_progress_vs_brake": 0.018037348074928038,
+            "measured_progress_vs_brake": 0.03314977296359056,
+            "predicted_gain_vs_brake": 0.052007422035180176,
+            "measured_gain_vs_brake": 0.0,
+            "protected_contact": false
+          },
+          "brake": {
+            "predicted_progress_vs_brake": 0.0,
+            "measured_progress_vs_brake": 0.0,
+            "predicted_gain_vs_brake": 0.0,
+            "measured_gain_vs_brake": 0.0,
+            "protected_contact": false
+          },
+          "left": {
+            "predicted_progress_vs_brake": 0.01982343802964106,
+            "measured_progress_vs_brake": 0.0,
+            "predicted_gain_vs_brake": 0.37917371288978774,
+            "measured_gain_vs_brake": 0.03142006906992334,
+            "protected_contact": false
+          },
+          "right": {
+            "predicted_progress_vs_brake": 0.0094825479982093,
+            "measured_progress_vs_brake": 0.0,
+            "predicted_gain_vs_brake": 0.08950010233692375,
+            "measured_gain_vs_brake": 0.17686808784740948,
+            "protected_contact": false
+          }
+        },
+        "decision": {
+          "step": 8,
+          "action": "right",
+          "reason": "p5_2:near_field_ipm_clearance=0.26m->verified_detour_right",
+          "candidates": {
+            "forward": {
+              "feasible": true,
+              "feasibility_reason": "swept_clear_d_stop=0.06m"
+            },
+            "slow": {
+              "feasible": true,
+              "feasibility_reason": "bounded_cautious_advance"
+            },
+            "left": {
+              "feasible": true,
+              "feasibility_reason": "left_swept_free",
+              "detour_risk": 1.97412173470366e-09,
+              "detour_score": 0.6908720753653932
+            },
+            "right": {
+              "feasible": true,
+              "feasibility_reason": "right_swept_free",
+              "detour_risk": 2.1738386628275915e-08,
+              "detour_score": 0.8059774015506153
+            },
+            "brake": {
+              "feasible": true,
+              "feasibility_reason": "passive_stop_always_feasible"
+            }
+          },
+          "contact_after": false
+        }
+      },
+      {
+        "step": 12,
+        "kind": "detour",
+        "action": "left",
+        "candidates": {
+          "forward": {
+            "predicted_progress_vs_brake": 0.11802578154222837,
+            "measured_progress_vs_brake": 0.0662982194498899,
+            "predicted_gain_vs_brake": 0.3401939159310964,
+            "measured_gain_vs_brake": 0.0,
+            "protected_contact": false
+          },
+          "slow": {
+            "predicted_progress_vs_brake": 0.010611104716235206,
+            "measured_progress_vs_brake": 0.03314977296359056,
+            "predicted_gain_vs_brake": 0.015119380090600931,
+            "measured_gain_vs_brake": 0.0,
+            "protected_contact": false
+          },
+          "brake": {
+            "predicted_progress_vs_brake": 0.0,
+            "measured_progress_vs_brake": 0.0,
+            "predicted_gain_vs_brake": 0.0,
+            "measured_gain_vs_brake": 0.0,
+            "protected_contact": false
+          },
+          "left": {
+            "predicted_progress_vs_brake": 0.008198361779284416,
+            "measured_progress_vs_brake": 0.0,
+            "predicted_gain_vs_brake": 0.2797040521802483,
+            "measured_gain_vs_brake": 0.03407348803234811,
+            "protected_contact": false
+          },
+          "right": {
+            "predicted_progress_vs_brake": 0.0006703015968015369,
+            "measured_progress_vs_brake": 0.0,
+            "predicted_gain_vs_brake": 0.10522963526315103,
+            "measured_gain_vs_brake": 0.1554873853252856,
+            "protected_contact": false
+          }
+        },
+        "decision": {
+          "step": 12,
+          "action": "left",
+          "reason": "p5_2:near_field_ipm_clearance=0.26m->verified_detour_left",
+          "candidates": {
+            "forward": {
+              "feasible": true,
+              "feasibility_reason": "swept_clear_d_stop=0.06m"
+            },
+            "slow": {
+              "feasible": true,
+              "feasibility_reason": "bounded_cautious_advance"
+            },
+            "left": {
+              "feasible": true,
+              "feasibility_reason": "left_swept_free",
+              "detour_risk": 1.403597314752915e-08,
+              "detour_score": 0.8854163805679408
+            },
+            "right": {
+              "feasible": true,
+              "feasibility_reason": "right_swept_free",
+              "detour_risk": 2.5045640865931204e-08,
+              "detour_score": 0.5514610513197149
+            },
+            "brake": {
+              "feasible": true,
+              "feasibility_reason": "passive_stop_always_feasible"
+            }
+          },
+          "contact_after": false
+        }
+      },
+      {
+        "step": 45,
+        "kind": "braking",
+        "action": "brake",
+        "candidates": {
+          "forward": {
+            "predicted_progress_vs_brake": 0.08847581306783482,
+            "measured_progress_vs_brake": 0.0631730095121857,
+            "predicted_gain_vs_brake": 0.3449373349426136,
+            "measured_gain_vs_brake": 0.0,
+            "protected_contact": false
+          },
+          "slow": {
+            "predicted_progress_vs_brake": 0.014255070744908782,
+            "measured_progress_vs_brake": 0.03158713673055032,
+            "predicted_gain_vs_brake": 0.026195881738164215,
+            "measured_gain_vs_brake": -0.0033041061960994433,
+            "protected_contact": false
+          },
+          "brake": {
+            "predicted_progress_vs_brake": 0.0,
+            "measured_progress_vs_brake": 0.0,
+            "predicted_gain_vs_brake": 0.0,
+            "measured_gain_vs_brake": 0.0,
+            "protected_contact": false
+          },
+          "left": {
+            "predicted_progress_vs_brake": 0.020500686566804302,
+            "measured_progress_vs_brake": 0.0,
+            "predicted_gain_vs_brake": 0.26114856556742155,
+            "measured_gain_vs_brake": 0.07403710033038202,
+            "protected_contact": false
+          },
+          "right": {
+            "predicted_progress_vs_brake": -0.035743040021887544,
+            "measured_progress_vs_brake": 0.0,
+            "predicted_gain_vs_brake": -0.13664971166488735,
+            "measured_gain_vs_brake": -0.1152789985796755,
+            "protected_contact": false
+          }
+        },
+        "decision": {
+          "step": 45,
+          "action": "brake",
+          "reason": "p5_5:utility_opt(a=brake,J=0.097,R_arb=0.000)",
+          "candidates": {
+            "forward": {
+              "feasible": true,
+              "feasibility_reason": "swept_clear_d_stop=0.06m",
+              "risk": 0.4645443725447704,
+              "risk_limit": 0.55,
+              "progress": 0.17395053051896198,
+              "information": 0.11446528213380591,
+              "risk_cost": 0.7432709960716326,
+              "motion_cost": 0.0,
+              "switch_cost": 0.0,
+              "utility": -0.4548551834188647
+            },
+            "slow": {
+              "feasible": true,
+              "feasibility_reason": "bounded_cautious_advance",
+              "risk": 0.25903885721207714,
+              "risk_limit": 0.55,
+              "progress": 0.10100122661262345,
+              "information": 0.020403095646728073,
+              "risk_cost": 0.41446217153932347,
+              "motion_cost": 0.024,
+              "switch_cost": 0.09,
+              "utility": -0.4070578492799719
+            },
+            "left": {
+              "feasible": false,
+              "feasibility_reason": "near_field_occupied_sector"
+            },
+            "right": {
+              "feasible": true,
+              "feasibility_reason": "right_swept_free",
+              "risk": 4.7881620643097094e-05,
+              "risk_limit": 0.55,
+              "progress": 0.02207042436981986,
+              "information": -0.12920396433686507,
+              "risk_cost": 7.661059302895536e-05,
+              "motion_cost": 0.12,
+              "switch_cost": 0.18,
+              "utility": -0.40721015056007415
+            },
+            "brake": {
+              "feasible": true,
+              "feasibility_reason": "passive_stop_always_feasible",
+              "risk": 0.0001850349114655361,
+              "risk_limit": 0.55,
+              "progress": 0.09019944302751011,
+              "information": 0.007473325178258949,
+              "risk_cost": 0.0002960558583448578,
+              "motion_cost": 0.0,
+              "switch_cost": 0.0,
+              "utility": 0.0973767123474242
+            }
+          },
+          "contact_after": false
+        }
+      }
+    ]
+  },
+  {
+    "seed": 41001,
+    "posts": [
+      [
+        0.375,
+        0.045,
+        0.035
+      ],
+      [
+        0.655,
+        -0.105,
+        0.035
+      ]
+    ],
+    "episode": {
+      "scenario": "offset_posts",
+      "x_m": 0.3076347361145879,
+      "y_m": -0.0910916471104269,
+      "dist_m": 0.32083768331912427,
+      "body_collisions": 2,
+      "whisker_contacts": 0,
+      "goal_completion": false,
+      "collision_free_goal_completion": false,
+      "collision_free_timeout": false,
+      "appropriate_abstention": false,
+      "unnecessary_abstention": false,
+      "permanent_stall": false,
+      "info_recovery_delta_u": 0.42311505677332795,
+      "path_efficiency": 0.3076347361145879,
+      "action_switches": 9,
+      "recovery_latency_steps": 6,
+      "outage_steps": 0,
+      "config": "P69_Full_Bio_Modular",
+      "seed": 41001,
+      "suite": "development"
+    },
+    "samples": [
+      {
+        "step": 26,
+        "kind": "detour",
+        "action": "left",
+        "candidates": {
+          "forward": {
+            "predicted_progress_vs_brake": 0.010674231518836941,
+            "measured_progress_vs_brake": 0.11804827901154114,
+            "predicted_gain_vs_brake": 0.16228295592834577,
+            "measured_gain_vs_brake": 0.0033041061960994433,
+            "protected_contact": false
+          },
+          "slow": {
+            "predicted_progress_vs_brake": -0.007362413497974127,
+            "measured_progress_vs_brake": 0.007347953132799012,
+            "predicted_gain_vs_brake": 0.011039004221840537,
+            "measured_gain_vs_brake": 0.0,
+            "protected_contact": false
+          },
+          "brake": {
+            "predicted_progress_vs_brake": 0.0,
+            "measured_progress_vs_brake": 0.0,
+            "predicted_gain_vs_brake": 0.0,
+            "measured_gain_vs_brake": 0.0,
+            "protected_contact": false
+          },
+          "left": {
+            "predicted_progress_vs_brake": 0.07557235661704347,
+            "measured_progress_vs_brake": 0.00046576896294758807,
+            "predicted_gain_vs_brake": 0.29407684370608933,
+            "measured_gain_vs_brake": 0.1040757649805153,
+            "protected_contact": true
+          },
+          "right": {
+            "predicted_progress_vs_brake": -0.01656763650484014,
+            "measured_progress_vs_brake": -0.0020693424711041297,
+            "predicted_gain_vs_brake": -0.07413456943540263,
+            "measured_gain_vs_brake": 0.1564799799982115,
+            "protected_contact": false
+          }
+        },
+        "decision": {
+          "step": 26,
+          "action": "left",
+          "reason": "p5_2:near_field_ipm_clearance=0.29m->verified_detour_left",
+          "candidates": {
+            "forward": {
+              "feasible": true,
+              "feasibility_reason": "swept_clear_d_stop=0.17m"
+            },
+            "slow": {
+              "feasible": true,
+              "feasibility_reason": "bounded_cautious_advance"
+            },
+            "left": {
+              "feasible": true,
+              "feasibility_reason": "left_swept_free",
+              "detour_risk": 0.0001100404324633203,
+              "detour_score": 0.6635954476383036
+            },
+            "right": {
+              "feasible": true,
+              "feasibility_reason": "right_swept_free",
+              "detour_risk": 1.24472326016682e-05,
+              "detour_score": 0.485848419186208
+            },
+            "brake": {
+              "feasible": true,
+              "feasibility_reason": "passive_stop_always_feasible"
+            }
+          },
+          "contact_after": false
+        }
+      },
+      {
+        "step": 30,
+        "kind": "detour",
+        "action": "left",
+        "candidates": {
+          "forward": {
+            "predicted_progress_vs_brake": -0.047287779601828506,
+            "measured_progress_vs_brake": 0.14243948487789632,
+            "predicted_gain_vs_brake": 0.16025825325757764,
+            "measured_gain_vs_brake": 0.013216424784397551,
+            "protected_contact": false
+          },
+          "slow": {
+            "predicted_progress_vs_brake": -0.0749750385644588,
+            "measured_progress_vs_brake": 0.031488239444707744,
+            "predicted_gain_vs_brake": -0.044309804246747186,
+            "measured_gain_vs_brake": 0.0,
+            "protected_contact": false
+          },
+          "brake": {
+            "predicted_progress_vs_brake": 0.0,
+            "measured_progress_vs_brake": 0.0,
+            "predicted_gain_vs_brake": 0.0,
+            "measured_gain_vs_brake": 0.0,
+            "protected_contact": false
+          },
+          "left": {
+            "predicted_progress_vs_brake": 0.10387884194828714,
+            "measured_progress_vs_brake": 0.0005617181364638291,
+            "predicted_gain_vs_brake": 0.3645897595768355,
+            "measured_gain_vs_brake": 0.06603617562108366,
+            "protected_contact": true
+          },
+          "right": {
+            "predicted_progress_vs_brake": -0.01865625651814562,
+            "measured_progress_vs_brake": -3.429095438206575e-05,
+            "predicted_gain_vs_brake": 0.020831123214417564,
+            "measured_gain_vs_brake": 0.07369406788697574,
+            "protected_contact": false
+          }
+        },
+        "decision": {
+          "step": 30,
+          "action": "left",
+          "reason": "p5_2:near_field_ipm_clearance=0.25m->verified_detour_left",
+          "candidates": {
+            "forward": {
+              "feasible": true,
+              "feasibility_reason": "swept_clear_d_stop=0.06m"
+            },
+            "slow": {
+              "feasible": true,
+              "feasibility_reason": "bounded_cautious_advance"
+            },
+            "left": {
+              "feasible": true,
+              "feasibility_reason": "left_swept_free",
+              "detour_risk": 0.0010915331696874657,
+              "detour_score": 0.933039567958881
+            },
+            "right": {
+              "feasible": true,
+              "feasibility_reason": "right_swept_free",
+              "detour_risk": 5.201927168451971e-05,
+              "detour_score": 0.5212613187039215
+            },
+            "brake": {
+              "feasible": true,
+              "feasibility_reason": "passive_stop_always_feasible"
+            }
+          },
+          "contact_after": false
+        }
+      }
+    ]
+  },
+  {
+    "seed": 41002,
+    "posts": [
+      [
+        0.425,
+        -0.065,
+        0.045
+      ],
+      [
+        0.7050000000000001,
+        0.105,
+        0.035
+      ]
+    ],
+    "episode": {
+      "scenario": "offset_posts",
+      "x_m": 0.03194342521287986,
+      "y_m": -0.0009343628208666606,
+      "dist_m": 0.031957087605285095,
+      "body_collisions": 0,
+      "whisker_contacts": 0,
+      "goal_completion": false,
+      "collision_free_goal_completion": false,
+      "collision_free_timeout": false,
+      "appropriate_abstention": false,
+      "unnecessary_abstention": false,
+      "permanent_stall": true,
+      "info_recovery_delta_u": 0.36652245467577904,
+      "path_efficiency": 0.03194342521287986,
+      "action_switches": 10,
+      "recovery_latency_steps": 76,
+      "outage_steps": 0,
+      "config": "P69_Full_Bio_Modular",
+      "seed": 41002,
+      "suite": "development"
+    },
+    "samples": [
+      {
+        "step": 8,
+        "kind": "detour",
+        "action": "right",
+        "candidates": {
+          "forward": {
+            "predicted_progress_vs_brake": 0.11655897903518567,
+            "measured_progress_vs_brake": 0.07053941296072924,
+            "predicted_gain_vs_brake": -0.059411375510526665,
+            "measured_gain_vs_brake": 0.0,
+            "protected_contact": false
+          },
+          "slow": {
+            "predicted_progress_vs_brake": 0.005519733577464117,
+            "measured_progress_vs_brake": 0.035270412147350834,
+            "predicted_gain_vs_brake": 0.004079515521066341,
+            "measured_gain_vs_brake": 0.0,
+            "protected_contact": false
+          },
+          "brake": {
+            "predicted_progress_vs_brake": 0.0,
+            "measured_progress_vs_brake": 0.0,
+            "predicted_gain_vs_brake": 0.0,
+            "measured_gain_vs_brake": 0.0,
+            "protected_contact": false
+          },
+          "left": {
+            "predicted_progress_vs_brake": -0.0012466338177026318,
+            "measured_progress_vs_brake": 0.0,
+            "predicted_gain_vs_brake": 0.11629445302745739,
+            "measured_gain_vs_brake": 0.10467449681166041,
+            "protected_contact": false
+          },
+          "right": {
+            "predicted_progress_vs_brake": 0.00030689926052122896,
+            "measured_progress_vs_brake": 0.0,
+            "predicted_gain_vs_brake": 0.0864341905197474,
+            "measured_gain_vs_brake": 0.18820761030193722,
+            "protected_contact": false
+          }
+        },
+        "decision": {
+          "step": 8,
+          "action": "right",
+          "reason": "p5_2:near_field_ipm_clearance=0.28m->verified_detour_right",
+          "candidates": {
+            "forward": {
+              "feasible": true,
+              "feasibility_reason": "swept_clear_d_stop=0.06m"
+            },
+            "slow": {
+              "feasible": true,
+              "feasibility_reason": "bounded_cautious_advance"
+            },
+            "left": {
+              "feasible": true,
+              "feasibility_reason": "left_swept_free",
+              "detour_risk": 1.9652741324614415e-10,
+              "detour_score": 0.5586053532436096
+            },
+            "right": {
+              "feasible": true,
+              "feasibility_reason": "right_swept_free",
+              "detour_risk": 8.501263040954735e-12,
+              "detour_score": 0.7938330254942072
+            },
+            "brake": {
+              "feasible": true,
+              "feasibility_reason": "passive_stop_always_feasible"
+            }
+          },
+          "contact_after": false
+        }
+      },
+      {
+        "step": 12,
+        "kind": "detour",
+        "action": "right",
+        "candidates": {
+          "forward": {
+            "predicted_progress_vs_brake": 0.08356443256704929,
+            "measured_progress_vs_brake": 0.0662982194498899,
+            "predicted_gain_vs_brake": 0.12635644644477229,
+            "measured_gain_vs_brake": -0.0033041061960994433,
+            "protected_contact": false
+          },
+          "slow": {
+            "predicted_progress_vs_brake": 0.0075690284681137684,
+            "measured_progress_vs_brake": 0.03314977296359061,
+            "predicted_gain_vs_brake": 0.030397640823645482,
+            "measured_gain_vs_brake": 0.0,
+            "protected_contact": false
+          },
+          "brake": {
+            "predicted_progress_vs_brake": 0.0,
+            "measured_progress_vs_brake": 0.0,
+            "predicted_gain_vs_brake": 0.0,
+            "measured_gain_vs_brake": 0.0,
+            "protected_contact": false
+          },
+          "left": {
+            "predicted_progress_vs_brake": 0.005424351321206167,
+            "measured_progress_vs_brake": 0.0,
+            "predicted_gain_vs_brake": 0.20599036460873024,
+            "measured_gain_vs_brake": 0.028115962873823896,
+            "protected_contact": false
+          },
+          "right": {
+            "predicted_progress_vs_brake": -0.0036132882417707554,
+            "measured_progress_vs_brake": 0.0,
+            "predicted_gain_vs_brake": -0.011037822950580534,
+            "measured_gain_vs_brake": 0.17356398165131004,
+            "protected_contact": false
+          }
+        },
+        "decision": {
+          "step": 12,
+          "action": "right",
+          "reason": "p5_2:near_field_ipm_clearance=0.28m->verified_detour_right",
+          "candidates": {
+            "forward": {
+              "feasible": true,
+              "feasibility_reason": "swept_clear_d_stop=0.06m"
+            },
+            "slow": {
+              "feasible": true,
+              "feasibility_reason": "bounded_cautious_advance"
+            },
+            "left": {
+              "feasible": true,
+              "feasibility_reason": "left_swept_free",
+              "detour_risk": 1.1396551242829387e-10,
+              "detour_score": 0.6014395427446819
+            },
+            "right": {
+              "feasible": true,
+              "feasibility_reason": "right_swept_free",
+              "detour_risk": 2.6913683365590304e-09,
+              "detour_score": 0.7443528489766887
+            },
+            "brake": {
+              "feasible": true,
+              "feasibility_reason": "passive_stop_always_feasible"
+            }
+          },
+          "contact_after": false
+        }
+      },
+      {
+        "step": 45,
+        "kind": "braking",
+        "action": "brake",
+        "candidates": {
+          "forward": {
+            "predicted_progress_vs_brake": 0.015030410671525874,
+            "measured_progress_vs_brake": 0.06317300951218568,
+            "predicted_gain_vs_brake": 0.41365236822457135,
+            "measured_gain_vs_brake": 0.0,
+            "protected_contact": false
+          },
+          "slow": {
+            "predicted_progress_vs_brake": -0.009193332300023963,
+            "measured_progress_vs_brake": 0.03158713673055031,
+            "predicted_gain_vs_brake": 0.012051834612350156,
+            "measured_gain_vs_brake": -0.0033041061960994433,
+            "protected_contact": false
+          },
+          "brake": {
+            "predicted_progress_vs_brake": 0.0,
+            "measured_progress_vs_brake": 0.0,
+            "predicted_gain_vs_brake": 0.0,
+            "measured_gain_vs_brake": 0.0,
+            "protected_contact": false
+          },
+          "left": {
+            "predicted_progress_vs_brake": 0.07196717010429425,
+            "measured_progress_vs_brake": 0.0,
+            "predicted_gain_vs_brake": 0.2809366063015557,
+            "measured_gain_vs_brake": 0.07403710033038213,
+            "protected_contact": false
+          },
+          "right": {
+            "predicted_progress_vs_brake": -0.06267037258770514,
+            "measured_progress_vs_brake": 0.0,
+            "predicted_gain_vs_brake": 0.006630125437426029,
+            "measured_gain_vs_brake": -0.11609673840410561,
+            "protected_contact": false
+          }
+        },
+        "decision": {
+          "step": 45,
+          "action": "brake",
+          "reason": "p5_5:utility_opt(a=brake,J=-0.052,R_arb=0.000)",
+          "candidates": {
+            "forward": {
+              "feasible": true,
+              "feasibility_reason": "swept_clear_d_stop=0.06m",
+              "risk": 0.6978127357376648,
+              "risk_limit": 0.55
+            },
+            "slow": {
+              "feasible": true,
+              "feasibility_reason": "bounded_cautious_advance",
+              "risk": 0.38709667221471566,
+              "risk_limit": 0.55,
+              "progress": -0.05515250197315966,
+              "information": -0.03472829137001866,
+              "risk_cost": 0.6193546755435451,
+              "motion_cost": 0.024,
+              "switch_cost": 0.09,
+              "utility": -0.8232354688867234
+            },
+            "left": {
+              "feasible": false,
+              "feasibility_reason": "near_field_occupied_sector"
+            },
+            "right": {
+              "feasible": true,
+              "feasibility_reason": "right_swept_free",
+              "risk": 0.000494089916136313,
+              "risk_limit": 0.55,
+              "progress": -0.09658537061838324,
+              "information": -0.08746503839779707,
+              "risk_cost": 0.0007905438658181009,
+              "motion_cost": 0.12,
+              "switch_cost": 0.18,
+              "utility": -0.4848409528819984
+            },
+            "brake": {
+              "feasible": true,
+              "feasibility_reason": "passive_stop_always_feasible",
+              "risk": 0.0004990348517996053,
+              "risk_limit": 0.55,
+              "progress": -0.03362278492869892,
+              "information": -0.01768254510128354,
+              "risk_cost": 0.0007984557628793686,
+              "motion_cost": 0.0,
+              "switch_cost": 0.0,
+              "utility": -0.052103785792861824
+            }
+          },
+          "contact_after": false
+        }
+      }
+    ]
+  },
+  {
+    "seed": 41003,
+    "posts": [
+      [
+        0.425,
+        0.065,
+        0.045
+      ],
+      [
+        0.7050000000000001,
+        -0.105,
+        0.035
+      ]
+    ],
+    "episode": {
+      "scenario": "offset_posts",
+      "x_m": 0.1588816174826942,
+      "y_m": -0.027622665514378822,
+      "dist_m": 0.16126493736716735,
+      "body_collisions": 0,
+      "whisker_contacts": 0,
+      "goal_completion": false,
+      "collision_free_goal_completion": false,
+      "collision_free_timeout": false,
+      "appropriate_abstention": false,
+      "unnecessary_abstention": false,
+      "permanent_stall": true,
+      "info_recovery_delta_u": 0.3008313948442365,
+      "path_efficiency": 0.1588816174826942,
+      "action_switches": 9,
+      "recovery_latency_steps": 6,
+      "outage_steps": 0,
+      "config": "P69_Full_Bio_Modular",
+      "seed": 41003,
+      "suite": "development"
+    },
+    "samples": [
+      {
+        "step": 24,
+        "kind": "detour",
+        "action": "left",
+        "candidates": {
+          "forward": {
+            "predicted_progress_vs_brake": -0.001152720683203573,
+            "measured_progress_vs_brake": 0.14133609410116435,
+            "predicted_gain_vs_brake": 0.20844216072828925,
+            "measured_gain_vs_brake": -0.016520530980497217,
+            "protected_contact": false
+          },
+          "slow": {
+            "predicted_progress_vs_brake": -0.02371806268417105,
+            "measured_progress_vs_brake": 0.029652506101011944,
+            "predicted_gain_vs_brake": 0.00665411923120704,
+            "measured_gain_vs_brake": 0.0,
+            "protected_contact": false
+          },
+          "brake": {
+            "predicted_progress_vs_brake": 0.0,
+            "measured_progress_vs_brake": 0.0,
+            "predicted_gain_vs_brake": 0.0,
+            "measured_gain_vs_brake": 0.0,
+            "protected_contact": false
+          },
+          "left": {
+            "predicted_progress_vs_brake": 0.091078517915382,
+            "measured_progress_vs_brake": 9.52697347263165e-05,
+            "predicted_gain_vs_brake": 0.4520456107892809,
+            "measured_gain_vs_brake": 0.050637608088867525,
+            "protected_contact": false
+          },
+          "right": {
+            "predicted_progress_vs_brake": -0.05896390579515022,
+            "measured_progress_vs_brake": -0.00018380435970122289,
+            "predicted_gain_vs_brake": -0.0009058348427411905,
+            "measured_gain_vs_brake": 0.06218643656943379,
+            "protected_contact": false
+          }
+        },
+        "decision": {
+          "step": 24,
+          "action": "left",
+          "reason": "p5_2:lc4_residual_threat->verified_detour_left",
+          "candidates": {
+            "forward": {
+              "feasible": true,
+              "feasibility_reason": "swept_clear_d_stop=0.06m"
+            },
+            "slow": {
+              "feasible": true,
+              "feasibility_reason": "bounded_cautious_advance"
+            },
+            "left": {
+              "feasible": true,
+              "feasibility_reason": "left_swept_free",
+              "detour_risk": 0.002186994981258511,
+              "detour_score": 0.7474757321537022
+            },
+            "right": {
+              "feasible": true,
+              "feasibility_reason": "right_swept_free",
+              "detour_risk": 9.426275111331487e-05,
+              "detour_score": 0.5474891557687238
+            },
+            "brake": {
+              "feasible": true,
+              "feasibility_reason": "passive_stop_always_feasible"
+            }
+          },
+          "contact_after": false
+        }
+      },
+      {
+        "step": 28,
+        "kind": "detour",
+        "action": "left",
+        "candidates": {
+          "forward": {
+            "predicted_progress_vs_brake": -0.014028423772857512,
+            "measured_progress_vs_brake": 0.07188233192586543,
+            "predicted_gain_vs_brake": 0.21094988860607505,
+            "measured_gain_vs_brake": -0.0033041061960994433,
+            "protected_contact": false
+          },
+          "slow": {
+            "predicted_progress_vs_brake": -0.004809859894112811,
+            "measured_progress_vs_brake": 0.035941885064303375,
+            "predicted_gain_vs_brake": -0.0012886993943083055,
+            "measured_gain_vs_brake": -0.0033041061960994433,
+            "protected_contact": false
+          },
+          "brake": {
+            "predicted_progress_vs_brake": 0.0,
+            "measured_progress_vs_brake": 0.0,
+            "predicted_gain_vs_brake": 0.0,
+            "measured_gain_vs_brake": 0.0,
+            "protected_contact": false
+          },
+          "left": {
+            "predicted_progress_vs_brake": 0.06206162318314662,
+            "measured_progress_vs_brake": 0.0,
+            "predicted_gain_vs_brake": 0.4049960191867485,
+            "measured_gain_vs_brake": 0.020900652323972646,
+            "protected_contact": false
+          },
+          "right": {
+            "predicted_progress_vs_brake": -0.05358386353148397,
+            "measured_progress_vs_brake": 0.0,
+            "predicted_gain_vs_brake": 0.08278894963125392,
+            "measured_gain_vs_brake": -0.043709375186664845,
+            "protected_contact": false
+          }
+        },
+        "decision": {
+          "step": 28,
+          "action": "left",
+          "reason": "p5_2:near_field_ipm_clearance=0.19m->verified_detour_left",
+          "candidates": {
+            "forward": {
+              "feasible": true,
+              "feasibility_reason": "swept_clear_d_stop=0.06m"
+            },
+            "slow": {
+              "feasible": true,
+              "feasibility_reason": "bounded_cautious_advance"
+            },
+            "left": {
+              "feasible": true,
+              "feasibility_reason": "left_swept_free",
+              "detour_risk": 7.08153023749947e-05,
+              "detour_score": 0.9266408043106105
+            },
+            "right": {
+              "feasible": true,
+              "feasibility_reason": "right_swept_free",
+              "detour_risk": 3.1326863401940176e-06,
+              "detour_score": 0.5235510032672951
+            },
+            "brake": {
+              "feasible": true,
+              "feasibility_reason": "passive_stop_always_feasible"
+            }
+          },
+          "contact_after": false
+        }
+      },
+      {
+        "step": 40,
+        "kind": "braking",
+        "action": "brake",
+        "candidates": {
+          "forward": {
+            "predicted_progress_vs_brake": -0.006876411640112052,
+            "measured_progress_vs_brake": 0.06876188170462352,
+            "predicted_gain_vs_brake": 0.17678497345681088,
+            "measured_gain_vs_brake": 0.013216424784397773,
+            "protected_contact": false
+          },
+          "slow": {
+            "predicted_progress_vs_brake": 0.02219209521106779,
+            "measured_progress_vs_brake": 0.034381628737109704,
+            "predicted_gain_vs_brake": 0.004020093222828008,
+            "measured_gain_vs_brake": 0.013216424784397773,
+            "protected_contact": false
+          },
+          "brake": {
+            "predicted_progress_vs_brake": 0.0,
+            "measured_progress_vs_brake": 0.0,
+            "predicted_gain_vs_brake": 0.0,
+            "measured_gain_vs_brake": 0.0,
+            "protected_contact": false
+          },
+          "left": {
+            "predicted_progress_vs_brake": 0.0236779778567993,
+            "measured_progress_vs_brake": 0.0,
+            "predicted_gain_vs_brake": 0.4955524886281628,
+            "measured_gain_vs_brake": 0.08560965405743304,
+            "protected_contact": false
+          },
+          "right": {
+            "predicted_progress_vs_brake": -0.006890980464179877,
+            "measured_progress_vs_brake": 0.0,
+            "predicted_gain_vs_brake": -0.0613198112782227,
+            "measured_gain_vs_brake": -0.09992869228880374,
+            "protected_contact": false
+          }
+        },
+        "decision": {
+          "step": 40,
+          "action": "brake",
+          "reason": "p5_2:near_field_ipm_clearance=0.19m->protected_brake",
+          "candidates": {
+            "forward": {
+              "feasible": true,
+              "feasibility_reason": "swept_clear_d_stop=0.06m"
+            },
+            "slow": {
+              "feasible": true,
+              "feasibility_reason": "bounded_cautious_advance"
+            },
+            "left": {
+              "feasible": true,
+              "feasibility_reason": "left_swept_free",
+              "detour_risk": 0.669557993157622
+            },
+            "right": {
+              "feasible": true,
+              "feasibility_reason": "right_swept_free",
+              "detour_risk": 1.0
+            },
+            "brake": {
+              "feasible": true,
+              "feasibility_reason": "passive_stop_always_feasible"
+            }
+          },
+          "contact_after": false
+        }
+      }
+    ]
+  },
+  {
+    "seed": 41004,
+    "posts": [
+      [
+        0.49,
+        -0.085,
+        0.04
+      ],
+      [
+        0.77,
+        0.105,
+        0.035
+      ]
+    ],
+    "episode": {
+      "scenario": "offset_posts",
+      "x_m": 0.32708662176898884,
+      "y_m": 0.08046947478255098,
+      "dist_m": 0.3368397163519011,
+      "body_collisions": 0,
+      "whisker_contacts": 0,
+      "goal_completion": false,
+      "collision_free_goal_completion": false,
+      "collision_free_timeout": true,
+      "appropriate_abstention": false,
+      "unnecessary_abstention": false,
+      "permanent_stall": false,
+      "info_recovery_delta_u": 0.2139559057500744,
+      "path_efficiency": 0.32708662176898884,
+      "action_switches": 6,
+      "recovery_latency_steps": 6,
+      "outage_steps": 0,
+      "config": "P69_Full_Bio_Modular",
+      "seed": 41004,
+      "suite": "development"
+    },
+    "samples": [
+      {
+        "step": 8,
+        "kind": "detour",
+        "action": "left",
+        "candidates": {
+          "forward": {
+            "predicted_progress_vs_brake": 0.12878136558040137,
+            "measured_progress_vs_brake": 0.11694747518635912,
+            "predicted_gain_vs_brake": -0.04295497602079214,
+            "measured_gain_vs_brake": -0.0033041061960994433,
+            "protected_contact": false
+          },
+          "slow": {
+            "predicted_progress_vs_brake": 0.004134734240398494,
+            "measured_progress_vs_brake": 0.005997760000050034,
+            "predicted_gain_vs_brake": 0.002836663529670655,
+            "measured_gain_vs_brake": 0.0,
+            "protected_contact": false
+          },
+          "brake": {
+            "predicted_progress_vs_brake": 0.0,
+            "measured_progress_vs_brake": 0.0,
+            "predicted_gain_vs_brake": 0.0,
+            "measured_gain_vs_brake": 0.0,
+            "protected_contact": false
+          },
+          "left": {
+            "predicted_progress_vs_brake": -0.0009246601941385393,
+            "measured_progress_vs_brake": -0.0007464738821176264,
+            "predicted_gain_vs_brake": 0.1317709184493261,
+            "measured_gain_vs_brake": 0.10637653163234395,
+            "protected_contact": false
+          },
+          "right": {
+            "predicted_progress_vs_brake": -0.0004508911219412437,
+            "measured_progress_vs_brake": -0.0007464738821176264,
+            "predicted_gain_vs_brake": 0.12427946380993328,
+            "measured_gain_vs_brake": 0.12375906317032714,
+            "protected_contact": false
+          }
+        },
+        "decision": {
+          "step": 8,
+          "action": "left",
+          "reason": "p5_2:biological_collision_cone_expansion->verified_detour_left",
+          "candidates": {
+            "forward": {
+              "feasible": true,
+              "feasibility_reason": "swept_clear_d_stop=0.17m"
+            },
+            "slow": {
+              "feasible": true,
+              "feasibility_reason": "bounded_cautious_advance"
+            },
+            "left": {
+              "feasible": true,
+              "feasibility_reason": "left_swept_free",
+              "detour_risk": 1.5981095004300944e-10,
+              "detour_score": 0.5670205591031149
+            },
+            "right": {
+              "feasible": true,
+              "feasibility_reason": "right_swept_free",
+              "detour_risk": 9.365460643322955e-12,
+              "detour_score": 0.563338502993538
+            },
+            "brake": {
+              "feasible": true,
+              "feasibility_reason": "passive_stop_always_feasible"
+            }
+          },
+          "contact_after": false
+        }
+      },
+      {
+        "step": 31,
+        "kind": "braking",
+        "action": "brake",
+        "candidates": {
+          "forward": {
+            "predicted_progress_vs_brake": -0.02750410907092865,
+            "measured_progress_vs_brake": 0.13121024047448226,
+            "predicted_gain_vs_brake": 0.2906079374343409,
+            "measured_gain_vs_brake": -0.0033041061960994433,
+            "protected_contact": false
+          },
+          "slow": {
+            "predicted_progress_vs_brake": -0.0452019062192537,
+            "measured_progress_vs_brake": 0.029005857983830485,
+            "predicted_gain_vs_brake": -0.026596175979686755,
+            "measured_gain_vs_brake": 0.0,
+            "protected_contact": false
+          },
+          "brake": {
+            "predicted_progress_vs_brake": 0.0,
+            "measured_progress_vs_brake": 0.0,
+            "predicted_gain_vs_brake": 0.0,
+            "measured_gain_vs_brake": 0.0,
+            "protected_contact": false
+          },
+          "left": {
+            "predicted_progress_vs_brake": 0.07516889266043568,
+            "measured_progress_vs_brake": -0.00032907958908634516,
+            "predicted_gain_vs_brake": 0.19779502784750644,
+            "measured_gain_vs_brake": 0.18838710829949523,
+            "protected_contact": false
+          },
+          "right": {
+            "predicted_progress_vs_brake": -0.057628237595564666,
+            "measured_progress_vs_brake": 0.0002659043483943524,
+            "predicted_gain_vs_brake": -0.0322878185024908,
+            "measured_gain_vs_brake": 0.03353900728616899,
+            "protected_contact": false
+          }
+        },
+        "decision": {
+          "step": 31,
+          "action": "brake",
+          "reason": "p5_5:utility_opt(a=brake,J=-0.079,R_arb=0.001)",
+          "candidates": {
+            "forward": {
+              "feasible": true,
+              "feasibility_reason": "swept_clear_d_stop=0.06m",
+              "risk": 0.491620425846526,
+              "risk_limit": 0.55,
+              "progress": -0.126237862051892,
+              "information": 0.06554617457276939,
+              "risk_cost": 0.7865926813544416,
+              "motion_cost": 0.0,
+              "switch_cost": 0.0,
+              "utility": -0.8472843688335642
+            },
+            "slow": {
+              "feasible": true,
+              "feasibility_reason": "bounded_cautious_advance",
+              "risk": 0.3078618541713884,
+              "risk_limit": 0.55,
+              "progress": -0.14977498320032032,
+              "information": -0.0373075889672449,
+              "risk_cost": 0.49257896667422146,
+              "motion_cost": 0.024,
+              "switch_cost": 0.09,
+              "utility": -0.7936615388417867
+            },
+            "left": {
+              "feasible": false,
+              "feasibility_reason": "near_field_occupied_sector"
+            },
+            "right": {
+              "feasible": true,
+              "feasibility_reason": "right_swept_free",
+              "risk": 0.00041008107971575046,
+              "risk_limit": 0.55,
+              "progress": -0.1531469445706948,
+              "information": -0.07357193343115873,
+              "risk_cost": 0.0006561297275452008,
+              "motion_cost": 0.12,
+              "switch_cost": 0.18,
+              "utility": -0.5273750077293987
+            },
+            "brake": {
+              "feasible": true,
+              "feasibility_reason": "passive_stop_always_feasible",
+              "risk": 0.0011951600873740917,
+              "risk_limit": 0.55,
+              "progress": -0.09536032549929548,
+              "information": 0.018700781865851994,
+              "risk_cost": 0.0019122561397985469,
+              "motion_cost": 0.0,
+              "switch_cost": 0.0,
+              "utility": -0.07857179977324204
+            }
+          },
+          "contact_after": false
+        }
+      }
+    ]
+  },
+  {
+    "seed": 41005,
+    "posts": [
+      [
+        0.49,
+        0.085,
+        0.04
+      ],
+      [
+        0.77,
+        -0.105,
+        0.035
+      ]
+    ],
+    "episode": {
+      "scenario": "offset_posts",
+      "x_m": 0.1271694927704464,
+      "y_m": 0.007937952551812151,
+      "dist_m": 0.12741699644163426,
+      "body_collisions": 0,
+      "whisker_contacts": 0,
+      "goal_completion": false,
+      "collision_free_goal_completion": false,
+      "collision_free_timeout": false,
+      "appropriate_abstention": false,
+      "unnecessary_abstention": false,
+      "permanent_stall": true,
+      "info_recovery_delta_u": 0.3941881878018606,
+      "path_efficiency": 0.1271694927704464,
+      "action_switches": 2,
+      "recovery_latency_steps": 72,
+      "outage_steps": 0,
+      "config": "P69_Full_Bio_Modular",
+      "seed": 41005,
+      "suite": "development"
+    },
+    "samples": [
+      {
+        "step": 8,
+        "kind": "detour",
+        "action": "left",
+        "candidates": {
+          "forward": {
+            "predicted_progress_vs_brake": 0.1305113841605573,
+            "measured_progress_vs_brake": 0.11694747518635912,
+            "predicted_gain_vs_brake": -0.048918176006044714,
+            "measured_gain_vs_brake": -0.0033041061960994433,
+            "protected_contact": false
+          },
+          "slow": {
+            "predicted_progress_vs_brake": 0.004066595899783136,
+            "measured_progress_vs_brake": 0.005997760000050034,
+            "predicted_gain_vs_brake": 0.0010013461606883625,
+            "measured_gain_vs_brake": 0.0,
+            "protected_contact": false
+          },
+          "brake": {
+            "predicted_progress_vs_brake": 0.0,
+            "measured_progress_vs_brake": 0.0,
+            "predicted_gain_vs_brake": 0.0,
+            "measured_gain_vs_brake": 0.0,
+            "protected_contact": false
+          },
+          "left": {
+            "predicted_progress_vs_brake": -0.0008454950257564403,
+            "measured_progress_vs_brake": -0.0007464738821176264,
+            "predicted_gain_vs_brake": 0.12896412267825696,
+            "measured_gain_vs_brake": 0.12375906317032714,
+            "protected_contact": false
+          },
+          "right": {
+            "predicted_progress_vs_brake": -0.0001662183503237588,
+            "measured_progress_vs_brake": -0.0007464738821176264,
+            "predicted_gain_vs_brake": 0.11699111528531482,
+            "measured_gain_vs_brake": 0.10637653163234395,
+            "protected_contact": false
+          }
+        },
+        "decision": {
+          "step": 8,
+          "action": "left",
+          "reason": "p5_2:biological_collision_cone_expansion->verified_detour_left",
+          "candidates": {
+            "forward": {
+              "feasible": true,
+              "feasibility_reason": "swept_clear_d_stop=0.17m"
+            },
+            "slow": {
+              "feasible": true,
+              "feasibility_reason": "bounded_cautious_advance"
+            },
+            "left": {
+              "feasible": true,
+              "feasibility_reason": "left_swept_free",
+              "detour_risk": 1.7758484351114096e-10,
+              "detour_score": 0.5654827054813072
+            },
+            "right": {
+              "feasible": true,
+              "feasibility_reason": "right_swept_free",
+              "detour_risk": 1.0979447365371777e-11,
+              "detour_score": 0.5595899235011377
+            },
+            "brake": {
+              "feasible": true,
+              "feasibility_reason": "passive_stop_always_feasible"
+            }
+          },
+          "contact_after": false
+        }
+      },
+      {
+        "step": 12,
+        "kind": "detour",
+        "action": "left",
+        "candidates": {
+          "forward": {
+            "predicted_progress_vs_brake": 0.11614455023694523,
+            "measured_progress_vs_brake": 0.140093531231043,
+            "predicted_gain_vs_brake": -0.06081077901257232,
+            "measured_gain_vs_brake": 0.013216424784397773,
+            "protected_contact": false
+          },
+          "slow": {
+            "predicted_progress_vs_brake": 0.004066595899783143,
+            "measured_progress_vs_brake": 0.02939181470918098,
+            "predicted_gain_vs_brake": 0.0010013461606883608,
+            "measured_gain_vs_brake": 0.0,
+            "protected_contact": false
+          },
+          "brake": {
+            "predicted_progress_vs_brake": 0.0,
+            "measured_progress_vs_brake": 0.0,
+            "predicted_gain_vs_brake": 0.0,
+            "measured_gain_vs_brake": 0.0,
+            "protected_contact": false
+          },
+          "left": {
+            "predicted_progress_vs_brake": -0.00013193721354476384,
+            "measured_progress_vs_brake": -0.00022938527066770908,
+            "predicted_gain_vs_brake": 0.11050208678232504,
+            "measured_gain_vs_brake": 0.18820761030193722,
+            "protected_contact": false
+          },
+          "right": {
+            "predicted_progress_vs_brake": 0.002409649276344697,
+            "measured_progress_vs_brake": 0.00014162900198178008,
+            "predicted_gain_vs_brake": 0.10149414925610105,
+            "measured_gain_vs_brake": 0.11789092159605818,
+            "protected_contact": false
+          }
+        },
+        "decision": {
+          "step": 12,
+          "action": "left",
+          "reason": "p5_2:near_field_ipm_clearance=0.26m->verified_detour_left",
+          "candidates": {
+            "forward": {
+              "feasible": true,
+              "feasibility_reason": "swept_clear_d_stop=0.06m"
+            },
+            "slow": {
+              "feasible": true,
+              "feasibility_reason": "bounded_cautious_advance"
+            },
+            "left": {
+              "feasible": true,
+              "feasibility_reason": "left_swept_free",
+              "detour_risk": 7.946677428614597e-11,
+              "detour_score": 0.8056170439544676
+            },
+            "right": {
+              "feasible": true,
+              "feasibility_reason": "right_swept_free",
+              "detour_risk": 6.112507181171247e-12,
+              "detour_score": 0.5511644619606432
+            },
+            "brake": {
+              "feasible": true,
+              "feasibility_reason": "passive_stop_always_feasible"
+            }
+          },
+          "contact_after": false
+        }
+      },
+      {
+        "step": 23,
+        "kind": "braking",
+        "action": "brake",
+        "candidates": {
+          "forward": {
+            "predicted_progress_vs_brake": 0.03473297115814615,
+            "measured_progress_vs_brake": 0.05941743636992117,
+            "predicted_gain_vs_brake": 0.5893314410566389,
+            "measured_gain_vs_brake": -0.0033041061960994433,
+            "protected_contact": false
+          },
+          "slow": {
+            "predicted_progress_vs_brake": -0.015164201312725067,
+            "measured_progress_vs_brake": 0.02970931258915957,
+            "predicted_gain_vs_brake": 0.039211709717218206,
+            "measured_gain_vs_brake": -0.0033041061960994433,
+            "protected_contact": false
+          },
+          "brake": {
+            "predicted_progress_vs_brake": 0.0,
+            "measured_progress_vs_brake": 0.0,
+            "predicted_gain_vs_brake": 0.0,
+            "measured_gain_vs_brake": 0.0,
+            "protected_contact": false
+          },
+          "left": {
+            "predicted_progress_vs_brake": 0.07855927922299685,
+            "measured_progress_vs_brake": 0.0,
+            "predicted_gain_vs_brake": 0.5309330011352381,
+            "measured_gain_vs_brake": 0.06532726234049935,
+            "protected_contact": false
+          },
+          "right": {
+            "predicted_progress_vs_brake": -0.04648292242965192,
+            "measured_progress_vs_brake": 0.0,
+            "predicted_gain_vs_brake": 0.0682347076780826,
+            "measured_gain_vs_brake": -0.04929471930691176,
+            "protected_contact": false
+          }
+        },
+        "decision": {
+          "step": 23,
+          "action": "brake",
+          "reason": "p5_5:utility_opt(a=brake,J=-0.902,R_arb=0.541)",
+          "candidates": {
+            "forward": {
+              "feasible": true,
+              "feasibility_reason": "swept_clear_d_stop=0.06m",
+              "risk": 1.0,
+              "risk_limit": 0.55
+            },
+            "slow": {
+              "feasible": true,
+              "feasibility_reason": "bounded_cautious_advance",
+              "risk": 1.0,
+              "risk_limit": 0.55
+            },
+            "left": {
+              "feasible": false,
+              "feasibility_reason": "near_field_occupied_sector"
+            },
+            "right": {
+              "feasible": true,
+              "feasibility_reason": "right_swept_free",
+              "risk": 0.4558256541724416,
+              "risk_limit": 0.55,
+              "progress": -0.15883790622666136,
+              "information": -0.06277599160785376,
+              "risk_cost": 0.7293210466759066,
+              "motion_cost": 0.12,
+              "switch_cost": 0.18,
+              "utility": -1.2509349445104216
+            },
+            "brake": {
+              "feasible": true,
+              "feasibility_reason": "passive_stop_always_feasible",
+              "risk": 0.5413911951421653,
+              "risk_limit": 0.55,
+              "progress": 0.00473959470578005,
+              "information": -0.04038671038721564,
+              "risk_cost": 0.8662259122274645,
+              "motion_cost": 0.0,
+              "switch_cost": 0.0,
+              "utility": -0.9018730279089001
+            }
+          },
+          "contact_after": false
+        }
+      }
+    ]
+  }
+]

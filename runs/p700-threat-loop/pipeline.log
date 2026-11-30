@@ -1,0 +1,44 @@
+**********************
+PowerShell transcript start
+Start time: 20261130011106
+Username: DESKTOP-34IJ3MG\HP
+RunAs User: DESKTOP-34IJ3MG\HP
+Configuration Name: 
+Machine: DESKTOP-34IJ3MG (Microsoft Windows NT 10.0.19045.0)
+Host Application: C:\Program Files\PowerShell\7\pwsh.dll -noexit -command try { . "e:\appdata\Programs\Antigravity IDE\resources\app\out\vs\workbench\contrib\terminal\common\scripts\shellIntegration.ps1" } catch {}
+Process ID: 4012
+PSVersion: 7.6.10
+PSEdition: Core
+GitCommitId: 7.6.10
+OS: Microsoft Windows 10.0.19045
+Platform: Win32NT
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1, 6.0, 7.0
+PSRemotingProtocolVersion: 2.4
+SerializationVersion: 1.1.0.1
+WSManStackVersion: 3.0
+**********************
+
+==== 01:11:06  1/6 collecting closed-loop labels (48 train + 12 val worlds) ====
+
+
+==== 01:37:27  2/6 staging upload folder ====
+
+
+==== 01:37:28  3/6 uploading Kaggle dataset ====
+403 Client Error: Forbidden for url: https://api.kaggle.com/v1/datasets.DatasetApiService/GetDatasetStatus
+
+You don't have access to this resource.
+If this is a competition, you may need to accept its rules first at
+  https://www.kaggle.com/competitions/<competition>/rules
+
+PS>TerminatingError(): "dataset upload failed (exit 1)"
+>> TerminatingError(): "dataset upload failed (exit 1)"
+>> TerminatingError(): "dataset upload failed (exit 1)"
+dataset upload failed (exit 1)
+Exception: D:\rover\run_p700_pipeline.ps1:21:52
+Line |
+  21 |  … ($LASTEXITCODE -ne 0) { throw "$what failed (exit $LASTEXITCODE)" } }
+     |                            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+     | dataset upload failed (exit 1)
+
+]633;D;1]633;A]633;P;Cwd=D:\x5croverPS D:\rover> ]633;B

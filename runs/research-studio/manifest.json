@@ -106,5 +106,9 @@
       }
     }
   },
-  "studio_html": "runs\\research-studio\\index.html"
+  "studio_html": "runs\\research-studio\\index.html",
+  "chicane_case": {
+    "file": "chicane-75004.html",
+    "impact_step": 77
+  }
 }

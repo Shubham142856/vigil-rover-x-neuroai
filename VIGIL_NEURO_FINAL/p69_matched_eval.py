@@ -407,14 +407,19 @@ def run_p69_episode(
     variant: str,
     use_recovery: bool,
     suite_label: str,
+    decision_observer=None,
+    decision_trace=None,
+    world_factory=None,
+    turn_checker=None,
+    arbitration_config=None,
 ) -> dict:
     belief_v1 = SectorBelief(max_age_s=0.45)
     belief_v2 = FactorizedSpatialBelief(max_age_s=0.60)
     vis_v2 = DualPathwayT4T5Vision()
     integrity_mon = ObservationIntegrityMonitor(max_freeze_probes=2)
-    checker = ActionFeasibilityChecker()
+    checker = turn_checker if turn_checker is not None else ActionFeasibilityChecker()
     exploration_mon = BoundedExplorationMonitor()
-    cfg = ArbitrationConfig()
+    cfg = arbitration_config if arbitration_config is not None else ArbitrationConfig()
     compass = ConnectomeCompass(compass_model)
     _ = Network(escape_assets["npz"], escape_assets["labels"])
 
@@ -434,7 +439,12 @@ def run_p69_episode(
     u_end = 0.0
     vis_out_latest = {"raw_lplc2": 0.0, "residual_lplc2": 0.0, "residual_lc4": 0.0, "lateral_imbalance": 0.0}
 
-    ctx = build_p69_world(scenario, seed) if scenario in UNTOUCHED_WORLD_FAMILIES else build_scenario(scenario, seed, env_mode=env_mode)
+    if world_factory is not None:
+        ctx = world_factory(scenario, seed)
+    elif scenario in UNTOUCHED_WORLD_FAMILIES:
+        ctx = build_p69_world(scenario, seed)
+    else:
+        ctx = build_scenario(scenario, seed, env_mode=env_mode)
     with ctx as sim:
         obs = sim.observe()
         for step in range(80):
@@ -444,6 +454,8 @@ def run_p69_episode(
             prev_t = obs["time_s"]
 
             rep = integrity_mon.step(obs, imu_enabled=True)
+            if turn_checker is not None:
+                turn_checker.observe_motion(obs, prev_action, dt, rep.camera_healthy)
             snap_v1 = belief_v1.update(obs)
             w_any = bool(obs["whisker_left"] or obs["whisker_right"])
             if w_any and not prev_whisker:
@@ -512,6 +524,7 @@ def run_p69_episode(
                 if ("encoder_speed_m_s" in obs and obs["encoder_speed_m_s"] is not None)
                 else (0.35 if prev_action == "forward" else (0.12 if prev_action == "slow" else 0.0))
             )
+            candidates = {} if decision_trace is not None else None
             action, rsn = select_protected_action_p5(
                 obs=obs,
                 belief_snap=snap_v2,
@@ -528,7 +541,10 @@ def run_p69_episode(
                 use_feasibility_check=True,
                 use_revised_utility=True,
                 exploration_monitor=exploration_mon,
+                trace=candidates,
             )
+            if decision_observer is not None:
+                decision_observer(sim, belief_v2, step, action, rsn, raw_preds if m4_preds is not None else None)
             if "abstain" in rsn:
                 abstained = True
 
@@ -536,6 +552,9 @@ def run_p69_episode(
             prev_action = action
             actions_seq.append(action)
             obs = sim.step(action)
+            if decision_trace is not None:
+                decision_trace.append(dict(step=step, action=action, reason=rsn, candidates=candidates,
+                                           contact_after=bool(sim.evaluator()["body_contact"])))
 
         ev = sim.evaluator()
 
@@ -557,9 +576,7 @@ def run_p69_episode(
     return rec
 
 
-def _eval_cfg_worker(task: Tuple[str, str, int, int, Tuple[int, ...]]) -> dict:
-    cfg_name, weights_s, seeds_dev, seeds_untouched, train_seeds = task
-    weights_npz = Path(weights_s)
+def load_replay_assets(weights_npz: Path):
     escape_dir = Path("runs/graph-controls/escape")
     ann_path = Path("runs/connectome/escape/annotations.csv")
     compass_dir = Path("runs/connectome/compass")
@@ -570,6 +587,14 @@ def _eval_cfg_worker(task: Tuple[str, str, int, int, Tuple[int, ...]]) -> dict:
     compass_model = load_compass_connectome(compass_dir)
     with np.load(weights_npz, allow_pickle=False) as d:
         arr = {k: d[k] for k in d.files}
+
+    return escape_assets, compass_model, arr
+
+
+def _eval_cfg_worker(task: Tuple[str, str, int, int, Tuple[int, ...]]) -> dict:
+    cfg_name, weights_s, seeds_dev, seeds_untouched, train_seeds = task
+    weights_npz = Path(weights_s)
+    escape_assets, compass_model, arr = load_replay_assets(weights_npz)
 
     g08_scenarios = ("open_healthy", "looming_post", "near_miss_post", "freeze_outage_clear", "blocked_outage", "occluded_hazard")
     ens, variant, use_rec = _load_ensemble_for_config(arr, cfg_name, train_seeds)

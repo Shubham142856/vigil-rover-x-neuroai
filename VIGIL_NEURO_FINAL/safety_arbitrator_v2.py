@@ -402,6 +402,9 @@ class ArbitrationConfig:
     gamma_info_unc: float = 0.50
     max_explore_turn_streak: int = 2
     explore_cooldown_steps: int = 2
+    # Experimental (0 disables): after this many consecutive threat-triggered turns without a
+    # translating command, stop turning in place and arbitrate only forward/slow/brake.
+    threat_turn_limit: int = 0
 
 
 @dataclass
@@ -411,12 +414,14 @@ class BoundedExplorationMonitor:
     cooldown: int = 0
     detour_hold_dir: Optional[str] = None
     detour_hold_steps: int = 0
+    threat_turns: int = 0
 
     def reset(self) -> None:
         self.turn_streak = 0
         self.cooldown = 0
         self.detour_hold_dir = None
         self.detour_hold_steps = 0
+        self.threat_turns = 0
 
 
 def compute_arbitrated_risk(r4: float, r8: float, kappa: float = 0.50) -> float:
@@ -441,6 +446,7 @@ def score_action_utility(
     r_arb: float,
     u_task: float,
     cfg: ArbitrationConfig,
+    terms=None,
 ) -> float:
     """Revised Neuro-COVER-L continuous objective J_t(a)."""
     w_u = uncertainty_weight(u_task, cfg.tau_uncertainty, cfg.temp_uncertainty, cfg.use_continuous_u_weight)
@@ -448,13 +454,15 @@ def score_action_utility(
     switch_cost = 1.0 if (action != prev_action and action in ("left", "right") and prev_action in ("left", "right", "brake")) else (
         0.5 if (action != prev_action and action != "forward") else 0.0
     )
-    return float(
-        cfg.alpha_progress * pred_progress
-        + cfg.beta_info_gain * w_u * pred_delta_u
-        - cfg.lambda_risk * r_arb
-        - cfg.rho_motion_cost * motion_cost
-        - cfg.eta_switch_cost * switch_cost
-    )
+    progress = cfg.alpha_progress * pred_progress
+    information = cfg.beta_info_gain * w_u * pred_delta_u
+    risk = cfg.lambda_risk * r_arb
+    motion = cfg.rho_motion_cost * motion_cost
+    switch = cfg.eta_switch_cost * switch_cost
+    if terms is not None:
+        terms.update(progress=progress, information=information, risk_cost=risk,
+                     motion_cost=motion, switch_cost=switch)
+    return float(progress + information - risk - motion - switch)
 
 
 def select_protected_action_p5(
@@ -473,6 +481,7 @@ def select_protected_action_p5(
     use_feasibility_check: bool = True,
     use_revised_utility: bool = True,
     exploration_monitor: Optional[BoundedExplorationMonitor] = None,
+    trace=None,
 ) -> Tuple[str, str]:
     """Full P5.2-P5.6 + P6.9.3 protected decision pipeline with bounded active observation."""
     w_left = bool(obs.get("whisker_left"))
@@ -506,8 +515,15 @@ def select_protected_action_p5(
     else:
         feas_map = {a: (True, "unchecked") for a in cands}
 
+    if trace is not None:
+        for act, (allowed, reason) in feas_map.items():
+            trace[act] = dict(feasible=bool(allowed), feasibility_reason=reason)
+
+    threat_loop = bool(threat and cfg.threat_turn_limit > 0 and exploration_monitor is not None
+                       and exploration_monitor.threat_turns >= cfg.threat_turn_limit)
+
     # Check if forward collision is imminent visually
-    if threat:
+    if threat and not threat_loop:
         if exploration_monitor is not None:
             exploration_monitor.turn_streak = 0
         # Prefer safe verified detour if turning candidate is feasible and low arbitrated risk
@@ -518,10 +534,14 @@ def select_protected_action_p5(
             r_turn = 0.0
             if use_risk_arbitration and m4_preds and m8_preds:
                 r_turn = compute_arbitrated_risk(m4_preds[turn_act]["contact_prob"], m8_preds[turn_act]["contact_prob"], cfg.kappa_disagree)
+            if trace is not None:
+                trace[turn_act]['detour_risk'] = r_turn
             if r_turn <= cfg.risk_limit_eps:
                 u_turn = float(m8_preds[turn_act].get("recover_prob", 0.5)) if m8_preds else 0.5
                 if turn_act == prev_action:
                     u_turn += 0.25
+                if trace is not None:
+                    trace[turn_act]['detour_score'] = u_turn - r_turn
                 safe_turns.append((u_turn - r_turn, turn_act))
         if safe_turns:
             safe_turns.sort(reverse=True)
@@ -529,17 +549,21 @@ def select_protected_action_p5(
             if exploration_monitor is not None:
                 exploration_monitor.detour_hold_dir = chosen_turn
                 exploration_monitor.detour_hold_steps = 2
+                exploration_monitor.threat_turns += 1
             return chosen_turn, f"p5_2:{threat_rsn}->verified_detour_{chosen_turn}"
         return "brake", f"p5_2:{threat_rsn}->protected_brake"
 
     # Continue a short verified detour if still clearing obstacle laterally (prevents chopping back into pedestrian)
-    if exploration_monitor is not None and exploration_monitor.detour_hold_steps > 0 and exploration_monitor.detour_hold_dir in ("left", "right"):
+    if (not threat_loop and exploration_monitor is not None and exploration_monitor.detour_hold_steps > 0
+            and exploration_monitor.detour_hold_dir in ("left", "right")):
         d_act = exploration_monitor.detour_hold_dir
         exploration_monitor.detour_hold_steps -= 1
         if feas_map[d_act][0]:
             r_d = 0.0
             if use_risk_arbitration and m4_preds and m8_preds:
                 r_d = compute_arbitrated_risk(m4_preds[d_act]["contact_prob"], m8_preds[d_act]["contact_prob"], cfg.kappa_disagree)
+            if trace is not None:
+                trace[d_act]['followthrough_risk'] = r_d
             if r_d <= cfg.risk_limit_eps:
                 return d_act, f"p6_9:detour_followthrough_{d_act}"
 
@@ -572,10 +596,16 @@ def select_protected_action_p5(
         if not feas_map[act][0]:
             continue
         if explore_turns_gated and act in ("left", "right"):
+            if trace is not None:
+                trace[act]['cooldown'] = True
+            continue
+        if threat_loop and act in ("left", "right"):
             continue
         r4 = float(m4_preds[act]["contact_prob"])
         r8 = float(m8_preds[act]["contact_prob"])
         r_arb = compute_arbitrated_risk(r4, r8, cfg.kappa_disagree) if use_risk_arbitration else 0.5 * (r4 + r8)
+        if trace is not None:
+            trace[act].update(risk=r_arb, risk_limit=cfg.risk_limit_eps)
         if act != "brake" and r_arb > cfg.risk_limit_eps:
             continue  # Rejected by calibrated conservative arbitration limit
         prog = float(m8_preds[act].get("progress", 0.0))
@@ -583,9 +613,11 @@ def select_protected_action_p5(
         du_std = float(m8_preds[act].get("delta_u_std", 0.0))
         du_pred = du_hat - cfg.gamma_info_unc * max(0.0, du_std)
         if use_revised_utility:
-            j = score_action_utility(act, prev_action, prog, du_pred, r_arb, u_task, cfg)
+            j = score_action_utility(act, prev_action, prog, du_pred, r_arb, u_task, cfg, trace[act] if trace is not None else None)
         else:
             j = prog - 1.2 * r_arb
+        if trace is not None:
+            trace[act]['utility'] = j
         scored.append((j, act, r_arb))
 
     if not scored:
@@ -595,6 +627,10 @@ def select_protected_action_p5(
 
     scored.sort(reverse=True)
     best_j, best_act, best_r = scored[0]
+    if exploration_monitor is not None and best_act in ("forward", "slow"):
+        exploration_monitor.threat_turns = 0
+    if threat_loop:
+        return best_act, f"p7_0:{threat_rsn}->threat_loop_{best_act}(J={best_j:.3f},R_arb={best_r:.3f})"
     if exploration_monitor is not None:
         if best_act in ("left", "right"):
             exploration_monitor.turn_streak += 1
