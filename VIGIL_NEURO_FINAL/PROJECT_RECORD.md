@@ -3,7 +3,21 @@
 **Repository:** [`Shubham142856/vigil-rover-x-neuroai`](https://github.com/Shubham142856/vigil-rover-x-neuroai) (`main`)  
 **Workspace:** `D:\rover`  
 **Verified Regression Suite:** `118/118` tests passing (`.\rover-python.ps1 -m unittest discover -s VIGIL_NEURO_FINAL -p "test_*.py" -v`, `387.162s`)  
-**Current Gate Status:** P7 remains held. Seed 75004 is replayable in the Studio. The rover contacted the barrier on step 77; a tested maneuver cleared the first barrier from step 32. See the [interactive chicane replay](p69_gate_report.md#16-interactive-chicane-replay-for-seed-75004).
+**Current gate status (30 November 2026, 16:28 IST).** The P7.0 controller trial, Kaggle utility retraining and 16-layout bypass diagnostic are complete. Autonomous chicane navigation remains unresolved, and bulk scaling remains on hold.
+
+### Latest verified milestones
+
+- **P6.9.8–P6.9.9** — The footprint checker and visual memory refresh recovered both lost forklift goals. With the Kaggle utility pilot, the refreshed controller reached 8/18 goals with zero contacts and eight permanent stalls on the original panel. The Studio replay reproduced the seed 75004 collision and a contact-free first-barrier bypass. [Controller trial](p69_gate_report.md#15-forklift-clearance-and-visual-memory-refresh) · [Interactive replay](../runs/research-studio/chicane-75004.html)
+- **P7.0 controller and training** — Limiting consecutive threat-triggered turns to six prevented the recorded 75004 contact. After utility-head retraining on Kaggle T4, the original panel retained 8/18 collision-free goals and zero contacts, with stalls falling from eight to six. The candidate kept all four forklift goals and reached zero goals on the four development chicanes. [Paired evaluation](../runs/p700-threat-loop/report.json) · [Training log](../runs/p700-threat-loop/gpu/training.json)
+- **Latest bypass diagnostic** — On 16 held-out chicane layouts the autonomous candidate recorded 0 goals, 0 contacts and 13 permanent stalls. From a state visited on each of the 16 layouts, simulator replay found a usable local bypass with a contact-free follow-up. Selecting such a maneuver from onboard camera and belief data, then reaching the course goal, remains the next test. [Per-layout results](../runs/p700-threat-loop/bypass_check.json)
+
+### Navigation review and next decision
+
+The 16-layout ledger contains 1,024 brake commands across 1,280 ticks (80%). All 160 sampled states admitted a simulated first-barrier bypass with a contact-free follow-up. Of the 125 sampled brake decisions, 85 were recorded under P5.5 utility selection and 40 under the P7.0 threat loop. The selected-action reason alone does not identify whether a useful alternative reached utility scoring. The eight sampled `open_forward_no_learned_models` decisions were all at step zero; learned scoring begins at step eight. In the diagnostic, `first_move_matches` means that **any** usable sequence starts with the recorded action. [Diagnostic source](p700_bypass_check.py) · [Controller](p69_matched_eval.py)
+
+Two measurement issues affect the next experiment. Of the 160 displayed best branches, only three fit the autonomous episode's remaining 80-tick budget when the safe-next forward segment and braking tail are included (`6 × segments + 6 + 18 <= 80 − step`). The ledger does not retain every alternative's duration, so shorter feasible branches may exist. Also, the chicane uses the default goal threshold of x ≥ 0.60 m, while second-barrier centers in this panel range from x = 0.630 to 0.777 m. Report vehicle clearance of the second barrier separately from the historical goal metric. [Episode scoring](evaluation_metrics_v2.py) · [Layout and branch ledger](../runs/p700-threat-loop/bypass_check.json)
+
+**Proposed next experiment.** Preserve the four-second baseline, compare branches within the same remaining time, and run a separately labeled duration-sensitivity test. Then compare a sensor-only motion-lattice planner with the same planner plus frozen biological predictions under identical budgets. Track both barrier clearances, collision-free goals, stalls and missed 50 ms control deadlines. Keep evaluator geometry outside the controller. The proposed 12/16 collision-free goals, at most two stalls and zero contacts are development targets awaiting evaluation on new geometries.
 
 ---
 

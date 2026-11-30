@@ -28,21 +28,15 @@
         "reason": "p5_5:open_forward_no_learned_models",
         "x": 0.0,
         "y": 0.0,
-        "clearing": 0,
-        "usable": 0,
-        "best": null,
-        "first_move_matches": false
-      },
-      {
-        "step": 4,
-        "action": "forward",
-        "reason": "p5_5:open_forward_no_learned_models",
-        "x": 0.017,
-        "y": 0.0,
-        "clearing": 0,
-        "usable": 0,
-        "best": null,
-        "first_move_matches": false
+        "clearing": 25,
+        "usable": 25,
+        "best": {
+          "moves": "f f r r f",
+          "segments": 10,
+          "gain_m": 0.729,
+          "safe_next": true
+        },
+        "first_move_matches": true
       },
       {
         "step": 8,
@@ -50,21 +44,15 @@
         "reason": "p5_2:near_field_ipm_clearance=0.25m->verified_detour_right",
         "x": 0.057,
         "y": -0.001,
-        "clearing": 0,
-        "usable": 0,
-        "best": null,
-        "first_move_matches": false
-      },
-      {
-        "step": 12,
-        "action": "right",
-        "reason": "p5_5:utility_opt(a=right,J=-0.078,R_arb=0.000)",
-        "x": 0.072,
-        "y": -0.003,
-        "clearing": 0,
-        "usable": 0,
-        "best": null,
-        "first_move_matches": false
+        "clearing": 22,
+        "usable": 22,
+        "best": {
+          "moves": "r f f",
+          "segments": 8,
+          "gain_m": 0.692,
+          "safe_next": true
+        },
+        "first_move_matches": true
       },
       {
         "step": 16,
@@ -72,20 +60,14 @@
         "reason": "p5_5:utility_opt(a=brake,J=0.007,R_arb=0.000)",
         "x": 0.072,
         "y": -0.003,
-        "clearing": 0,
-        "usable": 0,
-        "best": null,
-        "first_move_matches": false
-      },
-      {
-        "step": 20,
-        "action": "brake",
-        "reason": "p5_5:utility_opt(a=brake,J=0.004,R_arb=0.000)",
-        "x": 0.072,
-        "y": -0.003,
-        "clearing": 0,
-        "usable": 0,
-        "best": null,
+        "clearing": 103,
+        "usable": 102,
+        "best": {
+          "moves": "f r r f f l l",
+          "segments": 12,
+          "gain_m": 0.67,
+          "safe_next": true
+        },
         "first_move_matches": false
       },
       {
@@ -94,20 +76,14 @@
         "reason": "p5_5:utility_opt(a=brake,J=0.011,R_arb=0.001)",
         "x": 0.072,
         "y": -0.003,
-        "clearing": 0,
-        "usable": 0,
-        "best": null,
-        "first_move_matches": false
-      },
-      {
-        "step": 28,
-        "action": "forward",
-        "reason": "p5_5:utility_opt(a=forward,J=0.069,R_arb=0.003)",
-        "x": 0.073,
-        "y": -0.004,
-        "clearing": 0,
-        "usable": 0,
-        "best": null,
+        "clearing": 103,
+        "usable": 102,
+        "best": {
+          "moves": "f r r f f l l",
+          "segments": 12,
+          "gain_m": 0.67,
+          "safe_next": true
+        },
         "first_move_matches": false
       },
       {
@@ -116,25 +92,15 @@
         "reason": "p5_5:utility_opt(a=forward,J=0.125,R_arb=0.001)",
         "x": 0.096,
         "y": -0.013,
-        "clearing": 0,
-        "usable": 0,
-        "best": null,
-        "first_move_matches": false
-      },
-      {
-        "step": 36,
-        "action": "forward",
-        "reason": "p5_5:utility_opt(a=forward,J=0.084,R_arb=0.000)",
-        "x": 0.148,
-        "y": -0.035,
-        "clearing": 1,
-        "usable": 1,
+        "clearing": 119,
+        "usable": 118,
         "best": {
-          "moves": "r f f f l f",
-          "gain_m": 0.463,
+          "moves": "f f f f r f f f l",
+          "segments": 9,
+          "gain_m": 0.711,
           "safe_next": true
         },
-        "first_move_matches": false
+        "first_move_matches": true
       },
       {
         "step": 40,
@@ -142,26 +108,12 @@
         "reason": "p5_5:utility_opt(a=brake,J=0.026,R_arb=0.000)",
         "x": 0.211,
         "y": -0.062,
-        "clearing": 7,
-        "usable": 6,
+        "clearing": 145,
+        "usable": 145,
         "best": {
-          "moves": "r f f f l f",
-          "gain_m": 0.443,
-          "safe_next": true
-        },
-        "first_move_matches": false
-      },
-      {
-        "step": 44,
-        "action": "brake",
-        "reason": "p5_5:utility_opt(a=brake,J=0.006,R_arb=0.002)",
-        "x": 0.253,
-        "y": -0.08,
-        "clearing": 4,
-        "usable": 2,
-        "best": {
-          "moves": "r f f f l f",
-          "gain_m": 0.386,
+          "moves": "f f f f l f f f",
+          "segments": 8,
+          "gain_m": 0.804,
           "safe_next": true
         },
         "first_move_matches": false
@@ -172,26 +124,12 @@
         "reason": "p5_5:utility_opt(a=brake,J=-0.048,R_arb=0.025)",
         "x": 0.265,
         "y": -0.085,
-        "clearing": 4,
-        "usable": 2,
+        "clearing": 122,
+        "usable": 122,
         "best": {
-          "moves": "r f f f l f",
-          "gain_m": 0.374,
-          "safe_next": true
-        },
-        "first_move_matches": false
-      },
-      {
-        "step": 52,
-        "action": "brake",
-        "reason": "p5_5:utility_opt(a=brake,J=-0.451,R_arb=0.282)",
-        "x": 0.265,
-        "y": -0.085,
-        "clearing": 4,
-        "usable": 2,
-        "best": {
-          "moves": "r f f f l f",
-          "gain_m": 0.374,
+          "moves": "f f f f l f f f",
+          "segments": 8,
+          "gain_m": 0.736,
           "safe_next": true
         },
         "first_move_matches": false
@@ -202,26 +140,12 @@
         "reason": "p5_5:utility_opt(a=brake,J=-0.460,R_arb=0.282)",
         "x": 0.265,
         "y": -0.085,
-        "clearing": 4,
-        "usable": 2,
+        "clearing": 122,
+        "usable": 122,
         "best": {
-          "moves": "r f f f l f",
-          "gain_m": 0.374,
-          "safe_next": true
-        },
-        "first_move_matches": false
-      },
-      {
-        "step": 60,
-        "action": "brake",
-        "reason": "p5_5:utility_opt(a=brake,J=-0.576,R_arb=0.356)",
-        "x": 0.265,
-        "y": -0.085,
-        "clearing": 4,
-        "usable": 2,
-        "best": {
-          "moves": "r f f f l f",
-          "gain_m": 0.374,
+          "moves": "f f f f l f f f",
+          "segments": 8,
+          "gain_m": 0.736,
           "safe_next": true
         },
         "first_move_matches": false
@@ -232,26 +156,12 @@
         "reason": "p5_5:utility_opt(a=brake,J=-0.590,R_arb=0.366)",
         "x": 0.265,
         "y": -0.085,
-        "clearing": 4,
-        "usable": 2,
+        "clearing": 122,
+        "usable": 122,
         "best": {
-          "moves": "r f f f l f",
-          "gain_m": 0.374,
-          "safe_next": true
-        },
-        "first_move_matches": false
-      },
-      {
-        "step": 68,
-        "action": "brake",
-        "reason": "p5_5:utility_opt(a=brake,J=-0.586,R_arb=0.364)",
-        "x": 0.265,
-        "y": -0.085,
-        "clearing": 4,
-        "usable": 2,
-        "best": {
-          "moves": "r f f f l f",
-          "gain_m": 0.374,
+          "moves": "f f f f l f f f",
+          "segments": 8,
+          "gain_m": 0.736,
           "safe_next": true
         },
         "first_move_matches": false
@@ -262,26 +172,2787 @@
         "reason": "p5_5:utility_opt(a=forward,J=-0.572,R_arb=0.407)",
         "x": 0.265,
         "y": -0.085,
-        "clearing": 4,
-        "usable": 2,
+        "clearing": 122,
+        "usable": 122,
         "best": {
-          "moves": "r f f f l f",
-          "gain_m": 0.374,
+          "moves": "f f f f l f f f",
+          "segments": 8,
+          "gain_m": 0.736,
+          "safe_next": true
+        },
+        "first_move_matches": true
+      }
+    ]
+  },
+  {
+    "layout": {
+      "index": 1,
+      "side": -1.0,
+      "b1": [
+        0.39720960013808865,
+        -0.05586148691721721,
+        0.046771070914112256
+      ],
+      "b2": [
+        0.7477516427806944,
+        0.09146388270541386,
+        0.04699993416584189
+      ]
+    },
+    "summary": {
+      "body_collisions": 0,
+      "goal_completion": false,
+      "permanent_stall": true,
+      "dist_m": 0.007997190617346746
+    },
+    "actions": "rrrrrrffbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "states": [
+      {
+        "step": 0,
+        "action": "right",
+        "reason": "p5_2:near_field_ipm_clearance=0.28m->verified_detour_right",
+        "x": 0.0,
+        "y": 0.0,
+        "clearing": 21,
+        "usable": 19,
+        "best": {
+          "moves": "l l f f r",
+          "segments": 10,
+          "gain_m": 0.711,
+          "safe_next": true
+        },
+        "first_move_matches": true
+      },
+      {
+        "step": 8,
+        "action": "brake",
+        "reason": "p7_0:near_field_ipm_clearance=0.27m->threat_loop_brake(J=-0.075,R_arb=0.000)",
+        "x": 0.004,
+        "y": -0.001,
+        "clearing": 16,
+        "usable": 16,
+        "best": {
+          "moves": "r r f f f l l",
+          "segments": 12,
+          "gain_m": 0.708,
           "safe_next": true
         },
         "first_move_matches": false
       },
       {
-        "step": 76,
-        "action": "forward",
-        "reason": "p5_5:utility_opt(a=forward,J=-0.560,R_arb=0.409)",
-        "x": 0.28,
-        "y": -0.091,
-        "clearing": 7,
-        "usable": 6,
+        "step": 16,
+        "action": "brake",
+        "reason": "p7_0:near_field_ipm_clearance=0.27m->threat_loop_brake(J=0.010,R_arb=0.000)",
+        "x": 0.008,
+        "y": -0.002,
+        "clearing": 15,
+        "usable": 15,
         "best": {
-          "moves": "r f f f l f",
-          "gain_m": 0.387,
+          "moves": "r r f f f l l",
+          "segments": 12,
+          "gain_m": 0.705,
+          "safe_next": true
+        },
+        "first_move_matches": false
+      },
+      {
+        "step": 24,
+        "action": "brake",
+        "reason": "p7_0:near_field_ipm_clearance=0.27m->threat_loop_brake(J=-0.122,R_arb=0.046)",
+        "x": 0.008,
+        "y": -0.002,
+        "clearing": 15,
+        "usable": 15,
+        "best": {
+          "moves": "r r f f f l l",
+          "segments": 12,
+          "gain_m": 0.705,
+          "safe_next": true
+        },
+        "first_move_matches": false
+      },
+      {
+        "step": 32,
+        "action": "brake",
+        "reason": "p7_0:near_field_ipm_clearance=0.27m->threat_loop_brake(J=-0.106,R_arb=0.039)",
+        "x": 0.008,
+        "y": -0.002,
+        "clearing": 15,
+        "usable": 15,
+        "best": {
+          "moves": "r r f f f l l",
+          "segments": 12,
+          "gain_m": 0.705,
+          "safe_next": true
+        },
+        "first_move_matches": false
+      },
+      {
+        "step": 40,
+        "action": "brake",
+        "reason": "p7_0:near_field_ipm_clearance=0.27m->threat_loop_brake(J=-0.097,R_arb=0.035)",
+        "x": 0.008,
+        "y": -0.002,
+        "clearing": 15,
+        "usable": 15,
+        "best": {
+          "moves": "r r f f f l l",
+          "segments": 12,
+          "gain_m": 0.705,
+          "safe_next": true
+        },
+        "first_move_matches": false
+      },
+      {
+        "step": 48,
+        "action": "brake",
+        "reason": "p7_0:near_field_ipm_clearance=0.27m->threat_loop_brake(J=-0.092,R_arb=0.033)",
+        "x": 0.008,
+        "y": -0.002,
+        "clearing": 15,
+        "usable": 15,
+        "best": {
+          "moves": "r r f f f l l",
+          "segments": 12,
+          "gain_m": 0.705,
+          "safe_next": true
+        },
+        "first_move_matches": false
+      },
+      {
+        "step": 56,
+        "action": "brake",
+        "reason": "p7_0:near_field_ipm_clearance=0.27m->threat_loop_brake(J=-0.088,R_arb=0.031)",
+        "x": 0.008,
+        "y": -0.002,
+        "clearing": 15,
+        "usable": 15,
+        "best": {
+          "moves": "r r f f f l l",
+          "segments": 12,
+          "gain_m": 0.705,
+          "safe_next": true
+        },
+        "first_move_matches": false
+      },
+      {
+        "step": 64,
+        "action": "brake",
+        "reason": "p7_0:near_field_ipm_clearance=0.27m->threat_loop_brake(J=-0.084,R_arb=0.030)",
+        "x": 0.008,
+        "y": -0.002,
+        "clearing": 15,
+        "usable": 15,
+        "best": {
+          "moves": "r r f f f l l",
+          "segments": 12,
+          "gain_m": 0.705,
+          "safe_next": true
+        },
+        "first_move_matches": false
+      },
+      {
+        "step": 72,
+        "action": "brake",
+        "reason": "p7_0:near_field_ipm_clearance=0.27m->threat_loop_brake(J=-0.081,R_arb=0.028)",
+        "x": 0.008,
+        "y": -0.002,
+        "clearing": 15,
+        "usable": 15,
+        "best": {
+          "moves": "r r f f f l l",
+          "segments": 12,
+          "gain_m": 0.705,
+          "safe_next": true
+        },
+        "first_move_matches": false
+      }
+    ]
+  },
+  {
+    "layout": {
+      "index": 2,
+      "side": 1.0,
+      "b1": [
+        0.4626802719466827,
+        0.03137510922950186,
+        0.04815070415597587
+      ],
+      "b2": [
+        0.7255955234110767,
+        -0.0985628607775336,
+        0.04951641003689766
+      ]
+    },
+    "summary": {
+      "body_collisions": 0,
+      "goal_completion": false,
+      "permanent_stall": true,
+      "dist_m": 0.07180753970828697
+    },
+    "actions": "ffffffrrrrrrrrrrbbbbblbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "states": [
+      {
+        "step": 0,
+        "action": "forward",
+        "reason": "p5_5:open_forward_no_learned_models",
+        "x": 0.0,
+        "y": 0.0,
+        "clearing": 20,
+        "usable": 20,
+        "best": {
+          "moves": "f l l f f f r",
+          "segments": 11,
+          "gain_m": 0.769,
+          "safe_next": true
+        },
+        "first_move_matches": true
+      },
+      {
+        "step": 8,
+        "action": "right",
+        "reason": "p5_2:near_field_ipm_clearance=0.29m->verified_detour_right",
+        "x": 0.057,
+        "y": -0.001,
+        "clearing": 15,
+        "usable": 15,
+        "best": {
+          "moves": "f r r f f f l l",
+          "segments": 11,
+          "gain_m": 0.715,
+          "safe_next": true
+        },
+        "first_move_matches": true
+      },
+      {
+        "step": 16,
+        "action": "brake",
+        "reason": "p5_5:utility_opt(a=brake,J=-0.213,R_arb=0.082)",
+        "x": 0.072,
+        "y": -0.003,
+        "clearing": 81,
+        "usable": 81,
+        "best": {
+          "moves": "f f f f l f f f",
+          "segments": 8,
+          "gain_m": 0.713,
+          "safe_next": true
+        },
+        "first_move_matches": false
+      },
+      {
+        "step": 24,
+        "action": "brake",
+        "reason": "p5_5:utility_opt(a=brake,J=-0.521,R_arb=0.306)",
+        "x": 0.072,
+        "y": -0.003,
+        "clearing": 73,
+        "usable": 73,
+        "best": {
+          "moves": "f r r f f f l l",
+          "segments": 13,
+          "gain_m": 0.701,
+          "safe_next": true
+        },
+        "first_move_matches": false
+      },
+      {
+        "step": 32,
+        "action": "brake",
+        "reason": "p5_5:utility_opt(a=brake,J=-0.168,R_arb=0.067)",
+        "x": 0.072,
+        "y": -0.003,
+        "clearing": 73,
+        "usable": 73,
+        "best": {
+          "moves": "f r r f f f l l",
+          "segments": 13,
+          "gain_m": 0.701,
+          "safe_next": true
+        },
+        "first_move_matches": false
+      },
+      {
+        "step": 40,
+        "action": "brake",
+        "reason": "p5_5:utility_opt(a=brake,J=-0.244,R_arb=0.140)",
+        "x": 0.072,
+        "y": -0.003,
+        "clearing": 73,
+        "usable": 73,
+        "best": {
+          "moves": "f r r f f f l l",
+          "segments": 13,
+          "gain_m": 0.701,
+          "safe_next": true
+        },
+        "first_move_matches": false
+      },
+      {
+        "step": 48,
+        "action": "brake",
+        "reason": "p5_5:utility_opt(a=brake,J=-0.235,R_arb=0.134)",
+        "x": 0.072,
+        "y": -0.003,
+        "clearing": 73,
+        "usable": 73,
+        "best": {
+          "moves": "f r r f f f l l",
+          "segments": 13,
+          "gain_m": 0.701,
+          "safe_next": true
+        },
+        "first_move_matches": false
+      },
+      {
+        "step": 56,
+        "action": "brake",
+        "reason": "p5_5:utility_opt(a=brake,J=-0.219,R_arb=0.126)",
+        "x": 0.072,
+        "y": -0.003,
+        "clearing": 73,
+        "usable": 73,
+        "best": {
+          "moves": "f r r f f f l l",
+          "segments": 13,
+          "gain_m": 0.701,
+          "safe_next": true
+        },
+        "first_move_matches": false
+      },
+      {
+        "step": 64,
+        "action": "brake",
+        "reason": "p5_5:utility_opt(a=brake,J=-0.205,R_arb=0.118)",
+        "x": 0.072,
+        "y": -0.003,
+        "clearing": 73,
+        "usable": 73,
+        "best": {
+          "moves": "f r r f f f l l",
+          "segments": 13,
+          "gain_m": 0.701,
+          "safe_next": true
+        },
+        "first_move_matches": false
+      },
+      {
+        "step": 72,
+        "action": "brake",
+        "reason": "p5_5:utility_opt(a=brake,J=-0.193,R_arb=0.112)",
+        "x": 0.072,
+        "y": -0.003,
+        "clearing": 73,
+        "usable": 73,
+        "best": {
+          "moves": "f r r f f f l l",
+          "segments": 13,
+          "gain_m": 0.701,
+          "safe_next": true
+        },
+        "first_move_matches": false
+      }
+    ]
+  },
+  {
+    "layout": {
+      "index": 3,
+      "side": -1.0,
+      "b1": [
+        0.40114561817792566,
+        -0.060799597359363855,
+        0.026511582314731094
+      ],
+      "b2": [
+        0.7270564697428322,
+        0.07059570782030614,
+        0.033159829089298355
+      ]
+    },
+    "summary": {
+      "body_collisions": 0,
+      "goal_completion": false,
+      "permanent_stall": true,
+      "dist_m": 0.01798412327296104
+    },
+    "actions": "rrrrrrfffrrrbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "states": [
+      {
+        "step": 0,
+        "action": "right",
+        "reason": "p5_2:near_field_ipm_clearance=0.29m->verified_detour_right",
+        "x": 0.0,
+        "y": 0.0,
+        "clearing": 26,
+        "usable": 26,
+        "best": {
+          "moves": "l l f f r",
+          "segments": 10,
+          "gain_m": 0.711,
+          "safe_next": true
+        },
+        "first_move_matches": true
+      },
+      {
+        "step": 8,
+        "action": "forward",
+        "reason": "p7_0:near_field_ipm_clearance=0.28m->threat_loop_forward(J=-0.006,R_arb=0.000)",
+        "x": 0.004,
+        "y": -0.001,
+        "clearing": 20,
+        "usable": 20,
+        "best": {
+          "moves": "r r f f f l l",
+          "segments": 12,
+          "gain_m": 0.708,
+          "safe_next": true
+        },
+        "first_move_matches": true
+      },
+      {
+        "step": 16,
+        "action": "brake",
+        "reason": "p5_5:utility_opt(a=brake,J=-0.076,R_arb=0.055)",
+        "x": 0.017,
+        "y": -0.006,
+        "clearing": 65,
+        "usable": 65,
+        "best": {
+          "moves": "f f f f l f f f",
+          "segments": 8,
+          "gain_m": 0.726,
+          "safe_next": true
+        },
+        "first_move_matches": false
+      },
+      {
+        "step": 24,
+        "action": "brake",
+        "reason": "p5_5:utility_opt(a=brake,J=-0.793,R_arb=0.457)",
+        "x": 0.017,
+        "y": -0.006,
+        "clearing": 65,
+        "usable": 65,
+        "best": {
+          "moves": "f f f f l f f f",
+          "segments": 8,
+          "gain_m": 0.726,
+          "safe_next": true
+        },
+        "first_move_matches": false
+      },
+      {
+        "step": 32,
+        "action": "brake",
+        "reason": "p5_5:utility_opt(a=brake,J=-0.172,R_arb=0.093)",
+        "x": 0.017,
+        "y": -0.006,
+        "clearing": 65,
+        "usable": 65,
+        "best": {
+          "moves": "f f f f l f f f",
+          "segments": 8,
+          "gain_m": 0.726,
+          "safe_next": true
+        },
+        "first_move_matches": false
+      },
+      {
+        "step": 40,
+        "action": "brake",
+        "reason": "p5_5:utility_opt(a=brake,J=-0.193,R_arb=0.102)",
+        "x": 0.017,
+        "y": -0.006,
+        "clearing": 65,
+        "usable": 65,
+        "best": {
+          "moves": "f f f f l f f f",
+          "segments": 8,
+          "gain_m": 0.726,
+          "safe_next": true
+        },
+        "first_move_matches": false
+      },
+      {
+        "step": 48,
+        "action": "brake",
+        "reason": "p5_5:utility_opt(a=brake,J=-0.180,R_arb=0.095)",
+        "x": 0.017,
+        "y": -0.006,
+        "clearing": 65,
+        "usable": 65,
+        "best": {
+          "moves": "f f f f l f f f",
+          "segments": 8,
+          "gain_m": 0.726,
+          "safe_next": true
+        },
+        "first_move_matches": false
+      },
+      {
+        "step": 56,
+        "action": "brake",
+        "reason": "p5_5:utility_opt(a=brake,J=-0.166,R_arb=0.088)",
+        "x": 0.017,
+        "y": -0.006,
+        "clearing": 65,
+        "usable": 65,
+        "best": {
+          "moves": "f f f f l f f f",
+          "segments": 8,
+          "gain_m": 0.726,
+          "safe_next": true
+        },
+        "first_move_matches": false
+      },
+      {
+        "step": 64,
+        "action": "brake",
+        "reason": "p5_5:utility_opt(a=brake,J=-0.143,R_arb=0.075)",
+        "x": 0.017,
+        "y": -0.006,
+        "clearing": 65,
+        "usable": 65,
+        "best": {
+          "moves": "f f f f l f f f",
+          "segments": 8,
+          "gain_m": 0.726,
+          "safe_next": true
+        },
+        "first_move_matches": false
+      },
+      {
+        "step": 72,
+        "action": "brake",
+        "reason": "p5_5:utility_opt(a=brake,J=-0.131,R_arb=0.069)",
+        "x": 0.017,
+        "y": -0.006,
+        "clearing": 65,
+        "usable": 65,
+        "best": {
+          "moves": "f f f f l f f f",
+          "segments": 8,
+          "gain_m": 0.726,
+          "safe_next": true
+        },
+        "first_move_matches": false
+      }
+    ]
+  },
+  {
+    "layout": {
+      "index": 4,
+      "side": 1.0,
+      "b1": [
+        0.3578038455520546,
+        0.015008877738889937,
+        0.026619930589490352
+      ],
+      "b2": [
+        0.6297251317836527,
+        -0.07570198007194728,
+        0.039865091190770356
+      ]
+    },
+    "summary": {
+      "body_collisions": 0,
+      "goal_completion": false,
+      "permanent_stall": true,
+      "dist_m": 0.0
+    },
+    "actions": "rrrrrrrrbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "states": [
+      {
+        "step": 0,
+        "action": "right",
+        "reason": "p5_2:near_field_ipm_clearance=0.24m->verified_detour_right",
+        "x": 0.0,
+        "y": 0.0,
+        "clearing": 24,
+        "usable": 24,
+        "best": {
+          "moves": "f l l f f f r",
+          "segments": 10,
+          "gain_m": 0.669,
+          "safe_next": true
+        },
+        "first_move_matches": true
+      },
+      {
+        "step": 8,
+        "action": "brake",
+        "reason": "p5_5:utility_opt(a=brake,J=-0.067,R_arb=0.000)",
+        "x": 0.0,
+        "y": 0.0,
+        "clearing": 71,
+        "usable": 71,
+        "best": {
+          "moves": "f r r f f l l",
+          "segments": 12,
+          "gain_m": 0.67,
+          "safe_next": true
+        },
+        "first_move_matches": false
+      },
+      {
+        "step": 16,
+        "action": "brake",
+        "reason": "p5_5:utility_opt(a=brake,J=-0.262,R_arb=0.162)",
+        "x": 0.0,
+        "y": 0.0,
+        "clearing": 71,
+        "usable": 71,
+        "best": {
+          "moves": "f r r f f l l",
+          "segments": 12,
+          "gain_m": 0.67,
+          "safe_next": true
+        },
+        "first_move_matches": false
+      },
+      {
+        "step": 24,
+        "action": "brake",
+        "reason": "p5_5:utility_opt(a=brake,J=-0.047,R_arb=0.011)",
+        "x": 0.0,
+        "y": 0.0,
+        "clearing": 71,
+        "usable": 71,
+        "best": {
+          "moves": "f r r f f l l",
+          "segments": 12,
+          "gain_m": 0.67,
+          "safe_next": true
+        },
+        "first_move_matches": false
+      },
+      {
+        "step": 32,
+        "action": "brake",
+        "reason": "p5_5:utility_opt(a=brake,J=-0.055,R_arb=0.029)",
+        "x": 0.0,
+        "y": 0.0,
+        "clearing": 71,
+        "usable": 71,
+        "best": {
+          "moves": "f r r f f l l",
+          "segments": 12,
+          "gain_m": 0.67,
+          "safe_next": true
+        },
+        "first_move_matches": false
+      },
+      {
+        "step": 40,
+        "action": "brake",
+        "reason": "p5_5:utility_opt(a=brake,J=-0.047,R_arb=0.025)",
+        "x": 0.0,
+        "y": 0.0,
+        "clearing": 71,
+        "usable": 71,
+        "best": {
+          "moves": "f r r f f l l",
+          "segments": 12,
+          "gain_m": 0.67,
+          "safe_next": true
+        },
+        "first_move_matches": false
+      },
+      {
+        "step": 48,
+        "action": "brake",
+        "reason": "p5_5:utility_opt(a=brake,J=-0.045,R_arb=0.024)",
+        "x": 0.0,
+        "y": 0.0,
+        "clearing": 71,
+        "usable": 71,
+        "best": {
+          "moves": "f r r f f l l",
+          "segments": 12,
+          "gain_m": 0.67,
+          "safe_next": true
+        },
+        "first_move_matches": false
+      },
+      {
+        "step": 56,
+        "action": "brake",
+        "reason": "p5_5:utility_opt(a=brake,J=-0.043,R_arb=0.024)",
+        "x": 0.0,
+        "y": 0.0,
+        "clearing": 71,
+        "usable": 71,
+        "best": {
+          "moves": "f r r f f l l",
+          "segments": 12,
+          "gain_m": 0.67,
+          "safe_next": true
+        },
+        "first_move_matches": false
+      },
+      {
+        "step": 64,
+        "action": "brake",
+        "reason": "p5_5:utility_opt(a=brake,J=-0.041,R_arb=0.024)",
+        "x": 0.0,
+        "y": 0.0,
+        "clearing": 71,
+        "usable": 71,
+        "best": {
+          "moves": "f r r f f l l",
+          "segments": 12,
+          "gain_m": 0.67,
+          "safe_next": true
+        },
+        "first_move_matches": false
+      },
+      {
+        "step": 72,
+        "action": "brake",
+        "reason": "p5_5:utility_opt(a=brake,J=-0.040,R_arb=0.024)",
+        "x": 0.0,
+        "y": 0.0,
+        "clearing": 71,
+        "usable": 71,
+        "best": {
+          "moves": "f r r f f l l",
+          "segments": 12,
+          "gain_m": 0.67,
+          "safe_next": true
+        },
+        "first_move_matches": false
+      }
+    ]
+  },
+  {
+    "layout": {
+      "index": 5,
+      "side": -1.0,
+      "b1": [
+        0.4656489009350353,
+        -0.006768331302808385,
+        0.047521692315803804
+      ],
+      "b2": [
+        0.7672102637246336,
+        0.0904983989530535,
+        0.04484062740342036
+      ]
+    },
+    "summary": {
+      "body_collisions": 0,
+      "goal_completion": false,
+      "permanent_stall": true,
+      "dist_m": 0.12741699644163426
+    },
+    "actions": "ffffffffllllllllbrrbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "states": [
+      {
+        "step": 0,
+        "action": "forward",
+        "reason": "p5_5:open_forward_no_learned_models",
+        "x": 0.0,
+        "y": 0.0,
+        "clearing": 29,
+        "usable": 29,
+        "best": {
+          "moves": "f l l f f f r",
+          "segments": 11,
+          "gain_m": 0.769,
+          "safe_next": true
+        },
+        "first_move_matches": true
+      },
+      {
+        "step": 8,
+        "action": "left",
+        "reason": "p5_2:near_field_ipm_clearance=0.29m->verified_detour_left",
+        "x": 0.065,
+        "y": 0.0,
+        "clearing": 10,
+        "usable": 10,
+        "best": {
+          "moves": "l l f f r",
+          "segments": 9,
+          "gain_m": 0.673,
+          "safe_next": true
+        },
+        "first_move_matches": true
+      },
+      {
+        "step": 16,
+        "action": "brake",
+        "reason": "p5_5:utility_opt(a=brake,J=-0.118,R_arb=0.026)",
+        "x": 0.127,
+        "y": 0.008,
+        "clearing": 72,
+        "usable": 72,
+        "best": {
+          "moves": "f f f f l f f f r",
+          "segments": 9,
+          "gain_m": 0.654,
+          "safe_next": true
+        },
+        "first_move_matches": false
+      },
+      {
+        "step": 24,
+        "action": "brake",
+        "reason": "p5_5:utility_opt(a=brake,J=0.007,R_arb=0.012)",
+        "x": 0.127,
+        "y": 0.008,
+        "clearing": 23,
+        "usable": 23,
+        "best": {
+          "moves": "l l f f r r",
+          "segments": 11,
+          "gain_m": 0.639,
+          "safe_next": true
+        },
+        "first_move_matches": false
+      },
+      {
+        "step": 32,
+        "action": "brake",
+        "reason": "p5_5:utility_opt(a=brake,J=0.016,R_arb=0.000)",
+        "x": 0.127,
+        "y": 0.008,
+        "clearing": 23,
+        "usable": 23,
+        "best": {
+          "moves": "l l f f r r",
+          "segments": 11,
+          "gain_m": 0.639,
+          "safe_next": true
+        },
+        "first_move_matches": false
+      },
+      {
+        "step": 40,
+        "action": "brake",
+        "reason": "p5_5:utility_opt(a=brake,J=0.015,R_arb=0.000)",
+        "x": 0.127,
+        "y": 0.008,
+        "clearing": 23,
+        "usable": 23,
+        "best": {
+          "moves": "l l f f r r",
+          "segments": 11,
+          "gain_m": 0.639,
+          "safe_next": true
+        },
+        "first_move_matches": false
+      },
+      {
+        "step": 48,
+        "action": "brake",
+        "reason": "p5_5:utility_opt(a=brake,J=0.011,R_arb=0.000)",
+        "x": 0.127,
+        "y": 0.008,
+        "clearing": 23,
+        "usable": 23,
+        "best": {
+          "moves": "l l f f r r",
+          "segments": 11,
+          "gain_m": 0.639,
+          "safe_next": true
+        },
+        "first_move_matches": false
+      },
+      {
+        "step": 56,
+        "action": "brake",
+        "reason": "p5_5:utility_opt(a=brake,J=0.012,R_arb=0.000)",
+        "x": 0.127,
+        "y": 0.008,
+        "clearing": 23,
+        "usable": 23,
+        "best": {
+          "moves": "l l f f r r",
+          "segments": 11,
+          "gain_m": 0.639,
+          "safe_next": true
+        },
+        "first_move_matches": false
+      },
+      {
+        "step": 64,
+        "action": "brake",
+        "reason": "p5_5:utility_opt(a=brake,J=0.013,R_arb=0.000)",
+        "x": 0.127,
+        "y": 0.008,
+        "clearing": 23,
+        "usable": 23,
+        "best": {
+          "moves": "l l f f r r",
+          "segments": 11,
+          "gain_m": 0.639,
+          "safe_next": true
+        },
+        "first_move_matches": false
+      },
+      {
+        "step": 72,
+        "action": "brake",
+        "reason": "p5_5:utility_opt(a=brake,J=0.014,R_arb=0.000)",
+        "x": 0.127,
+        "y": 0.008,
+        "clearing": 23,
+        "usable": 23,
+        "best": {
+          "moves": "l l f f r r",
+          "segments": 11,
+          "gain_m": 0.639,
+          "safe_next": true
+        },
+        "first_move_matches": false
+      }
+    ]
+  },
+  {
+    "layout": {
+      "index": 6,
+      "side": 1.0,
+      "b1": [
+        0.4019463886409533,
+        0.028330001978434136,
+        0.04225682537333182
+      ],
+      "b2": [
+        0.6745801878577827,
+        -0.08790317508245206,
+        0.04730057475719347
+      ]
+    },
+    "summary": {
+      "body_collisions": 0,
+      "goal_completion": false,
+      "permanent_stall": true,
+      "dist_m": 0.0
+    },
+    "actions": "rrrrrrrrrrbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "states": [
+      {
+        "step": 0,
+        "action": "right",
+        "reason": "p5_2:near_field_ipm_clearance=0.29m->verified_detour_right",
+        "x": 0.0,
+        "y": 0.0,
+        "clearing": 18,
+        "usable": 18,
+        "best": {
+          "moves": "l l f f r",
+          "segments": 10,
+          "gain_m": 0.711,
+          "safe_next": true
+        },
+        "first_move_matches": true
+      },
+      {
+        "step": 8,
+        "action": "right",
+        "reason": "p5_5:utility_opt(a=right,J=-0.075,R_arb=0.000)",
+        "x": 0.0,
+        "y": 0.0,
+        "clearing": 75,
+        "usable": 75,
+        "best": {
+          "moves": "f f r r f l l",
+          "segments": 12,
+          "gain_m": 0.713,
+          "safe_next": true
+        },
+        "first_move_matches": true
+      },
+      {
+        "step": 16,
+        "action": "brake",
+        "reason": "p5_5:utility_opt(a=brake,J=0.004,R_arb=0.000)",
+        "x": 0.0,
+        "y": 0.0,
+        "clearing": 90,
+        "usable": 90,
+        "best": {
+          "moves": "f f f f l f",
+          "segments": 8,
+          "gain_m": 0.713,
+          "safe_next": true
+        },
+        "first_move_matches": false
+      },
+      {
+        "step": 24,
+        "action": "brake",
+        "reason": "p5_5:utility_opt(a=brake,J=-0.038,R_arb=0.000)",
+        "x": 0.0,
+        "y": 0.0,
+        "clearing": 90,
+        "usable": 90,
+        "best": {
+          "moves": "f f f f l f",
+          "segments": 8,
+          "gain_m": 0.713,
+          "safe_next": true
+        },
+        "first_move_matches": false
+      },
+      {
+        "step": 32,
+        "action": "brake",
+        "reason": "p5_5:utility_opt(a=brake,J=-0.030,R_arb=0.001)",
+        "x": 0.0,
+        "y": 0.0,
+        "clearing": 90,
+        "usable": 90,
+        "best": {
+          "moves": "f f f f l f",
+          "segments": 8,
+          "gain_m": 0.713,
+          "safe_next": true
+        },
+        "first_move_matches": false
+      },
+      {
+        "step": 40,
+        "action": "brake",
+        "reason": "p5_5:utility_opt(a=brake,J=-0.026,R_arb=0.003)",
+        "x": 0.0,
+        "y": 0.0,
+        "clearing": 90,
+        "usable": 90,
+        "best": {
+          "moves": "f f f f l f",
+          "segments": 8,
+          "gain_m": 0.713,
+          "safe_next": true
+        },
+        "first_move_matches": false
+      },
+      {
+        "step": 48,
+        "action": "brake",
+        "reason": "p5_5:utility_opt(a=brake,J=-0.023,R_arb=0.003)",
+        "x": 0.0,
+        "y": 0.0,
+        "clearing": 90,
+        "usable": 90,
+        "best": {
+          "moves": "f f f f l f",
+          "segments": 8,
+          "gain_m": 0.713,
+          "safe_next": true
+        },
+        "first_move_matches": false
+      },
+      {
+        "step": 56,
+        "action": "brake",
+        "reason": "p5_5:utility_opt(a=brake,J=-0.020,R_arb=0.003)",
+        "x": 0.0,
+        "y": 0.0,
+        "clearing": 90,
+        "usable": 90,
+        "best": {
+          "moves": "f f f f l f",
+          "segments": 8,
+          "gain_m": 0.713,
+          "safe_next": true
+        },
+        "first_move_matches": false
+      },
+      {
+        "step": 64,
+        "action": "brake",
+        "reason": "p5_5:utility_opt(a=brake,J=-0.018,R_arb=0.003)",
+        "x": 0.0,
+        "y": 0.0,
+        "clearing": 90,
+        "usable": 90,
+        "best": {
+          "moves": "f f f f l f",
+          "segments": 8,
+          "gain_m": 0.713,
+          "safe_next": true
+        },
+        "first_move_matches": false
+      },
+      {
+        "step": 72,
+        "action": "brake",
+        "reason": "p5_5:utility_opt(a=brake,J=-0.016,R_arb=0.003)",
+        "x": 0.0,
+        "y": 0.0,
+        "clearing": 90,
+        "usable": 90,
+        "best": {
+          "moves": "f f f f l f",
+          "segments": 8,
+          "gain_m": 0.713,
+          "safe_next": true
+        },
+        "first_move_matches": false
+      }
+    ]
+  },
+  {
+    "layout": {
+      "index": 7,
+      "side": -1.0,
+      "b1": [
+        0.3571652046328814,
+        -0.06275165068023612,
+        0.03977267187500646
+      ],
+      "b2": [
+        0.6569628538207476,
+        0.08528494035628381,
+        0.03996060035410162
+      ]
+    },
+    "summary": {
+      "body_collisions": 0,
+      "goal_completion": false,
+      "permanent_stall": true,
+      "dist_m": 0.007997190617346746
+    },
+    "actions": "rrrrrrfsbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "states": [
+      {
+        "step": 0,
+        "action": "right",
+        "reason": "p5_2:near_field_ipm_clearance=0.24m->verified_detour_right",
+        "x": 0.0,
+        "y": 0.0,
+        "clearing": 19,
+        "usable": 19,
+        "best": {
+          "moves": "f l l f f f r",
+          "segments": 10,
+          "gain_m": 0.669,
+          "safe_next": true
+        },
+        "first_move_matches": true
+      },
+      {
+        "step": 8,
+        "action": "brake",
+        "reason": "p7_0:near_field_ipm_clearance=0.23m->threat_loop_brake(J=-0.080,R_arb=0.000)",
+        "x": 0.004,
+        "y": -0.001,
+        "clearing": 14,
+        "usable": 14,
+        "best": {
+          "moves": "f r r f f l l",
+          "segments": 11,
+          "gain_m": 0.654,
+          "safe_next": true
+        },
+        "first_move_matches": false
+      },
+      {
+        "step": 16,
+        "action": "brake",
+        "reason": "p7_0:near_field_ipm_clearance=0.23m->threat_loop_brake(J=0.012,R_arb=0.000)",
+        "x": 0.008,
+        "y": -0.002,
+        "clearing": 17,
+        "usable": 17,
+        "best": {
+          "moves": "f r f f f l",
+          "segments": 9,
+          "gain_m": 0.665,
+          "safe_next": true
+        },
+        "first_move_matches": false
+      },
+      {
+        "step": 24,
+        "action": "brake",
+        "reason": "p7_0:near_field_ipm_clearance=0.23m->threat_loop_brake(J=-0.845,R_arb=0.498)",
+        "x": 0.008,
+        "y": -0.002,
+        "clearing": 17,
+        "usable": 17,
+        "best": {
+          "moves": "f r f f f l",
+          "segments": 9,
+          "gain_m": 0.665,
+          "safe_next": true
+        },
+        "first_move_matches": false
+      },
+      {
+        "step": 32,
+        "action": "brake",
+        "reason": "p7_0:near_field_ipm_clearance=0.23m->threat_loop_brake(J=-0.841,R_arb=0.497)",
+        "x": 0.008,
+        "y": -0.002,
+        "clearing": 17,
+        "usable": 17,
+        "best": {
+          "moves": "f r f f f l",
+          "segments": 9,
+          "gain_m": 0.665,
+          "safe_next": true
+        },
+        "first_move_matches": false
+      },
+      {
+        "step": 40,
+        "action": "brake",
+        "reason": "p7_0:near_field_ipm_clearance=0.23m->threat_loop_brake(J=-0.839,R_arb=0.497)",
+        "x": 0.008,
+        "y": -0.002,
+        "clearing": 17,
+        "usable": 17,
+        "best": {
+          "moves": "f r f f f l",
+          "segments": 9,
+          "gain_m": 0.665,
+          "safe_next": true
+        },
+        "first_move_matches": false
+      },
+      {
+        "step": 48,
+        "action": "brake",
+        "reason": "p7_0:near_field_ipm_clearance=0.23m->threat_loop_brake(J=-0.840,R_arb=0.497)",
+        "x": 0.008,
+        "y": -0.002,
+        "clearing": 17,
+        "usable": 17,
+        "best": {
+          "moves": "f r f f f l",
+          "segments": 9,
+          "gain_m": 0.665,
+          "safe_next": true
+        },
+        "first_move_matches": false
+      },
+      {
+        "step": 56,
+        "action": "brake",
+        "reason": "p7_0:near_field_ipm_clearance=0.23m->threat_loop_brake(J=-0.838,R_arb=0.497)",
+        "x": 0.008,
+        "y": -0.002,
+        "clearing": 17,
+        "usable": 17,
+        "best": {
+          "moves": "f r f f f l",
+          "segments": 9,
+          "gain_m": 0.665,
+          "safe_next": true
+        },
+        "first_move_matches": false
+      },
+      {
+        "step": 64,
+        "action": "brake",
+        "reason": "p7_0:near_field_ipm_clearance=0.23m->threat_loop_brake(J=-0.836,R_arb=0.496)",
+        "x": 0.008,
+        "y": -0.002,
+        "clearing": 17,
+        "usable": 17,
+        "best": {
+          "moves": "f r f f f l",
+          "segments": 9,
+          "gain_m": 0.665,
+          "safe_next": true
+        },
+        "first_move_matches": false
+      },
+      {
+        "step": 72,
+        "action": "brake",
+        "reason": "p7_0:near_field_ipm_clearance=0.23m->threat_loop_brake(J=-0.834,R_arb=0.495)",
+        "x": 0.008,
+        "y": -0.002,
+        "clearing": 17,
+        "usable": 17,
+        "best": {
+          "moves": "f r f f f l",
+          "segments": 9,
+          "gain_m": 0.665,
+          "safe_next": true
+        },
+        "first_move_matches": false
+      }
+    ]
+  },
+  {
+    "layout": {
+      "index": 8,
+      "side": 1.0,
+      "b1": [
+        0.35742618196609516,
+        0.007488438486885407,
+        0.027417240704012517
+      ],
+      "b2": [
+        0.7147635747830123,
+        -0.0858148995349234,
+        0.05352133393936805
+      ]
+    },
+    "summary": {
+      "body_collisions": 0,
+      "goal_completion": false,
+      "permanent_stall": true,
+      "dist_m": 0.0
+    },
+    "actions": "rrrrrrrrrrbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "states": [
+      {
+        "step": 0,
+        "action": "right",
+        "reason": "p5_2:near_field_ipm_clearance=0.24m->verified_detour_right",
+        "x": 0.0,
+        "y": 0.0,
+        "clearing": 24,
+        "usable": 24,
+        "best": {
+          "moves": "f l l f f f r",
+          "segments": 10,
+          "gain_m": 0.669,
+          "safe_next": true
+        },
+        "first_move_matches": true
+      },
+      {
+        "step": 8,
+        "action": "right",
+        "reason": "p5_5:utility_opt(a=right,J=-0.071,R_arb=0.000)",
+        "x": 0.0,
+        "y": 0.0,
+        "clearing": 92,
+        "usable": 92,
+        "best": {
+          "moves": "f r r f f l l",
+          "segments": 12,
+          "gain_m": 0.67,
+          "safe_next": true
+        },
+        "first_move_matches": true
+      },
+      {
+        "step": 16,
+        "action": "brake",
+        "reason": "p5_5:utility_opt(a=brake,J=-0.073,R_arb=0.049)",
+        "x": 0.0,
+        "y": 0.0,
+        "clearing": 107,
+        "usable": 107,
+        "best": {
+          "moves": "f f f f l f f f",
+          "segments": 8,
+          "gain_m": 0.713,
+          "safe_next": true
+        },
+        "first_move_matches": false
+      },
+      {
+        "step": 24,
+        "action": "brake",
+        "reason": "p5_5:utility_opt(a=brake,J=-0.063,R_arb=0.009)",
+        "x": 0.0,
+        "y": 0.0,
+        "clearing": 107,
+        "usable": 107,
+        "best": {
+          "moves": "f f f f l f f f",
+          "segments": 8,
+          "gain_m": 0.713,
+          "safe_next": true
+        },
+        "first_move_matches": false
+      },
+      {
+        "step": 32,
+        "action": "brake",
+        "reason": "p5_5:utility_opt(a=brake,J=-0.059,R_arb=0.023)",
+        "x": 0.0,
+        "y": 0.0,
+        "clearing": 107,
+        "usable": 107,
+        "best": {
+          "moves": "f f f f l f f f",
+          "segments": 8,
+          "gain_m": 0.713,
+          "safe_next": true
+        },
+        "first_move_matches": false
+      },
+      {
+        "step": 40,
+        "action": "brake",
+        "reason": "p5_5:utility_opt(a=brake,J=-0.053,R_arb=0.022)",
+        "x": 0.0,
+        "y": 0.0,
+        "clearing": 107,
+        "usable": 107,
+        "best": {
+          "moves": "f f f f l f f f",
+          "segments": 8,
+          "gain_m": 0.713,
+          "safe_next": true
+        },
+        "first_move_matches": false
+      },
+      {
+        "step": 48,
+        "action": "brake",
+        "reason": "p5_5:utility_opt(a=brake,J=-0.048,R_arb=0.020)",
+        "x": 0.0,
+        "y": 0.0,
+        "clearing": 107,
+        "usable": 107,
+        "best": {
+          "moves": "f f f f l f f f",
+          "segments": 8,
+          "gain_m": 0.713,
+          "safe_next": true
+        },
+        "first_move_matches": false
+      },
+      {
+        "step": 56,
+        "action": "brake",
+        "reason": "p5_5:utility_opt(a=brake,J=-0.045,R_arb=0.019)",
+        "x": 0.0,
+        "y": 0.0,
+        "clearing": 107,
+        "usable": 107,
+        "best": {
+          "moves": "f f f f l f f f",
+          "segments": 8,
+          "gain_m": 0.713,
+          "safe_next": true
+        },
+        "first_move_matches": false
+      },
+      {
+        "step": 64,
+        "action": "brake",
+        "reason": "p5_5:utility_opt(a=brake,J=-0.043,R_arb=0.019)",
+        "x": 0.0,
+        "y": 0.0,
+        "clearing": 107,
+        "usable": 107,
+        "best": {
+          "moves": "f f f f l f f f",
+          "segments": 8,
+          "gain_m": 0.713,
+          "safe_next": true
+        },
+        "first_move_matches": false
+      },
+      {
+        "step": 72,
+        "action": "brake",
+        "reason": "p5_5:utility_opt(a=brake,J=-0.041,R_arb=0.019)",
+        "x": 0.0,
+        "y": 0.0,
+        "clearing": 107,
+        "usable": 107,
+        "best": {
+          "moves": "f f f f l f f f",
+          "segments": 8,
+          "gain_m": 0.713,
+          "safe_next": true
+        },
+        "first_move_matches": false
+      }
+    ]
+  },
+  {
+    "layout": {
+      "index": 9,
+      "side": -1.0,
+      "b1": [
+        0.44403090644657417,
+        -0.022712014730442223,
+        0.032191390829673205
+      ],
+      "b2": [
+        0.7557592900709089,
+        0.1092005828661589,
+        0.03734283149037914
+      ]
+    },
+    "summary": {
+      "body_collisions": 0,
+      "goal_completion": false,
+      "permanent_stall": true,
+      "dist_m": 0.07374659193700311
+    },
+    "actions": "ffffffrrrrrrbbbbbfllllllbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "states": [
+      {
+        "step": 0,
+        "action": "forward",
+        "reason": "p5_5:open_forward_no_learned_models",
+        "x": 0.0,
+        "y": 0.0,
+        "clearing": 26,
+        "usable": 26,
+        "best": {
+          "moves": "f f l l f",
+          "segments": 10,
+          "gain_m": 0.729,
+          "safe_next": true
+        },
+        "first_move_matches": true
+      },
+      {
+        "step": 8,
+        "action": "right",
+        "reason": "p5_2:near_field_ipm_clearance=0.27m->verified_detour_right",
+        "x": 0.057,
+        "y": -0.001,
+        "clearing": 11,
+        "usable": 11,
+        "best": {
+          "moves": "r r f f l",
+          "segments": 10,
+          "gain_m": 0.695,
+          "safe_next": true
+        },
+        "first_move_matches": true
+      },
+      {
+        "step": 16,
+        "action": "brake",
+        "reason": "p7_0:near_field_ipm_clearance=0.25m->threat_loop_brake(J=0.008,R_arb=0.000)",
+        "x": 0.072,
+        "y": -0.003,
+        "clearing": 24,
+        "usable": 24,
+        "best": {
+          "moves": "f r f f l",
+          "segments": 9,
+          "gain_m": 0.678,
+          "safe_next": true
+        },
+        "first_move_matches": false
+      },
+      {
+        "step": 24,
+        "action": "brake",
+        "reason": "p7_0:near_field_ipm_clearance=0.25m->threat_loop_brake(J=-0.117,R_arb=0.004)",
+        "x": 0.074,
+        "y": -0.004,
+        "clearing": 24,
+        "usable": 24,
+        "best": {
+          "moves": "f l l f f r",
+          "segments": 10,
+          "gain_m": 0.683,
+          "safe_next": true
+        },
+        "first_move_matches": false
+      },
+      {
+        "step": 32,
+        "action": "brake",
+        "reason": "p7_0:near_field_ipm_clearance=0.25m->threat_loop_brake(J=0.002,R_arb=0.000)",
+        "x": 0.074,
+        "y": -0.004,
+        "clearing": 24,
+        "usable": 24,
+        "best": {
+          "moves": "f l l f f r",
+          "segments": 10,
+          "gain_m": 0.683,
+          "safe_next": true
+        },
+        "first_move_matches": false
+      },
+      {
+        "step": 40,
+        "action": "brake",
+        "reason": "p7_0:near_field_ipm_clearance=0.25m->threat_loop_brake(J=-0.016,R_arb=0.000)",
+        "x": 0.074,
+        "y": -0.004,
+        "clearing": 24,
+        "usable": 24,
+        "best": {
+          "moves": "f l l f f r",
+          "segments": 10,
+          "gain_m": 0.683,
+          "safe_next": true
+        },
+        "first_move_matches": false
+      },
+      {
+        "step": 48,
+        "action": "brake",
+        "reason": "p7_0:near_field_ipm_clearance=0.25m->threat_loop_brake(J=-0.040,R_arb=0.000)",
+        "x": 0.074,
+        "y": -0.004,
+        "clearing": 24,
+        "usable": 24,
+        "best": {
+          "moves": "f l l f f r",
+          "segments": 10,
+          "gain_m": 0.683,
+          "safe_next": true
+        },
+        "first_move_matches": false
+      },
+      {
+        "step": 56,
+        "action": "brake",
+        "reason": "p7_0:near_field_ipm_clearance=0.25m->threat_loop_brake(J=-0.038,R_arb=0.000)",
+        "x": 0.074,
+        "y": -0.004,
+        "clearing": 24,
+        "usable": 24,
+        "best": {
+          "moves": "f l l f f r",
+          "segments": 10,
+          "gain_m": 0.683,
+          "safe_next": true
+        },
+        "first_move_matches": false
+      },
+      {
+        "step": 64,
+        "action": "brake",
+        "reason": "p7_0:near_field_ipm_clearance=0.25m->threat_loop_brake(J=-0.036,R_arb=0.000)",
+        "x": 0.074,
+        "y": -0.004,
+        "clearing": 24,
+        "usable": 24,
+        "best": {
+          "moves": "f l l f f r",
+          "segments": 10,
+          "gain_m": 0.683,
+          "safe_next": true
+        },
+        "first_move_matches": false
+      },
+      {
+        "step": 72,
+        "action": "brake",
+        "reason": "p7_0:near_field_ipm_clearance=0.25m->threat_loop_brake(J=-0.035,R_arb=0.000)",
+        "x": 0.074,
+        "y": -0.004,
+        "clearing": 24,
+        "usable": 24,
+        "best": {
+          "moves": "f l l f f r",
+          "segments": 10,
+          "gain_m": 0.683,
+          "safe_next": true
+        },
+        "first_move_matches": false
+      }
+    ]
+  },
+  {
+    "layout": {
+      "index": 10,
+      "side": 1.0,
+      "b1": [
+        0.4477157153387391,
+        0.06471322396662534,
+        0.03806325122685782
+      ],
+      "b2": [
+        0.7388995429068557,
+        -0.07809943801571761,
+        0.03380180567900831
+      ]
+    },
+    "summary": {
+      "body_collisions": 0,
+      "goal_completion": false,
+      "permanent_stall": false,
+      "dist_m": 0.19688435716512878
+    },
+    "actions": "ffffffrrrrrrrrbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbffffffffbbbbbbbbbb",
+    "states": [
+      {
+        "step": 0,
+        "action": "forward",
+        "reason": "p5_5:open_forward_no_learned_models",
+        "x": 0.0,
+        "y": 0.0,
+        "clearing": 25,
+        "usable": 25,
+        "best": {
+          "moves": "f f r r f",
+          "segments": 10,
+          "gain_m": 0.729,
+          "safe_next": true
+        },
+        "first_move_matches": true
+      },
+      {
+        "step": 8,
+        "action": "right",
+        "reason": "p5_2:near_field_ipm_clearance=0.27m->verified_detour_right",
+        "x": 0.057,
+        "y": -0.001,
+        "clearing": 21,
+        "usable": 21,
+        "best": {
+          "moves": "f r r f l",
+          "segments": 10,
+          "gain_m": 0.696,
+          "safe_next": true
+        },
+        "first_move_matches": true
+      },
+      {
+        "step": 16,
+        "action": "brake",
+        "reason": "p5_5:utility_opt(a=brake,J=0.011,R_arb=0.000)",
+        "x": 0.072,
+        "y": -0.003,
+        "clearing": 107,
+        "usable": 107,
+        "best": {
+          "moves": "f f r f f f l",
+          "segments": 9,
+          "gain_m": 0.684,
+          "safe_next": true
+        },
+        "first_move_matches": false
+      },
+      {
+        "step": 24,
+        "action": "brake",
+        "reason": "p5_5:utility_opt(a=brake,J=-0.033,R_arb=0.000)",
+        "x": 0.072,
+        "y": -0.003,
+        "clearing": 107,
+        "usable": 107,
+        "best": {
+          "moves": "f f r f f f l",
+          "segments": 9,
+          "gain_m": 0.684,
+          "safe_next": true
+        },
+        "first_move_matches": false
+      },
+      {
+        "step": 32,
+        "action": "brake",
+        "reason": "p5_5:utility_opt(a=brake,J=-0.056,R_arb=0.000)",
+        "x": 0.072,
+        "y": -0.003,
+        "clearing": 107,
+        "usable": 107,
+        "best": {
+          "moves": "f f r f f f l",
+          "segments": 9,
+          "gain_m": 0.684,
+          "safe_next": true
+        },
+        "first_move_matches": false
+      },
+      {
+        "step": 40,
+        "action": "brake",
+        "reason": "p5_5:utility_opt(a=brake,J=-0.036,R_arb=0.004)",
+        "x": 0.072,
+        "y": -0.003,
+        "clearing": 107,
+        "usable": 107,
+        "best": {
+          "moves": "f f r f f f l",
+          "segments": 9,
+          "gain_m": 0.684,
+          "safe_next": true
+        },
+        "first_move_matches": false
+      },
+      {
+        "step": 48,
+        "action": "brake",
+        "reason": "p5_5:utility_opt(a=brake,J=-0.032,R_arb=0.004)",
+        "x": 0.072,
+        "y": -0.003,
+        "clearing": 107,
+        "usable": 107,
+        "best": {
+          "moves": "f f r f f f l",
+          "segments": 9,
+          "gain_m": 0.684,
+          "safe_next": true
+        },
+        "first_move_matches": false
+      },
+      {
+        "step": 56,
+        "action": "brake",
+        "reason": "p5_5:utility_opt(a=brake,J=-0.029,R_arb=0.004)",
+        "x": 0.072,
+        "y": -0.003,
+        "clearing": 107,
+        "usable": 107,
+        "best": {
+          "moves": "f f r f f f l",
+          "segments": 9,
+          "gain_m": 0.684,
+          "safe_next": true
+        },
+        "first_move_matches": false
+      },
+      {
+        "step": 64,
+        "action": "forward",
+        "reason": "p5_5:utility_opt(a=forward,J=-0.024,R_arb=0.103)",
+        "x": 0.076,
+        "y": -0.005,
+        "clearing": 113,
+        "usable": 112,
+        "best": {
+          "moves": "f f f f l f f f",
+          "segments": 8,
+          "gain_m": 0.764,
+          "safe_next": true
+        },
+        "first_move_matches": true
+      },
+      {
+        "step": 72,
+        "action": "brake",
+        "reason": "p5_5:utility_opt(a=brake,J=-0.075,R_arb=0.031)",
+        "x": 0.157,
+        "y": -0.039,
+        "clearing": 131,
+        "usable": 131,
+        "best": {
+          "moves": "f f f f l f f f",
+          "segments": 8,
+          "gain_m": 0.798,
+          "safe_next": true
+        },
+        "first_move_matches": false
+      }
+    ]
+  },
+  {
+    "layout": {
+      "index": 11,
+      "side": -1.0,
+      "b1": [
+        0.4547379220628169,
+        -0.04307322784464059,
+        0.03962165931701733
+      ],
+      "b2": [
+        0.7717848770439304,
+        0.10612909347990342,
+        0.042967117171608324
+      ]
+    },
+    "summary": {
+      "body_collisions": 0,
+      "goal_completion": false,
+      "permanent_stall": true,
+      "dist_m": 0.13724764159816216
+    },
+    "actions": "ffffffffrrrrrrfllllllbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "states": [
+      {
+        "step": 0,
+        "action": "forward",
+        "reason": "p5_5:open_forward_no_learned_models",
+        "x": 0.0,
+        "y": 0.0,
+        "clearing": 26,
+        "usable": 26,
+        "best": {
+          "moves": "f l l f f f r",
+          "segments": 11,
+          "gain_m": 0.769,
+          "safe_next": true
+        },
+        "first_move_matches": true
+      },
+      {
+        "step": 8,
+        "action": "right",
+        "reason": "p5_2:near_field_ipm_clearance=0.27m->verified_detour_right",
+        "x": 0.065,
+        "y": 0.0,
+        "clearing": 14,
+        "usable": 14,
+        "best": {
+          "moves": "l l f f r",
+          "segments": 9,
+          "gain_m": 0.673,
+          "safe_next": true
+        },
+        "first_move_matches": true
+      },
+      {
+        "step": 16,
+        "action": "left",
+        "reason": "p5_2:near_field_ipm_clearance=0.20m->verified_detour_left",
+        "x": 0.133,
+        "y": -0.01,
+        "clearing": 12,
+        "usable": 12,
+        "best": {
+          "moves": "r r f f l",
+          "segments": 10,
+          "gain_m": 0.625,
+          "safe_next": true
+        },
+        "first_move_matches": true
+      },
+      {
+        "step": 24,
+        "action": "brake",
+        "reason": "p7_0:near_field_ipm_clearance=0.20m->threat_loop_brake(J=-0.079,R_arb=0.047)",
+        "x": 0.137,
+        "y": -0.01,
+        "clearing": 15,
+        "usable": 15,
+        "best": {
+          "moves": "l l f f",
+          "segments": 9,
+          "gain_m": 0.607,
+          "safe_next": true
+        },
+        "first_move_matches": false
+      },
+      {
+        "step": 32,
+        "action": "brake",
+        "reason": "p7_0:near_field_ipm_clearance=0.20m->threat_loop_brake(J=-0.032,R_arb=0.002)",
+        "x": 0.137,
+        "y": -0.01,
+        "clearing": 15,
+        "usable": 15,
+        "best": {
+          "moves": "l l f f",
+          "segments": 9,
+          "gain_m": 0.607,
+          "safe_next": true
+        },
+        "first_move_matches": false
+      },
+      {
+        "step": 40,
+        "action": "brake",
+        "reason": "p7_0:near_field_ipm_clearance=0.20m->threat_loop_brake(J=-0.043,R_arb=0.002)",
+        "x": 0.137,
+        "y": -0.01,
+        "clearing": 15,
+        "usable": 15,
+        "best": {
+          "moves": "l l f f",
+          "segments": 9,
+          "gain_m": 0.607,
+          "safe_next": true
+        },
+        "first_move_matches": false
+      },
+      {
+        "step": 48,
+        "action": "brake",
+        "reason": "p7_0:near_field_ipm_clearance=0.20m->threat_loop_brake(J=-0.044,R_arb=0.001)",
+        "x": 0.137,
+        "y": -0.01,
+        "clearing": 15,
+        "usable": 15,
+        "best": {
+          "moves": "l l f f",
+          "segments": 9,
+          "gain_m": 0.607,
+          "safe_next": true
+        },
+        "first_move_matches": false
+      },
+      {
+        "step": 56,
+        "action": "brake",
+        "reason": "p7_0:near_field_ipm_clearance=0.20m->threat_loop_brake(J=-0.041,R_arb=0.001)",
+        "x": 0.137,
+        "y": -0.01,
+        "clearing": 15,
+        "usable": 15,
+        "best": {
+          "moves": "l l f f",
+          "segments": 9,
+          "gain_m": 0.607,
+          "safe_next": true
+        },
+        "first_move_matches": false
+      },
+      {
+        "step": 64,
+        "action": "brake",
+        "reason": "p7_0:near_field_ipm_clearance=0.20m->threat_loop_brake(J=-0.039,R_arb=0.001)",
+        "x": 0.137,
+        "y": -0.01,
+        "clearing": 15,
+        "usable": 15,
+        "best": {
+          "moves": "l l f f",
+          "segments": 9,
+          "gain_m": 0.607,
+          "safe_next": true
+        },
+        "first_move_matches": false
+      },
+      {
+        "step": 72,
+        "action": "brake",
+        "reason": "p7_0:near_field_ipm_clearance=0.20m->threat_loop_brake(J=-0.037,R_arb=0.001)",
+        "x": 0.137,
+        "y": -0.01,
+        "clearing": 15,
+        "usable": 15,
+        "best": {
+          "moves": "l l f f",
+          "segments": 9,
+          "gain_m": 0.607,
+          "safe_next": true
+        },
+        "first_move_matches": false
+      }
+    ]
+  },
+  {
+    "layout": {
+      "index": 12,
+      "side": 1.0,
+      "b1": [
+        0.473300705210986,
+        0.04745911969627922,
+        0.030348780490928665
+      ],
+      "b2": [
+        0.7629523950909481,
+        -0.08026558053780602,
+        0.04723508640634773
+      ]
+    },
+    "summary": {
+      "body_collisions": 0,
+      "goal_completion": false,
+      "permanent_stall": true,
+      "dist_m": 0.12741699644163426
+    },
+    "actions": "ffffffffrrrrrrrrbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "states": [
+      {
+        "step": 0,
+        "action": "forward",
+        "reason": "p5_5:open_forward_no_learned_models",
+        "x": 0.0,
+        "y": 0.0,
+        "clearing": 27,
+        "usable": 27,
+        "best": {
+          "moves": "f l l f f r",
+          "segments": 11,
+          "gain_m": 0.783,
+          "safe_next": true
+        },
+        "first_move_matches": true
+      },
+      {
+        "step": 8,
+        "action": "right",
+        "reason": "p5_2:near_field_ipm_clearance=0.29m->verified_detour_right",
+        "x": 0.065,
+        "y": 0.0,
+        "clearing": 18,
+        "usable": 18,
+        "best": {
+          "moves": "f r r f",
+          "segments": 9,
+          "gain_m": 0.698,
+          "safe_next": true
+        },
+        "first_move_matches": true
+      },
+      {
+        "step": 16,
+        "action": "brake",
+        "reason": "p5_5:utility_opt(a=brake,J=-0.080,R_arb=0.000)",
+        "x": 0.127,
+        "y": -0.008,
+        "clearing": 97,
+        "usable": 97,
+        "best": {
+          "moves": "f f r r f f f l l",
+          "segments": 12,
+          "gain_m": 0.657,
+          "safe_next": true
+        },
+        "first_move_matches": false
+      },
+      {
+        "step": 24,
+        "action": "brake",
+        "reason": "p5_5:utility_opt(a=brake,J=0.006,R_arb=0.002)",
+        "x": 0.127,
+        "y": -0.008,
+        "clearing": 97,
+        "usable": 97,
+        "best": {
+          "moves": "f f r r f f f l l",
+          "segments": 12,
+          "gain_m": 0.657,
+          "safe_next": true
+        },
+        "first_move_matches": false
+      },
+      {
+        "step": 32,
+        "action": "brake",
+        "reason": "p5_5:utility_opt(a=brake,J=-0.046,R_arb=0.000)",
+        "x": 0.127,
+        "y": -0.008,
+        "clearing": 97,
+        "usable": 97,
+        "best": {
+          "moves": "f f r r f f f l l",
+          "segments": 12,
+          "gain_m": 0.657,
+          "safe_next": true
+        },
+        "first_move_matches": false
+      },
+      {
+        "step": 40,
+        "action": "brake",
+        "reason": "p5_5:utility_opt(a=brake,J=-0.028,R_arb=0.007)",
+        "x": 0.127,
+        "y": -0.008,
+        "clearing": 97,
+        "usable": 97,
+        "best": {
+          "moves": "f f r r f f f l l",
+          "segments": 12,
+          "gain_m": 0.657,
+          "safe_next": true
+        },
+        "first_move_matches": false
+      },
+      {
+        "step": 48,
+        "action": "brake",
+        "reason": "p5_5:utility_opt(a=brake,J=-0.033,R_arb=0.006)",
+        "x": 0.127,
+        "y": -0.008,
+        "clearing": 97,
+        "usable": 97,
+        "best": {
+          "moves": "f f r r f f f l l",
+          "segments": 12,
+          "gain_m": 0.657,
+          "safe_next": true
+        },
+        "first_move_matches": false
+      },
+      {
+        "step": 56,
+        "action": "brake",
+        "reason": "p5_5:utility_opt(a=brake,J=-0.031,R_arb=0.006)",
+        "x": 0.127,
+        "y": -0.008,
+        "clearing": 97,
+        "usable": 97,
+        "best": {
+          "moves": "f f r r f f f l l",
+          "segments": 12,
+          "gain_m": 0.657,
+          "safe_next": true
+        },
+        "first_move_matches": false
+      },
+      {
+        "step": 64,
+        "action": "brake",
+        "reason": "p5_5:utility_opt(a=brake,J=-0.028,R_arb=0.006)",
+        "x": 0.127,
+        "y": -0.008,
+        "clearing": 97,
+        "usable": 97,
+        "best": {
+          "moves": "f f r r f f f l l",
+          "segments": 12,
+          "gain_m": 0.657,
+          "safe_next": true
+        },
+        "first_move_matches": false
+      },
+      {
+        "step": 72,
+        "action": "brake",
+        "reason": "p5_5:utility_opt(a=brake,J=-0.026,R_arb=0.005)",
+        "x": 0.127,
+        "y": -0.008,
+        "clearing": 97,
+        "usable": 97,
+        "best": {
+          "moves": "f f r r f f f l l",
+          "segments": 12,
+          "gain_m": 0.657,
+          "safe_next": true
+        },
+        "first_move_matches": false
+      }
+    ]
+  },
+  {
+    "layout": {
+      "index": 13,
+      "side": -1.0,
+      "b1": [
+        0.410380934346642,
+        -0.0295533189349274,
+        0.043889344896570245
+      ],
+      "b2": [
+        0.6917093008536962,
+        0.09377117121296721,
+        0.05328470670456532
+      ]
+    },
+    "summary": {
+      "body_collisions": 0,
+      "goal_completion": false,
+      "permanent_stall": true,
+      "dist_m": 0.009996413920620931
+    },
+    "actions": "rrrrrrffbbbbfrrrbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "states": [
+      {
+        "step": 0,
+        "action": "right",
+        "reason": "p5_2:near_field_ipm_clearance=0.29m->verified_detour_right",
+        "x": 0.0,
+        "y": 0.0,
+        "clearing": 18,
+        "usable": 18,
+        "best": {
+          "moves": "l l f f r",
+          "segments": 10,
+          "gain_m": 0.711,
+          "safe_next": true
+        },
+        "first_move_matches": true
+      },
+      {
+        "step": 8,
+        "action": "brake",
+        "reason": "p7_0:near_field_ipm_clearance=0.29m->threat_loop_brake(J=-0.077,R_arb=0.000)",
+        "x": 0.004,
+        "y": -0.001,
+        "clearing": 20,
+        "usable": 20,
+        "best": {
+          "moves": "f r r f f f l l",
+          "segments": 12,
+          "gain_m": 0.719,
+          "safe_next": true
+        },
+        "first_move_matches": false
+      },
+      {
+        "step": 16,
+        "action": "brake",
+        "reason": "p5_5:utility_opt(a=brake,J=-0.082,R_arb=0.000)",
+        "x": 0.01,
+        "y": -0.003,
+        "clearing": 73,
+        "usable": 73,
+        "best": {
+          "moves": "f f f f l f f f",
+          "segments": 8,
+          "gain_m": 0.726,
+          "safe_next": true
+        },
+        "first_move_matches": false
+      },
+      {
+        "step": 24,
+        "action": "brake",
+        "reason": "p5_5:utility_opt(a=brake,J=-0.005,R_arb=0.006)",
+        "x": 0.01,
+        "y": -0.003,
+        "clearing": 73,
+        "usable": 73,
+        "best": {
+          "moves": "f f f f l f f f",
+          "segments": 8,
+          "gain_m": 0.726,
+          "safe_next": true
+        },
+        "first_move_matches": false
+      },
+      {
+        "step": 32,
+        "action": "brake",
+        "reason": "p5_5:utility_opt(a=brake,J=-0.027,R_arb=0.001)",
+        "x": 0.01,
+        "y": -0.003,
+        "clearing": 73,
+        "usable": 73,
+        "best": {
+          "moves": "f f f f l f f f",
+          "segments": 8,
+          "gain_m": 0.726,
+          "safe_next": true
+        },
+        "first_move_matches": false
+      },
+      {
+        "step": 40,
+        "action": "brake",
+        "reason": "p5_5:utility_opt(a=brake,J=-0.014,R_arb=0.004)",
+        "x": 0.01,
+        "y": -0.003,
+        "clearing": 73,
+        "usable": 73,
+        "best": {
+          "moves": "f f f f l f f f",
+          "segments": 8,
+          "gain_m": 0.726,
+          "safe_next": true
+        },
+        "first_move_matches": false
+      },
+      {
+        "step": 48,
+        "action": "brake",
+        "reason": "p5_5:utility_opt(a=brake,J=-0.011,R_arb=0.004)",
+        "x": 0.01,
+        "y": -0.003,
+        "clearing": 73,
+        "usable": 73,
+        "best": {
+          "moves": "f f f f l f f f",
+          "segments": 8,
+          "gain_m": 0.726,
+          "safe_next": true
+        },
+        "first_move_matches": false
+      },
+      {
+        "step": 56,
+        "action": "brake",
+        "reason": "p5_5:utility_opt(a=brake,J=-0.009,R_arb=0.004)",
+        "x": 0.01,
+        "y": -0.003,
+        "clearing": 73,
+        "usable": 73,
+        "best": {
+          "moves": "f f f f l f f f",
+          "segments": 8,
+          "gain_m": 0.726,
+          "safe_next": true
+        },
+        "first_move_matches": false
+      },
+      {
+        "step": 64,
+        "action": "brake",
+        "reason": "p5_5:utility_opt(a=brake,J=-0.007,R_arb=0.004)",
+        "x": 0.01,
+        "y": -0.003,
+        "clearing": 73,
+        "usable": 73,
+        "best": {
+          "moves": "f f f f l f f f",
+          "segments": 8,
+          "gain_m": 0.726,
+          "safe_next": true
+        },
+        "first_move_matches": false
+      },
+      {
+        "step": 72,
+        "action": "brake",
+        "reason": "p5_5:utility_opt(a=brake,J=-0.006,R_arb=0.004)",
+        "x": 0.01,
+        "y": -0.003,
+        "clearing": 73,
+        "usable": 73,
+        "best": {
+          "moves": "f f f f l f f f",
+          "segments": 8,
+          "gain_m": 0.726,
+          "safe_next": true
+        },
+        "first_move_matches": false
+      }
+    ]
+  },
+  {
+    "layout": {
+      "index": 14,
+      "side": 1.0,
+      "b1": [
+        0.3425569468991294,
+        0.06603275139714712,
+        0.026620734313649322
+      ],
+      "b2": [
+        0.6880156743911547,
+        -0.09771125291672265,
+        0.03131122979305575
+      ]
+    },
+    "summary": {
+      "body_collisions": 0,
+      "goal_completion": false,
+      "permanent_stall": false,
+      "dist_m": 0.35085869902043093
+    },
+    "actions": "rrrrfffffffffffffffffbbbfflllllrbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "states": [
+      {
+        "step": 0,
+        "action": "right",
+        "reason": "p5_2:near_field_ipm_clearance=0.22m->verified_detour_right",
+        "x": 0.0,
+        "y": 0.0,
+        "clearing": 25,
+        "usable": 24,
+        "best": {
+          "moves": "r r f f l",
+          "segments": 9,
+          "gain_m": 0.611,
+          "safe_next": true
+        },
+        "first_move_matches": true
+      },
+      {
+        "step": 8,
+        "action": "forward",
+        "reason": "p5_5:utility_opt(a=forward,J=0.023,R_arb=0.000)",
+        "x": 0.016,
+        "y": -0.003,
+        "clearing": 78,
+        "usable": 76,
+        "best": {
+          "moves": "f f f r f f f l",
+          "segments": 8,
+          "gain_m": 0.667,
+          "safe_next": true
+        },
+        "first_move_matches": true
+      },
+      {
+        "step": 16,
+        "action": "forward",
+        "reason": "p5_5:utility_opt(a=forward,J=0.005,R_arb=0.000)",
+        "x": 0.132,
+        "y": -0.027,
+        "clearing": 131,
+        "usable": 130,
+        "best": {
+          "moves": "f f r f f f l",
+          "segments": 7,
+          "gain_m": 0.586,
+          "safe_next": true
+        },
+        "first_move_matches": true
+      },
+      {
+        "step": 24,
+        "action": "forward",
+        "reason": "p5_5:utility_opt(a=forward,J=0.073,R_arb=0.001)",
+        "x": 0.26,
+        "y": -0.053,
+        "clearing": 147,
+        "usable": 147,
+        "best": {
+          "moves": "f r f f f l",
+          "segments": 6,
+          "gain_m": 0.474,
+          "safe_next": true
+        },
+        "first_move_matches": true
+      },
+      {
+        "step": 32,
+        "action": "brake",
+        "reason": "p7_0:near_field_ipm_clearance=0.23m->threat_loop_brake(J=-0.145,R_arb=0.004)",
+        "x": 0.342,
+        "y": -0.063,
+        "clearing": 24,
+        "usable": 24,
+        "best": {
+          "moves": "l f f f r",
+          "segments": 5,
+          "gain_m": 0.306,
+          "safe_next": true
+        },
+        "first_move_matches": false
+      },
+      {
+        "step": 40,
+        "action": "brake",
+        "reason": "p7_0:near_field_ipm_clearance=0.22m->threat_loop_brake(J=-0.087,R_arb=0.034)",
+        "x": 0.345,
+        "y": -0.063,
+        "clearing": 43,
+        "usable": 43,
+        "best": {
+          "moves": "f l l f f f r",
+          "segments": 7,
+          "gain_m": 0.337,
+          "safe_next": true
+        },
+        "first_move_matches": false
+      },
+      {
+        "step": 48,
+        "action": "brake",
+        "reason": "p7_0:near_field_ipm_clearance=0.22m->threat_loop_brake(J=-0.711,R_arb=0.437)",
+        "x": 0.345,
+        "y": -0.063,
+        "clearing": 43,
+        "usable": 43,
+        "best": {
+          "moves": "f l l f f f r",
+          "segments": 7,
+          "gain_m": 0.337,
+          "safe_next": true
+        },
+        "first_move_matches": false
+      },
+      {
+        "step": 56,
+        "action": "brake",
+        "reason": "p7_0:near_field_ipm_clearance=0.22m->threat_loop_brake(J=-0.474,R_arb=0.293)",
+        "x": 0.345,
+        "y": -0.063,
+        "clearing": 43,
+        "usable": 43,
+        "best": {
+          "moves": "f l l f f f r",
+          "segments": 7,
+          "gain_m": 0.337,
+          "safe_next": true
+        },
+        "first_move_matches": false
+      },
+      {
+        "step": 64,
+        "action": "brake",
+        "reason": "p7_0:near_field_ipm_clearance=0.22m->threat_loop_brake(J=-0.431,R_arb=0.268)",
+        "x": 0.345,
+        "y": -0.063,
+        "clearing": 43,
+        "usable": 43,
+        "best": {
+          "moves": "f l l f f f r",
+          "segments": 7,
+          "gain_m": 0.337,
+          "safe_next": true
+        },
+        "first_move_matches": false
+      },
+      {
+        "step": 72,
+        "action": "brake",
+        "reason": "p7_0:near_field_ipm_clearance=0.22m->threat_loop_brake(J=-0.394,R_arb=0.247)",
+        "x": 0.345,
+        "y": -0.063,
+        "clearing": 43,
+        "usable": 43,
+        "best": {
+          "moves": "f l l f f f r",
+          "segments": 7,
+          "gain_m": 0.337,
+          "safe_next": true
+        },
+        "first_move_matches": false
+      }
+    ]
+  },
+  {
+    "layout": {
+      "index": 15,
+      "side": -1.0,
+      "b1": [
+        0.42904380185343066,
+        -0.04020962337206744,
+        0.03383438312340127
+      ],
+      "b2": [
+        0.6701717709841932,
+        0.0725523816020121,
+        0.033887560645552504
+      ]
+    },
+    "summary": {
+      "body_collisions": 0,
+      "goal_completion": false,
+      "permanent_stall": true,
+      "dist_m": 0.03388546178709003
+    },
+    "actions": "ffffrrrrrrbbbbfrrrbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "states": [
+      {
+        "step": 0,
+        "action": "forward",
+        "reason": "p5_5:open_forward_no_learned_models",
+        "x": 0.0,
+        "y": 0.0,
+        "clearing": 18,
+        "usable": 18,
+        "best": {
+          "moves": "l l f f r",
+          "segments": 10,
+          "gain_m": 0.711,
+          "safe_next": true
+        },
+        "first_move_matches": true
+      },
+      {
+        "step": 8,
+        "action": "right",
+        "reason": "p5_2:near_field_ipm_clearance=0.28m->verified_detour_right",
+        "x": 0.032,
+        "y": -0.001,
+        "clearing": 21,
+        "usable": 21,
+        "best": {
+          "moves": "f r r f f f l l",
+          "segments": 12,
+          "gain_m": 0.707,
+          "safe_next": true
+        },
+        "first_move_matches": true
+      },
+      {
+        "step": 16,
+        "action": "right",
+        "reason": "p5_2:near_field_ipm_clearance=0.28m->verified_detour_right",
+        "x": 0.034,
+        "y": -0.002,
+        "clearing": 34,
+        "usable": 34,
+        "best": {
+          "moves": "f f r f f f l",
+          "segments": 9,
+          "gain_m": 0.703,
+          "safe_next": true
+        },
+        "first_move_matches": true
+      },
+      {
+        "step": 24,
+        "action": "brake",
+        "reason": "p5_5:utility_opt(a=brake,J=-0.218,R_arb=0.142)",
+        "x": 0.034,
+        "y": -0.002,
+        "clearing": 73,
+        "usable": 73,
+        "best": {
+          "moves": "f f f f l f f f",
+          "segments": 8,
+          "gain_m": 0.726,
+          "safe_next": true
+        },
+        "first_move_matches": false
+      },
+      {
+        "step": 32,
+        "action": "brake",
+        "reason": "p5_5:utility_opt(a=brake,J=-0.059,R_arb=0.014)",
+        "x": 0.034,
+        "y": -0.002,
+        "clearing": 73,
+        "usable": 73,
+        "best": {
+          "moves": "f f f f l f f f",
+          "segments": 8,
+          "gain_m": 0.726,
+          "safe_next": true
+        },
+        "first_move_matches": false
+      },
+      {
+        "step": 40,
+        "action": "brake",
+        "reason": "p5_5:utility_opt(a=brake,J=-0.042,R_arb=0.017)",
+        "x": 0.034,
+        "y": -0.002,
+        "clearing": 73,
+        "usable": 73,
+        "best": {
+          "moves": "f f f f l f f f",
+          "segments": 8,
+          "gain_m": 0.726,
+          "safe_next": true
+        },
+        "first_move_matches": false
+      },
+      {
+        "step": 48,
+        "action": "brake",
+        "reason": "p5_5:utility_opt(a=brake,J=-0.065,R_arb=0.033)",
+        "x": 0.034,
+        "y": -0.002,
+        "clearing": 73,
+        "usable": 73,
+        "best": {
+          "moves": "f f f f l f f f",
+          "segments": 8,
+          "gain_m": 0.726,
+          "safe_next": true
+        },
+        "first_move_matches": false
+      },
+      {
+        "step": 56,
+        "action": "brake",
+        "reason": "p5_5:utility_opt(a=brake,J=-0.060,R_arb=0.031)",
+        "x": 0.034,
+        "y": -0.002,
+        "clearing": 73,
+        "usable": 73,
+        "best": {
+          "moves": "f f f f l f f f",
+          "segments": 8,
+          "gain_m": 0.726,
+          "safe_next": true
+        },
+        "first_move_matches": false
+      },
+      {
+        "step": 64,
+        "action": "brake",
+        "reason": "p5_5:utility_opt(a=brake,J=-0.057,R_arb=0.030)",
+        "x": 0.034,
+        "y": -0.002,
+        "clearing": 73,
+        "usable": 73,
+        "best": {
+          "moves": "f f f f l f f f",
+          "segments": 8,
+          "gain_m": 0.726,
+          "safe_next": true
+        },
+        "first_move_matches": false
+      },
+      {
+        "step": 72,
+        "action": "brake",
+        "reason": "p5_5:utility_opt(a=brake,J=-0.056,R_arb=0.030)",
+        "x": 0.034,
+        "y": -0.002,
+        "clearing": 73,
+        "usable": 73,
+        "best": {
+          "moves": "f f f f l f f f",
+          "segments": 8,
+          "gain_m": 0.726,
           "safe_next": true
         },
         "first_move_matches": false

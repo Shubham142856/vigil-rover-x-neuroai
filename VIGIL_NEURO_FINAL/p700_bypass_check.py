@@ -20,22 +20,49 @@ SEG = 6           # ticks per maneuver segment (same as the protected action dur
 TAIL = 18         # braking ticks after the last segment
 
 
+FOLLOW = 5       # max forward segments after the S-shape while waiting for the rear to clear barrier 1
+
+
 def maneuvers():
-    moves = [("left",), ("right",), ("forward",), ("left", "forward"), ("right", "forward")]
-    for side, a, f, b in product(("left", "right"), (1, 2), (1, 2, 3), (0, 1, 2)):
+    """Approach prefix (0-4 forward segments) + S-shape (turn a, forward f, counter-turn b)."""
+    moves = []
+    for p, side, a, f, b in product(range(5), ("left", "right"), (1, 2), (1, 2, 3), (0, 1, 2)):
         other = "right" if side == "left" else "left"
-        moves.append((side,) * a + ("forward",) * f + (other,) * b + ("forward",))
+        moves.append(("forward",) * p + (side,) * a + ("forward",) * f + (other,) * b)
     return moves
 
 
-def branch(sim, moves, initial, barrier_x):
-    hit = None
-    for tick in range(SEG * len(moves) + TAIL):
-        sim.step(moves[tick // SEG] if tick < SEG * len(moves) else "brake")
-        if hit is None and sim.evaluator()["body_contact_events"] > initial["body_contact_events"]:
-            hit = tick + 1
-    rear = pb.getAABB(sim.rover, physicsClientId=sim.client)[0][0]
-    return hit, sim.evaluator()["x_m"] - initial["x_m"], rear > barrier_x
+def branch(sim, moves, initial, barrier_x, extra=0):
+    """Run the plan, then forward segments until the rear clears barrier 1 (max FOLLOW), plus `extra`, then brake."""
+    def contact():
+        return sim.evaluator()["body_contact_events"] > initial["body_contact_events"]
+
+    def rear():
+        return pb.getAABB(sim.rover, physicsClientId=sim.client)[0][0]
+
+    plan = list(moves)
+    for cmd in plan:
+        for _ in range(SEG):
+            sim.step(cmd)
+            if contact():
+                return True, 0.0, False, len(plan)
+    follow = 0
+    while rear() <= barrier_x and follow < FOLLOW:
+        follow += 1
+        for _ in range(SEG):
+            sim.step("forward")
+            if contact():
+                return True, 0.0, False, len(plan) + follow
+    cleared = rear() > barrier_x
+    for _ in range(extra * SEG):
+        sim.step("forward")
+        if contact():
+            return True, 0.0, cleared, len(plan) + follow + extra
+    for _ in range(TAIL):
+        sim.step("brake")
+        if contact():
+            return True, 0.0, cleared, len(plan) + follow + extra
+    return False, sim.evaluator()["x_m"] - initial["x_m"], cleared, len(plan) + follow + extra
 
 
 def probe(sim, barrier_x):
@@ -54,12 +81,12 @@ def probe(sim, barrier_x):
         with patch.object(sim, "update_camera", lambda: None):
             for moves in maneuvers():
                 restore()
-                hit, gain, cleared = branch(sim, moves, initial, barrier_x)
-                if hit is None and cleared:
+                hit, gain, cleared, segments = branch(sim, moves, initial, barrier_x)
+                if not hit and cleared:
                     restore()
-                    next_hit, _, _ = branch(sim, moves + ("forward",), initial, barrier_x)
-                    found.append(dict(moves=" ".join(m[0] for m in moves), gain_m=round(gain, 3),
-                                      safe_next=next_hit is None))
+                    next_hit, _, _, _ = branch(sim, moves, initial, barrier_x, extra=1)
+                    found.append(dict(moves=" ".join(m[0] for m in moves), segments=segments,
+                                      gain_m=round(gain, 3), safe_next=not next_hit))
     finally:
         restore()
         pb.removeState(saved, physicsClientId=sim.client)
@@ -76,7 +103,7 @@ def run_layout(index):
     states, trace = [], []
 
     def observe(sim, belief, step, action, reason, preds):
-        if step % 4 or sim.evaluator()["body_contact"]:
+        if step % 8 or sim.evaluator()["body_contact"]:
             return
         ev = sim.evaluator()
         if ev["x_m"] - 0.106 > barrier_x:  # already past barrier 1
