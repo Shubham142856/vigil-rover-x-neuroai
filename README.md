@@ -8,6 +8,7 @@ VIGIL-ROVER X is a PyBullet rover simulation for testing whether fruit-fly visua
 
 | I want to… | Start here |
 | --- | --- |
+| See which phases are complete and what comes next | [Development roadmap](ROADMAP.md) |
 | Understand the design and biological sources | [Research plan](docs/design/NEURO_RESEARCH_PLAN.md) · [Source catalog](docs/design/Research_Resources.csv) |
 | Find the simulator, perception code or controller | [Source guide](VIGIL_NEURO_FINAL/README.md) |
 | See the rover encounter a chicane | Open the [interactive replay](runs/research-studio/chicane-75004.html) in a local browser |
