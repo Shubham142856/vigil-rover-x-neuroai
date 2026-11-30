@@ -280,3 +280,32 @@ At each of steps 0–77, 11 fixed maneuvers were branched from the same physics 
 Keep the checkpoint and P7 gate unchanged. Next, check whether the sensor and belief history at steps 28–32 supports recognizing the bypass on other layouts, and audit the eight permanent stalls before selecting a planning or model change.
 
 [Open the interactive case](../runs/research-studio/chicane-75004.html) · [Recorded decisions and branches](../runs/p699-pilot/chicane_75004.json) · [Case generator](chicane_studio_case.py)
+
+## 17. P7.0 turn-in-place loop, closed-loop utility retrain and held-out chicane layouts
+
+**Mechanism of the 75004 contact.** From step 38 to 77 the rover stayed at (0.37, -0.11) m while heading oscillated between -20° and +22°. The IPM clearance stayed at 0.21 m, so the visual-threat branch fired every tick. That branch scores only left, right and brake, so forward was never scored although the feasibility check allowed it on every tick. It also resets `turn_streak`, which disables the two-turn exploration cap, and it adds +0.25 for repeating the previous turn. The footprint checker passed left at steps 69, 76 and 77, while the simulated branch hit.
+
+**Control change (opt-in).** `ArbitrationConfig.threat_turn_limit` (default 0, archived behaviour). After K consecutive threat-triggered turns, the threat branch defers to risk and utility scoring over forward, slow and brake. A translating command resets the count. With K=0, seed 75004 reproduced the archived episode exactly. A sweep on 75004 removed the contact for K ∈ {3, 4, 6, 8}. K ≤ 4 truncated legitimate early detours, so K=6 was frozen before the panel run. Regression: `test_threat_turn_limit_stops_turning_in_place`.
+
+**Why the escape braked.** On escape ticks the reference progress head predicted more progress for brake than for forward, e.g. 0.132 vs 0.066 m at step 43. On 6,475 closed-loop states the reference head's progress MAE was 0.049 m, against about 0.008 m on generator-sampled branches.
+
+**Closed-loop utility retrain (Kaggle T4).** The deployed controller (refresh checker, K=6) was run in six training families. Chicane and blind-alcove were excluded. Seeds were 78000+ for train (48 worlds) and 78500+ for validation (12 worlds). Up to 24 visited states per world were branched for all five actions with `rollout_multi_horizon_branches`. Only the `hu*` utility parameters of the reference checkpoint (sha256 6113d3…) were fine-tuned, together with the 300 earlier pilot rows; the risk heads stayed fixed.
+
+| Seed | Closed-loop progress MAE | Forward−brake sign agreement | Prior-branch progress MAE |
+|---|---|---|---|
+| 7 | 0.075 → 0.013 m | 0.63 → 0.98 | 0.010 → 0.026 m |
+| 17 | 0.045 → 0.005 m | 0.98 → 1.00 | 0.007 → 0.013 m |
+| 27 | 0.100 → 0.009 m | 0.91 → 1.00 | 0.006 → 0.016 m |
+
+**Paired closed loop.** All rows use the refresh checker.
+
+| Panel | Reference | + limit | + limit + retrained | Target |
+|---|---|---|---|---|
+| Original 18: contacts / CF goals / stalls | 0 / 8 / 8 | 0 / 8 / 8 | 0 / 8 / **6** | 0 / – / ≤4 |
+| Fresh forklift 4: goals | 4 | 4 | 4 | 4 |
+| Fresh chicane 4: contacts / goals | 1 / 0 | **0** / 0 | 0 / 0 | 0 / ≥3 |
+| Held-out chicane 16: contacts / goals / stalls | 0 / 0 / 14 | 0 / 0 / 14 | 0 / 0 / 13 | – |
+
+The retrained heads ended the three looming-post stalls (0.13 m → 0.29–0.44 m, no goals). Forklift progress rose on 6 of 7 seeds. Chicane 74012 became a stall (0.39 → 0.13 m). The 16 held-out layouts vary barrier depth, lateral offset, width and gap; parameters are recorded in `report.json`. Across 102 runs, no configuration produced a contact.
+
+[Trial runner](p700_threat_loop_trial.py) · [Label collector](p700_closed_loop_labels.py) · [Kaggle kernel](kaggle-p700-utility/train_p700.py) · [Paired report](../runs/p700-threat-loop/report.json)
