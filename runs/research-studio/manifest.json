@@ -110,5 +110,42 @@
   "chicane_case": {
     "file": "chicane-75004.html",
     "impact_step": 77
+  },
+  "chicane_autonomous_case": {
+    "file": "chicane-autonomous.html",
+    "episodes": {
+      "chicane_layout3": {
+        "goal": true,
+        "x_m": 1.091,
+        "rear_x": 0.9677,
+        "body_collisions": 0,
+        "cleared_b1": true,
+        "cleared_b2": true
+      },
+      "chicane_layout0": {
+        "goal": true,
+        "x_m": 0.9474,
+        "rear_x": 0.8204,
+        "body_collisions": 0,
+        "cleared_b1": true,
+        "cleared_b2": true
+      },
+      "chicane_gray_unseen": {
+        "goal": true,
+        "x_m": 0.9474,
+        "rear_x": 0.8204,
+        "body_collisions": 0,
+        "cleared_b1": true,
+        "cleared_b2": true
+      },
+      "forklift_75000": {
+        "goal": true,
+        "x_m": 0.6333,
+        "rear_x": 0.5108,
+        "body_collisions": 0,
+        "cleared_b1": null,
+        "cleared_b2": null
+      }
+    }
   }
 }
