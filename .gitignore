@@ -1,11 +1,15 @@
-# Local environments, toolchains, and caches
+# Local environments, toolchains, IDE profiles, and caches (recreate via .\setup-env.ps1)
 .venv/
-.tools/
+.tools/*
+!.tools/kaggle-pilot.ps1
 .cache/
+.claude/*
+!.claude/settings.local.json
 tmpl0xusv1f/
 
-# Raw connectome downloads (FAFB v783 / BANC v888, large archives & partial downloads)
-data/
+# Partial/temp connectome downloads (data/fafb-v783/* is tracked, large .csv.gz via Git LFS)
+data/**/*.part
+data/**/*.tmp
 
 # Python bytecode & notebook checkpoints
 __pycache__/

@@ -26,9 +26,14 @@ through `rover-python.ps1`. Existing IDE sessions keep their original profiles.
 
 From the configured Windows workspace, run the simulator tests. The PowerShell wrapper uses the local Python environment at `.tools/rover-env`.
 
+On a fresh machine, pull LFS data files and recreate both local environments (`.tools/rover-env` and `.venv`) from the pinned specs:
+
 ```powershell
-cd D:\rover
+git lfs pull
+.\setup-env.ps1
 .\rover-python.ps1 -m unittest discover -s VIGIL_NEURO_FINAL -p "test_rover_sim.py" -v
 ```
+
+For Linux/macOS, recreate `.tools/rover-env` and `.venv` with `micromamba env create -f environment-rover-env.yml -p .tools/rover-env` and `uv pip install -r requirements-venv.txt`.
 
 Use `-p "test_*.py"` for the full regression suite. To inspect an existing run without submitting a Kaggle job, open the saved [paired evaluation](runs/p700-threat-loop/report.json).
