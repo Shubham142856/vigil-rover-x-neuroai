@@ -1,0 +1,91 @@
+[
+  {
+    "case": "chicane_layout3",
+    "x_m": 1.091,
+    "y_m": 0.4609,
+    "goal": true,
+    "col": 0,
+    "replans": 13,
+    "persist_steps": 67,
+    "action_switches": 1,
+    "replan_reasons": {
+      "queue_empty": 1,
+      "periodic_refresh": 12
+    },
+    "has_goal_heading_primitives": true,
+    "cleared_b1": true,
+    "cleared_b2": true
+  },
+  {
+    "case": "chicane_layout11",
+    "x_m": 0.973,
+    "y_m": 0.5261,
+    "goal": true,
+    "col": 0,
+    "replans": 10,
+    "persist_steps": 70,
+    "action_switches": 2,
+    "replan_reasons": {
+      "queue_empty": 1,
+      "dynamic_loom_interrupt": 1,
+      "periodic_refresh": 8
+    },
+    "has_goal_heading_primitives": true,
+    "cleared_b1": true,
+    "cleared_b2": true
+  },
+  {
+    "case": "forklift_75000",
+    "x_m": 0.6333,
+    "y_m": 0.1494,
+    "goal": true,
+    "col": 0,
+    "replans": 11,
+    "persist_steps": 69,
+    "action_switches": 10,
+    "replan_reasons": {
+      "queue_empty": 1,
+      "periodic_refresh": 7,
+      "dynamic_loom_interrupt": 1,
+      "plan_invalidated_occupied": 2
+    },
+    "has_goal_heading_primitives": true,
+    "cleared_b1": null,
+    "cleared_b2": null
+  },
+  {
+    "case": "glass_wall_74013",
+    "x_m": 0.4467,
+    "y_m": -0.0034,
+    "goal": true,
+    "col": 0,
+    "replans": 4,
+    "persist_steps": 76,
+    "action_switches": 1,
+    "replan_reasons": {
+      "queue_empty": 1,
+      "periodic_refresh": 3
+    },
+    "has_goal_heading_primitives": true,
+    "cleared_b1": null,
+    "cleared_b2": null
+  },
+  {
+    "case": "looming_74005",
+    "x_m": 1.013,
+    "y_m": 0.4281,
+    "goal": true,
+    "col": 0,
+    "replans": 10,
+    "persist_steps": 70,
+    "action_switches": 2,
+    "replan_reasons": {
+      "queue_empty": 1,
+      "periodic_refresh": 8,
+      "plan_invalidated_occupied": 1
+    },
+    "has_goal_heading_primitives": true,
+    "cleared_b1": null,
+    "cleared_b2": null
+  }
+]

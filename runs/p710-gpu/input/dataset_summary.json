@@ -1,0 +1,15 @@
+{
+  "episodes": 60,
+  "total_samples": 7570,
+  "train_samples": 6056,
+  "val_samples": 757,
+  "test_samples": 757,
+  "excluded_scenarios": [
+    "chicane_slalom",
+    "chicane_layouts_all"
+  ],
+  "seed_ranges": [
+    "70000..70043",
+    "71000..71015"
+  ]
+}

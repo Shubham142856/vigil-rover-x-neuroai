@@ -1,0 +1,144 @@
+{
+  "variants": [
+    {
+      "variant": "nom_left",
+      "b1": [
+        0.4,
+        0.03,
+        0.035
+      ],
+      "b2": [
+        0.7,
+        -0.09,
+        0.045
+      ],
+      "color": "red",
+      "t0_total_hit_cols": 30,
+      "t0_free_cols": 97,
+      "t0_b1_detected_pts": 18,
+      "t0_b2_detected_pts": 11,
+      "t0_b1_front_err_m": -0.0048,
+      "after_scan_b2_detected_pts": 11
+    },
+    {
+      "variant": "nom_mirrored",
+      "b1": [
+        0.4,
+        -0.03,
+        0.035
+      ],
+      "b2": [
+        0.7,
+        0.09,
+        0.045
+      ],
+      "color": "red",
+      "t0_total_hit_cols": 30,
+      "t0_free_cols": 97,
+      "t0_b1_detected_pts": 18,
+      "t0_b2_detected_pts": 11,
+      "t0_b1_front_err_m": -0.0048,
+      "after_scan_b2_detected_pts": 11
+    },
+    {
+      "variant": "wider_b1",
+      "b1": [
+        0.4,
+        0.02,
+        0.06
+      ],
+      "b2": [
+        0.72,
+        -0.1,
+        0.045
+      ],
+      "color": "red",
+      "t0_total_hit_cols": 38,
+      "t0_free_cols": 89,
+      "t0_b1_detected_pts": 31,
+      "t0_b2_detected_pts": 7,
+      "t0_b1_front_err_m": -0.0048,
+      "after_scan_b2_detected_pts": 10
+    },
+    {
+      "variant": "closer_b1",
+      "b1": [
+        0.34,
+        0.04,
+        0.03
+      ],
+      "b2": [
+        0.66,
+        -0.09,
+        0.04
+      ],
+      "color": "red",
+      "t0_total_hit_cols": 31,
+      "t0_free_cols": 96,
+      "t0_b1_detected_pts": 20,
+      "t0_b2_detected_pts": 11,
+      "t0_b1_front_err_m": -0.0071,
+      "after_scan_b2_detected_pts": 11
+    },
+    {
+      "variant": "farther_pair",
+      "b1": [
+        0.48,
+        -0.03,
+        0.04
+      ],
+      "b2": [
+        0.79,
+        0.1,
+        0.045
+      ],
+      "color": "red",
+      "t0_total_hit_cols": 27,
+      "t0_free_cols": 101,
+      "t0_b1_detected_pts": 17,
+      "t0_b2_detected_pts": 10,
+      "t0_b1_front_err_m": -0.0081,
+      "after_scan_b2_detected_pts": 10
+    },
+    {
+      "variant": "gray_ambiguous",
+      "b1": [
+        0.4,
+        0.03,
+        0.04
+      ],
+      "b2": [
+        0.7,
+        -0.09,
+        0.045
+      ],
+      "color": "gray",
+      "t0_total_hit_cols": 33,
+      "t0_free_cols": 95,
+      "t0_b1_detected_pts": 20,
+      "t0_b2_detected_pts": 11,
+      "t0_b1_front_err_m": -0.0048,
+      "after_scan_b2_detected_pts": 11
+    },
+    {
+      "variant": "gray_mirrored_wide",
+      "b1": [
+        0.42,
+        -0.04,
+        0.055
+      ],
+      "b2": [
+        0.72,
+        0.09,
+        0.045
+      ],
+      "color": "gray",
+      "t0_total_hit_cols": 37,
+      "t0_free_cols": 90,
+      "t0_b1_detected_pts": 26,
+      "t0_b2_detected_pts": 11,
+      "t0_b1_front_err_m": -0.0063,
+      "after_scan_b2_detected_pts": 12
+    }
+  ]
+}

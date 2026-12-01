@@ -1,0 +1,389 @@
+{
+  "cases": [
+    {
+      "case": "chicane_layout0",
+      "scenario": "chicane_slalom",
+      "oracle_free": true,
+      "grid_resolution_m": 0.03,
+      "grid_shape": [
+        80,
+        63
+      ],
+      "belief_1d_snapshots": [
+        {
+          "step": 0,
+          "sectors": 9,
+          "free_sector_frac": 0.4444,
+          "occupied_sector_frac": 0.5556,
+          "unknown_sector_frac": 0.5556,
+          "mean_sector_age_s": 0.0,
+          "task_uncertainty": 1.1795,
+          "near_blocked_sectors_count": 2
+        },
+        {
+          "step": 15,
+          "sectors": 9,
+          "free_sector_frac": 0.5556,
+          "occupied_sector_frac": 0.4444,
+          "unknown_sector_frac": 0.4444,
+          "mean_sector_age_s": 0.0,
+          "task_uncertainty": 0.8266,
+          "near_blocked_sectors_count": 2
+        },
+        {
+          "step": 39,
+          "sectors": 9,
+          "free_sector_frac": 0.8889,
+          "occupied_sector_frac": 0.1111,
+          "unknown_sector_frac": 0.1111,
+          "mean_sector_age_s": 0.0,
+          "task_uncertainty": 0.8504,
+          "near_blocked_sectors_count": 1
+        }
+      ],
+      "occ_map_2d_snapshots": [
+        {
+          "step": 0,
+          "free_cells": 26,
+          "occupied_cells": 15,
+          "unknown_cells": 4999,
+          "roi_free_fraction": 0.0306,
+          "roi_occupied_fraction": 0.0176,
+          "roi_unknown_fraction": 0.9518,
+          "mean_observed_age_s": 0.0,
+          "roi_entropy_bits": 0.9627
+        },
+        {
+          "step": 15,
+          "free_cells": 906,
+          "occupied_cells": 24,
+          "unknown_cells": 4110,
+          "roi_free_fraction": 0.5323,
+          "roi_occupied_fraction": 0.0282,
+          "roi_unknown_fraction": 0.4395,
+          "mean_observed_age_s": 0.1604,
+          "roi_entropy_bits": 0.6404
+        },
+        {
+          "step": 39,
+          "free_cells": 1414,
+          "occupied_cells": 31,
+          "unknown_cells": 3595,
+          "roi_free_fraction": 0.6322,
+          "roi_occupied_fraction": 0.0317,
+          "roi_unknown_fraction": 0.3361,
+          "mean_observed_age_s": 0.5031,
+          "roi_entropy_bits": 0.5619
+        }
+      ]
+    },
+    {
+      "case": "chicane_layout3",
+      "scenario": "chicane_slalom",
+      "oracle_free": true,
+      "grid_resolution_m": 0.03,
+      "grid_shape": [
+        80,
+        63
+      ],
+      "belief_1d_snapshots": [
+        {
+          "step": 0,
+          "sectors": 9,
+          "free_sector_frac": 0.5556,
+          "occupied_sector_frac": 0.4444,
+          "unknown_sector_frac": 0.4444,
+          "mean_sector_age_s": 0.0,
+          "task_uncertainty": 1.1837,
+          "near_blocked_sectors_count": 3
+        },
+        {
+          "step": 15,
+          "sectors": 9,
+          "free_sector_frac": 0.6667,
+          "occupied_sector_frac": 0.3333,
+          "unknown_sector_frac": 0.3333,
+          "mean_sector_age_s": 0.0,
+          "task_uncertainty": 0.9301,
+          "near_blocked_sectors_count": 0
+        },
+        {
+          "step": 39,
+          "sectors": 9,
+          "free_sector_frac": 1.0,
+          "occupied_sector_frac": 0.0,
+          "unknown_sector_frac": 0.0,
+          "mean_sector_age_s": 0.0,
+          "task_uncertainty": 0.9611,
+          "near_blocked_sectors_count": 0
+        }
+      ],
+      "occ_map_2d_snapshots": [
+        {
+          "step": 0,
+          "free_cells": 19,
+          "occupied_cells": 13,
+          "unknown_cells": 5008,
+          "roi_free_fraction": 0.0223,
+          "roi_occupied_fraction": 0.0153,
+          "roi_unknown_fraction": 0.9624,
+          "mean_observed_age_s": 0.0,
+          "roi_entropy_bits": 0.9644
+        },
+        {
+          "step": 15,
+          "free_cells": 961,
+          "occupied_cells": 24,
+          "unknown_cells": 4055,
+          "roi_free_fraction": 0.5817,
+          "roi_occupied_fraction": 0.0259,
+          "roi_unknown_fraction": 0.3925,
+          "mean_observed_age_s": 0.1558,
+          "roi_entropy_bits": 0.6013
+        },
+        {
+          "step": 39,
+          "free_cells": 1532,
+          "occupied_cells": 23,
+          "unknown_cells": 3485,
+          "roi_free_fraction": 0.6675,
+          "roi_occupied_fraction": 0.0247,
+          "roi_unknown_fraction": 0.3079,
+          "mean_observed_age_s": 0.4989,
+          "roi_entropy_bits": 0.5532
+        }
+      ]
+    },
+    {
+      "case": "gray_chicane",
+      "scenario": "custom_gray",
+      "oracle_free": true,
+      "grid_resolution_m": 0.03,
+      "grid_shape": [
+        80,
+        63
+      ],
+      "belief_1d_snapshots": [
+        {
+          "step": 0,
+          "sectors": 9,
+          "free_sector_frac": 0.4444,
+          "occupied_sector_frac": 0.5556,
+          "unknown_sector_frac": 0.5556,
+          "mean_sector_age_s": 0.0,
+          "task_uncertainty": 1.1795,
+          "near_blocked_sectors_count": 4
+        },
+        {
+          "step": 15,
+          "sectors": 9,
+          "free_sector_frac": 0.5556,
+          "occupied_sector_frac": 0.4444,
+          "unknown_sector_frac": 0.4444,
+          "mean_sector_age_s": 0.0,
+          "task_uncertainty": 0.8266,
+          "near_blocked_sectors_count": 2
+        },
+        {
+          "step": 39,
+          "sectors": 9,
+          "free_sector_frac": 0.8889,
+          "occupied_sector_frac": 0.1111,
+          "unknown_sector_frac": 0.1111,
+          "mean_sector_age_s": 0.0,
+          "task_uncertainty": 0.8682,
+          "near_blocked_sectors_count": 0
+        }
+      ],
+      "occ_map_2d_snapshots": [
+        {
+          "step": 0,
+          "free_cells": 18,
+          "occupied_cells": 18,
+          "unknown_cells": 5004,
+          "roi_free_fraction": 0.0212,
+          "roi_occupied_fraction": 0.0188,
+          "roi_unknown_fraction": 0.96,
+          "mean_observed_age_s": 0.0,
+          "roi_entropy_bits": 0.9638
+        },
+        {
+          "step": 15,
+          "free_cells": 785,
+          "occupied_cells": 27,
+          "unknown_cells": 4228,
+          "roi_free_fraction": 0.4806,
+          "roi_occupied_fraction": 0.0294,
+          "roi_unknown_fraction": 0.49,
+          "mean_observed_age_s": 0.198,
+          "roi_entropy_bits": 0.691
+        },
+        {
+          "step": 39,
+          "free_cells": 1445,
+          "occupied_cells": 27,
+          "unknown_cells": 3568,
+          "roi_free_fraction": 0.6475,
+          "roi_occupied_fraction": 0.027,
+          "roi_unknown_fraction": 0.3255,
+          "mean_observed_age_s": 0.5247,
+          "roi_entropy_bits": 0.5905
+        }
+      ]
+    },
+    {
+      "case": "forklift_75000",
+      "scenario": "warehouse_forklift_cross",
+      "oracle_free": true,
+      "grid_resolution_m": 0.03,
+      "grid_shape": [
+        80,
+        63
+      ],
+      "belief_1d_snapshots": [
+        {
+          "step": 0,
+          "sectors": 9,
+          "free_sector_frac": 0.3333,
+          "occupied_sector_frac": 0.6667,
+          "unknown_sector_frac": 0.6667,
+          "mean_sector_age_s": 0.0,
+          "task_uncertainty": 1.1543,
+          "near_blocked_sectors_count": 6
+        },
+        {
+          "step": 15,
+          "sectors": 9,
+          "free_sector_frac": 0.3333,
+          "occupied_sector_frac": 0.6667,
+          "unknown_sector_frac": 0.6667,
+          "mean_sector_age_s": 0.0,
+          "task_uncertainty": 1.0832,
+          "near_blocked_sectors_count": 6
+        },
+        {
+          "step": 39,
+          "sectors": 9,
+          "free_sector_frac": 0.1111,
+          "occupied_sector_frac": 0.8889,
+          "unknown_sector_frac": 0.8889,
+          "mean_sector_age_s": 0.0,
+          "task_uncertainty": 0.8874,
+          "near_blocked_sectors_count": 8
+        }
+      ],
+      "occ_map_2d_snapshots": [
+        {
+          "step": 0,
+          "free_cells": 15,
+          "occupied_cells": 79,
+          "unknown_cells": 4946,
+          "roi_free_fraction": 0.0176,
+          "roi_occupied_fraction": 0.02,
+          "roi_unknown_fraction": 0.9624,
+          "mean_observed_age_s": 0.0,
+          "roi_entropy_bits": 0.9612
+        },
+        {
+          "step": 15,
+          "free_cells": 1038,
+          "occupied_cells": 240,
+          "unknown_cells": 3762,
+          "roi_free_fraction": 0.6204,
+          "roi_occupied_fraction": 0.094,
+          "roi_unknown_fraction": 0.2855,
+          "mean_observed_age_s": 0.2771,
+          "roi_entropy_bits": 0.5493
+        },
+        {
+          "step": 39,
+          "free_cells": 1070,
+          "occupied_cells": 303,
+          "unknown_cells": 3667,
+          "roi_free_fraction": 0.5546,
+          "roi_occupied_fraction": 0.1363,
+          "roi_unknown_fraction": 0.309,
+          "mean_observed_age_s": 0.6727,
+          "roi_entropy_bits": 0.5496
+        }
+      ]
+    },
+    {
+      "case": "glass_wall_74013",
+      "scenario": "lab_glass_wall",
+      "oracle_free": true,
+      "grid_resolution_m": 0.03,
+      "grid_shape": [
+        80,
+        63
+      ],
+      "belief_1d_snapshots": [
+        {
+          "step": 0,
+          "sectors": 9,
+          "free_sector_frac": 1.0,
+          "occupied_sector_frac": 0.0,
+          "unknown_sector_frac": 0.0,
+          "mean_sector_age_s": 0.0,
+          "task_uncertainty": 0.6531,
+          "near_blocked_sectors_count": 0
+        },
+        {
+          "step": 15,
+          "sectors": 9,
+          "free_sector_frac": 1.0,
+          "occupied_sector_frac": 0.0,
+          "unknown_sector_frac": 0.0,
+          "mean_sector_age_s": 0.0,
+          "task_uncertainty": 0.2754,
+          "near_blocked_sectors_count": 0
+        },
+        {
+          "step": 39,
+          "sectors": 9,
+          "free_sector_frac": 1.0,
+          "occupied_sector_frac": 0.0,
+          "unknown_sector_frac": 0.0,
+          "mean_sector_age_s": 0.0,
+          "task_uncertainty": 0.2754,
+          "near_blocked_sectors_count": 0
+        }
+      ],
+      "occ_map_2d_snapshots": [
+        {
+          "step": 0,
+          "free_cells": 0,
+          "occupied_cells": 0,
+          "unknown_cells": 5040,
+          "roi_free_fraction": 0.0,
+          "roi_occupied_fraction": 0.0,
+          "roi_unknown_fraction": 1.0,
+          "mean_observed_age_s": null,
+          "roi_entropy_bits": 0.9677
+        },
+        {
+          "step": 15,
+          "free_cells": 1161,
+          "occupied_cells": 0,
+          "unknown_cells": 3879,
+          "roi_free_fraction": 0.7685,
+          "roi_occupied_fraction": 0.0,
+          "roi_unknown_fraction": 0.2315,
+          "mean_observed_age_s": 0.1435,
+          "roi_entropy_bits": 0.4432
+        },
+        {
+          "step": 39,
+          "free_cells": 1550,
+          "occupied_cells": 4,
+          "unknown_cells": 3486,
+          "roi_free_fraction": 0.7638,
+          "roi_occupied_fraction": 0.0047,
+          "roi_unknown_fraction": 0.2315,
+          "mean_observed_age_s": 0.5665,
+          "roi_entropy_bits": 0.4582
+        }
+      ]
+    }
+  ]
+}
