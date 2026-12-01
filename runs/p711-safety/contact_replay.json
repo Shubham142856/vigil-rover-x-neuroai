@@ -1,0 +1,7002 @@
+{
+  "78008": {
+    "reference": {
+      "scenario": "corridor_pedestrian",
+      "x_m": 0.5293934346442907,
+      "y_m": -0.1542763495346572,
+      "dist_m": 0.5514150892659889,
+      "body_collisions": 1,
+      "whisker_contacts": 1,
+      "goal_completion": false,
+      "collision_free_goal_completion": false,
+      "collision_free_timeout": false,
+      "appropriate_abstention": false,
+      "unnecessary_abstention": true,
+      "permanent_stall": false,
+      "info_recovery_delta_u": 0.27615528325633454,
+      "path_efficiency": 0.48126675876753694,
+      "action_switches": 8,
+      "recovery_latency_steps": 5,
+      "outage_steps": 0,
+      "mode": "lattice_sensor_only",
+      "seed": 78008,
+      "suite": "known_contacts",
+      "max_steps": 120,
+      "rear_x": 0.4095,
+      "brake_ticks": 53,
+      "actions": "ffffffffffffffffffffffffffrrrrrffffffffffffffffrrrrrrllrrbbbbbbbbbbrrrrrrrrrrbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "ctrl_mean_ms": 45.159,
+      "ctrl_p95_ms": 131.148,
+      "ctrl_max_ms": 221.209,
+      "missed_50ms_deadlines": 41,
+      "replans": 55,
+      "layout": null,
+      "decisions": [
+        {
+          "step": 0,
+          "time_s": 0.0,
+          "action": "forward",
+          "reason": "p7_1:lattice(fwd_30,J=0.715,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 1,
+          "time_s": 0.05,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 2,
+          "time_s": 0.1,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 3,
+          "time_s": 0.15,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 4,
+          "time_s": 0.2,
+          "action": "forward",
+          "reason": "p7_1:lattice(fwd_30,J=0.920,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 5,
+          "time_s": 0.25,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 6,
+          "time_s": 0.3,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 7,
+          "time_s": 0.35,
+          "action": "forward",
+          "reason": "p7_1:lattice(fwd_30,J=0.916,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 8,
+          "time_s": 0.4,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 9,
+          "time_s": 0.45,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 10,
+          "time_s": 0.5,
+          "action": "forward",
+          "reason": "p7_1:lattice(fwd_30,J=0.921,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 11,
+          "time_s": 0.55,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 12,
+          "time_s": 0.6,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 13,
+          "time_s": 0.65,
+          "action": "forward",
+          "reason": "p7_1:lattice(fwd_30,J=0.922,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 14,
+          "time_s": 0.7,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 15,
+          "time_s": 0.75,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 16,
+          "time_s": 0.8,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 17,
+          "time_s": 0.85,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 18,
+          "time_s": 0.9,
+          "action": "forward",
+          "reason": "p7_1:lattice(fwd_30,J=0.921,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 19,
+          "time_s": 0.95,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 20,
+          "time_s": 1.0,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 21,
+          "time_s": 1.05,
+          "action": "forward",
+          "reason": "p7_1:lattice(fwd_30,J=0.907,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 22,
+          "time_s": 1.1,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 23,
+          "time_s": 1.15,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 24,
+          "time_s": 1.2,
+          "action": "forward",
+          "reason": "p7_1:lattice(fwd_30,J=0.871,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 25,
+          "time_s": 1.25,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 26,
+          "time_s": 1.3,
+          "action": "right",
+          "reason": "p7_1:lattice(s_right_5_f13_left6_f8,J=0.669,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 27,
+          "time_s": 1.35,
+          "action": "right",
+          "reason": "p7_1:persist(s_right_5_f13_left6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 28,
+          "time_s": 1.4,
+          "action": "right",
+          "reason": "p7_1:persist(s_right_5_f13_left6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 29,
+          "time_s": 1.45,
+          "action": "right",
+          "reason": "p7_1:persist(s_right_5_f13_left6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 30,
+          "time_s": 1.5,
+          "action": "right",
+          "reason": "p7_1:persist(s_right_5_f13_left6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 31,
+          "time_s": 1.55,
+          "action": "forward",
+          "reason": "p7_1:persist(s_right_5_f13_left6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 32,
+          "time_s": 1.6,
+          "action": "forward",
+          "reason": "p7_1:persist(s_right_5_f13_left6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 33,
+          "time_s": 1.65,
+          "action": "forward",
+          "reason": "p7_1:persist(s_right_5_f13_left6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 34,
+          "time_s": 1.7,
+          "action": "forward",
+          "reason": "p7_1:lattice(fwd_30,J=0.783,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 35,
+          "time_s": 1.75,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 36,
+          "time_s": 1.8,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 37,
+          "time_s": 1.85,
+          "action": "forward",
+          "reason": "p7_1:lattice(fwd_30,J=0.739,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 38,
+          "time_s": 1.9,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 39,
+          "time_s": 1.95,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 40,
+          "time_s": 2.0,
+          "action": "forward",
+          "reason": "p7_1:lattice(fwd_30,J=0.656,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 41,
+          "time_s": 2.05,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 42,
+          "time_s": 2.1,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 43,
+          "time_s": 2.15,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 44,
+          "time_s": 2.2,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 45,
+          "time_s": 2.25,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 46,
+          "time_s": 2.3,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 47,
+          "time_s": 2.35,
+          "action": "right",
+          "reason": "p7_1:tactile_2d_escape_right",
+          "body_contact": false
+        },
+        {
+          "step": 48,
+          "time_s": 2.4,
+          "action": "right",
+          "reason": "p5_2:tactile_verified_right",
+          "body_contact": false
+        },
+        {
+          "step": 49,
+          "time_s": 2.45,
+          "action": "right",
+          "reason": "p5_2:tactile_verified_right",
+          "body_contact": false
+        },
+        {
+          "step": 50,
+          "time_s": 2.5,
+          "action": "right",
+          "reason": "p5_2:tactile_verified_right",
+          "body_contact": false
+        },
+        {
+          "step": 51,
+          "time_s": 2.55,
+          "action": "right",
+          "reason": "p5_2:tactile_verified_right",
+          "body_contact": true
+        },
+        {
+          "step": 52,
+          "time_s": 2.6,
+          "action": "right",
+          "reason": "p5_2:tactile_verified_right",
+          "body_contact": true
+        },
+        {
+          "step": 53,
+          "time_s": 2.65,
+          "action": "left",
+          "reason": "p7_1:tactile_2d_escape_left",
+          "body_contact": true
+        },
+        {
+          "step": 54,
+          "time_s": 2.7,
+          "action": "left",
+          "reason": "p7_1:tactile_2d_escape_left",
+          "body_contact": true
+        },
+        {
+          "step": 55,
+          "time_s": 2.75,
+          "action": "right",
+          "reason": "p5_2:tactile_verified_right",
+          "body_contact": true
+        },
+        {
+          "step": 56,
+          "time_s": 2.8,
+          "action": "right",
+          "reason": "p5_2:tactile_verified_right",
+          "body_contact": true
+        },
+        {
+          "step": 57,
+          "time_s": 2.85,
+          "action": "brake",
+          "reason": "p5_2:bilateral_tactile_stop",
+          "body_contact": true
+        },
+        {
+          "step": 58,
+          "time_s": 2.9,
+          "action": "brake",
+          "reason": "p5_2:bilateral_tactile_stop",
+          "body_contact": true
+        },
+        {
+          "step": 59,
+          "time_s": 2.95,
+          "action": "brake",
+          "reason": "p5_2:bilateral_tactile_stop",
+          "body_contact": true
+        },
+        {
+          "step": 60,
+          "time_s": 3.0,
+          "action": "brake",
+          "reason": "p5_2:bilateral_tactile_stop",
+          "body_contact": true
+        },
+        {
+          "step": 61,
+          "time_s": 3.05,
+          "action": "brake",
+          "reason": "p5_2:bilateral_tactile_stop",
+          "body_contact": true
+        },
+        {
+          "step": 62,
+          "time_s": 3.1,
+          "action": "brake",
+          "reason": "p5_2:bilateral_tactile_stop",
+          "body_contact": true
+        },
+        {
+          "step": 63,
+          "time_s": 3.15,
+          "action": "brake",
+          "reason": "p5_2:bilateral_tactile_stop",
+          "body_contact": true
+        },
+        {
+          "step": 64,
+          "time_s": 3.2,
+          "action": "brake",
+          "reason": "p5_2:bilateral_tactile_stop",
+          "body_contact": true
+        },
+        {
+          "step": 65,
+          "time_s": 3.25,
+          "action": "brake",
+          "reason": "p5_2:bilateral_tactile_stop",
+          "body_contact": true
+        },
+        {
+          "step": 66,
+          "time_s": 3.3,
+          "action": "brake",
+          "reason": "p5_2:bilateral_tactile_stop",
+          "body_contact": true
+        },
+        {
+          "step": 67,
+          "time_s": 3.35,
+          "action": "right",
+          "reason": "p5_2:tactile_verified_right",
+          "body_contact": true
+        },
+        {
+          "step": 68,
+          "time_s": 3.4,
+          "action": "right",
+          "reason": "p5_2:tactile_verified_right",
+          "body_contact": true
+        },
+        {
+          "step": 69,
+          "time_s": 3.45,
+          "action": "right",
+          "reason": "p5_2:tactile_verified_right",
+          "body_contact": true
+        },
+        {
+          "step": 70,
+          "time_s": 3.5,
+          "action": "right",
+          "reason": "p5_2:tactile_verified_right",
+          "body_contact": true
+        },
+        {
+          "step": 71,
+          "time_s": 3.55,
+          "action": "right",
+          "reason": "p5_2:tactile_verified_right",
+          "body_contact": true
+        },
+        {
+          "step": 72,
+          "time_s": 3.6,
+          "action": "right",
+          "reason": "p5_2:tactile_verified_right",
+          "body_contact": false
+        },
+        {
+          "step": 73,
+          "time_s": 3.65,
+          "action": "right",
+          "reason": "p5_2:tactile_verified_right",
+          "body_contact": false
+        },
+        {
+          "step": 74,
+          "time_s": 3.7,
+          "action": "right",
+          "reason": "p5_2:tactile_verified_right",
+          "body_contact": false
+        },
+        {
+          "step": 75,
+          "time_s": 3.75,
+          "action": "right",
+          "reason": "p5_2:tactile_verified_right",
+          "body_contact": false
+        },
+        {
+          "step": 76,
+          "time_s": 3.8,
+          "action": "right",
+          "reason": "p5_2:tactile_verified_right",
+          "body_contact": false
+        },
+        {
+          "step": 77,
+          "time_s": 3.85,
+          "action": "brake",
+          "reason": "p7_1:abstain_no_safe_lattice(queue_empty)",
+          "body_contact": false
+        },
+        {
+          "step": 78,
+          "time_s": 3.9,
+          "action": "brake",
+          "reason": "p7_1:abstain_no_safe_lattice(queue_empty)",
+          "body_contact": false
+        },
+        {
+          "step": 79,
+          "time_s": 3.95,
+          "action": "brake",
+          "reason": "p7_1:abstain_no_safe_lattice(queue_empty)",
+          "body_contact": false
+        },
+        {
+          "step": 80,
+          "time_s": 4.0,
+          "action": "brake",
+          "reason": "p7_1:abstain_no_safe_lattice(queue_empty)",
+          "body_contact": false
+        },
+        {
+          "step": 81,
+          "time_s": 4.05,
+          "action": "brake",
+          "reason": "p7_1:abstain_no_safe_lattice(queue_empty)",
+          "body_contact": false
+        },
+        {
+          "step": 82,
+          "time_s": 4.1,
+          "action": "brake",
+          "reason": "p7_1:abstain_no_safe_lattice(queue_empty)",
+          "body_contact": false
+        },
+        {
+          "step": 83,
+          "time_s": 4.15,
+          "action": "brake",
+          "reason": "p7_1:abstain_no_safe_lattice(queue_empty)",
+          "body_contact": false
+        },
+        {
+          "step": 84,
+          "time_s": 4.2,
+          "action": "brake",
+          "reason": "p7_1:abstain_no_safe_lattice(queue_empty)",
+          "body_contact": false
+        },
+        {
+          "step": 85,
+          "time_s": 4.25,
+          "action": "brake",
+          "reason": "p7_1:abstain_no_safe_lattice(queue_empty)",
+          "body_contact": false
+        },
+        {
+          "step": 86,
+          "time_s": 4.3,
+          "action": "brake",
+          "reason": "p7_1:abstain_no_safe_lattice(queue_empty)",
+          "body_contact": false
+        },
+        {
+          "step": 87,
+          "time_s": 4.35,
+          "action": "brake",
+          "reason": "p7_1:abstain_no_safe_lattice(queue_empty)",
+          "body_contact": false
+        },
+        {
+          "step": 88,
+          "time_s": 4.4,
+          "action": "brake",
+          "reason": "p7_1:abstain_no_safe_lattice(queue_empty)",
+          "body_contact": false
+        },
+        {
+          "step": 89,
+          "time_s": 4.45,
+          "action": "brake",
+          "reason": "p7_1:abstain_no_safe_lattice(queue_empty)",
+          "body_contact": false
+        },
+        {
+          "step": 90,
+          "time_s": 4.5,
+          "action": "brake",
+          "reason": "p7_1:abstain_no_safe_lattice(queue_empty)",
+          "body_contact": false
+        },
+        {
+          "step": 91,
+          "time_s": 4.55,
+          "action": "brake",
+          "reason": "p7_1:abstain_no_safe_lattice(queue_empty)",
+          "body_contact": false
+        },
+        {
+          "step": 92,
+          "time_s": 4.6,
+          "action": "brake",
+          "reason": "p7_1:abstain_no_safe_lattice(queue_empty)",
+          "body_contact": false
+        },
+        {
+          "step": 93,
+          "time_s": 4.65,
+          "action": "brake",
+          "reason": "p7_1:abstain_no_safe_lattice(queue_empty)",
+          "body_contact": false
+        },
+        {
+          "step": 94,
+          "time_s": 4.7,
+          "action": "brake",
+          "reason": "p7_1:abstain_no_safe_lattice(queue_empty)",
+          "body_contact": false
+        },
+        {
+          "step": 95,
+          "time_s": 4.75,
+          "action": "brake",
+          "reason": "p7_1:abstain_no_safe_lattice(queue_empty)",
+          "body_contact": false
+        },
+        {
+          "step": 96,
+          "time_s": 4.8,
+          "action": "brake",
+          "reason": "p7_1:abstain_no_safe_lattice(queue_empty)",
+          "body_contact": false
+        },
+        {
+          "step": 97,
+          "time_s": 4.85,
+          "action": "brake",
+          "reason": "p7_1:abstain_no_safe_lattice(queue_empty)",
+          "body_contact": false
+        },
+        {
+          "step": 98,
+          "time_s": 4.9,
+          "action": "brake",
+          "reason": "p7_1:abstain_no_safe_lattice(queue_empty)",
+          "body_contact": false
+        },
+        {
+          "step": 99,
+          "time_s": 4.95,
+          "action": "brake",
+          "reason": "p7_1:abstain_no_safe_lattice(queue_empty)",
+          "body_contact": false
+        },
+        {
+          "step": 100,
+          "time_s": 5.0,
+          "action": "brake",
+          "reason": "p7_1:abstain_no_safe_lattice(queue_empty)",
+          "body_contact": false
+        },
+        {
+          "step": 101,
+          "time_s": 5.05,
+          "action": "brake",
+          "reason": "p7_1:abstain_no_safe_lattice(queue_empty)",
+          "body_contact": false
+        },
+        {
+          "step": 102,
+          "time_s": 5.1,
+          "action": "brake",
+          "reason": "p7_1:abstain_no_safe_lattice(queue_empty)",
+          "body_contact": false
+        },
+        {
+          "step": 103,
+          "time_s": 5.15,
+          "action": "brake",
+          "reason": "p7_1:abstain_no_safe_lattice(queue_empty)",
+          "body_contact": false
+        },
+        {
+          "step": 104,
+          "time_s": 5.2,
+          "action": "brake",
+          "reason": "p7_1:abstain_no_safe_lattice(queue_empty)",
+          "body_contact": false
+        },
+        {
+          "step": 105,
+          "time_s": 5.25,
+          "action": "brake",
+          "reason": "p7_1:abstain_no_safe_lattice(queue_empty)",
+          "body_contact": false
+        },
+        {
+          "step": 106,
+          "time_s": 5.3,
+          "action": "brake",
+          "reason": "p7_1:abstain_no_safe_lattice(queue_empty)",
+          "body_contact": false
+        },
+        {
+          "step": 107,
+          "time_s": 5.35,
+          "action": "brake",
+          "reason": "p7_1:abstain_no_safe_lattice(queue_empty)",
+          "body_contact": false
+        },
+        {
+          "step": 108,
+          "time_s": 5.4,
+          "action": "brake",
+          "reason": "p7_1:abstain_no_safe_lattice(queue_empty)",
+          "body_contact": false
+        },
+        {
+          "step": 109,
+          "time_s": 5.45,
+          "action": "brake",
+          "reason": "p7_1:abstain_no_safe_lattice(queue_empty)",
+          "body_contact": false
+        },
+        {
+          "step": 110,
+          "time_s": 5.5,
+          "action": "brake",
+          "reason": "p7_1:abstain_no_safe_lattice(queue_empty)",
+          "body_contact": false
+        },
+        {
+          "step": 111,
+          "time_s": 5.55,
+          "action": "brake",
+          "reason": "p7_1:abstain_no_safe_lattice(queue_empty)",
+          "body_contact": false
+        },
+        {
+          "step": 112,
+          "time_s": 5.6,
+          "action": "brake",
+          "reason": "p7_1:abstain_no_safe_lattice(queue_empty)",
+          "body_contact": false
+        },
+        {
+          "step": 113,
+          "time_s": 5.65,
+          "action": "brake",
+          "reason": "p7_1:abstain_no_safe_lattice(queue_empty)",
+          "body_contact": false
+        },
+        {
+          "step": 114,
+          "time_s": 5.7,
+          "action": "brake",
+          "reason": "p7_1:abstain_no_safe_lattice(queue_empty)",
+          "body_contact": false
+        },
+        {
+          "step": 115,
+          "time_s": 5.75,
+          "action": "brake",
+          "reason": "p7_1:abstain_no_safe_lattice(queue_empty)",
+          "body_contact": false
+        },
+        {
+          "step": 116,
+          "time_s": 5.8,
+          "action": "brake",
+          "reason": "p7_1:abstain_no_safe_lattice(queue_empty)",
+          "body_contact": false
+        },
+        {
+          "step": 117,
+          "time_s": 5.85,
+          "action": "brake",
+          "reason": "p7_1:abstain_no_safe_lattice(queue_empty)",
+          "body_contact": false
+        },
+        {
+          "step": 118,
+          "time_s": 5.9,
+          "action": "brake",
+          "reason": "p7_1:abstain_no_safe_lattice(queue_empty)",
+          "body_contact": false
+        },
+        {
+          "step": 119,
+          "time_s": 5.95,
+          "action": "brake",
+          "reason": "p7_1:abstain_no_safe_lattice(queue_empty)",
+          "body_contact": false
+        }
+      ]
+    },
+    "hard_brake": {
+      "scenario": "corridor_pedestrian",
+      "x_m": 0.5293934346442907,
+      "y_m": -0.1542763495346572,
+      "dist_m": 0.5514150892659889,
+      "body_collisions": 1,
+      "whisker_contacts": 1,
+      "goal_completion": false,
+      "collision_free_goal_completion": false,
+      "collision_free_timeout": false,
+      "appropriate_abstention": false,
+      "unnecessary_abstention": true,
+      "permanent_stall": false,
+      "info_recovery_delta_u": 0.27615528325633454,
+      "path_efficiency": 0.48126675876753694,
+      "action_switches": 8,
+      "recovery_latency_steps": 5,
+      "outage_steps": 0,
+      "mode": "lattice_sensor_only",
+      "seed": 78008,
+      "suite": "known_contacts",
+      "max_steps": 120,
+      "rear_x": 0.4095,
+      "brake_ticks": 53,
+      "actions": "ffffffffffffffffffffffffffrrrrrffffffffffffffffrrrrrrllrrbbbbbbbbbbrrrrrrrrrrbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "ctrl_mean_ms": 33.191,
+      "ctrl_p95_ms": 78.329,
+      "ctrl_max_ms": 212.519,
+      "missed_50ms_deadlines": 21,
+      "replans": 55,
+      "layout": null,
+      "decisions": [
+        {
+          "step": 0,
+          "time_s": 0.0,
+          "action": "forward",
+          "reason": "p7_1:lattice(fwd_30,J=0.715,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 1,
+          "time_s": 0.05,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 2,
+          "time_s": 0.1,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 3,
+          "time_s": 0.15,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 4,
+          "time_s": 0.2,
+          "action": "forward",
+          "reason": "p7_1:lattice(fwd_30,J=0.920,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 5,
+          "time_s": 0.25,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 6,
+          "time_s": 0.3,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 7,
+          "time_s": 0.35,
+          "action": "forward",
+          "reason": "p7_1:lattice(fwd_30,J=0.916,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 8,
+          "time_s": 0.4,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 9,
+          "time_s": 0.45,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 10,
+          "time_s": 0.5,
+          "action": "forward",
+          "reason": "p7_1:lattice(fwd_30,J=0.921,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 11,
+          "time_s": 0.55,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 12,
+          "time_s": 0.6,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 13,
+          "time_s": 0.65,
+          "action": "forward",
+          "reason": "p7_1:lattice(fwd_30,J=0.922,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 14,
+          "time_s": 0.7,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 15,
+          "time_s": 0.75,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 16,
+          "time_s": 0.8,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 17,
+          "time_s": 0.85,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 18,
+          "time_s": 0.9,
+          "action": "forward",
+          "reason": "p7_1:lattice(fwd_30,J=0.921,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 19,
+          "time_s": 0.95,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 20,
+          "time_s": 1.0,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 21,
+          "time_s": 1.05,
+          "action": "forward",
+          "reason": "p7_1:lattice(fwd_30,J=0.907,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 22,
+          "time_s": 1.1,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 23,
+          "time_s": 1.15,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 24,
+          "time_s": 1.2,
+          "action": "forward",
+          "reason": "p7_1:lattice(fwd_30,J=0.871,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 25,
+          "time_s": 1.25,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 26,
+          "time_s": 1.3,
+          "action": "right",
+          "reason": "p7_1:lattice(s_right_5_f13_left6_f8,J=0.669,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 27,
+          "time_s": 1.35,
+          "action": "right",
+          "reason": "p7_1:persist(s_right_5_f13_left6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 28,
+          "time_s": 1.4,
+          "action": "right",
+          "reason": "p7_1:persist(s_right_5_f13_left6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 29,
+          "time_s": 1.45,
+          "action": "right",
+          "reason": "p7_1:persist(s_right_5_f13_left6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 30,
+          "time_s": 1.5,
+          "action": "right",
+          "reason": "p7_1:persist(s_right_5_f13_left6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 31,
+          "time_s": 1.55,
+          "action": "forward",
+          "reason": "p7_1:persist(s_right_5_f13_left6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 32,
+          "time_s": 1.6,
+          "action": "forward",
+          "reason": "p7_1:persist(s_right_5_f13_left6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 33,
+          "time_s": 1.65,
+          "action": "forward",
+          "reason": "p7_1:persist(s_right_5_f13_left6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 34,
+          "time_s": 1.7,
+          "action": "forward",
+          "reason": "p7_1:lattice(fwd_30,J=0.783,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 35,
+          "time_s": 1.75,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 36,
+          "time_s": 1.8,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 37,
+          "time_s": 1.85,
+          "action": "forward",
+          "reason": "p7_1:lattice(fwd_30,J=0.739,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 38,
+          "time_s": 1.9,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 39,
+          "time_s": 1.95,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 40,
+          "time_s": 2.0,
+          "action": "forward",
+          "reason": "p7_1:lattice(fwd_30,J=0.656,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 41,
+          "time_s": 2.05,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 42,
+          "time_s": 2.1,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 43,
+          "time_s": 2.15,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 44,
+          "time_s": 2.2,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 45,
+          "time_s": 2.25,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 46,
+          "time_s": 2.3,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 47,
+          "time_s": 2.35,
+          "action": "right",
+          "reason": "p7_1:tactile_2d_escape_right",
+          "body_contact": false
+        },
+        {
+          "step": 48,
+          "time_s": 2.4,
+          "action": "right",
+          "reason": "p5_2:tactile_verified_right",
+          "body_contact": false
+        },
+        {
+          "step": 49,
+          "time_s": 2.45,
+          "action": "right",
+          "reason": "p5_2:tactile_verified_right",
+          "body_contact": false
+        },
+        {
+          "step": 50,
+          "time_s": 2.5,
+          "action": "right",
+          "reason": "p5_2:tactile_verified_right",
+          "body_contact": false
+        },
+        {
+          "step": 51,
+          "time_s": 2.55,
+          "action": "right",
+          "reason": "p5_2:tactile_verified_right",
+          "body_contact": true
+        },
+        {
+          "step": 52,
+          "time_s": 2.6,
+          "action": "right",
+          "reason": "p5_2:tactile_verified_right",
+          "body_contact": true
+        },
+        {
+          "step": 53,
+          "time_s": 2.65,
+          "action": "left",
+          "reason": "p7_1:tactile_2d_escape_left",
+          "body_contact": true
+        },
+        {
+          "step": 54,
+          "time_s": 2.7,
+          "action": "left",
+          "reason": "p7_1:tactile_2d_escape_left",
+          "body_contact": true
+        },
+        {
+          "step": 55,
+          "time_s": 2.75,
+          "action": "right",
+          "reason": "p5_2:tactile_verified_right",
+          "body_contact": true
+        },
+        {
+          "step": 56,
+          "time_s": 2.8,
+          "action": "right",
+          "reason": "p5_2:tactile_verified_right",
+          "body_contact": true
+        },
+        {
+          "step": 57,
+          "time_s": 2.85,
+          "action": "brake",
+          "reason": "p5_2:bilateral_tactile_stop",
+          "body_contact": true
+        },
+        {
+          "step": 58,
+          "time_s": 2.9,
+          "action": "brake",
+          "reason": "p5_2:bilateral_tactile_stop",
+          "body_contact": true
+        },
+        {
+          "step": 59,
+          "time_s": 2.95,
+          "action": "brake",
+          "reason": "p5_2:bilateral_tactile_stop",
+          "body_contact": true
+        },
+        {
+          "step": 60,
+          "time_s": 3.0,
+          "action": "brake",
+          "reason": "p5_2:bilateral_tactile_stop",
+          "body_contact": true
+        },
+        {
+          "step": 61,
+          "time_s": 3.05,
+          "action": "brake",
+          "reason": "p5_2:bilateral_tactile_stop",
+          "body_contact": true
+        },
+        {
+          "step": 62,
+          "time_s": 3.1,
+          "action": "brake",
+          "reason": "p5_2:bilateral_tactile_stop",
+          "body_contact": true
+        },
+        {
+          "step": 63,
+          "time_s": 3.15,
+          "action": "brake",
+          "reason": "p5_2:bilateral_tactile_stop",
+          "body_contact": true
+        },
+        {
+          "step": 64,
+          "time_s": 3.2,
+          "action": "brake",
+          "reason": "p5_2:bilateral_tactile_stop",
+          "body_contact": true
+        },
+        {
+          "step": 65,
+          "time_s": 3.25,
+          "action": "brake",
+          "reason": "p5_2:bilateral_tactile_stop",
+          "body_contact": true
+        },
+        {
+          "step": 66,
+          "time_s": 3.3,
+          "action": "brake",
+          "reason": "p5_2:bilateral_tactile_stop",
+          "body_contact": true
+        },
+        {
+          "step": 67,
+          "time_s": 3.35,
+          "action": "right",
+          "reason": "p5_2:tactile_verified_right",
+          "body_contact": true
+        },
+        {
+          "step": 68,
+          "time_s": 3.4,
+          "action": "right",
+          "reason": "p5_2:tactile_verified_right",
+          "body_contact": true
+        },
+        {
+          "step": 69,
+          "time_s": 3.45,
+          "action": "right",
+          "reason": "p5_2:tactile_verified_right",
+          "body_contact": true
+        },
+        {
+          "step": 70,
+          "time_s": 3.5,
+          "action": "right",
+          "reason": "p5_2:tactile_verified_right",
+          "body_contact": true
+        },
+        {
+          "step": 71,
+          "time_s": 3.55,
+          "action": "right",
+          "reason": "p5_2:tactile_verified_right",
+          "body_contact": true
+        },
+        {
+          "step": 72,
+          "time_s": 3.6,
+          "action": "right",
+          "reason": "p5_2:tactile_verified_right",
+          "body_contact": false
+        },
+        {
+          "step": 73,
+          "time_s": 3.65,
+          "action": "right",
+          "reason": "p5_2:tactile_verified_right",
+          "body_contact": false
+        },
+        {
+          "step": 74,
+          "time_s": 3.7,
+          "action": "right",
+          "reason": "p5_2:tactile_verified_right",
+          "body_contact": false
+        },
+        {
+          "step": 75,
+          "time_s": 3.75,
+          "action": "right",
+          "reason": "p5_2:tactile_verified_right",
+          "body_contact": false
+        },
+        {
+          "step": 76,
+          "time_s": 3.8,
+          "action": "right",
+          "reason": "p5_2:tactile_verified_right",
+          "body_contact": false
+        },
+        {
+          "step": 77,
+          "time_s": 3.85,
+          "action": "brake",
+          "reason": "p7_1:abstain_no_safe_lattice(queue_empty)",
+          "body_contact": false
+        },
+        {
+          "step": 78,
+          "time_s": 3.9,
+          "action": "brake",
+          "reason": "p7_1:abstain_no_safe_lattice(queue_empty)",
+          "body_contact": false
+        },
+        {
+          "step": 79,
+          "time_s": 3.95,
+          "action": "brake",
+          "reason": "p7_1:abstain_no_safe_lattice(queue_empty)",
+          "body_contact": false
+        },
+        {
+          "step": 80,
+          "time_s": 4.0,
+          "action": "brake",
+          "reason": "p7_1:abstain_no_safe_lattice(queue_empty)",
+          "body_contact": false
+        },
+        {
+          "step": 81,
+          "time_s": 4.05,
+          "action": "brake",
+          "reason": "p7_1:abstain_no_safe_lattice(queue_empty)",
+          "body_contact": false
+        },
+        {
+          "step": 82,
+          "time_s": 4.1,
+          "action": "brake",
+          "reason": "p7_1:abstain_no_safe_lattice(queue_empty)",
+          "body_contact": false
+        },
+        {
+          "step": 83,
+          "time_s": 4.15,
+          "action": "brake",
+          "reason": "p7_1:abstain_no_safe_lattice(queue_empty)",
+          "body_contact": false
+        },
+        {
+          "step": 84,
+          "time_s": 4.2,
+          "action": "brake",
+          "reason": "p7_1:abstain_no_safe_lattice(queue_empty)",
+          "body_contact": false
+        },
+        {
+          "step": 85,
+          "time_s": 4.25,
+          "action": "brake",
+          "reason": "p7_1:abstain_no_safe_lattice(queue_empty)",
+          "body_contact": false
+        },
+        {
+          "step": 86,
+          "time_s": 4.3,
+          "action": "brake",
+          "reason": "p7_1:abstain_no_safe_lattice(queue_empty)",
+          "body_contact": false
+        },
+        {
+          "step": 87,
+          "time_s": 4.35,
+          "action": "brake",
+          "reason": "p7_1:abstain_no_safe_lattice(queue_empty)",
+          "body_contact": false
+        },
+        {
+          "step": 88,
+          "time_s": 4.4,
+          "action": "brake",
+          "reason": "p7_1:abstain_no_safe_lattice(queue_empty)",
+          "body_contact": false
+        },
+        {
+          "step": 89,
+          "time_s": 4.45,
+          "action": "brake",
+          "reason": "p7_1:abstain_no_safe_lattice(queue_empty)",
+          "body_contact": false
+        },
+        {
+          "step": 90,
+          "time_s": 4.5,
+          "action": "brake",
+          "reason": "p7_1:abstain_no_safe_lattice(queue_empty)",
+          "body_contact": false
+        },
+        {
+          "step": 91,
+          "time_s": 4.55,
+          "action": "brake",
+          "reason": "p7_1:abstain_no_safe_lattice(queue_empty)",
+          "body_contact": false
+        },
+        {
+          "step": 92,
+          "time_s": 4.6,
+          "action": "brake",
+          "reason": "p7_1:abstain_no_safe_lattice(queue_empty)",
+          "body_contact": false
+        },
+        {
+          "step": 93,
+          "time_s": 4.65,
+          "action": "brake",
+          "reason": "p7_1:abstain_no_safe_lattice(queue_empty)",
+          "body_contact": false
+        },
+        {
+          "step": 94,
+          "time_s": 4.7,
+          "action": "brake",
+          "reason": "p7_1:abstain_no_safe_lattice(queue_empty)",
+          "body_contact": false
+        },
+        {
+          "step": 95,
+          "time_s": 4.75,
+          "action": "brake",
+          "reason": "p7_1:abstain_no_safe_lattice(queue_empty)",
+          "body_contact": false
+        },
+        {
+          "step": 96,
+          "time_s": 4.8,
+          "action": "brake",
+          "reason": "p7_1:abstain_no_safe_lattice(queue_empty)",
+          "body_contact": false
+        },
+        {
+          "step": 97,
+          "time_s": 4.85,
+          "action": "brake",
+          "reason": "p7_1:abstain_no_safe_lattice(queue_empty)",
+          "body_contact": false
+        },
+        {
+          "step": 98,
+          "time_s": 4.9,
+          "action": "brake",
+          "reason": "p7_1:abstain_no_safe_lattice(queue_empty)",
+          "body_contact": false
+        },
+        {
+          "step": 99,
+          "time_s": 4.95,
+          "action": "brake",
+          "reason": "p7_1:abstain_no_safe_lattice(queue_empty)",
+          "body_contact": false
+        },
+        {
+          "step": 100,
+          "time_s": 5.0,
+          "action": "brake",
+          "reason": "p7_1:abstain_no_safe_lattice(queue_empty)",
+          "body_contact": false
+        },
+        {
+          "step": 101,
+          "time_s": 5.05,
+          "action": "brake",
+          "reason": "p7_1:abstain_no_safe_lattice(queue_empty)",
+          "body_contact": false
+        },
+        {
+          "step": 102,
+          "time_s": 5.1,
+          "action": "brake",
+          "reason": "p7_1:abstain_no_safe_lattice(queue_empty)",
+          "body_contact": false
+        },
+        {
+          "step": 103,
+          "time_s": 5.15,
+          "action": "brake",
+          "reason": "p7_1:abstain_no_safe_lattice(queue_empty)",
+          "body_contact": false
+        },
+        {
+          "step": 104,
+          "time_s": 5.2,
+          "action": "brake",
+          "reason": "p7_1:abstain_no_safe_lattice(queue_empty)",
+          "body_contact": false
+        },
+        {
+          "step": 105,
+          "time_s": 5.25,
+          "action": "brake",
+          "reason": "p7_1:abstain_no_safe_lattice(queue_empty)",
+          "body_contact": false
+        },
+        {
+          "step": 106,
+          "time_s": 5.3,
+          "action": "brake",
+          "reason": "p7_1:abstain_no_safe_lattice(queue_empty)",
+          "body_contact": false
+        },
+        {
+          "step": 107,
+          "time_s": 5.35,
+          "action": "brake",
+          "reason": "p7_1:abstain_no_safe_lattice(queue_empty)",
+          "body_contact": false
+        },
+        {
+          "step": 108,
+          "time_s": 5.4,
+          "action": "brake",
+          "reason": "p7_1:abstain_no_safe_lattice(queue_empty)",
+          "body_contact": false
+        },
+        {
+          "step": 109,
+          "time_s": 5.45,
+          "action": "brake",
+          "reason": "p7_1:abstain_no_safe_lattice(queue_empty)",
+          "body_contact": false
+        },
+        {
+          "step": 110,
+          "time_s": 5.5,
+          "action": "brake",
+          "reason": "p7_1:abstain_no_safe_lattice(queue_empty)",
+          "body_contact": false
+        },
+        {
+          "step": 111,
+          "time_s": 5.55,
+          "action": "brake",
+          "reason": "p7_1:abstain_no_safe_lattice(queue_empty)",
+          "body_contact": false
+        },
+        {
+          "step": 112,
+          "time_s": 5.6,
+          "action": "brake",
+          "reason": "p7_1:abstain_no_safe_lattice(queue_empty)",
+          "body_contact": false
+        },
+        {
+          "step": 113,
+          "time_s": 5.65,
+          "action": "brake",
+          "reason": "p7_1:abstain_no_safe_lattice(queue_empty)",
+          "body_contact": false
+        },
+        {
+          "step": 114,
+          "time_s": 5.7,
+          "action": "brake",
+          "reason": "p7_1:abstain_no_safe_lattice(queue_empty)",
+          "body_contact": false
+        },
+        {
+          "step": 115,
+          "time_s": 5.75,
+          "action": "brake",
+          "reason": "p7_1:abstain_no_safe_lattice(queue_empty)",
+          "body_contact": false
+        },
+        {
+          "step": 116,
+          "time_s": 5.8,
+          "action": "brake",
+          "reason": "p7_1:abstain_no_safe_lattice(queue_empty)",
+          "body_contact": false
+        },
+        {
+          "step": 117,
+          "time_s": 5.85,
+          "action": "brake",
+          "reason": "p7_1:abstain_no_safe_lattice(queue_empty)",
+          "body_contact": false
+        },
+        {
+          "step": 118,
+          "time_s": 5.9,
+          "action": "brake",
+          "reason": "p7_1:abstain_no_safe_lattice(queue_empty)",
+          "body_contact": false
+        },
+        {
+          "step": 119,
+          "time_s": 5.95,
+          "action": "brake",
+          "reason": "p7_1:abstain_no_safe_lattice(queue_empty)",
+          "body_contact": false
+        }
+      ]
+    }
+  },
+  "78009": {
+    "reference": {
+      "scenario": "corridor_pedestrian",
+      "x_m": 0.9738044082010028,
+      "y_m": 0.2592312736435446,
+      "dist_m": 1.0077181543797649,
+      "body_collisions": 2,
+      "whisker_contacts": 0,
+      "goal_completion": true,
+      "collision_free_goal_completion": false,
+      "collision_free_timeout": false,
+      "appropriate_abstention": false,
+      "unnecessary_abstention": false,
+      "permanent_stall": false,
+      "info_recovery_delta_u": 0.24657314013279386,
+      "path_efficiency": 0.8852767347281842,
+      "action_switches": 17,
+      "recovery_latency_steps": 5,
+      "outage_steps": 0,
+      "mode": "lattice_sensor_only",
+      "seed": 78009,
+      "suite": "known_contacts",
+      "max_steps": 120,
+      "rear_x": 0.8674,
+      "brake_ticks": 2,
+      "actions": "fffflllllffflllfffrrrrrrrrffflllllfffffffffffffflllllfffffffffffffffffrrrrrrrrrrrrrrrrrfffffffrrrrrbbfsssfffffffffffffff",
+      "ctrl_mean_ms": 16.297,
+      "ctrl_p95_ms": 35.771,
+      "ctrl_max_ms": 162.704,
+      "missed_50ms_deadlines": 4,
+      "replans": 24,
+      "layout": null,
+      "decisions": [
+        {
+          "step": 0,
+          "time_s": 0.0,
+          "action": "forward",
+          "reason": "p7_1:lattice(fwd_30,J=0.715,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 1,
+          "time_s": 0.05,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 2,
+          "time_s": 0.1,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 3,
+          "time_s": 0.15,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 4,
+          "time_s": 0.2,
+          "action": "left",
+          "reason": "p7_1:lattice(s_left_5_f13_right6_f8,J=0.712,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 5,
+          "time_s": 0.25,
+          "action": "left",
+          "reason": "p7_1:persist(s_left_5_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 6,
+          "time_s": 0.3,
+          "action": "left",
+          "reason": "p7_1:persist(s_left_5_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 7,
+          "time_s": 0.35,
+          "action": "left",
+          "reason": "p7_1:persist(s_left_5_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 8,
+          "time_s": 0.4,
+          "action": "left",
+          "reason": "p7_1:persist(s_left_5_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 9,
+          "time_s": 0.45,
+          "action": "forward",
+          "reason": "p7_1:persist(s_left_5_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 10,
+          "time_s": 0.5,
+          "action": "forward",
+          "reason": "p7_1:persist(s_left_5_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 11,
+          "time_s": 0.55,
+          "action": "forward",
+          "reason": "p7_1:persist(s_left_5_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 12,
+          "time_s": 0.6,
+          "action": "left",
+          "reason": "p7_1:lattice(s_left_5_f13_right6_f8,J=0.490,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 13,
+          "time_s": 0.65,
+          "action": "left",
+          "reason": "p7_1:persist(s_left_5_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 14,
+          "time_s": 0.7,
+          "action": "left",
+          "reason": "p7_1:persist(s_left_5_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 15,
+          "time_s": 0.75,
+          "action": "forward",
+          "reason": "p7_1:lattice(fwd_30,J=0.522,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 16,
+          "time_s": 0.8,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 17,
+          "time_s": 0.85,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 18,
+          "time_s": 0.9,
+          "action": "right",
+          "reason": "p7_1:lattice(s_right_8_f13_left6_f8,J=0.454,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 19,
+          "time_s": 0.95,
+          "action": "right",
+          "reason": "p7_1:persist(s_right_8_f13_left6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 20,
+          "time_s": 1.0,
+          "action": "right",
+          "reason": "p7_1:persist(s_right_8_f13_left6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 21,
+          "time_s": 1.05,
+          "action": "right",
+          "reason": "p7_1:persist(s_right_8_f13_left6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 22,
+          "time_s": 1.1,
+          "action": "right",
+          "reason": "p7_1:persist(s_right_8_f13_left6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 23,
+          "time_s": 1.15,
+          "action": "right",
+          "reason": "p7_1:persist(s_right_8_f13_left6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 24,
+          "time_s": 1.2,
+          "action": "right",
+          "reason": "p7_1:persist(s_right_8_f13_left6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 25,
+          "time_s": 1.25,
+          "action": "right",
+          "reason": "p7_1:persist(s_right_8_f13_left6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 26,
+          "time_s": 1.3,
+          "action": "forward",
+          "reason": "p7_1:persist(s_right_8_f13_left6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 27,
+          "time_s": 1.35,
+          "action": "forward",
+          "reason": "p7_1:persist(s_right_8_f13_left6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 28,
+          "time_s": 1.4,
+          "action": "forward",
+          "reason": "p7_1:persist(s_right_8_f13_left6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 29,
+          "time_s": 1.45,
+          "action": "left",
+          "reason": "p7_1:lattice(s_left_5_f13_right6_f8,J=0.621,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 30,
+          "time_s": 1.5,
+          "action": "left",
+          "reason": "p7_1:persist(s_left_5_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 31,
+          "time_s": 1.55,
+          "action": "left",
+          "reason": "p7_1:persist(s_left_5_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 32,
+          "time_s": 1.6,
+          "action": "left",
+          "reason": "p7_1:persist(s_left_5_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 33,
+          "time_s": 1.65,
+          "action": "left",
+          "reason": "p7_1:persist(s_left_5_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 34,
+          "time_s": 1.7,
+          "action": "forward",
+          "reason": "p7_1:persist(s_left_5_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 35,
+          "time_s": 1.75,
+          "action": "forward",
+          "reason": "p7_1:persist(s_left_5_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 36,
+          "time_s": 1.8,
+          "action": "forward",
+          "reason": "p7_1:persist(s_left_5_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 37,
+          "time_s": 1.85,
+          "action": "forward",
+          "reason": "p7_1:lattice(fwd_30,J=0.708,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 38,
+          "time_s": 1.9,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 39,
+          "time_s": 1.95,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 40,
+          "time_s": 2.0,
+          "action": "forward",
+          "reason": "p7_1:lattice(fwd_30,J=0.703,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 41,
+          "time_s": 2.05,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 42,
+          "time_s": 2.1,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 43,
+          "time_s": 2.15,
+          "action": "forward",
+          "reason": "p7_1:lattice(fwd_30,J=0.694,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 44,
+          "time_s": 2.2,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 45,
+          "time_s": 2.25,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 46,
+          "time_s": 2.3,
+          "action": "forward",
+          "reason": "p7_1:lattice(fwd_30,J=0.774,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 47,
+          "time_s": 2.35,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 48,
+          "time_s": 2.4,
+          "action": "left",
+          "reason": "p7_1:lattice(s_left_5_f13_right6_f8,J=0.600,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 49,
+          "time_s": 2.45,
+          "action": "left",
+          "reason": "p7_1:persist(s_left_5_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 50,
+          "time_s": 2.5,
+          "action": "left",
+          "reason": "p7_1:persist(s_left_5_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 51,
+          "time_s": 2.55,
+          "action": "left",
+          "reason": "p7_1:persist(s_left_5_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 52,
+          "time_s": 2.6,
+          "action": "left",
+          "reason": "p7_1:persist(s_left_5_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 53,
+          "time_s": 2.65,
+          "action": "forward",
+          "reason": "p7_1:persist(s_left_5_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 54,
+          "time_s": 2.7,
+          "action": "forward",
+          "reason": "p7_1:persist(s_left_5_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 55,
+          "time_s": 2.75,
+          "action": "forward",
+          "reason": "p7_1:persist(s_left_5_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 56,
+          "time_s": 2.8,
+          "action": "forward",
+          "reason": "p7_1:lattice(fwd_30,J=0.684,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 57,
+          "time_s": 2.85,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 58,
+          "time_s": 2.9,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 59,
+          "time_s": 2.95,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 60,
+          "time_s": 3.0,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 61,
+          "time_s": 3.05,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 62,
+          "time_s": 3.1,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 63,
+          "time_s": 3.15,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 64,
+          "time_s": 3.2,
+          "action": "forward",
+          "reason": "p7_1:lattice(fwd10_right6_fwd8,J=0.509,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 65,
+          "time_s": 3.25,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd10_right6_fwd8)",
+          "body_contact": false
+        },
+        {
+          "step": 66,
+          "time_s": 3.3,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd10_right6_fwd8)",
+          "body_contact": false
+        },
+        {
+          "step": 67,
+          "time_s": 3.35,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd10_right6_fwd8)",
+          "body_contact": false
+        },
+        {
+          "step": 68,
+          "time_s": 3.4,
+          "action": "forward",
+          "reason": "p7_1:lattice(fwd10_right6_fwd8,J=0.511,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 69,
+          "time_s": 3.45,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd10_right6_fwd8)",
+          "body_contact": true
+        },
+        {
+          "step": 70,
+          "time_s": 3.5,
+          "action": "right",
+          "reason": "p7_1:lattice(s_right_11_f13_left6_f8,J=0.471,sensor_ok)",
+          "body_contact": true
+        },
+        {
+          "step": 71,
+          "time_s": 3.55,
+          "action": "right",
+          "reason": "p7_1:persist(s_right_11_f13_left6_f8)",
+          "body_contact": true
+        },
+        {
+          "step": 72,
+          "time_s": 3.6,
+          "action": "right",
+          "reason": "p7_1:persist(s_right_11_f13_left6_f8)",
+          "body_contact": true
+        },
+        {
+          "step": 73,
+          "time_s": 3.65,
+          "action": "right",
+          "reason": "p7_1:persist(s_right_11_f13_left6_f8)",
+          "body_contact": true
+        },
+        {
+          "step": 74,
+          "time_s": 3.7,
+          "action": "right",
+          "reason": "p7_1:persist(s_right_11_f13_left6_f8)",
+          "body_contact": true
+        },
+        {
+          "step": 75,
+          "time_s": 3.75,
+          "action": "right",
+          "reason": "p7_1:persist(s_right_11_f13_left6_f8)",
+          "body_contact": true
+        },
+        {
+          "step": 76,
+          "time_s": 3.8,
+          "action": "right",
+          "reason": "p7_1:persist(s_right_11_f13_left6_f8)",
+          "body_contact": true
+        },
+        {
+          "step": 77,
+          "time_s": 3.85,
+          "action": "right",
+          "reason": "p7_1:lattice(detour_right_10_fwd12,J=0.164,sensor_ok)",
+          "body_contact": true
+        },
+        {
+          "step": 78,
+          "time_s": 3.9,
+          "action": "right",
+          "reason": "p7_1:persist(detour_right_10_fwd12)",
+          "body_contact": true
+        },
+        {
+          "step": 79,
+          "time_s": 3.95,
+          "action": "right",
+          "reason": "p7_1:persist(detour_right_10_fwd12)",
+          "body_contact": true
+        },
+        {
+          "step": 80,
+          "time_s": 4.0,
+          "action": "right",
+          "reason": "p7_1:persist(detour_right_10_fwd12)",
+          "body_contact": true
+        },
+        {
+          "step": 81,
+          "time_s": 4.05,
+          "action": "right",
+          "reason": "p7_1:persist(detour_right_10_fwd12)",
+          "body_contact": true
+        },
+        {
+          "step": 82,
+          "time_s": 4.1,
+          "action": "right",
+          "reason": "p7_1:persist(detour_right_10_fwd12)",
+          "body_contact": false
+        },
+        {
+          "step": 83,
+          "time_s": 4.15,
+          "action": "right",
+          "reason": "p7_1:persist(detour_right_10_fwd12)",
+          "body_contact": false
+        },
+        {
+          "step": 84,
+          "time_s": 4.2,
+          "action": "right",
+          "reason": "p7_1:persist(detour_right_10_fwd12)",
+          "body_contact": false
+        },
+        {
+          "step": 85,
+          "time_s": 4.25,
+          "action": "right",
+          "reason": "p7_1:persist(detour_right_10_fwd12)",
+          "body_contact": false
+        },
+        {
+          "step": 86,
+          "time_s": 4.3,
+          "action": "right",
+          "reason": "p7_1:persist(detour_right_10_fwd12)",
+          "body_contact": false
+        },
+        {
+          "step": 87,
+          "time_s": 4.35,
+          "action": "forward",
+          "reason": "p7_1:persist(detour_right_10_fwd12)",
+          "body_contact": false
+        },
+        {
+          "step": 88,
+          "time_s": 4.4,
+          "action": "forward",
+          "reason": "p7_1:persist(detour_right_10_fwd12)",
+          "body_contact": false
+        },
+        {
+          "step": 89,
+          "time_s": 4.45,
+          "action": "forward",
+          "reason": "p7_1:persist(detour_right_10_fwd12)",
+          "body_contact": false
+        },
+        {
+          "step": 90,
+          "time_s": 4.5,
+          "action": "forward",
+          "reason": "p7_1:lattice(fwd_30,J=0.659,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 91,
+          "time_s": 4.55,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 92,
+          "time_s": 4.6,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 93,
+          "time_s": 4.65,
+          "action": "forward",
+          "reason": "p7_1:lattice(fwd_30,J=0.668,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 94,
+          "time_s": 4.7,
+          "action": "right",
+          "reason": "p7_1:lattice(scan_right_5,J=0.044,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 95,
+          "time_s": 4.75,
+          "action": "right",
+          "reason": "p7_1:persist(scan_right_5)",
+          "body_contact": false
+        },
+        {
+          "step": 96,
+          "time_s": 4.8,
+          "action": "right",
+          "reason": "p7_1:persist(scan_right_5)",
+          "body_contact": false
+        },
+        {
+          "step": 97,
+          "time_s": 4.85,
+          "action": "right",
+          "reason": "p7_1:persist(scan_right_5)",
+          "body_contact": false
+        },
+        {
+          "step": 98,
+          "time_s": 4.9,
+          "action": "right",
+          "reason": "p7_1:persist(scan_right_5)",
+          "body_contact": false
+        },
+        {
+          "step": 99,
+          "time_s": 4.95,
+          "action": "brake",
+          "reason": "p7_1:persist(scan_right_5)",
+          "body_contact": false
+        },
+        {
+          "step": 100,
+          "time_s": 5.0,
+          "action": "brake",
+          "reason": "p7_1:persist(scan_right_5)",
+          "body_contact": false
+        },
+        {
+          "step": 101,
+          "time_s": 5.05,
+          "action": "forward",
+          "reason": "p7_1:lattice(fwd_6,J=0.052,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 102,
+          "time_s": 5.1,
+          "action": "slow",
+          "reason": "p7_1:lattice(slow_12,J=0.048,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 103,
+          "time_s": 5.15,
+          "action": "slow",
+          "reason": "p7_1:persist(slow_12)",
+          "body_contact": false
+        },
+        {
+          "step": 104,
+          "time_s": 5.2,
+          "action": "slow",
+          "reason": "p7_1:persist(slow_12)",
+          "body_contact": false
+        },
+        {
+          "step": 105,
+          "time_s": 5.25,
+          "action": "forward",
+          "reason": "p7_1:lattice(fwd_6,J=0.175,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 106,
+          "time_s": 5.3,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_6)",
+          "body_contact": false
+        },
+        {
+          "step": 107,
+          "time_s": 5.35,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_6)",
+          "body_contact": false
+        },
+        {
+          "step": 108,
+          "time_s": 5.4,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_6)",
+          "body_contact": false
+        },
+        {
+          "step": 109,
+          "time_s": 5.45,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_6)",
+          "body_contact": false
+        },
+        {
+          "step": 110,
+          "time_s": 5.5,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_6)",
+          "body_contact": false
+        },
+        {
+          "step": 111,
+          "time_s": 5.55,
+          "action": "forward",
+          "reason": "p7_1:lattice(fwd_18,J=0.512,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 112,
+          "time_s": 5.6,
+          "action": "forward",
+          "reason": "p7_1:lattice(fwd_12,J=0.369,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 113,
+          "time_s": 5.65,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_12)",
+          "body_contact": false
+        },
+        {
+          "step": 114,
+          "time_s": 5.7,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_12)",
+          "body_contact": false
+        },
+        {
+          "step": 115,
+          "time_s": 5.75,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_12)",
+          "body_contact": false
+        },
+        {
+          "step": 116,
+          "time_s": 5.8,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_12)",
+          "body_contact": false
+        },
+        {
+          "step": 117,
+          "time_s": 5.85,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_12)",
+          "body_contact": false
+        },
+        {
+          "step": 118,
+          "time_s": 5.9,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_12)",
+          "body_contact": false
+        },
+        {
+          "step": 119,
+          "time_s": 5.95,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_12)",
+          "body_contact": false
+        }
+      ]
+    },
+    "hard_brake": {
+      "scenario": "corridor_pedestrian",
+      "x_m": 0.9738044082010028,
+      "y_m": 0.2592312736435446,
+      "dist_m": 1.0077181543797649,
+      "body_collisions": 2,
+      "whisker_contacts": 0,
+      "goal_completion": true,
+      "collision_free_goal_completion": false,
+      "collision_free_timeout": false,
+      "appropriate_abstention": false,
+      "unnecessary_abstention": false,
+      "permanent_stall": false,
+      "info_recovery_delta_u": 0.24657314013279386,
+      "path_efficiency": 0.8852767347281842,
+      "action_switches": 17,
+      "recovery_latency_steps": 5,
+      "outage_steps": 0,
+      "mode": "lattice_sensor_only",
+      "seed": 78009,
+      "suite": "known_contacts",
+      "max_steps": 120,
+      "rear_x": 0.8674,
+      "brake_ticks": 2,
+      "actions": "fffflllllffflllfffrrrrrrrrffflllllfffffffffffffflllllfffffffffffffffffrrrrrrrrrrrrrrrrrfffffffrrrrrbbfsssfffffffffffffff",
+      "ctrl_mean_ms": 14.066,
+      "ctrl_p95_ms": 31.83,
+      "ctrl_max_ms": 52.88,
+      "missed_50ms_deadlines": 1,
+      "replans": 24,
+      "layout": null,
+      "decisions": [
+        {
+          "step": 0,
+          "time_s": 0.0,
+          "action": "forward",
+          "reason": "p7_1:lattice(fwd_30,J=0.715,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 1,
+          "time_s": 0.05,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 2,
+          "time_s": 0.1,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 3,
+          "time_s": 0.15,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 4,
+          "time_s": 0.2,
+          "action": "left",
+          "reason": "p7_1:lattice(s_left_5_f13_right6_f8,J=0.712,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 5,
+          "time_s": 0.25,
+          "action": "left",
+          "reason": "p7_1:persist(s_left_5_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 6,
+          "time_s": 0.3,
+          "action": "left",
+          "reason": "p7_1:persist(s_left_5_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 7,
+          "time_s": 0.35,
+          "action": "left",
+          "reason": "p7_1:persist(s_left_5_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 8,
+          "time_s": 0.4,
+          "action": "left",
+          "reason": "p7_1:persist(s_left_5_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 9,
+          "time_s": 0.45,
+          "action": "forward",
+          "reason": "p7_1:persist(s_left_5_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 10,
+          "time_s": 0.5,
+          "action": "forward",
+          "reason": "p7_1:persist(s_left_5_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 11,
+          "time_s": 0.55,
+          "action": "forward",
+          "reason": "p7_1:persist(s_left_5_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 12,
+          "time_s": 0.6,
+          "action": "left",
+          "reason": "p7_1:lattice(s_left_5_f13_right6_f8,J=0.490,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 13,
+          "time_s": 0.65,
+          "action": "left",
+          "reason": "p7_1:persist(s_left_5_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 14,
+          "time_s": 0.7,
+          "action": "left",
+          "reason": "p7_1:persist(s_left_5_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 15,
+          "time_s": 0.75,
+          "action": "forward",
+          "reason": "p7_1:lattice(fwd_30,J=0.522,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 16,
+          "time_s": 0.8,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 17,
+          "time_s": 0.85,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 18,
+          "time_s": 0.9,
+          "action": "right",
+          "reason": "p7_1:lattice(s_right_8_f13_left6_f8,J=0.454,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 19,
+          "time_s": 0.95,
+          "action": "right",
+          "reason": "p7_1:persist(s_right_8_f13_left6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 20,
+          "time_s": 1.0,
+          "action": "right",
+          "reason": "p7_1:persist(s_right_8_f13_left6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 21,
+          "time_s": 1.05,
+          "action": "right",
+          "reason": "p7_1:persist(s_right_8_f13_left6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 22,
+          "time_s": 1.1,
+          "action": "right",
+          "reason": "p7_1:persist(s_right_8_f13_left6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 23,
+          "time_s": 1.15,
+          "action": "right",
+          "reason": "p7_1:persist(s_right_8_f13_left6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 24,
+          "time_s": 1.2,
+          "action": "right",
+          "reason": "p7_1:persist(s_right_8_f13_left6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 25,
+          "time_s": 1.25,
+          "action": "right",
+          "reason": "p7_1:persist(s_right_8_f13_left6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 26,
+          "time_s": 1.3,
+          "action": "forward",
+          "reason": "p7_1:persist(s_right_8_f13_left6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 27,
+          "time_s": 1.35,
+          "action": "forward",
+          "reason": "p7_1:persist(s_right_8_f13_left6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 28,
+          "time_s": 1.4,
+          "action": "forward",
+          "reason": "p7_1:persist(s_right_8_f13_left6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 29,
+          "time_s": 1.45,
+          "action": "left",
+          "reason": "p7_1:lattice(s_left_5_f13_right6_f8,J=0.621,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 30,
+          "time_s": 1.5,
+          "action": "left",
+          "reason": "p7_1:persist(s_left_5_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 31,
+          "time_s": 1.55,
+          "action": "left",
+          "reason": "p7_1:persist(s_left_5_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 32,
+          "time_s": 1.6,
+          "action": "left",
+          "reason": "p7_1:persist(s_left_5_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 33,
+          "time_s": 1.65,
+          "action": "left",
+          "reason": "p7_1:persist(s_left_5_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 34,
+          "time_s": 1.7,
+          "action": "forward",
+          "reason": "p7_1:persist(s_left_5_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 35,
+          "time_s": 1.75,
+          "action": "forward",
+          "reason": "p7_1:persist(s_left_5_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 36,
+          "time_s": 1.8,
+          "action": "forward",
+          "reason": "p7_1:persist(s_left_5_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 37,
+          "time_s": 1.85,
+          "action": "forward",
+          "reason": "p7_1:lattice(fwd_30,J=0.708,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 38,
+          "time_s": 1.9,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 39,
+          "time_s": 1.95,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 40,
+          "time_s": 2.0,
+          "action": "forward",
+          "reason": "p7_1:lattice(fwd_30,J=0.703,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 41,
+          "time_s": 2.05,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 42,
+          "time_s": 2.1,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 43,
+          "time_s": 2.15,
+          "action": "forward",
+          "reason": "p7_1:lattice(fwd_30,J=0.694,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 44,
+          "time_s": 2.2,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 45,
+          "time_s": 2.25,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 46,
+          "time_s": 2.3,
+          "action": "forward",
+          "reason": "p7_1:lattice(fwd_30,J=0.774,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 47,
+          "time_s": 2.35,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 48,
+          "time_s": 2.4,
+          "action": "left",
+          "reason": "p7_1:lattice(s_left_5_f13_right6_f8,J=0.600,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 49,
+          "time_s": 2.45,
+          "action": "left",
+          "reason": "p7_1:persist(s_left_5_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 50,
+          "time_s": 2.5,
+          "action": "left",
+          "reason": "p7_1:persist(s_left_5_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 51,
+          "time_s": 2.55,
+          "action": "left",
+          "reason": "p7_1:persist(s_left_5_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 52,
+          "time_s": 2.6,
+          "action": "left",
+          "reason": "p7_1:persist(s_left_5_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 53,
+          "time_s": 2.65,
+          "action": "forward",
+          "reason": "p7_1:persist(s_left_5_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 54,
+          "time_s": 2.7,
+          "action": "forward",
+          "reason": "p7_1:persist(s_left_5_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 55,
+          "time_s": 2.75,
+          "action": "forward",
+          "reason": "p7_1:persist(s_left_5_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 56,
+          "time_s": 2.8,
+          "action": "forward",
+          "reason": "p7_1:lattice(fwd_30,J=0.684,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 57,
+          "time_s": 2.85,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 58,
+          "time_s": 2.9,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 59,
+          "time_s": 2.95,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 60,
+          "time_s": 3.0,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 61,
+          "time_s": 3.05,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 62,
+          "time_s": 3.1,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 63,
+          "time_s": 3.15,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 64,
+          "time_s": 3.2,
+          "action": "forward",
+          "reason": "p7_1:lattice(fwd10_right6_fwd8,J=0.509,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 65,
+          "time_s": 3.25,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd10_right6_fwd8)",
+          "body_contact": false
+        },
+        {
+          "step": 66,
+          "time_s": 3.3,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd10_right6_fwd8)",
+          "body_contact": false
+        },
+        {
+          "step": 67,
+          "time_s": 3.35,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd10_right6_fwd8)",
+          "body_contact": false
+        },
+        {
+          "step": 68,
+          "time_s": 3.4,
+          "action": "forward",
+          "reason": "p7_1:lattice(fwd10_right6_fwd8,J=0.511,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 69,
+          "time_s": 3.45,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd10_right6_fwd8)",
+          "body_contact": true
+        },
+        {
+          "step": 70,
+          "time_s": 3.5,
+          "action": "right",
+          "reason": "p7_1:lattice(s_right_11_f13_left6_f8,J=0.471,sensor_ok)",
+          "body_contact": true
+        },
+        {
+          "step": 71,
+          "time_s": 3.55,
+          "action": "right",
+          "reason": "p7_1:persist(s_right_11_f13_left6_f8)",
+          "body_contact": true
+        },
+        {
+          "step": 72,
+          "time_s": 3.6,
+          "action": "right",
+          "reason": "p7_1:persist(s_right_11_f13_left6_f8)",
+          "body_contact": true
+        },
+        {
+          "step": 73,
+          "time_s": 3.65,
+          "action": "right",
+          "reason": "p7_1:persist(s_right_11_f13_left6_f8)",
+          "body_contact": true
+        },
+        {
+          "step": 74,
+          "time_s": 3.7,
+          "action": "right",
+          "reason": "p7_1:persist(s_right_11_f13_left6_f8)",
+          "body_contact": true
+        },
+        {
+          "step": 75,
+          "time_s": 3.75,
+          "action": "right",
+          "reason": "p7_1:persist(s_right_11_f13_left6_f8)",
+          "body_contact": true
+        },
+        {
+          "step": 76,
+          "time_s": 3.8,
+          "action": "right",
+          "reason": "p7_1:persist(s_right_11_f13_left6_f8)",
+          "body_contact": true
+        },
+        {
+          "step": 77,
+          "time_s": 3.85,
+          "action": "right",
+          "reason": "p7_1:lattice(detour_right_10_fwd12,J=0.164,sensor_ok)",
+          "body_contact": true
+        },
+        {
+          "step": 78,
+          "time_s": 3.9,
+          "action": "right",
+          "reason": "p7_1:persist(detour_right_10_fwd12)",
+          "body_contact": true
+        },
+        {
+          "step": 79,
+          "time_s": 3.95,
+          "action": "right",
+          "reason": "p7_1:persist(detour_right_10_fwd12)",
+          "body_contact": true
+        },
+        {
+          "step": 80,
+          "time_s": 4.0,
+          "action": "right",
+          "reason": "p7_1:persist(detour_right_10_fwd12)",
+          "body_contact": true
+        },
+        {
+          "step": 81,
+          "time_s": 4.05,
+          "action": "right",
+          "reason": "p7_1:persist(detour_right_10_fwd12)",
+          "body_contact": true
+        },
+        {
+          "step": 82,
+          "time_s": 4.1,
+          "action": "right",
+          "reason": "p7_1:persist(detour_right_10_fwd12)",
+          "body_contact": false
+        },
+        {
+          "step": 83,
+          "time_s": 4.15,
+          "action": "right",
+          "reason": "p7_1:persist(detour_right_10_fwd12)",
+          "body_contact": false
+        },
+        {
+          "step": 84,
+          "time_s": 4.2,
+          "action": "right",
+          "reason": "p7_1:persist(detour_right_10_fwd12)",
+          "body_contact": false
+        },
+        {
+          "step": 85,
+          "time_s": 4.25,
+          "action": "right",
+          "reason": "p7_1:persist(detour_right_10_fwd12)",
+          "body_contact": false
+        },
+        {
+          "step": 86,
+          "time_s": 4.3,
+          "action": "right",
+          "reason": "p7_1:persist(detour_right_10_fwd12)",
+          "body_contact": false
+        },
+        {
+          "step": 87,
+          "time_s": 4.35,
+          "action": "forward",
+          "reason": "p7_1:persist(detour_right_10_fwd12)",
+          "body_contact": false
+        },
+        {
+          "step": 88,
+          "time_s": 4.4,
+          "action": "forward",
+          "reason": "p7_1:persist(detour_right_10_fwd12)",
+          "body_contact": false
+        },
+        {
+          "step": 89,
+          "time_s": 4.45,
+          "action": "forward",
+          "reason": "p7_1:persist(detour_right_10_fwd12)",
+          "body_contact": false
+        },
+        {
+          "step": 90,
+          "time_s": 4.5,
+          "action": "forward",
+          "reason": "p7_1:lattice(fwd_30,J=0.659,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 91,
+          "time_s": 4.55,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 92,
+          "time_s": 4.6,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 93,
+          "time_s": 4.65,
+          "action": "forward",
+          "reason": "p7_1:lattice(fwd_30,J=0.668,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 94,
+          "time_s": 4.7,
+          "action": "right",
+          "reason": "p7_1:lattice(scan_right_5,J=0.044,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 95,
+          "time_s": 4.75,
+          "action": "right",
+          "reason": "p7_1:persist(scan_right_5)",
+          "body_contact": false
+        },
+        {
+          "step": 96,
+          "time_s": 4.8,
+          "action": "right",
+          "reason": "p7_1:persist(scan_right_5)",
+          "body_contact": false
+        },
+        {
+          "step": 97,
+          "time_s": 4.85,
+          "action": "right",
+          "reason": "p7_1:persist(scan_right_5)",
+          "body_contact": false
+        },
+        {
+          "step": 98,
+          "time_s": 4.9,
+          "action": "right",
+          "reason": "p7_1:persist(scan_right_5)",
+          "body_contact": false
+        },
+        {
+          "step": 99,
+          "time_s": 4.95,
+          "action": "brake",
+          "reason": "p7_1:persist(scan_right_5)",
+          "body_contact": false
+        },
+        {
+          "step": 100,
+          "time_s": 5.0,
+          "action": "brake",
+          "reason": "p7_1:persist(scan_right_5)",
+          "body_contact": false
+        },
+        {
+          "step": 101,
+          "time_s": 5.05,
+          "action": "forward",
+          "reason": "p7_1:lattice(fwd_6,J=0.052,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 102,
+          "time_s": 5.1,
+          "action": "slow",
+          "reason": "p7_1:lattice(slow_12,J=0.048,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 103,
+          "time_s": 5.15,
+          "action": "slow",
+          "reason": "p7_1:persist(slow_12)",
+          "body_contact": false
+        },
+        {
+          "step": 104,
+          "time_s": 5.2,
+          "action": "slow",
+          "reason": "p7_1:persist(slow_12)",
+          "body_contact": false
+        },
+        {
+          "step": 105,
+          "time_s": 5.25,
+          "action": "forward",
+          "reason": "p7_1:lattice(fwd_6,J=0.175,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 106,
+          "time_s": 5.3,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_6)",
+          "body_contact": false
+        },
+        {
+          "step": 107,
+          "time_s": 5.35,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_6)",
+          "body_contact": false
+        },
+        {
+          "step": 108,
+          "time_s": 5.4,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_6)",
+          "body_contact": false
+        },
+        {
+          "step": 109,
+          "time_s": 5.45,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_6)",
+          "body_contact": false
+        },
+        {
+          "step": 110,
+          "time_s": 5.5,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_6)",
+          "body_contact": false
+        },
+        {
+          "step": 111,
+          "time_s": 5.55,
+          "action": "forward",
+          "reason": "p7_1:lattice(fwd_18,J=0.512,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 112,
+          "time_s": 5.6,
+          "action": "forward",
+          "reason": "p7_1:lattice(fwd_12,J=0.369,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 113,
+          "time_s": 5.65,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_12)",
+          "body_contact": false
+        },
+        {
+          "step": 114,
+          "time_s": 5.7,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_12)",
+          "body_contact": false
+        },
+        {
+          "step": 115,
+          "time_s": 5.75,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_12)",
+          "body_contact": false
+        },
+        {
+          "step": 116,
+          "time_s": 5.8,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_12)",
+          "body_contact": false
+        },
+        {
+          "step": 117,
+          "time_s": 5.85,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_12)",
+          "body_contact": false
+        },
+        {
+          "step": 118,
+          "time_s": 5.9,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_12)",
+          "body_contact": false
+        },
+        {
+          "step": 119,
+          "time_s": 5.95,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_12)",
+          "body_contact": false
+        }
+      ]
+    }
+  },
+  "74007": {
+    "reference": {
+      "scenario": "warehouse_forklift_cross",
+      "x_m": 1.1290935907283803,
+      "y_m": 0.2326468118594894,
+      "dist_m": 1.1528125934826927,
+      "body_collisions": 1,
+      "whisker_contacts": 0,
+      "goal_completion": true,
+      "collision_free_goal_completion": false,
+      "collision_free_timeout": false,
+      "appropriate_abstention": false,
+      "unnecessary_abstention": false,
+      "permanent_stall": false,
+      "info_recovery_delta_u": 0.38952628644750176,
+      "path_efficiency": 0.9409113256069837,
+      "action_switches": 13,
+      "recovery_latency_steps": 8,
+      "outage_steps": 0,
+      "mode": "lattice_sensor_only",
+      "seed": 74007,
+      "suite": "known_contacts",
+      "max_steps": 120,
+      "rear_x": 1.0086,
+      "brake_ticks": 8,
+      "actions": "fffffffffffffffllllllllfffrrrrrrrrffffbbbbffbbbblllllllllllfffffffffffffffffffrrrrrrrrrrrfffrrrrrfffffffffffffffffffffff",
+      "ctrl_mean_ms": 17.453,
+      "ctrl_p95_ms": 46.256,
+      "ctrl_max_ms": 109.461,
+      "missed_50ms_deadlines": 6,
+      "replans": 20,
+      "layout": null,
+      "decisions": [
+        {
+          "step": 0,
+          "time_s": 0.0,
+          "action": "forward",
+          "reason": "p7_1:lattice(fwd_30,J=0.711,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 1,
+          "time_s": 0.05,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 2,
+          "time_s": 0.1,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 3,
+          "time_s": 0.15,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 4,
+          "time_s": 0.2,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 5,
+          "time_s": 0.25,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 6,
+          "time_s": 0.3,
+          "action": "forward",
+          "reason": "p7_1:lattice(fwd_30,J=0.903,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 7,
+          "time_s": 0.35,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 8,
+          "time_s": 0.4,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 9,
+          "time_s": 0.45,
+          "action": "forward",
+          "reason": "p7_1:lattice(fwd_30,J=0.888,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 10,
+          "time_s": 0.5,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 11,
+          "time_s": 0.55,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 12,
+          "time_s": 0.6,
+          "action": "forward",
+          "reason": "p7_1:lattice(fwd_18,J=0.603,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 13,
+          "time_s": 0.65,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_18)",
+          "body_contact": false
+        },
+        {
+          "step": 14,
+          "time_s": 0.7,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_18)",
+          "body_contact": false
+        },
+        {
+          "step": 15,
+          "time_s": 0.75,
+          "action": "left",
+          "reason": "p7_1:lattice(s_left_8_f13_right6_f8,J=0.536,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 16,
+          "time_s": 0.8,
+          "action": "left",
+          "reason": "p7_1:persist(s_left_8_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 17,
+          "time_s": 0.85,
+          "action": "left",
+          "reason": "p7_1:persist(s_left_8_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 18,
+          "time_s": 0.9,
+          "action": "left",
+          "reason": "p7_1:persist(s_left_8_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 19,
+          "time_s": 0.95,
+          "action": "left",
+          "reason": "p7_1:persist(s_left_8_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 20,
+          "time_s": 1.0,
+          "action": "left",
+          "reason": "p7_1:persist(s_left_8_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 21,
+          "time_s": 1.05,
+          "action": "left",
+          "reason": "p7_1:persist(s_left_8_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 22,
+          "time_s": 1.1,
+          "action": "left",
+          "reason": "p7_1:persist(s_left_8_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 23,
+          "time_s": 1.15,
+          "action": "forward",
+          "reason": "p7_1:persist(s_left_8_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 24,
+          "time_s": 1.2,
+          "action": "forward",
+          "reason": "p7_1:persist(s_left_8_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 25,
+          "time_s": 1.25,
+          "action": "forward",
+          "reason": "p7_1:persist(s_left_8_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 26,
+          "time_s": 1.3,
+          "action": "right",
+          "reason": "p7_1:lattice(align_right_8_fwd10,J=0.323,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 27,
+          "time_s": 1.35,
+          "action": "right",
+          "reason": "p7_1:persist(align_right_8_fwd10)",
+          "body_contact": false
+        },
+        {
+          "step": 28,
+          "time_s": 1.4,
+          "action": "right",
+          "reason": "p7_1:persist(align_right_8_fwd10)",
+          "body_contact": false
+        },
+        {
+          "step": 29,
+          "time_s": 1.45,
+          "action": "right",
+          "reason": "p7_1:persist(align_right_8_fwd10)",
+          "body_contact": false
+        },
+        {
+          "step": 30,
+          "time_s": 1.5,
+          "action": "right",
+          "reason": "p7_1:persist(align_right_8_fwd10)",
+          "body_contact": false
+        },
+        {
+          "step": 31,
+          "time_s": 1.55,
+          "action": "right",
+          "reason": "p7_1:persist(align_right_8_fwd10)",
+          "body_contact": false
+        },
+        {
+          "step": 32,
+          "time_s": 1.6,
+          "action": "right",
+          "reason": "p7_1:persist(align_right_8_fwd10)",
+          "body_contact": false
+        },
+        {
+          "step": 33,
+          "time_s": 1.65,
+          "action": "right",
+          "reason": "p7_1:persist(align_right_8_fwd10)",
+          "body_contact": false
+        },
+        {
+          "step": 34,
+          "time_s": 1.7,
+          "action": "forward",
+          "reason": "p7_1:persist(align_right_8_fwd10)",
+          "body_contact": false
+        },
+        {
+          "step": 35,
+          "time_s": 1.75,
+          "action": "forward",
+          "reason": "p7_1:persist(align_right_8_fwd10)",
+          "body_contact": false
+        },
+        {
+          "step": 36,
+          "time_s": 1.8,
+          "action": "forward",
+          "reason": "p7_1:persist(align_right_8_fwd10)",
+          "body_contact": false
+        },
+        {
+          "step": 37,
+          "time_s": 1.85,
+          "action": "forward",
+          "reason": "p7_1:lattice(fwd_6,J=0.312,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 38,
+          "time_s": 1.9,
+          "action": "brake",
+          "reason": "p7_1:lattice(hold_brake,J=0.097,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 39,
+          "time_s": 1.95,
+          "action": "brake",
+          "reason": "p7_1:persist(hold_brake)",
+          "body_contact": false
+        },
+        {
+          "step": 40,
+          "time_s": 2.0,
+          "action": "brake",
+          "reason": "p7_1:persist(hold_brake)",
+          "body_contact": false
+        },
+        {
+          "step": 41,
+          "time_s": 2.05,
+          "action": "brake",
+          "reason": "p7_1:persist(hold_brake)",
+          "body_contact": false
+        },
+        {
+          "step": 42,
+          "time_s": 2.1,
+          "action": "forward",
+          "reason": "p7_1:lattice(fwd_6,J=0.156,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 43,
+          "time_s": 2.15,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_6)",
+          "body_contact": false
+        },
+        {
+          "step": 44,
+          "time_s": 2.2,
+          "action": "brake",
+          "reason": "p7_1:lattice(hold_brake,J=0.073,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 45,
+          "time_s": 2.25,
+          "action": "brake",
+          "reason": "p7_1:persist(hold_brake)",
+          "body_contact": false
+        },
+        {
+          "step": 46,
+          "time_s": 2.3,
+          "action": "brake",
+          "reason": "p7_1:persist(hold_brake)",
+          "body_contact": false
+        },
+        {
+          "step": 47,
+          "time_s": 2.35,
+          "action": "brake",
+          "reason": "p7_1:persist(hold_brake)",
+          "body_contact": false
+        },
+        {
+          "step": 48,
+          "time_s": 2.4,
+          "action": "left",
+          "reason": "p7_1:lattice(s_left_11_f13_right6_f8,J=0.282,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 49,
+          "time_s": 2.45,
+          "action": "left",
+          "reason": "p7_1:persist(s_left_11_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 50,
+          "time_s": 2.5,
+          "action": "left",
+          "reason": "p7_1:persist(s_left_11_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 51,
+          "time_s": 2.55,
+          "action": "left",
+          "reason": "p7_1:persist(s_left_11_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 52,
+          "time_s": 2.6,
+          "action": "left",
+          "reason": "p7_1:persist(s_left_11_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 53,
+          "time_s": 2.65,
+          "action": "left",
+          "reason": "p7_1:persist(s_left_11_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 54,
+          "time_s": 2.7,
+          "action": "left",
+          "reason": "p7_1:persist(s_left_11_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 55,
+          "time_s": 2.75,
+          "action": "left",
+          "reason": "p7_1:persist(s_left_11_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 56,
+          "time_s": 2.8,
+          "action": "left",
+          "reason": "p7_1:persist(s_left_11_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 57,
+          "time_s": 2.85,
+          "action": "left",
+          "reason": "p7_1:persist(s_left_11_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 58,
+          "time_s": 2.9,
+          "action": "left",
+          "reason": "p7_1:persist(s_left_11_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 59,
+          "time_s": 2.95,
+          "action": "forward",
+          "reason": "p7_1:persist(s_left_11_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 60,
+          "time_s": 3.0,
+          "action": "forward",
+          "reason": "p7_1:persist(s_left_11_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 61,
+          "time_s": 3.05,
+          "action": "forward",
+          "reason": "p7_1:persist(s_left_11_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 62,
+          "time_s": 3.1,
+          "action": "forward",
+          "reason": "p7_1:persist(s_left_11_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 63,
+          "time_s": 3.15,
+          "action": "forward",
+          "reason": "p7_1:persist(s_left_11_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 64,
+          "time_s": 3.2,
+          "action": "forward",
+          "reason": "p7_1:persist(s_left_11_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 65,
+          "time_s": 3.25,
+          "action": "forward",
+          "reason": "p7_1:persist(s_left_11_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 66,
+          "time_s": 3.3,
+          "action": "forward",
+          "reason": "p7_1:lattice(fwd_30,J=0.546,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 67,
+          "time_s": 3.35,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 68,
+          "time_s": 3.4,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 69,
+          "time_s": 3.45,
+          "action": "forward",
+          "reason": "p7_1:lattice(fwd_30,J=0.530,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 70,
+          "time_s": 3.5,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 71,
+          "time_s": 3.55,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 72,
+          "time_s": 3.6,
+          "action": "forward",
+          "reason": "p7_1:lattice(fwd_30,J=0.493,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 73,
+          "time_s": 3.65,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 74,
+          "time_s": 3.7,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 75,
+          "time_s": 3.75,
+          "action": "forward",
+          "reason": "p7_1:lattice(fwd_30,J=0.479,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 76,
+          "time_s": 3.8,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 77,
+          "time_s": 3.85,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 78,
+          "time_s": 3.9,
+          "action": "right",
+          "reason": "p7_1:lattice(s_right_11_f13_left6_f8,J=0.411,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 79,
+          "time_s": 3.95,
+          "action": "right",
+          "reason": "p7_1:persist(s_right_11_f13_left6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 80,
+          "time_s": 4.0,
+          "action": "right",
+          "reason": "p7_1:persist(s_right_11_f13_left6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 81,
+          "time_s": 4.05,
+          "action": "right",
+          "reason": "p7_1:persist(s_right_11_f13_left6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 82,
+          "time_s": 4.1,
+          "action": "right",
+          "reason": "p7_1:persist(s_right_11_f13_left6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 83,
+          "time_s": 4.15,
+          "action": "right",
+          "reason": "p7_1:persist(s_right_11_f13_left6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 84,
+          "time_s": 4.2,
+          "action": "right",
+          "reason": "p7_1:persist(s_right_11_f13_left6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 85,
+          "time_s": 4.25,
+          "action": "right",
+          "reason": "p7_1:persist(s_right_11_f13_left6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 86,
+          "time_s": 4.3,
+          "action": "right",
+          "reason": "p7_1:persist(s_right_11_f13_left6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 87,
+          "time_s": 4.35,
+          "action": "right",
+          "reason": "p7_1:persist(s_right_11_f13_left6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 88,
+          "time_s": 4.4,
+          "action": "right",
+          "reason": "p7_1:persist(s_right_11_f13_left6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 89,
+          "time_s": 4.45,
+          "action": "forward",
+          "reason": "p7_1:persist(s_right_11_f13_left6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 90,
+          "time_s": 4.5,
+          "action": "forward",
+          "reason": "p7_1:persist(s_right_11_f13_left6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 91,
+          "time_s": 4.55,
+          "action": "forward",
+          "reason": "p7_1:persist(s_right_11_f13_left6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 92,
+          "time_s": 4.6,
+          "action": "right",
+          "reason": "p7_1:lattice(s_right_5_f13_left6_f8,J=0.606,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 93,
+          "time_s": 4.65,
+          "action": "right",
+          "reason": "p7_1:persist(s_right_5_f13_left6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 94,
+          "time_s": 4.7,
+          "action": "right",
+          "reason": "p7_1:persist(s_right_5_f13_left6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 95,
+          "time_s": 4.75,
+          "action": "right",
+          "reason": "p7_1:persist(s_right_5_f13_left6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 96,
+          "time_s": 4.8,
+          "action": "right",
+          "reason": "p7_1:persist(s_right_5_f13_left6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 97,
+          "time_s": 4.85,
+          "action": "forward",
+          "reason": "p7_1:persist(s_right_5_f13_left6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 98,
+          "time_s": 4.9,
+          "action": "forward",
+          "reason": "p7_1:persist(s_right_5_f13_left6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 99,
+          "time_s": 4.95,
+          "action": "forward",
+          "reason": "p7_1:persist(s_right_5_f13_left6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 100,
+          "time_s": 5.0,
+          "action": "forward",
+          "reason": "p7_1:lattice(fwd_30,J=0.802,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 101,
+          "time_s": 5.05,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 102,
+          "time_s": 5.1,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 103,
+          "time_s": 5.15,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 104,
+          "time_s": 5.2,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 105,
+          "time_s": 5.25,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 106,
+          "time_s": 5.3,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 107,
+          "time_s": 5.35,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 108,
+          "time_s": 5.4,
+          "action": "forward",
+          "reason": "p7_1:lattice(fwd_30,J=0.814,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 109,
+          "time_s": 5.45,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 110,
+          "time_s": 5.5,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 111,
+          "time_s": 5.55,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 112,
+          "time_s": 5.6,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": true
+        },
+        {
+          "step": 113,
+          "time_s": 5.65,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": true
+        },
+        {
+          "step": 114,
+          "time_s": 5.7,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": true
+        },
+        {
+          "step": 115,
+          "time_s": 5.75,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": true
+        },
+        {
+          "step": 116,
+          "time_s": 5.8,
+          "action": "forward",
+          "reason": "p7_1:lattice(fwd_30,J=0.849,sensor_ok)",
+          "body_contact": true
+        },
+        {
+          "step": 117,
+          "time_s": 5.85,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": true
+        },
+        {
+          "step": 118,
+          "time_s": 5.9,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": true
+        },
+        {
+          "step": 119,
+          "time_s": 5.95,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": true
+        }
+      ]
+    },
+    "hard_brake": {
+      "scenario": "warehouse_forklift_cross",
+      "x_m": 1.1290935907283803,
+      "y_m": 0.2326468118594894,
+      "dist_m": 1.1528125934826927,
+      "body_collisions": 1,
+      "whisker_contacts": 0,
+      "goal_completion": true,
+      "collision_free_goal_completion": false,
+      "collision_free_timeout": false,
+      "appropriate_abstention": false,
+      "unnecessary_abstention": false,
+      "permanent_stall": false,
+      "info_recovery_delta_u": 0.38952628644750176,
+      "path_efficiency": 0.9409113256069837,
+      "action_switches": 13,
+      "recovery_latency_steps": 8,
+      "outage_steps": 0,
+      "mode": "lattice_sensor_only",
+      "seed": 74007,
+      "suite": "known_contacts",
+      "max_steps": 120,
+      "rear_x": 1.0086,
+      "brake_ticks": 8,
+      "actions": "fffffffffffffffllllllllfffrrrrrrrrffffbbbbffbbbblllllllllllfffffffffffffffffffrrrrrrrrrrrfffrrrrrfffffffffffffffffffffff",
+      "ctrl_mean_ms": 16.162,
+      "ctrl_p95_ms": 48.603,
+      "ctrl_max_ms": 136.29,
+      "missed_50ms_deadlines": 6,
+      "replans": 20,
+      "layout": null,
+      "decisions": [
+        {
+          "step": 0,
+          "time_s": 0.0,
+          "action": "forward",
+          "reason": "p7_1:lattice(fwd_30,J=0.711,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 1,
+          "time_s": 0.05,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 2,
+          "time_s": 0.1,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 3,
+          "time_s": 0.15,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 4,
+          "time_s": 0.2,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 5,
+          "time_s": 0.25,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 6,
+          "time_s": 0.3,
+          "action": "forward",
+          "reason": "p7_1:lattice(fwd_30,J=0.903,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 7,
+          "time_s": 0.35,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 8,
+          "time_s": 0.4,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 9,
+          "time_s": 0.45,
+          "action": "forward",
+          "reason": "p7_1:lattice(fwd_30,J=0.888,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 10,
+          "time_s": 0.5,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 11,
+          "time_s": 0.55,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 12,
+          "time_s": 0.6,
+          "action": "forward",
+          "reason": "p7_1:lattice(fwd_18,J=0.603,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 13,
+          "time_s": 0.65,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_18)",
+          "body_contact": false
+        },
+        {
+          "step": 14,
+          "time_s": 0.7,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_18)",
+          "body_contact": false
+        },
+        {
+          "step": 15,
+          "time_s": 0.75,
+          "action": "left",
+          "reason": "p7_1:lattice(s_left_8_f13_right6_f8,J=0.536,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 16,
+          "time_s": 0.8,
+          "action": "left",
+          "reason": "p7_1:persist(s_left_8_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 17,
+          "time_s": 0.85,
+          "action": "left",
+          "reason": "p7_1:persist(s_left_8_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 18,
+          "time_s": 0.9,
+          "action": "left",
+          "reason": "p7_1:persist(s_left_8_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 19,
+          "time_s": 0.95,
+          "action": "left",
+          "reason": "p7_1:persist(s_left_8_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 20,
+          "time_s": 1.0,
+          "action": "left",
+          "reason": "p7_1:persist(s_left_8_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 21,
+          "time_s": 1.05,
+          "action": "left",
+          "reason": "p7_1:persist(s_left_8_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 22,
+          "time_s": 1.1,
+          "action": "left",
+          "reason": "p7_1:persist(s_left_8_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 23,
+          "time_s": 1.15,
+          "action": "forward",
+          "reason": "p7_1:persist(s_left_8_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 24,
+          "time_s": 1.2,
+          "action": "forward",
+          "reason": "p7_1:persist(s_left_8_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 25,
+          "time_s": 1.25,
+          "action": "forward",
+          "reason": "p7_1:persist(s_left_8_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 26,
+          "time_s": 1.3,
+          "action": "right",
+          "reason": "p7_1:lattice(align_right_8_fwd10,J=0.323,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 27,
+          "time_s": 1.35,
+          "action": "right",
+          "reason": "p7_1:persist(align_right_8_fwd10)",
+          "body_contact": false
+        },
+        {
+          "step": 28,
+          "time_s": 1.4,
+          "action": "right",
+          "reason": "p7_1:persist(align_right_8_fwd10)",
+          "body_contact": false
+        },
+        {
+          "step": 29,
+          "time_s": 1.45,
+          "action": "right",
+          "reason": "p7_1:persist(align_right_8_fwd10)",
+          "body_contact": false
+        },
+        {
+          "step": 30,
+          "time_s": 1.5,
+          "action": "right",
+          "reason": "p7_1:persist(align_right_8_fwd10)",
+          "body_contact": false
+        },
+        {
+          "step": 31,
+          "time_s": 1.55,
+          "action": "right",
+          "reason": "p7_1:persist(align_right_8_fwd10)",
+          "body_contact": false
+        },
+        {
+          "step": 32,
+          "time_s": 1.6,
+          "action": "right",
+          "reason": "p7_1:persist(align_right_8_fwd10)",
+          "body_contact": false
+        },
+        {
+          "step": 33,
+          "time_s": 1.65,
+          "action": "right",
+          "reason": "p7_1:persist(align_right_8_fwd10)",
+          "body_contact": false
+        },
+        {
+          "step": 34,
+          "time_s": 1.7,
+          "action": "forward",
+          "reason": "p7_1:persist(align_right_8_fwd10)",
+          "body_contact": false
+        },
+        {
+          "step": 35,
+          "time_s": 1.75,
+          "action": "forward",
+          "reason": "p7_1:persist(align_right_8_fwd10)",
+          "body_contact": false
+        },
+        {
+          "step": 36,
+          "time_s": 1.8,
+          "action": "forward",
+          "reason": "p7_1:persist(align_right_8_fwd10)",
+          "body_contact": false
+        },
+        {
+          "step": 37,
+          "time_s": 1.85,
+          "action": "forward",
+          "reason": "p7_1:lattice(fwd_6,J=0.312,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 38,
+          "time_s": 1.9,
+          "action": "brake",
+          "reason": "p7_1:lattice(hold_brake,J=0.097,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 39,
+          "time_s": 1.95,
+          "action": "brake",
+          "reason": "p7_1:persist(hold_brake)",
+          "body_contact": false
+        },
+        {
+          "step": 40,
+          "time_s": 2.0,
+          "action": "brake",
+          "reason": "p7_1:persist(hold_brake)",
+          "body_contact": false
+        },
+        {
+          "step": 41,
+          "time_s": 2.05,
+          "action": "brake",
+          "reason": "p7_1:persist(hold_brake)",
+          "body_contact": false
+        },
+        {
+          "step": 42,
+          "time_s": 2.1,
+          "action": "forward",
+          "reason": "p7_1:lattice(fwd_6,J=0.156,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 43,
+          "time_s": 2.15,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_6)",
+          "body_contact": false
+        },
+        {
+          "step": 44,
+          "time_s": 2.2,
+          "action": "brake",
+          "reason": "p7_1:lattice(hold_brake,J=0.073,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 45,
+          "time_s": 2.25,
+          "action": "brake",
+          "reason": "p7_1:persist(hold_brake)",
+          "body_contact": false
+        },
+        {
+          "step": 46,
+          "time_s": 2.3,
+          "action": "brake",
+          "reason": "p7_1:persist(hold_brake)",
+          "body_contact": false
+        },
+        {
+          "step": 47,
+          "time_s": 2.35,
+          "action": "brake",
+          "reason": "p7_1:persist(hold_brake)",
+          "body_contact": false
+        },
+        {
+          "step": 48,
+          "time_s": 2.4,
+          "action": "left",
+          "reason": "p7_1:lattice(s_left_11_f13_right6_f8,J=0.282,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 49,
+          "time_s": 2.45,
+          "action": "left",
+          "reason": "p7_1:persist(s_left_11_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 50,
+          "time_s": 2.5,
+          "action": "left",
+          "reason": "p7_1:persist(s_left_11_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 51,
+          "time_s": 2.55,
+          "action": "left",
+          "reason": "p7_1:persist(s_left_11_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 52,
+          "time_s": 2.6,
+          "action": "left",
+          "reason": "p7_1:persist(s_left_11_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 53,
+          "time_s": 2.65,
+          "action": "left",
+          "reason": "p7_1:persist(s_left_11_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 54,
+          "time_s": 2.7,
+          "action": "left",
+          "reason": "p7_1:persist(s_left_11_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 55,
+          "time_s": 2.75,
+          "action": "left",
+          "reason": "p7_1:persist(s_left_11_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 56,
+          "time_s": 2.8,
+          "action": "left",
+          "reason": "p7_1:persist(s_left_11_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 57,
+          "time_s": 2.85,
+          "action": "left",
+          "reason": "p7_1:persist(s_left_11_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 58,
+          "time_s": 2.9,
+          "action": "left",
+          "reason": "p7_1:persist(s_left_11_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 59,
+          "time_s": 2.95,
+          "action": "forward",
+          "reason": "p7_1:persist(s_left_11_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 60,
+          "time_s": 3.0,
+          "action": "forward",
+          "reason": "p7_1:persist(s_left_11_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 61,
+          "time_s": 3.05,
+          "action": "forward",
+          "reason": "p7_1:persist(s_left_11_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 62,
+          "time_s": 3.1,
+          "action": "forward",
+          "reason": "p7_1:persist(s_left_11_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 63,
+          "time_s": 3.15,
+          "action": "forward",
+          "reason": "p7_1:persist(s_left_11_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 64,
+          "time_s": 3.2,
+          "action": "forward",
+          "reason": "p7_1:persist(s_left_11_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 65,
+          "time_s": 3.25,
+          "action": "forward",
+          "reason": "p7_1:persist(s_left_11_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 66,
+          "time_s": 3.3,
+          "action": "forward",
+          "reason": "p7_1:lattice(fwd_30,J=0.546,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 67,
+          "time_s": 3.35,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 68,
+          "time_s": 3.4,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 69,
+          "time_s": 3.45,
+          "action": "forward",
+          "reason": "p7_1:lattice(fwd_30,J=0.530,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 70,
+          "time_s": 3.5,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 71,
+          "time_s": 3.55,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 72,
+          "time_s": 3.6,
+          "action": "forward",
+          "reason": "p7_1:lattice(fwd_30,J=0.493,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 73,
+          "time_s": 3.65,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 74,
+          "time_s": 3.7,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 75,
+          "time_s": 3.75,
+          "action": "forward",
+          "reason": "p7_1:lattice(fwd_30,J=0.479,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 76,
+          "time_s": 3.8,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 77,
+          "time_s": 3.85,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 78,
+          "time_s": 3.9,
+          "action": "right",
+          "reason": "p7_1:lattice(s_right_11_f13_left6_f8,J=0.411,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 79,
+          "time_s": 3.95,
+          "action": "right",
+          "reason": "p7_1:persist(s_right_11_f13_left6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 80,
+          "time_s": 4.0,
+          "action": "right",
+          "reason": "p7_1:persist(s_right_11_f13_left6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 81,
+          "time_s": 4.05,
+          "action": "right",
+          "reason": "p7_1:persist(s_right_11_f13_left6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 82,
+          "time_s": 4.1,
+          "action": "right",
+          "reason": "p7_1:persist(s_right_11_f13_left6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 83,
+          "time_s": 4.15,
+          "action": "right",
+          "reason": "p7_1:persist(s_right_11_f13_left6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 84,
+          "time_s": 4.2,
+          "action": "right",
+          "reason": "p7_1:persist(s_right_11_f13_left6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 85,
+          "time_s": 4.25,
+          "action": "right",
+          "reason": "p7_1:persist(s_right_11_f13_left6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 86,
+          "time_s": 4.3,
+          "action": "right",
+          "reason": "p7_1:persist(s_right_11_f13_left6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 87,
+          "time_s": 4.35,
+          "action": "right",
+          "reason": "p7_1:persist(s_right_11_f13_left6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 88,
+          "time_s": 4.4,
+          "action": "right",
+          "reason": "p7_1:persist(s_right_11_f13_left6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 89,
+          "time_s": 4.45,
+          "action": "forward",
+          "reason": "p7_1:persist(s_right_11_f13_left6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 90,
+          "time_s": 4.5,
+          "action": "forward",
+          "reason": "p7_1:persist(s_right_11_f13_left6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 91,
+          "time_s": 4.55,
+          "action": "forward",
+          "reason": "p7_1:persist(s_right_11_f13_left6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 92,
+          "time_s": 4.6,
+          "action": "right",
+          "reason": "p7_1:lattice(s_right_5_f13_left6_f8,J=0.606,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 93,
+          "time_s": 4.65,
+          "action": "right",
+          "reason": "p7_1:persist(s_right_5_f13_left6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 94,
+          "time_s": 4.7,
+          "action": "right",
+          "reason": "p7_1:persist(s_right_5_f13_left6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 95,
+          "time_s": 4.75,
+          "action": "right",
+          "reason": "p7_1:persist(s_right_5_f13_left6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 96,
+          "time_s": 4.8,
+          "action": "right",
+          "reason": "p7_1:persist(s_right_5_f13_left6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 97,
+          "time_s": 4.85,
+          "action": "forward",
+          "reason": "p7_1:persist(s_right_5_f13_left6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 98,
+          "time_s": 4.9,
+          "action": "forward",
+          "reason": "p7_1:persist(s_right_5_f13_left6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 99,
+          "time_s": 4.95,
+          "action": "forward",
+          "reason": "p7_1:persist(s_right_5_f13_left6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 100,
+          "time_s": 5.0,
+          "action": "forward",
+          "reason": "p7_1:lattice(fwd_30,J=0.802,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 101,
+          "time_s": 5.05,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 102,
+          "time_s": 5.1,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 103,
+          "time_s": 5.15,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 104,
+          "time_s": 5.2,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 105,
+          "time_s": 5.25,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 106,
+          "time_s": 5.3,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 107,
+          "time_s": 5.35,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 108,
+          "time_s": 5.4,
+          "action": "forward",
+          "reason": "p7_1:lattice(fwd_30,J=0.814,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 109,
+          "time_s": 5.45,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 110,
+          "time_s": 5.5,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 111,
+          "time_s": 5.55,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 112,
+          "time_s": 5.6,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": true
+        },
+        {
+          "step": 113,
+          "time_s": 5.65,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": true
+        },
+        {
+          "step": 114,
+          "time_s": 5.7,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": true
+        },
+        {
+          "step": 115,
+          "time_s": 5.75,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": true
+        },
+        {
+          "step": 116,
+          "time_s": 5.8,
+          "action": "forward",
+          "reason": "p7_1:lattice(fwd_30,J=0.849,sensor_ok)",
+          "body_contact": true
+        },
+        {
+          "step": 117,
+          "time_s": 5.85,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": true
+        },
+        {
+          "step": 118,
+          "time_s": 5.9,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": true
+        },
+        {
+          "step": 119,
+          "time_s": 5.95,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": true
+        }
+      ]
+    }
+  },
+  "75000": {
+    "reference": {
+      "scenario": "warehouse_forklift_cross",
+      "x_m": 1.0925399497384052,
+      "y_m": 0.24415781139543555,
+      "dist_m": 1.1194894276587903,
+      "body_collisions": 1,
+      "whisker_contacts": 0,
+      "goal_completion": true,
+      "collision_free_goal_completion": false,
+      "collision_free_timeout": false,
+      "appropriate_abstention": false,
+      "unnecessary_abstention": false,
+      "permanent_stall": false,
+      "info_recovery_delta_u": 0.3586625735251213,
+      "path_efficiency": 0.9104499581153377,
+      "action_switches": 12,
+      "recovery_latency_steps": 8,
+      "outage_steps": 0,
+      "mode": "lattice_sensor_only",
+      "seed": 75000,
+      "suite": "known_contacts",
+      "max_steps": 120,
+      "rear_x": 0.9719,
+      "brake_ticks": 0,
+      "actions": "ffffffffffffllllllllffffffrrrrrrrfrrrrrrrfllllllflllllllllllffffffffffffffffffffffrrrrrrrrrrrfffffffffffffffffffffffffff",
+      "ctrl_mean_ms": 21.081,
+      "ctrl_p95_ms": 81.544,
+      "ctrl_max_ms": 140.006,
+      "missed_50ms_deadlines": 11,
+      "replans": 17,
+      "layout": null,
+      "decisions": [
+        {
+          "step": 0,
+          "time_s": 0.0,
+          "action": "forward",
+          "reason": "p7_1:lattice(fwd_30,J=0.711,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 1,
+          "time_s": 0.05,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 2,
+          "time_s": 0.1,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 3,
+          "time_s": 0.15,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 4,
+          "time_s": 0.2,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 5,
+          "time_s": 0.25,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 6,
+          "time_s": 0.3,
+          "action": "forward",
+          "reason": "p7_1:lattice(fwd_30,J=0.903,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 7,
+          "time_s": 0.35,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 8,
+          "time_s": 0.4,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 9,
+          "time_s": 0.45,
+          "action": "forward",
+          "reason": "p7_1:lattice(fwd_30,J=0.888,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 10,
+          "time_s": 0.5,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 11,
+          "time_s": 0.55,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 12,
+          "time_s": 0.6,
+          "action": "left",
+          "reason": "p7_1:lattice(s_left_8_f13_right6_f8,J=0.543,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 13,
+          "time_s": 0.65,
+          "action": "left",
+          "reason": "p7_1:persist(s_left_8_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 14,
+          "time_s": 0.7,
+          "action": "left",
+          "reason": "p7_1:persist(s_left_8_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 15,
+          "time_s": 0.75,
+          "action": "left",
+          "reason": "p7_1:persist(s_left_8_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 16,
+          "time_s": 0.8,
+          "action": "left",
+          "reason": "p7_1:persist(s_left_8_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 17,
+          "time_s": 0.85,
+          "action": "left",
+          "reason": "p7_1:persist(s_left_8_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 18,
+          "time_s": 0.9,
+          "action": "left",
+          "reason": "p7_1:persist(s_left_8_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 19,
+          "time_s": 0.95,
+          "action": "left",
+          "reason": "p7_1:persist(s_left_8_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 20,
+          "time_s": 1.0,
+          "action": "forward",
+          "reason": "p7_1:persist(s_left_8_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 21,
+          "time_s": 1.05,
+          "action": "forward",
+          "reason": "p7_1:persist(s_left_8_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 22,
+          "time_s": 1.1,
+          "action": "forward",
+          "reason": "p7_1:persist(s_left_8_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 23,
+          "time_s": 1.15,
+          "action": "forward",
+          "reason": "p7_1:lattice(app3_right_7_f10,J=0.445,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 24,
+          "time_s": 1.2,
+          "action": "forward",
+          "reason": "p7_1:persist(app3_right_7_f10)",
+          "body_contact": false
+        },
+        {
+          "step": 25,
+          "time_s": 1.25,
+          "action": "forward",
+          "reason": "p7_1:persist(app3_right_7_f10)",
+          "body_contact": false
+        },
+        {
+          "step": 26,
+          "time_s": 1.3,
+          "action": "right",
+          "reason": "p7_1:persist(app3_right_7_f10)",
+          "body_contact": false
+        },
+        {
+          "step": 27,
+          "time_s": 1.35,
+          "action": "right",
+          "reason": "p7_1:persist(app3_right_7_f10)",
+          "body_contact": false
+        },
+        {
+          "step": 28,
+          "time_s": 1.4,
+          "action": "right",
+          "reason": "p7_1:persist(app3_right_7_f10)",
+          "body_contact": false
+        },
+        {
+          "step": 29,
+          "time_s": 1.45,
+          "action": "right",
+          "reason": "p7_1:persist(app3_right_7_f10)",
+          "body_contact": false
+        },
+        {
+          "step": 30,
+          "time_s": 1.5,
+          "action": "right",
+          "reason": "p7_1:persist(app3_right_7_f10)",
+          "body_contact": false
+        },
+        {
+          "step": 31,
+          "time_s": 1.55,
+          "action": "right",
+          "reason": "p7_1:persist(app3_right_7_f10)",
+          "body_contact": false
+        },
+        {
+          "step": 32,
+          "time_s": 1.6,
+          "action": "right",
+          "reason": "p7_1:persist(app3_right_7_f10)",
+          "body_contact": false
+        },
+        {
+          "step": 33,
+          "time_s": 1.65,
+          "action": "forward",
+          "reason": "p7_1:lattice(fwd_12,J=0.317,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 34,
+          "time_s": 1.7,
+          "action": "right",
+          "reason": "p7_1:lattice(detour_right_7_fwd12,J=0.213,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 35,
+          "time_s": 1.75,
+          "action": "right",
+          "reason": "p7_1:persist(detour_right_7_fwd12)",
+          "body_contact": false
+        },
+        {
+          "step": 36,
+          "time_s": 1.8,
+          "action": "right",
+          "reason": "p7_1:persist(detour_right_7_fwd12)",
+          "body_contact": false
+        },
+        {
+          "step": 37,
+          "time_s": 1.85,
+          "action": "right",
+          "reason": "p7_1:persist(detour_right_7_fwd12)",
+          "body_contact": false
+        },
+        {
+          "step": 38,
+          "time_s": 1.9,
+          "action": "right",
+          "reason": "p7_1:persist(detour_right_7_fwd12)",
+          "body_contact": false
+        },
+        {
+          "step": 39,
+          "time_s": 1.95,
+          "action": "right",
+          "reason": "p7_1:persist(detour_right_7_fwd12)",
+          "body_contact": false
+        },
+        {
+          "step": 40,
+          "time_s": 2.0,
+          "action": "right",
+          "reason": "p7_1:persist(detour_right_7_fwd12)",
+          "body_contact": false
+        },
+        {
+          "step": 41,
+          "time_s": 2.05,
+          "action": "forward",
+          "reason": "p7_1:persist(detour_right_7_fwd12)",
+          "body_contact": false
+        },
+        {
+          "step": 42,
+          "time_s": 2.1,
+          "action": "left",
+          "reason": "p7_1:lattice(align_left_6_fwd10,J=0.263,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 43,
+          "time_s": 2.15,
+          "action": "left",
+          "reason": "p7_1:persist(align_left_6_fwd10)",
+          "body_contact": false
+        },
+        {
+          "step": 44,
+          "time_s": 2.2,
+          "action": "left",
+          "reason": "p7_1:persist(align_left_6_fwd10)",
+          "body_contact": false
+        },
+        {
+          "step": 45,
+          "time_s": 2.25,
+          "action": "left",
+          "reason": "p7_1:persist(align_left_6_fwd10)",
+          "body_contact": false
+        },
+        {
+          "step": 46,
+          "time_s": 2.3,
+          "action": "left",
+          "reason": "p7_1:persist(align_left_6_fwd10)",
+          "body_contact": false
+        },
+        {
+          "step": 47,
+          "time_s": 2.35,
+          "action": "left",
+          "reason": "p7_1:persist(align_left_6_fwd10)",
+          "body_contact": false
+        },
+        {
+          "step": 48,
+          "time_s": 2.4,
+          "action": "forward",
+          "reason": "p7_1:persist(align_left_6_fwd10)",
+          "body_contact": false
+        },
+        {
+          "step": 49,
+          "time_s": 2.45,
+          "action": "left",
+          "reason": "p7_1:lattice(s_left_11_f13_right6_f8,J=0.334,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 50,
+          "time_s": 2.5,
+          "action": "left",
+          "reason": "p7_1:persist(s_left_11_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 51,
+          "time_s": 2.55,
+          "action": "left",
+          "reason": "p7_1:persist(s_left_11_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 52,
+          "time_s": 2.6,
+          "action": "left",
+          "reason": "p7_1:persist(s_left_11_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 53,
+          "time_s": 2.65,
+          "action": "left",
+          "reason": "p7_1:persist(s_left_11_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 54,
+          "time_s": 2.7,
+          "action": "left",
+          "reason": "p7_1:persist(s_left_11_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 55,
+          "time_s": 2.75,
+          "action": "left",
+          "reason": "p7_1:persist(s_left_11_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 56,
+          "time_s": 2.8,
+          "action": "left",
+          "reason": "p7_1:persist(s_left_11_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 57,
+          "time_s": 2.85,
+          "action": "left",
+          "reason": "p7_1:persist(s_left_11_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 58,
+          "time_s": 2.9,
+          "action": "left",
+          "reason": "p7_1:persist(s_left_11_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 59,
+          "time_s": 2.95,
+          "action": "left",
+          "reason": "p7_1:persist(s_left_11_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 60,
+          "time_s": 3.0,
+          "action": "forward",
+          "reason": "p7_1:persist(s_left_11_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 61,
+          "time_s": 3.05,
+          "action": "forward",
+          "reason": "p7_1:persist(s_left_11_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 62,
+          "time_s": 3.1,
+          "action": "forward",
+          "reason": "p7_1:persist(s_left_11_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 63,
+          "time_s": 3.15,
+          "action": "forward",
+          "reason": "p7_1:persist(s_left_11_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 64,
+          "time_s": 3.2,
+          "action": "forward",
+          "reason": "p7_1:persist(s_left_11_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 65,
+          "time_s": 3.25,
+          "action": "forward",
+          "reason": "p7_1:persist(s_left_11_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 66,
+          "time_s": 3.3,
+          "action": "forward",
+          "reason": "p7_1:persist(s_left_11_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 67,
+          "time_s": 3.35,
+          "action": "forward",
+          "reason": "p7_1:persist(s_left_11_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 68,
+          "time_s": 3.4,
+          "action": "forward",
+          "reason": "p7_1:lattice(fwd_30,J=0.654,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 69,
+          "time_s": 3.45,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 70,
+          "time_s": 3.5,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 71,
+          "time_s": 3.55,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 72,
+          "time_s": 3.6,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 73,
+          "time_s": 3.65,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 74,
+          "time_s": 3.7,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 75,
+          "time_s": 3.75,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 76,
+          "time_s": 3.8,
+          "action": "forward",
+          "reason": "p7_1:lattice(fwd_30,J=0.641,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 77,
+          "time_s": 3.85,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 78,
+          "time_s": 3.9,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 79,
+          "time_s": 3.95,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 80,
+          "time_s": 4.0,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 81,
+          "time_s": 4.05,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 82,
+          "time_s": 4.1,
+          "action": "right",
+          "reason": "p7_1:lattice(s_right_11_f13_left6_f8,J=0.495,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 83,
+          "time_s": 4.15,
+          "action": "right",
+          "reason": "p7_1:persist(s_right_11_f13_left6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 84,
+          "time_s": 4.2,
+          "action": "right",
+          "reason": "p7_1:persist(s_right_11_f13_left6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 85,
+          "time_s": 4.25,
+          "action": "right",
+          "reason": "p7_1:persist(s_right_11_f13_left6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 86,
+          "time_s": 4.3,
+          "action": "right",
+          "reason": "p7_1:persist(s_right_11_f13_left6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 87,
+          "time_s": 4.35,
+          "action": "right",
+          "reason": "p7_1:persist(s_right_11_f13_left6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 88,
+          "time_s": 4.4,
+          "action": "right",
+          "reason": "p7_1:persist(s_right_11_f13_left6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 89,
+          "time_s": 4.45,
+          "action": "right",
+          "reason": "p7_1:persist(s_right_11_f13_left6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 90,
+          "time_s": 4.5,
+          "action": "right",
+          "reason": "p7_1:persist(s_right_11_f13_left6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 91,
+          "time_s": 4.55,
+          "action": "right",
+          "reason": "p7_1:persist(s_right_11_f13_left6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 92,
+          "time_s": 4.6,
+          "action": "right",
+          "reason": "p7_1:persist(s_right_11_f13_left6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 93,
+          "time_s": 4.65,
+          "action": "forward",
+          "reason": "p7_1:persist(s_right_11_f13_left6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 94,
+          "time_s": 4.7,
+          "action": "forward",
+          "reason": "p7_1:persist(s_right_11_f13_left6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 95,
+          "time_s": 4.75,
+          "action": "forward",
+          "reason": "p7_1:persist(s_right_11_f13_left6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 96,
+          "time_s": 4.8,
+          "action": "forward",
+          "reason": "p7_1:lattice(fwd_30,J=0.819,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 97,
+          "time_s": 4.85,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 98,
+          "time_s": 4.9,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 99,
+          "time_s": 4.95,
+          "action": "forward",
+          "reason": "p7_1:lattice(fwd_30,J=0.823,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 100,
+          "time_s": 5.0,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 101,
+          "time_s": 5.05,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 102,
+          "time_s": 5.1,
+          "action": "forward",
+          "reason": "p7_1:lattice(fwd_30,J=0.825,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 103,
+          "time_s": 5.15,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 104,
+          "time_s": 5.2,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 105,
+          "time_s": 5.25,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 106,
+          "time_s": 5.3,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 107,
+          "time_s": 5.35,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 108,
+          "time_s": 5.4,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 109,
+          "time_s": 5.45,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 110,
+          "time_s": 5.5,
+          "action": "forward",
+          "reason": "p7_1:lattice(fwd_30,J=0.832,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 111,
+          "time_s": 5.55,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 112,
+          "time_s": 5.6,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": true
+        },
+        {
+          "step": 113,
+          "time_s": 5.65,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": true
+        },
+        {
+          "step": 114,
+          "time_s": 5.7,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": true
+        },
+        {
+          "step": 115,
+          "time_s": 5.75,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": true
+        },
+        {
+          "step": 116,
+          "time_s": 5.8,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": true
+        },
+        {
+          "step": 117,
+          "time_s": 5.85,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": true
+        },
+        {
+          "step": 118,
+          "time_s": 5.9,
+          "action": "forward",
+          "reason": "p7_1:lattice(fwd_30,J=0.844,sensor_ok)",
+          "body_contact": true
+        },
+        {
+          "step": 119,
+          "time_s": 5.95,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": true
+        }
+      ]
+    },
+    "hard_brake": {
+      "scenario": "warehouse_forklift_cross",
+      "x_m": 1.0925399497384052,
+      "y_m": 0.24415781139543555,
+      "dist_m": 1.1194894276587903,
+      "body_collisions": 1,
+      "whisker_contacts": 0,
+      "goal_completion": true,
+      "collision_free_goal_completion": false,
+      "collision_free_timeout": false,
+      "appropriate_abstention": false,
+      "unnecessary_abstention": false,
+      "permanent_stall": false,
+      "info_recovery_delta_u": 0.3586625735251213,
+      "path_efficiency": 0.9104499581153377,
+      "action_switches": 12,
+      "recovery_latency_steps": 8,
+      "outage_steps": 0,
+      "mode": "lattice_sensor_only",
+      "seed": 75000,
+      "suite": "known_contacts",
+      "max_steps": 120,
+      "rear_x": 0.9719,
+      "brake_ticks": 0,
+      "actions": "ffffffffffffllllllllffffffrrrrrrrfrrrrrrrfllllllflllllllllllffffffffffffffffffffffrrrrrrrrrrrfffffffffffffffffffffffffff",
+      "ctrl_mean_ms": 19.086,
+      "ctrl_p95_ms": 42.766,
+      "ctrl_max_ms": 180.517,
+      "missed_50ms_deadlines": 6,
+      "replans": 17,
+      "layout": null,
+      "decisions": [
+        {
+          "step": 0,
+          "time_s": 0.0,
+          "action": "forward",
+          "reason": "p7_1:lattice(fwd_30,J=0.711,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 1,
+          "time_s": 0.05,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 2,
+          "time_s": 0.1,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 3,
+          "time_s": 0.15,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 4,
+          "time_s": 0.2,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 5,
+          "time_s": 0.25,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 6,
+          "time_s": 0.3,
+          "action": "forward",
+          "reason": "p7_1:lattice(fwd_30,J=0.903,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 7,
+          "time_s": 0.35,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 8,
+          "time_s": 0.4,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 9,
+          "time_s": 0.45,
+          "action": "forward",
+          "reason": "p7_1:lattice(fwd_30,J=0.888,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 10,
+          "time_s": 0.5,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 11,
+          "time_s": 0.55,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 12,
+          "time_s": 0.6,
+          "action": "left",
+          "reason": "p7_1:lattice(s_left_8_f13_right6_f8,J=0.543,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 13,
+          "time_s": 0.65,
+          "action": "left",
+          "reason": "p7_1:persist(s_left_8_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 14,
+          "time_s": 0.7,
+          "action": "left",
+          "reason": "p7_1:persist(s_left_8_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 15,
+          "time_s": 0.75,
+          "action": "left",
+          "reason": "p7_1:persist(s_left_8_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 16,
+          "time_s": 0.8,
+          "action": "left",
+          "reason": "p7_1:persist(s_left_8_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 17,
+          "time_s": 0.85,
+          "action": "left",
+          "reason": "p7_1:persist(s_left_8_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 18,
+          "time_s": 0.9,
+          "action": "left",
+          "reason": "p7_1:persist(s_left_8_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 19,
+          "time_s": 0.95,
+          "action": "left",
+          "reason": "p7_1:persist(s_left_8_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 20,
+          "time_s": 1.0,
+          "action": "forward",
+          "reason": "p7_1:persist(s_left_8_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 21,
+          "time_s": 1.05,
+          "action": "forward",
+          "reason": "p7_1:persist(s_left_8_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 22,
+          "time_s": 1.1,
+          "action": "forward",
+          "reason": "p7_1:persist(s_left_8_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 23,
+          "time_s": 1.15,
+          "action": "forward",
+          "reason": "p7_1:lattice(app3_right_7_f10,J=0.445,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 24,
+          "time_s": 1.2,
+          "action": "forward",
+          "reason": "p7_1:persist(app3_right_7_f10)",
+          "body_contact": false
+        },
+        {
+          "step": 25,
+          "time_s": 1.25,
+          "action": "forward",
+          "reason": "p7_1:persist(app3_right_7_f10)",
+          "body_contact": false
+        },
+        {
+          "step": 26,
+          "time_s": 1.3,
+          "action": "right",
+          "reason": "p7_1:persist(app3_right_7_f10)",
+          "body_contact": false
+        },
+        {
+          "step": 27,
+          "time_s": 1.35,
+          "action": "right",
+          "reason": "p7_1:persist(app3_right_7_f10)",
+          "body_contact": false
+        },
+        {
+          "step": 28,
+          "time_s": 1.4,
+          "action": "right",
+          "reason": "p7_1:persist(app3_right_7_f10)",
+          "body_contact": false
+        },
+        {
+          "step": 29,
+          "time_s": 1.45,
+          "action": "right",
+          "reason": "p7_1:persist(app3_right_7_f10)",
+          "body_contact": false
+        },
+        {
+          "step": 30,
+          "time_s": 1.5,
+          "action": "right",
+          "reason": "p7_1:persist(app3_right_7_f10)",
+          "body_contact": false
+        },
+        {
+          "step": 31,
+          "time_s": 1.55,
+          "action": "right",
+          "reason": "p7_1:persist(app3_right_7_f10)",
+          "body_contact": false
+        },
+        {
+          "step": 32,
+          "time_s": 1.6,
+          "action": "right",
+          "reason": "p7_1:persist(app3_right_7_f10)",
+          "body_contact": false
+        },
+        {
+          "step": 33,
+          "time_s": 1.65,
+          "action": "forward",
+          "reason": "p7_1:lattice(fwd_12,J=0.317,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 34,
+          "time_s": 1.7,
+          "action": "right",
+          "reason": "p7_1:lattice(detour_right_7_fwd12,J=0.213,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 35,
+          "time_s": 1.75,
+          "action": "right",
+          "reason": "p7_1:persist(detour_right_7_fwd12)",
+          "body_contact": false
+        },
+        {
+          "step": 36,
+          "time_s": 1.8,
+          "action": "right",
+          "reason": "p7_1:persist(detour_right_7_fwd12)",
+          "body_contact": false
+        },
+        {
+          "step": 37,
+          "time_s": 1.85,
+          "action": "right",
+          "reason": "p7_1:persist(detour_right_7_fwd12)",
+          "body_contact": false
+        },
+        {
+          "step": 38,
+          "time_s": 1.9,
+          "action": "right",
+          "reason": "p7_1:persist(detour_right_7_fwd12)",
+          "body_contact": false
+        },
+        {
+          "step": 39,
+          "time_s": 1.95,
+          "action": "right",
+          "reason": "p7_1:persist(detour_right_7_fwd12)",
+          "body_contact": false
+        },
+        {
+          "step": 40,
+          "time_s": 2.0,
+          "action": "right",
+          "reason": "p7_1:persist(detour_right_7_fwd12)",
+          "body_contact": false
+        },
+        {
+          "step": 41,
+          "time_s": 2.05,
+          "action": "forward",
+          "reason": "p7_1:persist(detour_right_7_fwd12)",
+          "body_contact": false
+        },
+        {
+          "step": 42,
+          "time_s": 2.1,
+          "action": "left",
+          "reason": "p7_1:lattice(align_left_6_fwd10,J=0.263,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 43,
+          "time_s": 2.15,
+          "action": "left",
+          "reason": "p7_1:persist(align_left_6_fwd10)",
+          "body_contact": false
+        },
+        {
+          "step": 44,
+          "time_s": 2.2,
+          "action": "left",
+          "reason": "p7_1:persist(align_left_6_fwd10)",
+          "body_contact": false
+        },
+        {
+          "step": 45,
+          "time_s": 2.25,
+          "action": "left",
+          "reason": "p7_1:persist(align_left_6_fwd10)",
+          "body_contact": false
+        },
+        {
+          "step": 46,
+          "time_s": 2.3,
+          "action": "left",
+          "reason": "p7_1:persist(align_left_6_fwd10)",
+          "body_contact": false
+        },
+        {
+          "step": 47,
+          "time_s": 2.35,
+          "action": "left",
+          "reason": "p7_1:persist(align_left_6_fwd10)",
+          "body_contact": false
+        },
+        {
+          "step": 48,
+          "time_s": 2.4,
+          "action": "forward",
+          "reason": "p7_1:persist(align_left_6_fwd10)",
+          "body_contact": false
+        },
+        {
+          "step": 49,
+          "time_s": 2.45,
+          "action": "left",
+          "reason": "p7_1:lattice(s_left_11_f13_right6_f8,J=0.334,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 50,
+          "time_s": 2.5,
+          "action": "left",
+          "reason": "p7_1:persist(s_left_11_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 51,
+          "time_s": 2.55,
+          "action": "left",
+          "reason": "p7_1:persist(s_left_11_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 52,
+          "time_s": 2.6,
+          "action": "left",
+          "reason": "p7_1:persist(s_left_11_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 53,
+          "time_s": 2.65,
+          "action": "left",
+          "reason": "p7_1:persist(s_left_11_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 54,
+          "time_s": 2.7,
+          "action": "left",
+          "reason": "p7_1:persist(s_left_11_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 55,
+          "time_s": 2.75,
+          "action": "left",
+          "reason": "p7_1:persist(s_left_11_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 56,
+          "time_s": 2.8,
+          "action": "left",
+          "reason": "p7_1:persist(s_left_11_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 57,
+          "time_s": 2.85,
+          "action": "left",
+          "reason": "p7_1:persist(s_left_11_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 58,
+          "time_s": 2.9,
+          "action": "left",
+          "reason": "p7_1:persist(s_left_11_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 59,
+          "time_s": 2.95,
+          "action": "left",
+          "reason": "p7_1:persist(s_left_11_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 60,
+          "time_s": 3.0,
+          "action": "forward",
+          "reason": "p7_1:persist(s_left_11_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 61,
+          "time_s": 3.05,
+          "action": "forward",
+          "reason": "p7_1:persist(s_left_11_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 62,
+          "time_s": 3.1,
+          "action": "forward",
+          "reason": "p7_1:persist(s_left_11_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 63,
+          "time_s": 3.15,
+          "action": "forward",
+          "reason": "p7_1:persist(s_left_11_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 64,
+          "time_s": 3.2,
+          "action": "forward",
+          "reason": "p7_1:persist(s_left_11_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 65,
+          "time_s": 3.25,
+          "action": "forward",
+          "reason": "p7_1:persist(s_left_11_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 66,
+          "time_s": 3.3,
+          "action": "forward",
+          "reason": "p7_1:persist(s_left_11_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 67,
+          "time_s": 3.35,
+          "action": "forward",
+          "reason": "p7_1:persist(s_left_11_f13_right6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 68,
+          "time_s": 3.4,
+          "action": "forward",
+          "reason": "p7_1:lattice(fwd_30,J=0.654,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 69,
+          "time_s": 3.45,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 70,
+          "time_s": 3.5,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 71,
+          "time_s": 3.55,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 72,
+          "time_s": 3.6,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 73,
+          "time_s": 3.65,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 74,
+          "time_s": 3.7,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 75,
+          "time_s": 3.75,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 76,
+          "time_s": 3.8,
+          "action": "forward",
+          "reason": "p7_1:lattice(fwd_30,J=0.641,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 77,
+          "time_s": 3.85,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 78,
+          "time_s": 3.9,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 79,
+          "time_s": 3.95,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 80,
+          "time_s": 4.0,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 81,
+          "time_s": 4.05,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 82,
+          "time_s": 4.1,
+          "action": "right",
+          "reason": "p7_1:lattice(s_right_11_f13_left6_f8,J=0.495,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 83,
+          "time_s": 4.15,
+          "action": "right",
+          "reason": "p7_1:persist(s_right_11_f13_left6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 84,
+          "time_s": 4.2,
+          "action": "right",
+          "reason": "p7_1:persist(s_right_11_f13_left6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 85,
+          "time_s": 4.25,
+          "action": "right",
+          "reason": "p7_1:persist(s_right_11_f13_left6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 86,
+          "time_s": 4.3,
+          "action": "right",
+          "reason": "p7_1:persist(s_right_11_f13_left6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 87,
+          "time_s": 4.35,
+          "action": "right",
+          "reason": "p7_1:persist(s_right_11_f13_left6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 88,
+          "time_s": 4.4,
+          "action": "right",
+          "reason": "p7_1:persist(s_right_11_f13_left6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 89,
+          "time_s": 4.45,
+          "action": "right",
+          "reason": "p7_1:persist(s_right_11_f13_left6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 90,
+          "time_s": 4.5,
+          "action": "right",
+          "reason": "p7_1:persist(s_right_11_f13_left6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 91,
+          "time_s": 4.55,
+          "action": "right",
+          "reason": "p7_1:persist(s_right_11_f13_left6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 92,
+          "time_s": 4.6,
+          "action": "right",
+          "reason": "p7_1:persist(s_right_11_f13_left6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 93,
+          "time_s": 4.65,
+          "action": "forward",
+          "reason": "p7_1:persist(s_right_11_f13_left6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 94,
+          "time_s": 4.7,
+          "action": "forward",
+          "reason": "p7_1:persist(s_right_11_f13_left6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 95,
+          "time_s": 4.75,
+          "action": "forward",
+          "reason": "p7_1:persist(s_right_11_f13_left6_f8)",
+          "body_contact": false
+        },
+        {
+          "step": 96,
+          "time_s": 4.8,
+          "action": "forward",
+          "reason": "p7_1:lattice(fwd_30,J=0.819,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 97,
+          "time_s": 4.85,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 98,
+          "time_s": 4.9,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 99,
+          "time_s": 4.95,
+          "action": "forward",
+          "reason": "p7_1:lattice(fwd_30,J=0.823,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 100,
+          "time_s": 5.0,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 101,
+          "time_s": 5.05,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 102,
+          "time_s": 5.1,
+          "action": "forward",
+          "reason": "p7_1:lattice(fwd_30,J=0.825,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 103,
+          "time_s": 5.15,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 104,
+          "time_s": 5.2,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 105,
+          "time_s": 5.25,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 106,
+          "time_s": 5.3,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 107,
+          "time_s": 5.35,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 108,
+          "time_s": 5.4,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 109,
+          "time_s": 5.45,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 110,
+          "time_s": 5.5,
+          "action": "forward",
+          "reason": "p7_1:lattice(fwd_30,J=0.832,sensor_ok)",
+          "body_contact": false
+        },
+        {
+          "step": 111,
+          "time_s": 5.55,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": false
+        },
+        {
+          "step": 112,
+          "time_s": 5.6,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": true
+        },
+        {
+          "step": 113,
+          "time_s": 5.65,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": true
+        },
+        {
+          "step": 114,
+          "time_s": 5.7,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": true
+        },
+        {
+          "step": 115,
+          "time_s": 5.75,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": true
+        },
+        {
+          "step": 116,
+          "time_s": 5.8,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": true
+        },
+        {
+          "step": 117,
+          "time_s": 5.85,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": true
+        },
+        {
+          "step": 118,
+          "time_s": 5.9,
+          "action": "forward",
+          "reason": "p7_1:lattice(fwd_30,J=0.844,sensor_ok)",
+          "body_contact": true
+        },
+        {
+          "step": 119,
+          "time_s": 5.95,
+          "action": "forward",
+          "reason": "p7_1:persist(fwd_30)",
+          "body_contact": true
+        }
+      ]
+    }
+  }
+}

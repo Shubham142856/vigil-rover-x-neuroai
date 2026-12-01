@@ -1,0 +1,430 @@
+[
+  {
+    "path": "VIGIL_NEURO_FINAL/audit_unfiltered_connectome.py",
+    "sha256": "3dcd80cebf8a7dcbe74f0cfa74414ddfc6699d1b54a6f92081643139179a17a9"
+  },
+  {
+    "path": "VIGIL_NEURO_FINAL/baseline_policy.py",
+    "sha256": "2c6d3e4eade0a5e036c0d236572881fab8017bfc5d118e279e9b259322a0b646"
+  },
+  {
+    "path": "VIGIL_NEURO_FINAL/blindspot_dataset.py",
+    "sha256": "3001d7c56d2e8820d659c7b382ee0f3afc2a3cc4aca050041eb3559ceb11cac8"
+  },
+  {
+    "path": "VIGIL_NEURO_FINAL/branch_rollout.py",
+    "sha256": "dcd11102ec4c6617b824dc0aed7ec10a0dfbc3a26cc3a8236fb0295af446895e"
+  },
+  {
+    "path": "VIGIL_NEURO_FINAL/build_connectome.py",
+    "sha256": "3ef90f732d35616b69760745fdf4b4bae69c92c8319d3c5de88039e8425ac2df"
+  },
+  {
+    "path": "VIGIL_NEURO_FINAL/camera_compass.py",
+    "sha256": "74f0d337cb854d862fe01473a3944b7d15b6619556df112157a1459ef1752931"
+  },
+  {
+    "path": "VIGIL_NEURO_FINAL/camera_escape.py",
+    "sha256": "17661f17ec237ca6f2cc3803ceb8bd2caf22deb2f54f60f65ff39d3d2078ca73"
+  },
+  {
+    "path": "VIGIL_NEURO_FINAL/check_octave_reference.py",
+    "sha256": "9641034c079d3905f9b4abe0a2ed736541521eb42f8ef59bc0ba1a63304ba118"
+  },
+  {
+    "path": "VIGIL_NEURO_FINAL/chicane_studio_case.py",
+    "sha256": "6f6d17c9a450c103366653b331d0f70f53167340818e345c7f01bef71a74185f"
+  },
+  {
+    "path": "VIGIL_NEURO_FINAL/circuit_response.py",
+    "sha256": "47fac73a50b591df2ad2ee8bf5a73747151f507cad69ccbcf9a82388a1067007"
+  },
+  {
+    "path": "VIGIL_NEURO_FINAL/closed_loop_benchmark.py",
+    "sha256": "07fa69e636723ef6a57cbceeb818d04c8c01d739915b46d22b33ef007aea631d"
+  },
+  {
+    "path": "VIGIL_NEURO_FINAL/compass_benchmark.py",
+    "sha256": "a10e403303992eead30a8fed3ad036c77c5472dfd669e20145a104f74ad1cc1d"
+  },
+  {
+    "path": "VIGIL_NEURO_FINAL/escape_probe.py",
+    "sha256": "f6822c81b8350c77b1e9feff818c494305875749f4ee44a9408f26d021e3e584"
+  },
+  {
+    "path": "VIGIL_NEURO_FINAL/evaluation_metrics_v2.py",
+    "sha256": "21d301e2f3f9cf3af58aa9e4602e3b74d240da74ad70871ca2434910412cb65f"
+  },
+  {
+    "path": "VIGIL_NEURO_FINAL/extract_graph.py",
+    "sha256": "a1a0dc7044c0f369d9994c8b3c96730d725a7ca9222a691f0b220654a6320ccc"
+  },
+  {
+    "path": "VIGIL_NEURO_FINAL/footprint_turn_checker.py",
+    "sha256": "51a1efe2ef048d6b1541398f322c08ca63d3b21be711204a389cb45e6b8e1e55"
+  },
+  {
+    "path": "VIGIL_NEURO_FINAL/graph_controls.py",
+    "sha256": "325991d0ca7a15f10e42f0ca2353a70eb46077ba7312f050db52ef9cbce3e423"
+  },
+  {
+    "path": "VIGIL_NEURO_FINAL/ground_range_estimator.py",
+    "sha256": "80d5be4f54dc882876b7ce9f7fbf6c08ea5fa2a4c41020ecfb24bd84a177b6fc"
+  },
+  {
+    "path": "VIGIL_NEURO_FINAL/hardware_interface.py",
+    "sha256": "da3086de4e8e69fa389a7ece6c300da9a73d4b47ee2882f1e71b61c3914c155a"
+  },
+  {
+    "path": "VIGIL_NEURO_FINAL/heading_memory.py",
+    "sha256": "b3221d1a3cc5af893c007a2110384b05c4b95cf88b1200a9ab6dd8b1873922ad"
+  },
+  {
+    "path": "VIGIL_NEURO_FINAL/motion_lattice_planner.py",
+    "sha256": "bb209246efcddfd959a6e1034ee8d0ff3a31572a33382f68a52f2750afb665af"
+  },
+  {
+    "path": "VIGIL_NEURO_FINAL/p5_causal_ablation.py",
+    "sha256": "8e5305518774beb91cbc8c75ca30ab425b3dec03d8f89b976b4ea4e9dd242b2d"
+  },
+  {
+    "path": "VIGIL_NEURO_FINAL/p6_closed_loop_pilot.py",
+    "sha256": "27b6dc4136a8f858b850ae9be9b1725517689701252160d7f6378befd523f425"
+  },
+  {
+    "path": "VIGIL_NEURO_FINAL/p69_bio_diagnostics.py",
+    "sha256": "0c2de8c2bf048e63da5a56c3b9caacf1ff83e9324280f421c870df3587f7ffa0"
+  },
+  {
+    "path": "VIGIL_NEURO_FINAL/p69_dataset_audit.py",
+    "sha256": "390350abb243bd942ff7512f4ccd6f5e41be8da4fd899b18bfe5701d93656b53"
+  },
+  {
+    "path": "VIGIL_NEURO_FINAL/p69_matched_eval.py",
+    "sha256": "6d17543b2137f301c8eaa9e3adf065249b8c4a5961b3bf364a182f346c90d7d6"
+  },
+  {
+    "path": "VIGIL_NEURO_FINAL/p69_targeted_dataset.py",
+    "sha256": "8ae493c176875eb869f59630c53a9e8f22e5a5f424a36d4be385c34bf429abec"
+  },
+  {
+    "path": "VIGIL_NEURO_FINAL/p698_development_checks.py",
+    "sha256": "1222a2f119b58eb193f851371a750f8f53a3e3913e01d20fd335a83aae36f7d7"
+  },
+  {
+    "path": "VIGIL_NEURO_FINAL/p698_replay.py",
+    "sha256": "0f5430ac8cb35dbfcb2cfaf5ad9c491b2d0ed63f48281938428cf3bf7584b859"
+  },
+  {
+    "path": "VIGIL_NEURO_FINAL/p698_turn_comparison.py",
+    "sha256": "503b94702b9b7495ba5d526c1f0499037a175fa7cc3aa14eee6f3ebc0bed20f0"
+  },
+  {
+    "path": "VIGIL_NEURO_FINAL/p699_forklift_diagnosis.py",
+    "sha256": "fb8b9b4adc25a3f1b0a7b8231b00a5a463726fdef95db09f4213b116b1344e7f"
+  },
+  {
+    "path": "VIGIL_NEURO_FINAL/p699_pilot_data.py",
+    "sha256": "e5d5fe375c6f41e20bb52edba9d589743dcf6381b702c945ec2c1ed314ebf30b"
+  },
+  {
+    "path": "VIGIL_NEURO_FINAL/p699_pilot_eval.py",
+    "sha256": "73ffc2618bd5f58f476346c1bdebce86d395d6e1eff9da31555ebf3457dff9a0"
+  },
+  {
+    "path": "VIGIL_NEURO_FINAL/p699_pilot_report.py",
+    "sha256": "572476e48f2dcb40ffe7b57336e80a31561967caa2f812c5cc45e24e7198416a"
+  },
+  {
+    "path": "VIGIL_NEURO_FINAL/p699_refresh_trial.py",
+    "sha256": "42bc5fc5c65bb37f924d172542f1ba42097fc0df2b36dea32df3d5b5a2cc9e2b"
+  },
+  {
+    "path": "VIGIL_NEURO_FINAL/p700_bypass_check.py",
+    "sha256": "8ef4f6c0ca83aa84ab876abfd3ba43f89af23afcd3edda0c657dcecdbc1d7caf"
+  },
+  {
+    "path": "VIGIL_NEURO_FINAL/p700_closed_loop_labels.py",
+    "sha256": "8c8c45c84bce76d1f781ecaacb0a2f4a98d56d5c9e7e82c75e892dc72336359b"
+  },
+  {
+    "path": "VIGIL_NEURO_FINAL/p700_kaggle_stage.py",
+    "sha256": "5d6f87d1aa0f8453e7989b30c9e60c37d6fab7749b272f961981f7e0b5d52847"
+  },
+  {
+    "path": "VIGIL_NEURO_FINAL/p700_report.py",
+    "sha256": "250f875d834ebb2963d9ef540dad5e278158e31dcbd1157569c6b4d206a16a6c"
+  },
+  {
+    "path": "VIGIL_NEURO_FINAL/p700_threat_loop_trial.py",
+    "sha256": "cbfad75929727f3273c0f12f638a61bfff63f43220720541ddd082f7c0997e3a"
+  },
+  {
+    "path": "VIGIL_NEURO_FINAL/p710_audit_observability.py",
+    "sha256": "1c4adf5f6c640cdf91227bd853771fc08d0a49d0fe2ddccbe42c2f33fe7bd4b5"
+  },
+  {
+    "path": "VIGIL_NEURO_FINAL/p710_collect_bio_dataset.py",
+    "sha256": "520d4073387ad493a24d5af04486d462126c2ca9e94e827813b843f400742397"
+  },
+  {
+    "path": "VIGIL_NEURO_FINAL/p710_generalization_eval.py",
+    "sha256": "b426aa786ef9f656a0906b870328efea8e6c64e32bb02bfb1a326c65f164a795"
+  },
+  {
+    "path": "VIGIL_NEURO_FINAL/p710_matched_eval.py",
+    "sha256": "eebc5840928a72aae1deaf52b70d5f1005c6972fde6d9c2cd25cc8dcececb6b2"
+  },
+  {
+    "path": "VIGIL_NEURO_FINAL/p710_studio.py",
+    "sha256": "1786e60a7b6954187b54f305732dd951818ebd9c3d9182ab706b5025400db169"
+  },
+  {
+    "path": "VIGIL_NEURO_FINAL/pilot_dataset_v3.py",
+    "sha256": "5b395409a5cdb121c53e3e67900fa6866117cd5c51cb6f15d42292f9276109c2"
+  },
+  {
+    "path": "VIGIL_NEURO_FINAL/pilot_train_v3.py",
+    "sha256": "75c3b2941a1d11f190e36d249c23b94a5d2fdf850146cad85a8d8e244da9bcb4"
+  },
+  {
+    "path": "VIGIL_NEURO_FINAL/real_sensor_model.py",
+    "sha256": "6b7b2cec37ac1e7ca9b8fac372065abd41268e7cc1e75405114643c60c0de3e0"
+  },
+  {
+    "path": "VIGIL_NEURO_FINAL/real_world_env.py",
+    "sha256": "71067538cff3e4c1d2588ee1fbcba9e200fde77550fcbf61274c0f46d01ae5f0"
+  },
+  {
+    "path": "VIGIL_NEURO_FINAL/recovery_policy.py",
+    "sha256": "7117d6978827b1020870e677757ee482ceb17110514461b69f02804a4dfd6ca1"
+  },
+  {
+    "path": "VIGIL_NEURO_FINAL/research_studio.py",
+    "sha256": "87b5425eeb7b8744010013a53f4029841454ed4ac4878d7304e9cb72e7a5c335"
+  },
+  {
+    "path": "VIGIL_NEURO_FINAL/rover_sim.py",
+    "sha256": "18b354706ce9b41fdb6a20e1cdadee476216cc5e3d4d9c716f2a781c8e36a738"
+  },
+  {
+    "path": "VIGIL_NEURO_FINAL/safety_arbitrator_v2.py",
+    "sha256": "1ee08ba3b30003ae92909c5762f331ae844936393344456965ddf30d46bcba92"
+  },
+  {
+    "path": "VIGIL_NEURO_FINAL/scale_dataset.py",
+    "sha256": "49031fe4d7ed86499eecdc01e85f57452d867258868b33503ed3cad4931c5ea1"
+  },
+  {
+    "path": "VIGIL_NEURO_FINAL/scientific_validation.py",
+    "sha256": "58d74205dcc552f37f23ba47ecb1173edab83e0613a210fa3a439cc87dfab7a0"
+  },
+  {
+    "path": "VIGIL_NEURO_FINAL/sensor_occupancy_map.py",
+    "sha256": "25e95f558889636f0735f5eebb9d1c65ce0e479f3c353e1c59a463ecf021fe4d"
+  },
+  {
+    "path": "VIGIL_NEURO_FINAL/spatial_belief_v2.py",
+    "sha256": "68ef40e1868a946485983b5f6b706ceb6a2709b0fc57788ec3cc8eae21256b1e"
+  },
+  {
+    "path": "VIGIL_NEURO_FINAL/t4_t5_vision.py",
+    "sha256": "9be5335bae22b28bc8734a3875754215b31e05f64c57e66756f509cf4878a922"
+  },
+  {
+    "path": "VIGIL_NEURO_FINAL/test_audit_unfiltered.py",
+    "sha256": "4e5270856eda45cd5514bc88ea221dd295ae7f7aad4630661f121d01cf3e816d"
+  },
+  {
+    "path": "VIGIL_NEURO_FINAL/test_blindspot_dataset.py",
+    "sha256": "13a0ccd24b3c66093921b7549ef230f94d0644a513b02a841e38b0a8fdbc6675"
+  },
+  {
+    "path": "VIGIL_NEURO_FINAL/test_branch_rollout.py",
+    "sha256": "b549bd7f9eec200576416c99401c2eabac2d7e97f1e32e9298d8998590977151"
+  },
+  {
+    "path": "VIGIL_NEURO_FINAL/test_camera_compass.py",
+    "sha256": "09b0014cc87265ce45be7e326aab7ce1fe368db6d9e4b325e7dd46e900286248"
+  },
+  {
+    "path": "VIGIL_NEURO_FINAL/test_camera_escape.py",
+    "sha256": "5eb382e2a670568707f16b9a8dd0c004ccbdc2c9fd5dc01e2982f5f28f76b535"
+  },
+  {
+    "path": "VIGIL_NEURO_FINAL/test_circuit_response.py",
+    "sha256": "8ac60770118169d82615c3f388a7b4408dd62a0a06ff1b97bc8df16a078212f5"
+  },
+  {
+    "path": "VIGIL_NEURO_FINAL/test_closed_loop_benchmark.py",
+    "sha256": "082b8db603e1aef8c8464e6ffd51aec5b04fa0bdb79427861d22a51ef512c022"
+  },
+  {
+    "path": "VIGIL_NEURO_FINAL/test_compass_benchmark.py",
+    "sha256": "f23bd95af218c8993bb7173f6061cf07e8193f6e596bbd9d121b7fb9ed280926"
+  },
+  {
+    "path": "VIGIL_NEURO_FINAL/test_escape_probe.py",
+    "sha256": "12a0f77d76562cee840ecf9520666608591e887db9f17e7c8ea2e9b4d634a2fd"
+  },
+  {
+    "path": "VIGIL_NEURO_FINAL/test_extract.py",
+    "sha256": "b4643db7953447b3a06bd5a44dcf87e59d591d401a4774c44109a91a53dd109b"
+  },
+  {
+    "path": "VIGIL_NEURO_FINAL/test_graph_controls.py",
+    "sha256": "d1bdaba6ea8cfe8db5a40fd13f2588b0ecd708af1d072a67dffe55a8cd94710f"
+  },
+  {
+    "path": "VIGIL_NEURO_FINAL/test_heading_memory.py",
+    "sha256": "2abad7f578e8027b9a8d264b5447e0d0ea56dba8ba13abf8a3859800896a9140"
+  },
+  {
+    "path": "VIGIL_NEURO_FINAL/test_kaggle_training.py",
+    "sha256": "39b8f35f3c5ef0c381236a280540d4753d66c52c8ae4c7c400a0960b2f8d09c3"
+  },
+  {
+    "path": "VIGIL_NEURO_FINAL/test_latency_budget.py",
+    "sha256": "60fe688194dabfa3185e1a58fdf30bcebbe229702c1bf0fbc46db62d08024bf9"
+  },
+  {
+    "path": "VIGIL_NEURO_FINAL/test_p5_safety_arbitration.py",
+    "sha256": "6a37a2cb37a1ebd75ff1f3e76d63bedd02bf9e709d10249aa73faa64e61a764c"
+  },
+  {
+    "path": "VIGIL_NEURO_FINAL/test_p6_closed_loop_pilot.py",
+    "sha256": "bd525664d5e091863e0105b1f8b2e2415866902b6c609d7154e2b3f492631848"
+  },
+  {
+    "path": "VIGIL_NEURO_FINAL/test_p6_ground_range_braking.py",
+    "sha256": "32c07612d911c54c24ad5b024678dbee68ea0e6bb6c114d08a1368f5b3f2be29"
+  },
+  {
+    "path": "VIGIL_NEURO_FINAL/test_p6_pilot_dataset.py",
+    "sha256": "b793fe9a5a5d59e262d827a057259a55674d9c5d2f498637b6451bb5e8745a1c"
+  },
+  {
+    "path": "VIGIL_NEURO_FINAL/test_p69_bio_diagnostics.py",
+    "sha256": "66406a4a389eaaa05242acb7dbc17143010a6aca991f935fa56aad40efe3d2c1"
+  },
+  {
+    "path": "VIGIL_NEURO_FINAL/test_p69_heading_and_protection.py",
+    "sha256": "1fcdd859f737dbd29d34d7fdff07cc9783fca51f70cfb208f6590ad4f5b9cbac"
+  },
+  {
+    "path": "VIGIL_NEURO_FINAL/test_p69_matched_eval.py",
+    "sha256": "95680235503a97fdbe95a1fc67ec8f3028d83bdb7ebd6b86a3d3de3549d7da33"
+  },
+  {
+    "path": "VIGIL_NEURO_FINAL/test_p69_targeted_dataset.py",
+    "sha256": "540a30ef45e6794af2e7bb9cd0270c5531f5e89bf99534c52b6eeaeeed2681fa"
+  },
+  {
+    "path": "VIGIL_NEURO_FINAL/test_p710_navigation.py",
+    "sha256": "b3a411f3faef3cf87df50e4833b7c0446b70a7d96f62aa4d611d60b2a84250cb"
+  },
+  {
+    "path": "VIGIL_NEURO_FINAL/test_pilot_train_v3.py",
+    "sha256": "23e8efa32f1ded5a5c23b042551cf4462ea7114275e996a07ca08c71f5ee6e31"
+  },
+  {
+    "path": "VIGIL_NEURO_FINAL/test_policy.py",
+    "sha256": "9638a4ec8ad5c6961839a6c374f36009ed91cd8dea85973b22d8338379f38871"
+  },
+  {
+    "path": "VIGIL_NEURO_FINAL/test_real_world_env.py",
+    "sha256": "0cd511d15c71fc7310f099878d6f10768985200ca9c22010dbb049c56d6e4f60"
+  },
+  {
+    "path": "VIGIL_NEURO_FINAL/test_recoverability_v2.py",
+    "sha256": "c0b0fe247c7815ab8ce3544fd99dd368b254696ac2236b406ebf593718fcdf7a"
+  },
+  {
+    "path": "VIGIL_NEURO_FINAL/test_recovery_policy.py",
+    "sha256": "0ecad8288543d89df90f63a245d88b46d4e7a9b9e7285df9b7974bec423530d5"
+  },
+  {
+    "path": "VIGIL_NEURO_FINAL/test_research_studio.py",
+    "sha256": "22eef79f02db6686a795ffa42d99643045b3a23ddd5b1fc8fff6d3c1c15892e4"
+  },
+  {
+    "path": "VIGIL_NEURO_FINAL/test_rover_sim.py",
+    "sha256": "c00e7f29e8a033b2d6b884faa8cde45316aa6032fc8e44e5c67804c91860a520"
+  },
+  {
+    "path": "VIGIL_NEURO_FINAL/test_scale_dataset.py",
+    "sha256": "d4e5c77c7679d5d486f3a90e30d91d2932da390923d288dbec8170e1e4381ec9"
+  },
+  {
+    "path": "VIGIL_NEURO_FINAL/test_scientific_validation.py",
+    "sha256": "b9e102036f2d806a31978e06c675b0382d6d586817d5ed57a9a784171a11913a"
+  },
+  {
+    "path": "VIGIL_NEURO_FINAL/test_t4_t5_vision.py",
+    "sha256": "b7e2f7c060d93207c201d8e5a03f720c34071fb05c429c9338bad715361d6327"
+  },
+  {
+    "path": "VIGIL_NEURO_FINAL/test_vision_benchmark.py",
+    "sha256": "9f79cf10525ad1910fe9edbe2ecd55e67e04371340ed0c1d605ababa0e38bd48"
+  },
+  {
+    "path": "VIGIL_NEURO_FINAL/vision_assay.py",
+    "sha256": "ec7fc6af8d4a980416f850db3ccfebade3e480a4bbbe07d247bef4e144fa4969"
+  },
+  {
+    "path": "VIGIL_NEURO_FINAL/vision_benchmark.py",
+    "sha256": "6bcab3966e37066114468dd36fdf31a87c1dec3c69570096c4a73f3d332e7fa6"
+  },
+  {
+    "path": "runs/p710-nav/matched_eval_all_120t.json",
+    "sha256": "455d0438acdc30918434ba63ef202e5feabcc47d58e2cd956468477b2e3e83be"
+  },
+  {
+    "path": "runs/p710-nav/matched_eval_all_80t.json",
+    "sha256": "735db37486398573ecc22149f07605f86a8fe785a63c97b3c17fa21df7e912af"
+  },
+  {
+    "path": "runs/p710-nav/matched_eval_final_120t.json",
+    "sha256": "f52921c8265dc71fa1e61e46f312fe17eca5231333ffba2b1b91d2f83689fd3e"
+  },
+  {
+    "path": "runs/p710-nav/matched_eval_final_80t.json",
+    "sha256": "91fd6a69d664457480ba12137b568f9128aed607cbd3d2d00ed942c64ffef8b8"
+  },
+  {
+    "path": "runs/p710-nav/matched_eval_gpu_retrained_80t.json",
+    "sha256": "752479d35dbf2b58c39da18debe9c39ebf1702eddb69cb15643e3690d39f957b"
+  },
+  {
+    "path": "runs/p710-nav/task1_audit.json",
+    "sha256": "33c2ce4b42d0582775c56f5f30a93b98d425b35e878a6b2d461d09696e499636"
+  },
+  {
+    "path": "runs/p710-nav/task10_generalization_base.json",
+    "sha256": "b2759a0d1171fdd03c3631fb79989b8f96e95e6eb677cd70ad9f8823362b015d"
+  },
+  {
+    "path": "runs/p710-nav/task10_generalization_gpu.json",
+    "sha256": "4ce46776409694b4b335c54a96bd2ee9d8761bc50b54dc632bf788e38254097a"
+  },
+  {
+    "path": "runs/p710-nav/task2_observability.json",
+    "sha256": "eadce7d1d0c3137eaab9d4d0738bb839ec8751599bbd38f555f863ffedb2841d"
+  },
+  {
+    "path": "runs/p710-nav/task3_representation_comparison.json",
+    "sha256": "18fdd1ce9f0bb599820d177c7f93e25ca200735c63c6b92a6c7136944cfa7c58"
+  },
+  {
+    "path": "runs/p710-nav/task6_persistence_check.json",
+    "sha256": "d323369b86c25b40034e306f38523e16d9ff5f5f8290e96cfee6048663dce61d"
+  },
+  {
+    "path": "runs/p710-gpu/out/p710_weights.npz",
+    "sha256": "615e13970a95036ff38569f34d1a85d6797fc9d01f170c12d09c28118f0a9305"
+  },
+  {
+    "path": "runs/p700-threat-loop/gpu/p700_weights.npz",
+    "sha256": "b299df9be4bf60a2936690125389d0e4318ae0a2086df10c00ae75e4615c79ab"
+  }
+]

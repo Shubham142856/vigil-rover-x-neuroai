@@ -1,0 +1,104 @@
+{
+ "MotionLatticePlanner": {
+  "episode": {
+   "scenario": "warehouse_forklift_cross",
+   "x_m": 0.009962198757456471,
+   "y_m": -3.486081863157376e-06,
+   "dist_m": 0.009962199367400454,
+   "body_collisions": 0,
+   "whisker_contacts": 0,
+   "goal_completion": false,
+   "collision_free_goal_completion": false,
+   "collision_free_timeout": false,
+   "appropriate_abstention": false,
+   "unnecessary_abstention": false,
+   "permanent_stall": true,
+   "info_recovery_delta_u": 0.0,
+   "path_efficiency": 0.008301832297880393,
+   "action_switches": 0,
+   "recovery_latency_steps": 0,
+   "outage_steps": 0,
+   "mode": "lattice_sensor_only",
+   "seed": 74007,
+   "suite": "tick_profile",
+   "max_steps": 1,
+   "rear_x": -0.0902,
+   "brake_ticks": 0,
+   "actions": "f",
+   "ctrl_mean_ms": 66.921,
+   "ctrl_p95_ms": 66.921,
+   "ctrl_max_ms": 66.921,
+   "missed_50ms_deadlines": 1,
+   "replans": 1,
+   "layout": null
+  },
+  "ticks": [
+   {
+    "tick": 0,
+    "wall_ms": 66.8367,
+    "thread_cpu_ms": 46.875,
+    "stages_ms": {
+     "integrity": 0.2912,
+     "vision": 0.8865,
+     "ground_range": 7.6037,
+     "belief": 6.2526,
+     "occupancy": 22.4202,
+     "planner": 25.6967
+    },
+    "action": "forward",
+    "reason": "p7_1:lattice(fwd_30,J=0.711,sensor_ok)"
+   }
+  ]
+ },
+ "MotionConfirmedPlanner": {
+  "episode": {
+   "scenario": "warehouse_forklift_cross",
+   "x_m": 0.009962198757456471,
+   "y_m": -3.486081863157376e-06,
+   "dist_m": 0.009962199367400454,
+   "body_collisions": 0,
+   "whisker_contacts": 0,
+   "goal_completion": false,
+   "collision_free_goal_completion": false,
+   "collision_free_timeout": false,
+   "appropriate_abstention": false,
+   "unnecessary_abstention": false,
+   "permanent_stall": true,
+   "info_recovery_delta_u": 0.0,
+   "path_efficiency": 0.008301832297880393,
+   "action_switches": 0,
+   "recovery_latency_steps": 0,
+   "outage_steps": 0,
+   "mode": "lattice_sensor_only",
+   "seed": 74007,
+   "suite": "tick_profile",
+   "max_steps": 1,
+   "rear_x": -0.0902,
+   "brake_ticks": 0,
+   "actions": "f",
+   "ctrl_mean_ms": 54.988,
+   "ctrl_p95_ms": 54.988,
+   "ctrl_max_ms": 54.988,
+   "missed_50ms_deadlines": 1,
+   "replans": 1,
+   "layout": null
+  },
+  "ticks": [
+   {
+    "tick": 0,
+    "wall_ms": 54.9125,
+    "thread_cpu_ms": 31.25,
+    "stages_ms": {
+     "integrity": 0.2175,
+     "vision": 0.842,
+     "ground_range": 3.131,
+     "belief": 5.092,
+     "occupancy": 9.0106,
+     "planner": 32.0036
+    },
+    "action": "forward",
+    "reason": "p7_1:lattice(fwd_30,J=0.711,sensor_ok)"
+   }
+  ]
+ }
+}

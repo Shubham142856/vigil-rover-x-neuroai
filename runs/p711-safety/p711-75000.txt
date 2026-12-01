@@ -1,0 +1,96 @@
+         304019 function calls (303864 primitive calls) in 63.973 seconds
+
+   Ordered by: cumulative time
+   List reduced from 579 to 40 due to restriction <40>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1    0.022    0.022   63.974   63.974 p710_matched_eval.py:71(run_matched_episode)
+      120    0.120    0.001   57.928    0.483 real_world_env.py:635(step)
+      851    0.025    0.000   19.557    0.023 {built-in method builtins.any}
+     2880    0.026    0.000   19.532    0.007 real_world_env.py:659(<genexpr>)
+     2160   19.505    0.009   19.505    0.009 {built-in method pybullet.getContactPoints}
+     1143    0.024    0.000   10.409    0.009 real_world_env.py:529(pose)
+     1143   10.374    0.009   10.374    0.009 {built-in method pybullet.getBasePositionAndOrientation}
+      782    7.597    0.010    7.597    0.010 {built-in method pybullet.getBaseVelocity}
+      720    6.947    0.010    6.947    0.010 {built-in method pybullet.stepSimulation}
+      720    6.363    0.009    6.363    0.009 {built-in method pybullet.resetBaseVelocity}
+      241    0.018    0.000    5.347    0.022 real_world_env.py:533(whiskers)
+      121    0.018    0.000    4.310    0.036 real_world_env.py:580(_update_camera)
+       61    0.049    0.001    4.276    0.070 real_world_env.py:555(render)
+      241    2.643    0.011    2.643    0.011 {built-in method pybullet.rayTestBatch}
+      121    0.010    0.000    2.517    0.021 real_world_env.py:608(observe)
+       61    1.827    0.030    1.827    0.030 {built-in method pybullet.getCameraImage}
+       60    0.006    0.000    1.717    0.029 t4_t5_vision.py:237(step)
+      120    0.239    0.002    1.672    0.014 t4_t5_vision.py:123(update)
+      120    0.003    0.000    1.422    0.012 p711_crossing.py:96(step)
+       61    0.397    0.007    1.197    0.020 real_sensor_model.py:138(camera)
+      236    0.011    0.000    1.178    0.005 t4_t5_vision.py:250(<lambda>)
+      236    0.882    0.004    1.167    0.005 t4_t5_vision.py:37(warp_rotation_homography)
+      120    0.005    0.000    0.945    0.008 p711_safety.py:16(step)
+      120    0.002    0.000    0.943    0.008 real_world_env.py:108(update)
+      120    0.940    0.008    0.940    0.008 {built-in method pybullet.resetBasePositionAndOrientation}
+      103    0.040    0.000    0.931    0.009 motion_lattice_planner.py:264(step)
+      120    0.169    0.001    0.930    0.008 spatial_belief_v2.py:150(update)
+       60    0.239    0.004    0.795    0.013 ground_range_estimator.py:27(estimate_ground_contact_clearance)
+      345    0.008    0.000    0.724    0.002 _function_base_impl.py:3815(_ureduce)
+       61    0.003    0.000    0.683    0.011 real_world_env.py:572(_angular_velocity)
+       61    0.672    0.011    0.682    0.011 real_sensor_model.py:125(_bilinear)
+      120    0.115    0.001    0.680    0.006 sensor_occupancy_map.py:174(update)
+     2212    0.483    0.000    0.677    0.000 _methods.py:115(_mean)
+      662    0.110    0.000    0.614    0.001 fromnumeric.py:3699(mean)
+      112    0.001    0.000    0.486    0.004 _function_base_impl.py:3902(median)
+      112    0.006    0.000    0.483    0.004 _function_base_impl.py:3991(_median)
+      120    0.002    0.000    0.474    0.004 p711_crossing.py:131(crossing)
+      120    0.002    0.000    0.472    0.004 p711_crossing.py:121(crossing)
+       19    0.291    0.015    0.450    0.024 sensor_occupancy_map.py:382(evaluate_batch)
+      180    0.253    0.001    0.429    0.002 p711_crossing.py:13(ground_observation)
+
+
+         304019 function calls (303864 primitive calls) in 63.973 seconds
+
+   Ordered by: internal time
+   List reduced from 579 to 40 due to restriction <40>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+     2160   19.505    0.009   19.505    0.009 {built-in method pybullet.getContactPoints}
+     1143   10.374    0.009   10.374    0.009 {built-in method pybullet.getBasePositionAndOrientation}
+      782    7.597    0.010    7.597    0.010 {built-in method pybullet.getBaseVelocity}
+      720    6.947    0.010    6.947    0.010 {built-in method pybullet.stepSimulation}
+      720    6.363    0.009    6.363    0.009 {built-in method pybullet.resetBaseVelocity}
+      241    2.643    0.011    2.643    0.011 {built-in method pybullet.rayTestBatch}
+       61    1.827    0.030    1.827    0.030 {built-in method pybullet.getCameraImage}
+      120    0.940    0.008    0.940    0.008 {built-in method pybullet.resetBasePositionAndOrientation}
+      236    0.882    0.004    1.167    0.005 t4_t5_vision.py:37(warp_rotation_homography)
+       61    0.672    0.011    0.682    0.011 real_sensor_model.py:125(_bilinear)
+     2212    0.483    0.000    0.677    0.000 _methods.py:115(_mean)
+       61    0.397    0.007    1.197    0.020 real_sensor_model.py:138(camera)
+    12196    0.306    0.000    0.306    0.000 {method 'reduce' of 'numpy.ufunc' objects}
+       19    0.291    0.015    0.450    0.024 sensor_occupancy_map.py:382(evaluate_batch)
+     4002    0.270    0.000    0.270    0.000 {method 'astype' of 'numpy.ndarray' objects}
+      180    0.253    0.001    0.429    0.002 p711_crossing.py:13(ground_observation)
+       60    0.239    0.004    0.795    0.013 ground_range_estimator.py:27(estimate_ground_contact_clearance)
+      120    0.239    0.002    1.672    0.014 t4_t5_vision.py:123(update)
+       52    0.212    0.004    0.412    0.008 p710_audit_observability.py:24(detect_column_ground_points)
+      120    0.169    0.001    0.930    0.008 spatial_belief_v2.py:150(update)
+     3654    0.147    0.000    0.164    0.000 _methods.py:96(_clip)
+     6811    0.139    0.000    0.139    0.000 spatial_belief_v2.py:25(_wrap_angle)
+       81    0.129    0.002    0.170    0.002 sensor_occupancy_map.py:571(_evaluate_one)
+      120    0.120    0.001   57.928    0.483 real_world_env.py:635(step)
+      120    0.115    0.001    0.680    0.006 sensor_occupancy_map.py:174(update)
+       61    0.114    0.002    0.214    0.004 compass_benchmark.py:107(<listcomp>)
+      662    0.110    0.000    0.614    0.001 fromnumeric.py:3699(mean)
+      233    0.095    0.000    0.224    0.001 _function_base_impl.py:4714(_quantile)
+     1044    0.081    0.000    0.112    0.000 motion_lattice_planner.py:182(_score_candidate)
+      100    0.075    0.001    0.185    0.002 sensor_occupancy_map.py:345(_prepare_grid)
+      180    0.073    0.000    0.118    0.001 _measurements.py:43(label)
+      237    0.070    0.000    0.104    0.000 _index_tricks_impl.py:146(__getitem__)
+  980/860    0.065    0.000    0.084    0.000 numeric.py:1230(roll)
+       91    0.050    0.001    0.103    0.001 sensor_occupancy_map.py:156(_mark_rays_free_batch)
+      121    0.050    0.000    0.080    0.001 _methods.py:148(_var)
+     2333    0.049    0.000    0.055    0.000 _methods.py:73(_count_reduce_items)
+        5    0.049    0.010    0.049    0.010 {built-in method pybullet.createMultiBody}
+       61    0.049    0.001    4.276    0.070 real_world_env.py:555(render)
+    14955    0.048    0.000    0.048    0.000 {built-in method builtins.round}
+     3654    0.046    0.000    0.279    0.000 fromnumeric.py:2207(clip)
+
+
