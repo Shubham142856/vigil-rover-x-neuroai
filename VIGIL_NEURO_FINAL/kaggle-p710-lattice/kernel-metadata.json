@@ -1,0 +1,13 @@
+{
+  "id": "shubhamraikwar142/vigil-rover-x-p710-lattice-bio",
+  "title": "Vigil Rover X P710 Lattice Bio",
+  "code_file": "train_p710.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": false,
+  "dataset_sources": ["shubhamraikwar142/vigil-rover-x-p710-bio-input"],
+  "competition_sources": [],
+  "kernel_sources": []
+}

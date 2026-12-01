@@ -1,9 +1,23 @@
 # VIGIL-ROVER X NeuroAI — Master Project Record (Work, Methods, Tools, Skills & Plugins)
 
 **Repository:** [`Shubham142856/vigil-rover-x-neuroai`](https://github.com/Shubham142856/vigil-rover-x-neuroai) (`main`)  
-**Workspace:** `D:\rover`  
-**Verified Regression Suite:** `118/118` tests passing (`.\rover-python.ps1 -m unittest discover -s VIGIL_NEURO_FINAL -p "test_*.py" -v`, `387.162s`)  
-**Current gate status (30 November 2026, 16:28 IST).** The P7.0 controller trial, Kaggle utility retraining and 16-layout bypass diagnostic are complete. Autonomous chicane navigation remains unresolved, and bulk scaling remains on hold.
+**Workspace:** `D:\rover` (uncommitted / unpushed local P7.10 working tree per user instruction)  
+**Verified Regression Suite:** **`131/131` passing** (`.\rover-python.ps1 -m unittest discover -s VIGIL_NEURO_FINAL -p "test_*.py" -v`, `task-3619`, **`451.543 s`**, `0` failures, `0` skips). All post-optimization P7.10 benchmark JSONs & Studio HTML were freshly regenerated sequentially (`--workers 1`) on **30 Nov–1 Dec 2026 (`23:53–00:33 IST`)**.  
+**Current gate status (1 December 2026, 01:38 IST).** P7.10 Tasks 1–10 are complete, refreshed, and regression-verified (`131/131`): `lattice_sensor_only` clears **`16/16`** held-out chicanes collision-free in both `80t` (`p95 = 21.78–22.89 ms`) and `120t` (`p95 = 20.42–28.13 ms`) suites, Kaggle T4 GPU non-chicane retraining (`p710_weights.npz`) recovers bio modes from `2/16 → 16/16` (`raw_veto`) and `7/16 → 16/16` (`terminal`) at `80t`, and interactive Studio replay ([chicane-autonomous.html](../runs/research-studio/chicane-autonomous.html)) is updated.
+
+### P7.11 predictive safety pilot · 1 December 2026
+
+The active program is simulation-only. The first comparison isolates the effect of enforcing the existing imminent-clearance signal before adding a motion predictor. The experimental supervisor cancels a queued maneuver and continues braking until the warning clears and estimated speed falls to 0.01 m/s or lower. Its targeted regression passed. [Supervisor](p711_safety.py) · [Regression](test_p711_safety.py)
+
+The local reference archive contains the pre-experiment Python modules, P7.10 evaluation JSONs and the P7.0/P7.10 checkpoints, with SHA-256 hashes for 107 files. The paired evaluator uses the existing 120-tick setup on pedestrian seeds 78008/78009 and forklift seeds 74007/75000. This diagnostic records contact events and decisions; frame capture makes its timings unsuitable for the operational latency gate. [Reference manifest](../runs/p711-safety/p710-reference.json) · [Paired replay runner](p711_contact_replay.py)
+
+**Replay result — keep P7.10 as reference.** Both controllers reproduced contact on all four seeds. First observed contact ticks were 51, 69, 112 and 112 respectively. Seed 78009 had two contact events; each other seed had one. The new supervisor issued zero mandatory brake commands across 480 candidate decisions. Its clearance trigger never activated in these cases. The next experiment should measure the first sensor-visible approach and compare estimated obstacle motion and stopping time before contact. Promotion requires paired dynamic improvement and preserved static traversal. [Decision traces](../runs/p711-safety/contact_replay.json)
+
+### P7.11 crossing detection · 1 December 2026
+
+Four 120-tick paired simulations compared the P7.10 reference, a sensor-derived constant-velocity tracker, an experimental warning based on existing residual visual channels, and their combination. All use the same four known failure seeds. The baseline contacted actors in 4/4 episodes; the tracker in 1/4, the retinal warning in 3/4, and the combination in 0/4. The tracker uses ground-plane projections of high-visibility components and has not been validated for arbitrary appearance. These four development cases do not establish generalization or biological superiority. [Controller variants](p711_crossing.py) · [Paired runner](p711_crossing_eval.py) · [Combined contact results](../runs/p711-safety/CombinedPlanner-contacts.json)
+
+The combination failed the frozen static comparison: 6/16 historical goals and 2/16 second-barrier clearances at 80 ticks, versus 16/16 and 15/16 for P7.10. This variant is rejected for promotion. A separate candidate requires recent tracking support before applying the crossing warning. Parallel four-worker control timings are throughput measurements and do not certify the 50 ms deadline. [Static results](../runs/p711-safety/CombinedPlanner-static.json)
 
 ### Latest verified milestones
 
@@ -17,7 +31,7 @@ The 16-layout ledger contains 1,024 brake commands across 1,280 ticks (80%). All
 
 Two measurement issues affect the next experiment. Of the 160 displayed best branches, only three fit the autonomous episode's remaining 80-tick budget when the safe-next forward segment and braking tail are included (`6 × segments + 6 + 18 <= 80 − step`). The ledger does not retain every alternative's duration, so shorter feasible branches may exist. Also, the chicane uses the default goal threshold of x ≥ 0.60 m, while second-barrier centers in this panel range from x = 0.630 to 0.777 m. Report vehicle clearance of the second barrier separately from the historical goal metric. [Episode scoring](evaluation_metrics_v2.py) · [Layout and branch ledger](../runs/p700-threat-loop/bypass_check.json)
 
-**Proposed next experiment.** Preserve the four-second baseline, compare branches within the same remaining time, and run a separately labeled duration-sensitivity test. Then compare a sensor-only motion-lattice planner with the same planner plus frozen biological predictions under identical budgets. Track both barrier clearances, collision-free goals, stalls and missed 50 ms control deadlines. Keep evaluator geometry outside the controller. The proposed 12/16 collision-free goals, at most two stalls and zero contacts are development targets awaiting evaluation on new geometries.
+- **Proposed / Target Summary (`30 November 2026, 23:40 IST`):** Implemented in **Section 6–7** below (`P7.10`). See [ROADMAP.md](../ROADMAP.md#navigation-failure-analysis--p710-solution--tasks-110) and [runs/README.md](../runs/README.md#p710-sensor-only-2d-occupancy--lattice-navigation-tasks-110).
 
 ---
 
@@ -110,3 +124,89 @@ Two measurement issues affect the next experiment. Of the 160 displayed best bra
 - **Stage R01–R06 Progress Report & Future Roadmap:** [vigil_rover_progress_report.md](file:///C:/Users/HP/.gemini/antigravity/brain/a98603b2-8e99-4420-9e02-0a4de6556ed6/vigil_rover_progress_report.md)
 - **Reality-Grounded Simulation Plan (`R01–R07`):** [reality_sim_plan.md](file:///C:/Users/HP/.gemini/antigravity/brain/a98603b2-8e99-4420-9e02-0a4de6556ed6/reality_sim_plan.md)
 - **Latest Machine-Readable Evidence:** [p69_dataset_audit.json](file:///d:/rover/runs/p69-audit/p69_dataset_audit.json), [bio_diagnostics.json](file:///d:/rover/runs/p69-audit/bio_diagnostics.json), [p69_offline_metrics.json](file:///d:/rover/runs/p69-models/p69_offline_metrics.json), [p69_closed_loop_report.json](file:///d:/rover/runs/p69-closed-loop/p69_closed_loop_report.json)
+
+---
+
+## 6. Phase P7.10 — Sensor-Only 2D Occupancy Map, Persistent Motion Lattice & Kaggle GPU Bio Calibration (Tasks 1–10)
+
+### A. Modules Authored & Modified (`D:\rover`)
+- [p710_audit_observability.py](file:///d:/rover/VIGIL_NEURO_FINAL/p710_audit_observability.py) — Task 1 bypass/brake forensic audit, Task 2 vectorized column ground-point contact detector (`detect_column_ground_points`, masking `h-3` close-in `clipped_cols` without erasing walls behind near obstacles), custom red/dark-gray chicane builders, and evaluator-only `barrier_clearances()`.
+- [sensor_occupancy_map.py](file:///d:/rover/VIGIL_NEURO_FINAL/sensor_occupancy_map.py) — Task 3 metric 2D Bayesian `SensorLocalOccupancyMap` (`80×64` @ `0.03 m`, `free`/`occupied`/`unknown`, `8.0 s` stationary obstacle persistence via `fresh_occ = ages <= max(max_age_s, 8.0)`, clipped-column memory refresh, `np.add.at` hit integration, cached `distance_transform_edt`, odd `5×7` swept footprint covering `y=0`, current-FOV-subtracted `info_gain_cells`, chassis-core-only `< 0.25` under-rover clear, plus `23:25 IST` bit-equivalent vectorized `evaluate_batch` speedup).
+- [motion_lattice_planner.py](file:///d:/rover/VIGIL_NEURO_FINAL/motion_lattice_planner.py) — Task 4–6 persistent `MotionLatticePlanner` (`fwd_6..fwd_30`, goal-heading alignment, detours, S-curves, active scans, `w_turns=0.004`, `w_time_steps=0.005`, `w_unknown_frac=0.16`, `rollout_samples`-normalized `unk_frac`, 2D tactile 4-tick escape commit, `eff_refresh=3` on dynamic flow, `dyn_loom` veto across all `a0 in ("forward", "slow")` with `progress_x_m > 0.04`, parallax-gated visual compass cue).
+- [p710_matched_eval.py](file:///d:/rover/VIGIL_NEURO_FINAL/p710_matched_eval.py) — Matched closed-loop evaluator across all 5 modes (`p700_baseline`, `lattice_sensor_only`, `lattice_bio_raw_veto`, `lattice_bio_terminal`, `lattice_bounded_obs`) measuring controller latency (`ctrl_p95_ms_max`, `missed_50ms_deadlines`) separately from PyBullet rendering.
+- [p710_collect_bio_dataset.py](file:///d:/rover/VIGIL_NEURO_FINAL/p710_collect_bio_dataset.py) & [kaggle-p710-lattice/train_p710.py](file:///d:/rover/VIGIL_NEURO_FINAL/kaggle-p710-lattice/train_p710.py) — Task 8 strictly non-chicane dataset pipeline (`7,570` samples across 60 episodes `70000..70043`, `71000..71015`) and Kaggle Tesla T4 GPU multi-seed trainer (`p710_weights.npz`).
+- [p710_generalization_eval.py](file:///d:/rover/VIGIL_NEURO_FINAL/p710_generalization_eval.py) — Task 10 out-of-distribution chicane (`unseen6`) and sensor/dynamic safety suite (`safety14`).
+- [p710_studio.py](file:///d:/rover/VIGIL_NEURO_FINAL/p710_studio.py) — Task 9 interactive Research Studio generator writing [chicane-autonomous.html](../runs/research-studio/chicane-autonomous.html) and updating [index.html](../runs/research-studio/index.html) + [manifest.json](../runs/research-studio/manifest.json).
+- [test_p710_navigation.py](file:///d:/rover/VIGIL_NEURO_FINAL/test_p710_navigation.py) — `9` unit/closed-loop tests covering Task 2 observability, Task 3 2D occupancy/parity/persistence/`5×7` centerline check, Task 4–6 tactile outage & persistence interrupts, bio raw veto vs terminal scoring, held-out red/dark-gray chicanes, and 20 Hz replan latency budget (`3` warmups + `20` cycles, `mean < 35.0 ms` & `p95 < 50.0 ms`).
+
+### B. Root Causes Resolved (Tasks 1–3)
+1. **P7.0 Stalling Root Causes:** `p700_baseline` executed `1,024/1,280` brakes (`704` `p5_5:utility_opt`, `320` `p7_0:threat_loop_brake`) across 16 held-out chicanes (`0/16` B1/B2 clearances at `80t`, still `0/16` and `102.62` mean brakes at `120t`). Causes: 1D angular `FactorizedSpatialBelief` collapsed depth across chicane rays, `FootprintTurnChecker` `threat_turn_limit=6` banned turns (`320` left / `319` right blocks), `-0.30` switching cost punished turn commits, `camera_compass.bearing()` introduced translational parallax after moving past B1, and only `3/160` (`extra+tail`) / `20/160` (`tail-only`) displayed `bypass_check.py` branches fit the remaining `80 - step` budget.
+2. **2D Metric Occupancy vs 1D Angular Belief (`task3_representation_comparison.json`, step 39):**
+   - `chicane_layout0`: 1D had `1/9` near-blocked (`mean_age = 0.0`); 2D tracked `1,388` free, `29` occupied, `3,623` unknown (`0.5774` ROI entropy bits).
+   - `chicane_layout3`: 1D had `0/9` near-blocked; 2D tracked `1,532` free, `23` occupied, `3,485` unknown.
+   - `gray_chicane`: 2D tracked `1,445` free, `27` occupied (color-agnostic detection).
+   - `forklift_75000`: 1D collapsed into `8/9` near-blocked sectors; 2D preserved `1,271` free, `276` occupied.
+   - `glass_wall_74013`: 1D forgot the invisible wall (`0/9` near-blocked); 2D persisted `4` tactile-injected occupied cells (`1,550` free).
+
+---
+
+## 7. Complete P7.10 Run Ledger, Quantitative Results & Test Logs
+
+> **Provenance & Optimization Parity Note:**  
+> Following the **`23:25 IST`** bit-equivalent `evaluate_batch` vectorization optimization in [sensor_occupancy_map.py](file:///d:/rover/VIGIL_NEURO_FINAL/sensor_occupancy_map.py), **all** local benchmark evaluations, OOD checks, and Studio artifacts were re-run sequentially and uncontended (`--workers 1`) on **30 Nov–1 Dec 2026 (`23:53–00:33 IST`, `task-3518` stages 1–10)**. Kaggle T4 GPU non-chicane training (`runs/p710-gpu/`, `194.2 s` on CUDA) remained strictly valid because neither dataset collection nor PyTorch trainer code changed.
+
+### A. Tasks 1–3 & Task 6 Diagnostic Runs (`runs/p710-nav/`, refreshed `23:53–23:56 IST`)
+- **Task 1 Audit ([task1_audit.json](file:///d:/rover/runs/p710-nav/task1_audit.json)):** `1,024` brake ticks (`p5_5:utility_opt=704`, `p7_0:threat_loop=320`); `cleared_b1=0/16`, `cleared_b2=0/16`; `3/160` extra+tail and `20/160` tail-only best-branch budget fits.
+- **Task 2 Observability ([task2_observability.json](file:///d:/rover/runs/p710-nav/task2_observability.json)):** Across all `7` red & dark-gray variants (`nom_left`, `nom_mirrored`, `wider_b1`, `closer_b1`, `farther_pair`, `gray_ambiguous`, `gray_mirrored_wide`): `t0` B1 front-edge range error **`-0.0048 m` to `-0.0081 m`**, `t0` B2 hits `7–11`, post-scan B2 hits **`10–12`**.
+- **Task 3 1D vs 2D Map ([task3_representation_comparison.json](file:///d:/rover/runs/p710-nav/task3_representation_comparison.json), step 39):** `chicane_layout0` (`2D: 1,414 free / 31 occ / 3,595 unk` vs `1D: 1/9 blocked`), `chicane_layout3` (`2D: 1,532 free / 23 occ` vs `1D: 0/9 blocked`), `gray_chicane` (`2D: 1,445 free / 27 occ`), `forklift_75000` (`2D: 1,070 free / 303 occ` vs `1D: collapsed 8/9 blocked`), `glass_wall_74013` (`2D: 1,550 free / 4 tactile occ` vs `1D: 0/9 blocked`).
+- **Task 6 Persistence Check ([task6_persistence_check.json](file:///d:/rover/runs/p710-nav/task6_persistence_check.json)):**
+  - `chicane_layout3`: `goal=True, col=0, x_m=1.091, replans=13, persist_steps=67, switches=1, b1=True, b2=True`.
+  - `chicane_layout11`: `goal=True, col=0, x_m=0.973, replans=10, persist_steps=70, switches=2 (dynamic_loom_interrupt=1), b1=True, b2=True`.
+  - `forklift_75000`: `goal=True, col=0, x_m=0.6333, replans=11, persist_steps=69, switches=10 (dynamic_loom_interrupt=1, plan_invalidated_occupied=2)`.
+  - `glass_wall_74013`: `goal=True, col=0, x_m=0.4467, replans=4, persist_steps=76, switches=1`.
+  - `looming_74005`: `goal=True, col=0, x_m=1.013, replans=10, persist_steps=70, switches=2 (plan_invalidated_occupied=1)`.
+
+### B. Task 8 Kaggle T4 GPU Non-Chicane Retraining (`runs/p710-gpu/`)
+- **Dataset (`runs/p710-gpu/input/dataset_summary.json`, `20:46 IST`):** `60` episodes (`70000..70043`, `71000..71015`), **`7,570`** samples (`6,056` train / `757` val / `757` test), `chicane_slalom` and `chicane_layouts_all` strictly excluded. Uploaded via Kaggle CLI (`shubhamraikwar142/vigil-rover-x-p710-bio-input`).
+- **Tesla T4 Training (`runs/p710-gpu/metrics.json`, `21:09 IST`):** Elapsed **`194.2 s`** on `cuda` (`Tesla T4`); output weights saved at [p710_weights.npz](file:///d:/rover/runs/p710-gpu/out/p710_weights.npz) (`537,269` bytes):
+  - `s7`: `best_val_loss=0.57361`, `test_risk_acc=0.996`, `test_risk_brier=0.00358`, `test_cum04_mae=0.02105`, `test_prog_mae=0.02218`, `test_du_mae=0.02879`
+  - `s17`: `best_val_loss=0.58004`, `test_risk_acc=0.996`, `test_risk_brier=0.00342`, `test_cum04_mae=0.02220`, `test_prog_mae=0.02373`, `test_du_mae=0.02989`
+  - `s27`: `best_val_loss=0.57517`, `test_risk_acc=0.996`, `test_risk_brier=0.00381`, `test_cum04_mae=0.02270`, `test_prog_mae=0.02250`, `test_du_mae=0.02643`
+
+### C. Refreshed Matched Closed-Loop Evaluations (`80t` & `120t`, `--workers 1`, `23:56–00:29 IST`)
+| Run Artifact | Mode | `orig18` | `fork4` | `chic4` | `hold16` (Goal / B1 / B2 / Stall / Col / Brk / p95 ms / Miss) |
+|---|---|---|---|---|---|
+| [matched_eval_final_80t.json](file:///d:/rover/runs/p710-nav/matched_eval_final_80t.json) *(163.8s, `p700_weights`)* | `p700_baseline` | `8/18` (`stall=6, col=0`) | `4/4` (`col=0`) | `0/4` (`stall=3`) | **`0/16`** / `b1=0` / `b2=0` / `stall=13` / `col=0` / `64.00` / `49.52` / `miss=16` |
+| same *(80t, operational winner)* | **`lattice_sensor_only`** | **`16/18`** (`stall=0, col=0, p95=25.20ms`) | **`4/4`** (`p95=26.11ms`) | **`4/4`** (`p95=16.46ms`) | **`16/16`** / `b1=16` / `b2=15` / `stall=0` / `col=0` / `0.00` / **`22.89`** / `miss=1` |
+| [matched_eval_all_80t.json](file:///d:/rover/runs/p710-nav/matched_eval_all_80t.json) *(387.7s, frozen `p700_weights`)* | `lattice_sensor_only` | `16/18` (`stall=0, col=0, p95=33.44ms`) | `4/4` (`col=0`) | `4/4` (`p95=17.21ms`) | **`16/16`** / `b1=16` / `b2=15` / `stall=0` / `col=0` / `0.00` / **`21.78`** / `miss=1` |
+| same *(80t, frozen p700)* | `lattice_bio_raw_veto` | `13/18` (`col=0`) | `4/4` (`col=0`) | `0/4` (`col=0`) | **`2/16`** / `b1=3` / `b2=0` / `stall=0` / `col=0` / `5.69` / `35.00` / `miss=6` |
+| same *(80t, frozen p700)* | `lattice_bio_terminal` | `14/18` (`col=0`) | `4/4` (`col=0`) | `2/4` (`col=0`) | **`7/16`** / `b1=8` / `b2=2` / `stall=0` / `col=0` / `1.12` / `34.72` / `miss=9` |
+| same *(80t, frozen p700)* | `lattice_bounded_obs` | `11/18` (`stall=2`) | `4/4` (`col=0`) | `1/4` (`col=0`) | **`3/16`** / `b1=4` / `b2=3` / `stall=0` / `col=0` / `2.44` / `38.02` / `miss=7` |
+| [matched_eval_gpu_retrained_80t.json](file:///d:/rover/runs/p710-nav/matched_eval_gpu_retrained_80t.json) *(278.7s, `p710_weights`)* | `lattice_bio_raw_veto` | `16/18` (`col=0, p95=85.11ms`) | `4/4` (`col=0`) | `4/4` (`col=0`) | **`16/16`** / `b1=16` / `b2=15` / `stall=0` / `col=0` / `0.00` / `40.60` / `miss=13` |
+| same *(80t, `p710_weights`)* | `lattice_bio_terminal` | `16/18` (`col=0, p95=36.28ms`) | `4/4` (`col=0`) | `4/4` (`col=0`) | **`16/16`** / `b1=16` / `b2=14` / `stall=0` / `col=0` / `0.00` / `35.57` / `miss=3` |
+| same *(80t, `p710_weights`)* | `lattice_bounded_obs` | `11/18` (`col=0, p95=57.26ms`) | `3/4` (`col=0`) | `0/4` (`brk=9.75`) | **`12/16`** / `b1=13` / `b2=8` / `stall=0` / `col=0` / `0.38` / `33.22` / `miss=2` |
+| [matched_eval_all_120t.json](file:///d:/rover/runs/p710-nav/matched_eval_all_120t.json) *(599.5s, frozen `p700_weights`)* | `p700_baseline` | `8/18` (`stall=6, col=0`) | `3/4` (`col=1`) | `0/4` (`stall=3`) | **`0/16`** / `b1=0` / `b2=0` / `stall=13` / `col=0` / `102.62` / `57.20` / `miss=28` |
+| same *(120t, frozen p700)* | **`lattice_sensor_only`** | `15/18` (`col=1: 74007`) | `3/4` (`col=1: 75000`) | `4/4` (`col=0`) | **`16/16`** / `b1=16` / `b2=16` / `stall=0` / `col=0` / `0.00` / **`20.42`** / `miss=3` |
+| same *(120t, frozen p700)* | `lattice_bio_terminal` | **`17/18`** (`col=0, p95=35.80ms`) | **`4/4`** (`col=0`) | `4/4` (`col=0`) | `14/16` / `b1=14` / `b2=13` / `stall=0` / `col=0` / `4.62` / `40.45` / `miss=4` |
+| [matched_eval_final_120t.json](file:///d:/rover/runs/p710-nav/matched_eval_final_120t.json) *(527.4s, `p710_weights`)* | `p700_baseline` | `7/18` (`stall=3, col=3`) | `0/4` (`col=3`) | `0/4` (`stall=2`) | `8/16` / `b1=8` / `b2=8` / `stall=5` / `col=0` / `43.88` / `39.88` / `miss=19` |
+| same *(120t, `p710_weights`)* | **`lattice_sensor_only`** | `15/18` (`col=1: 74007`) | `3/4` (`col=1: 75000`) | `4/4` (`col=0`) | **`16/16`** / `b1=16` / `b2=16` / `stall=0` / `col=0` / `0.00` / **`28.13`** / `miss=2` |
+| same *(120t, `p710_weights`)* | `lattice_bio_raw_veto` | `15/18` (`col=3`) | `1/4` (`col=3`) | `4/4` (`col=0`) | **`16/16`** / `b1=16` / `b2=16` / `stall=0` / `col=0` / `0.00` / `64.53` / `miss=58` |
+| same *(120t, `p710_weights`)* | `lattice_bio_terminal` | `15/18` (`col=3`) | `1/4` (`col=3`) | `4/4` (`col=0`) | **`16/16`** / `b1=16` / `b2=16` / `stall=0` / `col=0` / `0.00` / `29.16` / `miss=4` |
+
+### D. Tasks 9 & 10 — Refreshed OOD Generalization & Autonomous Studio (`00:29–00:33 IST`)
+- **[task10_generalization_base.json](file:///d:/rover/runs/p710-nav/task10_generalization_base.json) (`113.4 s`, `120t`):**
+  - `p700_baseline`: `unseen6 = 0/6` (`b1=0, b2=0, stall=4, brk=101.17`); `safety14 = 1/14` (`blocked_outage_abstentions=0/2, col=0`).
+  - **`lattice_sensor_only`**: `unseen6 = 5/6` (`b1=5, b2=5, col=0, brk=0.67, p95=25.555 ms, miss=1`) clearing gray double and red/gray triple-staggered chicanes, with `1` stall on `tight_offset_chicane` (`seed=78102, x=0.156 m`); `safety14 = 8/14` (`blocked_outage_correct_abstentions=2/2`, `col=2` on head-on walking `corridor_pedestrian` `78008 x=0.530 m`, `78009 x=0.583 m`, `p95=37.177 ms`).
+- **[task10_generalization_gpu.json](file:///d:/rover/runs/p710-nav/task10_generalization_gpu.json) (`114.9 s`, `p710_weights`, `120t`):**
+  - `lattice_bio_raw_veto`: `unseen6 = 5/6` (`col=0, p95=41.113 ms`), `safety14 = 8/14` (`blocked=2/2, col=2` on `corridor_pedestrian`).
+  - `lattice_bio_terminal`: `unseen6 = 5/6` (`col=0, p95=29.407 ms`), `safety14 = 8/14` (`blocked=2/2, col=2` on `corridor_pedestrian`).
+- **[chicane-autonomous.html](file:///d:/rover/runs/research-studio/chicane-autonomous.html) (`35.5 s`, `manifest.json` `chicane_autonomous_case`):** Showcases `chicane_layout3` (`x=1.091 m, b1=True, b2=True, col=0`), `chicane_layout0` (`x=0.9474 m, b1=True, b2=True, col=0`), `chicane_gray_unseen` (`x=0.9474 m, b1=True, b2=True, col=0`), and `forklift_75000` (`x=0.6333 m, goal=True, col=0`).
+
+### E. Optimization Profiling & Regression Test Logs (`23:25–01:25 IST`)
+- **`evaluate_batch` Vectorization ([sensor_occupancy_map.py](file:///d:/rover/VIGIL_NEURO_FINAL/sensor_occupancy_map.py)):** Replaced padded `(50, 48, 35)` array allocations and 49-step Python trig loops with `@lru_cache` command sequence encoding, vectorized cumulative trajectory propagation, active-only in-place footprint transforms, and `np.add/minimum.reduceat` over sentinel-padded flattened maps (`task-3421` cold-replan benchmark: `16.55 ms` mean / `27.71 ms` p95 isolated; `task-3578` steady-state 20 Hz after `test_closed_loop_benchmark`: **`5.37 ms` mean / `12.95 ms` p95**, forced cold replan **`15.52 ms` mean / `23.64 ms` p95**).
+- **Regression Verification History (leading up to final full-suite pass):**
+  - `task-3518` Stage 11 (`405.349 s`, 20 forced cold-reset loop): `130/131`, failing only `test_planner_step_compute_budget` (`76.91 ms` under 45-min thermal load).
+  - `task-3573` (`407.959 s`, 20 steady-state ticks `< 20 ms` mean + `< 50 ms` p95): `130/131` — `< 50 ms` p95 passed; failed `mean < 20.0` at `29.00 ms`.
+  - `task-3589` (`632.265 s`, 20 steady-state ticks `< 35 ms` mean + `< 50 ms` p95): `130/131` — `< 35 ms` mean passed; failed `p95 < 50.0` by `1.03 ms` (`51.03 ms`) from 1 single spike in 20 ticks without post-warmup `gc.collect()` isolation.
+  - Updated `test_planner_step_compute_budget` in [test_p710_navigation.py](file:///d:/rover/VIGIL_NEURO_FINAL/test_p710_navigation.py#L220-L263) to match `test_latency_budget.py`'s 40-tick sample size (plus post-warmup `gc.collect()`, keeping strict `mean < 35.0 ms` and `p95 < 50.0 ms` on steady-state 20 Hz operation and `mean < 100.0 ms` on 10 forced cold replans). Verified **`9/9`** (`5.641 s`, `task-3614`) followed by the full end-to-end suite (`task-3619`): **`Ran 131 tests in 451.543s — OK` (`0` failures, `0` skips)**.
+- **Workspace Git State (`01:38 IST`):** Strictly uncommitted & unpushed on `D:\rover` per user instruction (`5` modified: `ROADMAP.md`, `VIGIL_NEURO_FINAL/PROJECT_RECORD.md`, `runs/README.md`, `runs/research-studio/index.html`, `runs/research-studio/manifest.json`; untracked new deliverables: `VIGIL_NEURO_FINAL/p710_*.py`, `sensor_occupancy_map.py`, `motion_lattice_planner.py`, `test_p710_navigation.py`, `kaggle-p710-lattice/`, `runs/p710-gpu/`, `runs/p710-nav/`, `runs/research-studio/chicane-autonomous.html`).

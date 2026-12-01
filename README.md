@@ -18,6 +18,12 @@ VIGIL-ROVER X is a PyBullet rover simulation for testing whether fruit-fly visua
 
 ## Run a first check
 
+For Antigravity work on this project, launch `.\rover-antigravity.ps1` from
+`D:\rover`. This opens a separate IDE profile with its user data, extension
+directory and process home under `D:\rover\.tools\antigravity`. Project
+temporary files and Python library caches use `D:\rover\.cache` when run
+through `rover-python.ps1`. Existing IDE sessions keep their original profiles.
+
 From the configured Windows workspace, run the simulator tests. The PowerShell wrapper uses the local Python environment at `.tools/rover-env`.
 
 ```powershell

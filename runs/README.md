@@ -12,6 +12,15 @@ For the current navigation decision, start with the [P7.0 paired evaluation](p70
 | Load the resulting parameters | [P7.0 weights](p700-threat-loop/gpu/p700_weights.npz) |
 | Compare held-out trajectories | [Reference controller](p700-threat-loop/holdout_limit6_ref.json) · [Retrained candidate](p700-threat-loop/holdout_limit6_gpu.json) |
 
+## P7.10 sensor-only 2D occupancy + lattice navigation (Tasks 1–10)
+
+| Stage | Files |
+| --- | --- |
+| Task 1–3 audit, observability & 1D vs 2D comparison | [Task 1 audit](p710-nav/task1_audit.json) · [Task 2 observability](p710-nav/task2_observability.json) · [Task 3 comparison](p710-nav/task3_representation_comparison.json) |
+| Matched 80t & 120t benchmarks | [80t final (P7.0 vs sensor-only)](p710-nav/matched_eval_final_80t.json) · [80t frozen bio ablation](p710-nav/matched_eval_all_80t.json) · [120t P7.0 baseline](p710-nav/matched_eval_all_120t.json) · [120t final](p710-nav/matched_eval_final_120t.json) |
+| Task 6 persistence & Task 8 Kaggle GPU bio calibration | [Task 6 persistence](p710-nav/task6_persistence_check.json) · [Kaggle T4 trainer](../VIGIL_NEURO_FINAL/kaggle-p710-lattice/) · [P7.10 GPU weights](p710-gpu/out/p710_weights.npz) · [80t GPU eval](p710-nav/matched_eval_gpu_retrained_80t.json) |
+| Task 9–10 Autonomous Studio & OOD generalization | [Autonomous Chicane Studio](research-studio/chicane-autonomous.html) · [OOD base/sensor](p710-nav/task10_generalization_base.json) · [OOD GPU bio](p710-nav/task10_generalization_gpu.json) |
+
 ## Earlier evidence
 
 | Question | Evidence |
