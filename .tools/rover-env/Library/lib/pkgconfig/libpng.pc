@@ -1,0 +1,12 @@
+prefix=D:/rover/.tools/rover-env/Library
+exec_prefix=D:/rover/.tools/rover-env/Library
+libdir=D:/rover/.tools/rover-env/Library/lib
+includedir=D:/rover/.tools/rover-env/Library/include/libpng16
+
+Name: libpng
+Description: Loads and saves PNG files
+Version: 1.6.59
+Requires.private: zlib
+Libs: -L${libdir} -lpng16
+Libs.private: -lz
+Cflags: -I${includedir}

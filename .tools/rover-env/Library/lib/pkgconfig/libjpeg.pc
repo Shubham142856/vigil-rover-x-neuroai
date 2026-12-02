@@ -1,0 +1,10 @@
+prefix=D:/rover/.tools/rover-env/Library
+exec_prefix=D:/rover/.tools/rover-env/Library
+libdir=D:/rover/.tools/rover-env/Library/lib
+includedir=D:/rover/.tools/rover-env/Library/include
+
+Name: libjpeg
+Description: A SIMD-accelerated JPEG codec that provides the libjpeg API
+Version: 3.2.1
+Libs: -L${libdir} -ljpeg
+Cflags: -I${includedir}

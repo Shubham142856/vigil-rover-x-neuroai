@@ -1,0 +1,11 @@
+prefix=D:/rover/.tools/rover-env/Library
+exec_prefix=D:/rover/.tools/rover-env/Library
+libdir=D:/rover/.tools/rover-env/Library/lib
+includedir=D:/rover/.tools/rover-env/Library/include
+
+Name: libturbojpeg
+Description: A SIMD-accelerated JPEG codec that provides the TurboJPEG API
+Version: 3.2.1
+
+Libs: -L${libdir} -lturbojpeg
+Cflags: -I${includedir}
