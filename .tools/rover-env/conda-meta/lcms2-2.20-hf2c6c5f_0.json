@@ -1,0 +1,121 @@
+{
+    "arch": "x86_64",
+    "build": "hf2c6c5f_0",
+    "build_number": 0,
+    "build_string": "hf2c6c5f_0",
+    "channel": "conda-forge",
+    "constrains": [],
+    "depends": [
+        "libjpeg-turbo >=3.2.1,<4.0a0",
+        "libtiff >=4.7.2,<4.8.0a0",
+        "ucrt >=10.0.20348.0",
+        "vc >=14.3,<15",
+        "vc14_runtime >=14.44.35208"
+    ],
+    "extracted_package_dir": "D:\\rover\\.cache\\conda-pkgs\\https\\conda.anaconda.org\\conda-forge\\win-64\\lcms2-2.20-hf2c6c5f_0",
+    "files": [
+        "Library/bin/jpgicc.exe",
+        "Library/bin/lcms2.dll",
+        "Library/bin/linkicc.exe",
+        "Library/bin/psicc.exe",
+        "Library/bin/tificc.exe",
+        "Library/bin/transicc.exe",
+        "Library/include/lcms2.h",
+        "Library/include/lcms2_plugin.h",
+        "Library/lib/lcms2.lib",
+        "Library/lib/pkgconfig/lcms2.pc"
+    ],
+    "fn": "lcms2-2.20-hf2c6c5f_0.conda",
+    "license": "MIT",
+    "license_family": "MIT",
+    "link": {
+        "source": "D:\\rover\\.cache\\conda-pkgs\\https\\conda.anaconda.org\\conda-forge\\win-64\\lcms2-2.20-hf2c6c5f_0",
+        "type": 1
+    },
+    "md5": "6ad6f5e17a6e498eda3e4f4771be7ee4",
+    "name": "lcms2",
+    "package_tarball_full_path": "D:\\rover\\.cache\\conda-pkgs\\https\\conda.anaconda.org\\conda-forge\\win-64\\lcms2-2.20-hf2c6c5f_0.tar.bz2",
+    "paths_data": {
+        "paths": [
+            {
+                "_path": "Library/bin/jpgicc.exe",
+                "path_type": "hardlink",
+                "sha256": "aafd32021e9faa7e293d60e4d7e62398836f45d26b3a684d6ad9026879031dd2",
+                "sha256_in_prefix": "aafd32021e9faa7e293d60e4d7e62398836f45d26b3a684d6ad9026879031dd2",
+                "size_in_bytes": 270848
+            },
+            {
+                "_path": "Library/bin/lcms2.dll",
+                "path_type": "hardlink",
+                "sha256": "604f26a5b125f7afed01606b2e459e4d072836851cebfcb4eae795ad4e98f8ed",
+                "sha256_in_prefix": "604f26a5b125f7afed01606b2e459e4d072836851cebfcb4eae795ad4e98f8ed",
+                "size_in_bytes": 583680
+            },
+            {
+                "_path": "Library/bin/linkicc.exe",
+                "path_type": "hardlink",
+                "sha256": "515f787d687fc9bd6643c0e41b7c72a03670e54428fd0402d816d2fc89699434",
+                "sha256_in_prefix": "515f787d687fc9bd6643c0e41b7c72a03670e54428fd0402d816d2fc89699434",
+                "size_in_bytes": 452096
+            },
+            {
+                "_path": "Library/bin/psicc.exe",
+                "path_type": "hardlink",
+                "sha256": "fa9e78e75a0d249b29de26bcf2a7fd5a69f7fd6d07a2b7f635d928e59af1beb2",
+                "sha256_in_prefix": "fa9e78e75a0d249b29de26bcf2a7fd5a69f7fd6d07a2b7f635d928e59af1beb2",
+                "size_in_bytes": 458240
+            },
+            {
+                "_path": "Library/bin/tificc.exe",
+                "path_type": "hardlink",
+                "sha256": "174fd5a6d6ee3b0c3e5c3a2edf23cd5a939147087f19e1622d6100d7931fde4e",
+                "sha256_in_prefix": "174fd5a6d6ee3b0c3e5c3a2edf23cd5a939147087f19e1622d6100d7931fde4e",
+                "size_in_bytes": 290816
+            },
+            {
+                "_path": "Library/bin/transicc.exe",
+                "path_type": "hardlink",
+                "sha256": "8172eb8b135d005a08ff98e1cba9daeb2f565230e167b51f0067c054de16b5bd",
+                "sha256_in_prefix": "8172eb8b135d005a08ff98e1cba9daeb2f565230e167b51f0067c054de16b5bd",
+                "size_in_bytes": 496640
+            },
+            {
+                "_path": "Library/include/lcms2.h",
+                "path_type": "hardlink",
+                "sha256": "8c46a53219f9dd500ef2b045af70d35b1925d94b3f2051250a1cf616805c7b0c",
+                "sha256_in_prefix": "8c46a53219f9dd500ef2b045af70d35b1925d94b3f2051250a1cf616805c7b0c",
+                "size_in_bytes": 109079
+            },
+            {
+                "_path": "Library/include/lcms2_plugin.h",
+                "path_type": "hardlink",
+                "sha256": "8958098c8d17dfdb7b4b8f333e8865475e80204c3ae8187acef563fe2698df44",
+                "sha256_in_prefix": "8958098c8d17dfdb7b4b8f333e8865475e80204c3ae8187acef563fe2698df44",
+                "size_in_bytes": 32685
+            },
+            {
+                "_path": "Library/lib/lcms2.lib",
+                "path_type": "hardlink",
+                "sha256": "403abc0088f22f6e2a45c74cd18575200516c0f2c050c173f811388cd132c684",
+                "sha256_in_prefix": "403abc0088f22f6e2a45c74cd18575200516c0f2c050c173f811388cd132c684",
+                "size_in_bytes": 86622
+            },
+            {
+                "_path": "Library/lib/pkgconfig/lcms2.pc",
+                "path_type": "hardlink",
+                "sha256": "7e545306625bafe843ef59059c4eeaeb71ae6a75bbd865b9d60d77f1b235b3e4",
+                "sha256_in_prefix": "7bc653cf23bbb253fe4231917ded5e6e355734e7d228522b514a988bf1b681b4",
+                "size_in_bytes": 354
+            }
+        ],
+        "paths_version": 1
+    },
+    "platform": "win",
+    "requested_spec": "",
+    "sha256": "7389c5b7fafa0ff27466df34fdadb70c726ad4377f0d97aed8edbc7d0a948155",
+    "size": 528399,
+    "subdir": "win-64",
+    "timestamp": 1793584823,
+    "url": "https://conda.anaconda.org/conda-forge/win-64/lcms2-2.20-hf2c6c5f_0.conda",
+    "version": "2.20"
+}

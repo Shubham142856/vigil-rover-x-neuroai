@@ -1,0 +1,109 @@
+{
+    "arch": "x86_64",
+    "build": "ha52be66_0",
+    "build_number": 0,
+    "build_string": "ha52be66_0",
+    "channel": "conda-forge",
+    "constrains": [
+        "intel-openmp <0.0a0",
+        "openmp 23.1.6|23.1.6.*"
+    ],
+    "depends": [],
+    "extracted_package_dir": "D:\\rover\\.cache\\conda-pkgs\\https\\conda.anaconda.org\\conda-forge\\win-64\\llvm-openmp-23.1.6-ha52be66_0",
+    "files": [
+        "Library/bin/libiomp5md.dll",
+        "Library/bin/libomp.dll",
+        "Library/include/omp.h",
+        "Library/include/ompx.h",
+        "Library/lib/clang/18/include/omp.h",
+        "Library/lib/clang/19/include/omp.h",
+        "Library/lib/clang/20/include/omp.h",
+        "Library/lib/libiomp5md.lib",
+        "Library/lib/libomp.lib"
+    ],
+    "fn": "llvm-openmp-23.1.6-ha52be66_0.conda",
+    "license": "Apache-2.0 WITH LLVM-exception",
+    "link": {
+        "source": "D:\\rover\\.cache\\conda-pkgs\\https\\conda.anaconda.org\\conda-forge\\win-64\\llvm-openmp-23.1.6-ha52be66_0",
+        "type": 1
+    },
+    "md5": "e0c499c8655924f238a57a8ea0a73845",
+    "name": "llvm-openmp",
+    "package_tarball_full_path": "D:\\rover\\.cache\\conda-pkgs\\https\\conda.anaconda.org\\conda-forge\\win-64\\llvm-openmp-23.1.6-ha52be66_0.tar.bz2",
+    "paths_data": {
+        "paths": [
+            {
+                "_path": "Library/bin/libiomp5md.dll",
+                "path_type": "hardlink",
+                "sha256": "8ad096f5e562e67f1277b511a7758d51539c7c0fbcc2947fbb996725e6feafc2",
+                "sha256_in_prefix": "8ad096f5e562e67f1277b511a7758d51539c7c0fbcc2947fbb996725e6feafc2",
+                "size_in_bytes": 164352
+            },
+            {
+                "_path": "Library/bin/libomp.dll",
+                "path_type": "hardlink",
+                "sha256": "f9638c2c1af4ee81142a9751513160c5e758d42dc845394bf6a7bb527e2ed77e",
+                "sha256_in_prefix": "f9638c2c1af4ee81142a9751513160c5e758d42dc845394bf6a7bb527e2ed77e",
+                "size_in_bytes": 675840
+            },
+            {
+                "_path": "Library/include/omp.h",
+                "path_type": "hardlink",
+                "sha256": "451324fb4272c0d22cd16d447a05326f6c977c4899ed60f6f3cbe9202bc6bcf4",
+                "sha256_in_prefix": "451324fb4272c0d22cd16d447a05326f6c977c4899ed60f6f3cbe9202bc6bcf4",
+                "size_in_bytes": 28062
+            },
+            {
+                "_path": "Library/include/ompx.h",
+                "path_type": "hardlink",
+                "sha256": "ce8b1ef7aa46e3bb2e8bdd60246e59a09600f5e63a74537f62b21363938b6425",
+                "sha256_in_prefix": "ce8b1ef7aa46e3bb2e8bdd60246e59a09600f5e63a74537f62b21363938b6425",
+                "size_in_bytes": 7982
+            },
+            {
+                "_path": "Library/lib/clang/18/include/omp.h",
+                "path_type": "hardlink",
+                "sha256": "451324fb4272c0d22cd16d447a05326f6c977c4899ed60f6f3cbe9202bc6bcf4",
+                "sha256_in_prefix": "451324fb4272c0d22cd16d447a05326f6c977c4899ed60f6f3cbe9202bc6bcf4",
+                "size_in_bytes": 28062
+            },
+            {
+                "_path": "Library/lib/clang/19/include/omp.h",
+                "path_type": "hardlink",
+                "sha256": "451324fb4272c0d22cd16d447a05326f6c977c4899ed60f6f3cbe9202bc6bcf4",
+                "sha256_in_prefix": "451324fb4272c0d22cd16d447a05326f6c977c4899ed60f6f3cbe9202bc6bcf4",
+                "size_in_bytes": 28062
+            },
+            {
+                "_path": "Library/lib/clang/20/include/omp.h",
+                "path_type": "hardlink",
+                "sha256": "451324fb4272c0d22cd16d447a05326f6c977c4899ed60f6f3cbe9202bc6bcf4",
+                "sha256_in_prefix": "451324fb4272c0d22cd16d447a05326f6c977c4899ed60f6f3cbe9202bc6bcf4",
+                "size_in_bytes": 28062
+            },
+            {
+                "_path": "Library/lib/libiomp5md.lib",
+                "path_type": "hardlink",
+                "sha256": "39711f232472efeccd58db07afe0b3060154d57be56968071d6c0e9f8b7b710f",
+                "sha256_in_prefix": "39711f232472efeccd58db07afe0b3060154d57be56968071d6c0e9f8b7b710f",
+                "size_in_bytes": 189964
+            },
+            {
+                "_path": "Library/lib/libomp.lib",
+                "path_type": "hardlink",
+                "sha256": "39711f232472efeccd58db07afe0b3060154d57be56968071d6c0e9f8b7b710f",
+                "sha256_in_prefix": "39711f232472efeccd58db07afe0b3060154d57be56968071d6c0e9f8b7b710f",
+                "size_in_bytes": 189964
+            }
+        ],
+        "paths_version": 1
+    },
+    "platform": "win",
+    "requested_spec": "",
+    "sha256": "3b5aeda26c74ed70b42503a7c3a407eec772df0b265c821a2bcda399a8589c8e",
+    "size": 343612,
+    "subdir": "win-64",
+    "timestamp": 1795042294,
+    "url": "https://conda.anaconda.org/conda-forge/win-64/llvm-openmp-23.1.6-ha52be66_0.conda",
+    "version": "23.1.6"
+}

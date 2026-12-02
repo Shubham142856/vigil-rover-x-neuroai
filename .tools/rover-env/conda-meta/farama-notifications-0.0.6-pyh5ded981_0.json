@@ -1,0 +1,112 @@
+{
+    "build": "pyh5ded981_0",
+    "build_number": 0,
+    "build_string": "pyh5ded981_0",
+    "channel": "conda-forge",
+    "constrains": [],
+    "depends": [
+        "python >=3.11",
+        "python"
+    ],
+    "extracted_package_dir": "D:\\rover\\.cache\\conda-pkgs\\https\\conda.anaconda.org\\conda-forge\\noarch\\farama-notifications-0.0.6-pyh5ded981_0",
+    "files": [
+        "Lib/site-packages/farama_notifications/__init__.py",
+        "Lib/site-packages/farama_notifications-0.0.6.dist-info/INSTALLER",
+        "Lib/site-packages/farama_notifications-0.0.6.dist-info/METADATA",
+        "Lib/site-packages/farama_notifications-0.0.6.dist-info/RECORD",
+        "Lib/site-packages/farama_notifications-0.0.6.dist-info/REQUESTED",
+        "Lib/site-packages/farama_notifications-0.0.6.dist-info/WHEEL",
+        "Lib/site-packages/farama_notifications-0.0.6.dist-info/direct_url.json",
+        "Lib/site-packages/farama_notifications-0.0.6.dist-info/licenses/LICENSE",
+        "Lib/site-packages/farama_notifications-0.0.6.dist-info/top_level.txt",
+        "Lib/site-packages/farama_notifications/__pycache__/__init__.cpython-311.pyc"
+    ],
+    "fn": "farama-notifications-0.0.6-pyh5ded981_0.conda",
+    "license": "MIT",
+    "link": {
+        "source": "D:\\rover\\.cache\\conda-pkgs\\https\\conda.anaconda.org\\conda-forge\\noarch\\farama-notifications-0.0.6-pyh5ded981_0",
+        "type": 1
+    },
+    "md5": "a55f25888949ffa33991dc0d06d2a7a5",
+    "name": "farama-notifications",
+    "noarch": "python",
+    "package_tarball_full_path": "D:\\rover\\.cache\\conda-pkgs\\https\\conda.anaconda.org\\conda-forge\\noarch\\farama-notifications-0.0.6-pyh5ded981_0.tar.bz2",
+    "paths_data": {
+        "paths": [
+            {
+                "_path": "Lib/site-packages/farama_notifications/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "99a9dd718db73ff5819a0f6fc1f2b9e10d2a2e02e057fbbeb259740b0cd0ebb2",
+                "sha256_in_prefix": "99a9dd718db73ff5819a0f6fc1f2b9e10d2a2e02e057fbbeb259740b0cd0ebb2",
+                "size_in_bytes": 1127
+            },
+            {
+                "_path": "Lib/site-packages/farama_notifications-0.0.6.dist-info/INSTALLER",
+                "path_type": "hardlink",
+                "sha256": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc",
+                "sha256_in_prefix": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc",
+                "size_in_bytes": 6
+            },
+            {
+                "_path": "Lib/site-packages/farama_notifications-0.0.6.dist-info/METADATA",
+                "path_type": "hardlink",
+                "sha256": "aa6a96a09328edb70604a65fca1b2d0b0d444c26801e5cf36f325662835c199c",
+                "sha256_in_prefix": "aa6a96a09328edb70604a65fca1b2d0b0d444c26801e5cf36f325662835c199c",
+                "size_in_bytes": 729
+            },
+            {
+                "_path": "Lib/site-packages/farama_notifications-0.0.6.dist-info/RECORD",
+                "path_type": "hardlink",
+                "sha256": "08be4ad085e379ba7c1a747e09607c4f415bd1591412dffd896c9139bd62da74",
+                "sha256_in_prefix": "08be4ad085e379ba7c1a747e09607c4f415bd1591412dffd896c9139bd62da74",
+                "size_in_bytes": 926
+            },
+            {
+                "_path": "Lib/site-packages/farama_notifications-0.0.6.dist-info/REQUESTED",
+                "path_type": "hardlink",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+                "_path": "Lib/site-packages/farama_notifications-0.0.6.dist-info/WHEEL",
+                "path_type": "hardlink",
+                "sha256": "98e75747d0b7c0c568bfb71263c3d8f970b3a374a6996087bc642be5cb09a1aa",
+                "sha256_in_prefix": "98e75747d0b7c0c568bfb71263c3d8f970b3a374a6996087bc642be5cb09a1aa",
+                "size_in_bytes": 91
+            },
+            {
+                "_path": "Lib/site-packages/farama_notifications-0.0.6.dist-info/direct_url.json",
+                "path_type": "hardlink",
+                "sha256": "ec58b638a327590c644f9d691f1062aac9592cfcc66dc26991f5a4796bfa9c0e",
+                "sha256_in_prefix": "ec58b638a327590c644f9d691f1062aac9592cfcc66dc26991f5a4796bfa9c0e",
+                "size_in_bytes": 140
+            },
+            {
+                "_path": "Lib/site-packages/farama_notifications-0.0.6.dist-info/licenses/LICENSE",
+                "path_type": "hardlink",
+                "sha256": "7ff6336b33ae4c168086e899a11b7c91d369b6758cee20f9469d563f004f89eb",
+                "sha256_in_prefix": "7ff6336b33ae4c168086e899a11b7c91d369b6758cee20f9469d563f004f89eb",
+                "size_in_bytes": 1074
+            },
+            {
+                "_path": "Lib/site-packages/farama_notifications-0.0.6.dist-info/top_level.txt",
+                "path_type": "hardlink",
+                "sha256": "8ac763954b5200425b747e358f0fda3fd303d6184e450553b469570b4593ef81",
+                "sha256_in_prefix": "8ac763954b5200425b747e358f0fda3fd303d6184e450553b469570b4593ef81",
+                "size_in_bytes": 21
+            },
+            {
+                "_path": "Lib/site-packages/farama_notifications/__pycache__/__init__.cpython-311.pyc",
+                "path_type": "pyc_file"
+            }
+        ],
+        "paths_version": 1
+    },
+    "requested_spec": "",
+    "sha256": "15cdaca264f19982da7d7e2c933dcc15585c92a52d63e6b7d35e87771ef43d52",
+    "size": 10496,
+    "subdir": "noarch",
+    "timestamp": 1794918973,
+    "url": "https://conda.anaconda.org/conda-forge/noarch/farama-notifications-0.0.6-pyh5ded981_0.conda",
+    "version": "0.0.6"
+}

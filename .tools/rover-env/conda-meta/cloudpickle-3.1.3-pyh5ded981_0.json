@@ -1,0 +1,130 @@
+{
+    "build": "pyh5ded981_0",
+    "build_number": 0,
+    "build_string": "pyh5ded981_0",
+    "channel": "conda-forge",
+    "constrains": [],
+    "depends": [
+        "python >=3.11",
+        "python"
+    ],
+    "extracted_package_dir": "D:\\rover\\.cache\\conda-pkgs\\https\\conda.anaconda.org\\conda-forge\\noarch\\cloudpickle-3.1.3-pyh5ded981_0",
+    "files": [
+        "Lib/site-packages/cloudpickle/__init__.py",
+        "Lib/site-packages/cloudpickle/cloudpickle.py",
+        "Lib/site-packages/cloudpickle/cloudpickle_fast.py",
+        "Lib/site-packages/cloudpickle-3.1.3.dist-info/INSTALLER",
+        "Lib/site-packages/cloudpickle-3.1.3.dist-info/METADATA",
+        "Lib/site-packages/cloudpickle-3.1.3.dist-info/RECORD",
+        "Lib/site-packages/cloudpickle-3.1.3.dist-info/REQUESTED",
+        "Lib/site-packages/cloudpickle-3.1.3.dist-info/WHEEL",
+        "Lib/site-packages/cloudpickle-3.1.3.dist-info/direct_url.json",
+        "Lib/site-packages/cloudpickle-3.1.3.dist-info/licenses/LICENSE",
+        "Lib/site-packages/cloudpickle/__pycache__/__init__.cpython-311.pyc",
+        "Lib/site-packages/cloudpickle/__pycache__/cloudpickle.cpython-311.pyc",
+        "Lib/site-packages/cloudpickle/__pycache__/cloudpickle_fast.cpython-311.pyc"
+    ],
+    "fn": "cloudpickle-3.1.3-pyh5ded981_0.conda",
+    "license": "BSD-3-Clause",
+    "link": {
+        "source": "D:\\rover\\.cache\\conda-pkgs\\https\\conda.anaconda.org\\conda-forge\\noarch\\cloudpickle-3.1.3-pyh5ded981_0",
+        "type": 1
+    },
+    "md5": "ace8fcab8fce1b26619fdfaaf0864512",
+    "name": "cloudpickle",
+    "noarch": "python",
+    "package_tarball_full_path": "D:\\rover\\.cache\\conda-pkgs\\https\\conda.anaconda.org\\conda-forge\\noarch\\cloudpickle-3.1.3-pyh5ded981_0.tar.bz2",
+    "paths_data": {
+        "paths": [
+            {
+                "_path": "Lib/site-packages/cloudpickle/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "18e4c1f0ad3ef0313da1c96d39307afffee50cfe35a3140f1dcd5ebaf7e9ec71",
+                "sha256_in_prefix": "18e4c1f0ad3ef0313da1c96d39307afffee50cfe35a3140f1dcd5ebaf7e9ec71",
+                "size_in_bytes": 308
+            },
+            {
+                "_path": "Lib/site-packages/cloudpickle/cloudpickle.py",
+                "path_type": "hardlink",
+                "sha256": "a723bcbdf02bf0ccd6ca1b1eedaf241a08e513e5fb4c060a0c501ef4b25b24cc",
+                "sha256_in_prefix": "a723bcbdf02bf0ccd6ca1b1eedaf241a08e513e5fb4c060a0c501ef4b25b24cc",
+                "size_in_bytes": 59380
+            },
+            {
+                "_path": "Lib/site-packages/cloudpickle/cloudpickle_fast.py",
+                "path_type": "hardlink",
+                "sha256": "008e5929fd806cb3710fc957c8b0e9299cb3799da87c5b5d2b565616afde7357",
+                "sha256_in_prefix": "008e5929fd806cb3710fc957c8b0e9299cb3799da87c5b5d2b565616afde7357",
+                "size_in_bytes": 323
+            },
+            {
+                "_path": "Lib/site-packages/cloudpickle-3.1.3.dist-info/INSTALLER",
+                "path_type": "hardlink",
+                "sha256": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc",
+                "sha256_in_prefix": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc",
+                "size_in_bytes": 6
+            },
+            {
+                "_path": "Lib/site-packages/cloudpickle-3.1.3.dist-info/METADATA",
+                "path_type": "hardlink",
+                "sha256": "29419274b4938274ce7d4f3f8fc392aa7033a0be25bfbf185e846e797c5c8c9e",
+                "sha256_in_prefix": "29419274b4938274ce7d4f3f8fc392aa7033a0be25bfbf185e846e797c5c8c9e",
+                "size_in_bytes": 7070
+            },
+            {
+                "_path": "Lib/site-packages/cloudpickle-3.1.3.dist-info/RECORD",
+                "path_type": "hardlink",
+                "sha256": "bc66c3479166bf0fb0072eb99ae8f38da779588e951dfb39b6875861ea600c25",
+                "sha256_in_prefix": "bc66c3479166bf0fb0072eb99ae8f38da779588e951dfb39b6875861ea600c25",
+                "size_in_bytes": 1027
+            },
+            {
+                "_path": "Lib/site-packages/cloudpickle-3.1.3.dist-info/REQUESTED",
+                "path_type": "hardlink",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+                "_path": "Lib/site-packages/cloudpickle-3.1.3.dist-info/WHEEL",
+                "path_type": "hardlink",
+                "sha256": "acb244f0e2cf0596f3eedab1b35c83fb003e0036b511ce4fb9853e63f3cd5832",
+                "sha256_in_prefix": "acb244f0e2cf0596f3eedab1b35c83fb003e0036b511ce4fb9853e63f3cd5832",
+                "size_in_bytes": 81
+            },
+            {
+                "_path": "Lib/site-packages/cloudpickle-3.1.3.dist-info/direct_url.json",
+                "path_type": "hardlink",
+                "sha256": "0603c1cc5a244f2f64d11a082d1c9ff6d083fe71f876b9b2f1af9af608440bad",
+                "sha256_in_prefix": "0603c1cc5a244f2f64d11a082d1c9ff6d083fe71f876b9b2f1af9af608440bad",
+                "size_in_bytes": 131
+            },
+            {
+                "_path": "Lib/site-packages/cloudpickle-3.1.3.dist-info/licenses/LICENSE",
+                "path_type": "hardlink",
+                "sha256": "3029ea34173e9fdc233ad315dc6b100bd1ea71f529b1c1af97664a272fdc55f5",
+                "sha256_in_prefix": "3029ea34173e9fdc233ad315dc6b100bd1ea71f529b1c1af97664a272fdc55f5",
+                "size_in_bytes": 1754
+            },
+            {
+                "_path": "Lib/site-packages/cloudpickle/__pycache__/__init__.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "Lib/site-packages/cloudpickle/__pycache__/cloudpickle.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "Lib/site-packages/cloudpickle/__pycache__/cloudpickle_fast.cpython-311.pyc",
+                "path_type": "pyc_file"
+            }
+        ],
+        "paths_version": 1
+    },
+    "requested_spec": "",
+    "sha256": "fc24ea87a1b11d52403201eab7b90be48d57196fd373adc9c4bbce6e3fe689b5",
+    "size": 27601,
+    "subdir": "noarch",
+    "timestamp": 1795162952,
+    "url": "https://conda.anaconda.org/conda-forge/noarch/cloudpickle-3.1.3-pyh5ded981_0.conda",
+    "version": "3.1.3"
+}
