@@ -1,0 +1,12 @@
+{
+  "runs/e4-g4-0/capability_suite_manifest.json": "1eaff087aaec790f0f42fdcbd4d10803fdeee9f1eb267a742dd2649d6eb1f6db",
+  "runs/e4-g4-0/capability_suite_results.json": "032ec2af5a9f6fb7ab56415c3d4e1d3c69a351a5b5398537a855002f9cb12d0b",
+  "runs/e4-g4-0/capability_timing_50ms_serial.json": "990ae6b7fd0a729618dda5bfd87f8870bf540c02ff678c664dc696d3d023805b",
+  "runs/e4-g4-0/E4_G4_0_AUDIT_REPORT.md": "4ffd4de1cfb3968fc8585c949b93ffa1368d7c4c61e9de505f9833ff02bfc201",
+  "runs/e4-g4-0/far_goal_ablation.json": "b47a6c654d586844b51879da5387e35423b5561fbb113297144b1065b3caec27",
+  "runs/e4-g4-0/novel_4_manifest.json": "2099a65be43502be59380f53d3ba366d0ecebc5f78e5c53d317daa2913f96b81",
+  "runs/e4-g4-0/novel_4_results.json": "18209bbbc20f0bcf07940a68fb69a4547365e737f4ffe62f94d6719b20c68910",
+  "VIGIL_NEURO_FINAL/e4_g4_audit.py": "770e327fc35eee1e6c3520261e060885e0fe77d617dc7c9943094753ae5ec7cd",
+  "VIGIL_NEURO_FINAL/e4_g4_build_report.py": "59d5b5837cf304176a315f61a420ffce6a9712552ad418598a71dbc978e16090",
+  "VIGIL_NEURO_FINAL/test_e4_g4_audit.py": "05b7b103d90a77407785df820006abcb90252e6b73753c83b1eb277dd52e5fca"
+}

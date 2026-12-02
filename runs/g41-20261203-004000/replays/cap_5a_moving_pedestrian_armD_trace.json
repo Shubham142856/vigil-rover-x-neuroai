@@ -1,0 +1,2810 @@
+{
+  "name": "cap_5a_moving_pedestrian",
+  "arm": "D",
+  "goal_reached": false,
+  "contacts": 1,
+  "final_dist_to_goal_m": 0.8553,
+  "ticks": 200,
+  "trace": [
+    {
+      "t": 0,
+      "selected_action": "forward",
+      "selected_plan": "g41_forward_48",
+      "reason": "e3:C_explicit_voi(g41_forward_48,J=1.107)",
+      "true_pose": [
+        0.0109,
+        -0.0,
+        0.0
+      ],
+      "dist_to_goal": 1.3391,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 1,
+      "selected_action": "forward",
+      "selected_plan": "g41_forward_48",
+      "reason": "e3:persist(g41_forward_48)",
+      "true_pose": [
+        0.0258,
+        -0.0,
+        0.0
+      ],
+      "dist_to_goal": 1.3242,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 2,
+      "selected_action": "forward",
+      "selected_plan": "g41_forward_48",
+      "reason": "e3:persist(g41_forward_48)",
+      "true_pose": [
+        0.0422,
+        -0.0,
+        0.0001
+      ],
+      "dist_to_goal": 1.3078,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 3,
+      "selected_action": "forward",
+      "selected_plan": "g41_forward_48",
+      "reason": "e3:persist(g41_forward_48)",
+      "true_pose": [
+        0.0592,
+        -0.0,
+        0.0
+      ],
+      "dist_to_goal": 1.2908,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 4,
+      "selected_action": "forward",
+      "selected_plan": "g41_forward_44",
+      "reason": "e3:C_explicit_voi(g41_forward_44,J=0.881)",
+      "true_pose": [
+        0.0756,
+        -0.0009,
+        -0.0023
+      ],
+      "dist_to_goal": 1.2744,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 5,
+      "selected_action": "forward",
+      "selected_plan": "g41_forward_44",
+      "reason": "e3:persist(g41_forward_44)",
+      "true_pose": [
+        0.0929,
+        -0.0009,
+        -0.0024
+      ],
+      "dist_to_goal": 1.2571,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 6,
+      "selected_action": "forward",
+      "selected_plan": "g41_forward_44",
+      "reason": "e3:persist(g41_forward_44)",
+      "true_pose": [
+        0.1102,
+        -0.001,
+        -0.0023
+      ],
+      "dist_to_goal": 1.2398,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 7,
+      "selected_action": "forward",
+      "selected_plan": "g41_forward_44",
+      "reason": "e3:persist(g41_forward_44)",
+      "true_pose": [
+        0.1275,
+        -0.001,
+        -0.0023
+      ],
+      "dist_to_goal": 1.2225,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 8,
+      "selected_action": "forward",
+      "selected_plan": "g41_forward_42",
+      "reason": "e3:C_explicit_voi(g41_forward_42,J=0.782)",
+      "true_pose": [
+        0.1449,
+        -0.0011,
+        -0.0024
+      ],
+      "dist_to_goal": 1.2051,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 9,
+      "selected_action": "forward",
+      "selected_plan": "g41_forward_42",
+      "reason": "e3:persist(g41_forward_42)",
+      "true_pose": [
+        0.1622,
+        -0.0011,
+        -0.0024
+      ],
+      "dist_to_goal": 1.1878,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 10,
+      "selected_action": "forward",
+      "selected_plan": "g41_forward_42",
+      "reason": "e3:persist(g41_forward_42)",
+      "true_pose": [
+        0.1796,
+        -0.0012,
+        -0.0025
+      ],
+      "dist_to_goal": 1.1704,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 11,
+      "selected_action": "forward",
+      "selected_plan": "g41_forward_42",
+      "reason": "e3:persist(g41_forward_42)",
+      "true_pose": [
+        0.1969,
+        -0.0013,
+        -0.0024
+      ],
+      "dist_to_goal": 1.1531,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 12,
+      "selected_action": "forward",
+      "selected_plan": "g41_forward_48",
+      "reason": "e3:C_explicit_voi(g41_forward_48,J=0.987)",
+      "true_pose": [
+        0.2141,
+        -0.0015,
+        -0.0031
+      ],
+      "dist_to_goal": 1.1359,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 13,
+      "selected_action": "forward",
+      "selected_plan": "g41_forward_48",
+      "reason": "e3:persist(g41_forward_48)",
+      "true_pose": [
+        0.2315,
+        -0.0015,
+        -0.003
+      ],
+      "dist_to_goal": 1.1185,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 14,
+      "selected_action": "forward",
+      "selected_plan": "g41_forward_48",
+      "reason": "e3:persist(g41_forward_48)",
+      "true_pose": [
+        0.2488,
+        -0.0016,
+        -0.0031
+      ],
+      "dist_to_goal": 1.1012,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 15,
+      "selected_action": "forward",
+      "selected_plan": "g41_forward_48",
+      "reason": "e3:persist(g41_forward_48)",
+      "true_pose": [
+        0.2661,
+        -0.0017,
+        -0.0032
+      ],
+      "dist_to_goal": 1.0839,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 16,
+      "selected_action": "forward",
+      "selected_plan": "g41_forward_48",
+      "reason": "e3:persist(g41_forward_48)",
+      "true_pose": [
+        0.2835,
+        -0.0017,
+        -0.0032
+      ],
+      "dist_to_goal": 1.0665,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 17,
+      "selected_action": "forward",
+      "selected_plan": "g41_forward_42",
+      "reason": "e3:C_explicit_voi(g41_forward_42,J=0.679)",
+      "true_pose": [
+        0.3008,
+        -0.0018,
+        -0.0032
+      ],
+      "dist_to_goal": 1.0492,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 18,
+      "selected_action": "forward",
+      "selected_plan": "g41_forward_42",
+      "reason": "e3:persist(g41_forward_42)",
+      "true_pose": [
+        0.3182,
+        -0.0019,
+        -0.0032
+      ],
+      "dist_to_goal": 1.0318,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 19,
+      "selected_action": "forward",
+      "selected_plan": "g41_forward_42",
+      "reason": "e3:persist(g41_forward_42)",
+      "true_pose": [
+        0.3348,
+        -0.0026,
+        -0.0052
+      ],
+      "dist_to_goal": 1.0152,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 20,
+      "selected_action": "forward",
+      "selected_plan": "g41_forward_42",
+      "reason": "e3:persist(g41_forward_42)",
+      "true_pose": [
+        0.3521,
+        -0.0027,
+        -0.0039
+      ],
+      "dist_to_goal": 0.9979,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 21,
+      "selected_action": "forward",
+      "selected_plan": "g41_forward_34",
+      "reason": "e3:C_explicit_voi(g41_forward_34,J=0.414)",
+      "true_pose": [
+        0.3694,
+        -0.0028,
+        -0.0039
+      ],
+      "dist_to_goal": 0.9806,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 22,
+      "selected_action": "forward",
+      "selected_plan": "g41_forward_34",
+      "reason": "e3:persist(g41_forward_34)",
+      "true_pose": [
+        0.3868,
+        -0.0029,
+        -0.004
+      ],
+      "dist_to_goal": 0.9632,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 23,
+      "selected_action": "forward",
+      "selected_plan": "g41_forward_34",
+      "reason": "e3:persist(g41_forward_34)",
+      "true_pose": [
+        0.4041,
+        -0.003,
+        -0.0039
+      ],
+      "dist_to_goal": 0.9459,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 24,
+      "selected_action": "forward",
+      "selected_plan": "g41_forward_34",
+      "reason": "e3:persist(g41_forward_34)",
+      "true_pose": [
+        0.4215,
+        -0.003,
+        -0.004
+      ],
+      "dist_to_goal": 0.9285,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 25,
+      "selected_action": "forward",
+      "selected_plan": "g41_forward_26",
+      "reason": "e3:C_explicit_voi(g41_forward_26,J=0.196)",
+      "true_pose": [
+        0.4388,
+        -0.0031,
+        -0.0042
+      ],
+      "dist_to_goal": 0.9112,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 26,
+      "selected_action": "right",
+      "selected_plan": "ext_bypass_right_8_f28_left8_f12",
+      "reason": "e3:C_explicit_voi(ext_bypass_right_8_f28_left8_f12,J=0.134)",
+      "true_pose": [
+        0.4452,
+        -0.0033,
+        -0.0531
+      ],
+      "dist_to_goal": 0.9048,
+      "contacts": 0,
+      "protection_reason": "dynamic_loom_interrupt"
+    },
+    {
+      "t": 27,
+      "selected_action": "right",
+      "selected_plan": "ext_bypass_right_8_f28_left8_f12",
+      "reason": "e3:persist(ext_bypass_right_8_f28_left8_f12)",
+      "true_pose": [
+        0.4476,
+        -0.0035,
+        -0.1006
+      ],
+      "dist_to_goal": 0.9024,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 28,
+      "selected_action": "right",
+      "selected_plan": "ext_bypass_right_8_f28_left8_f12",
+      "reason": "e3:persist(ext_bypass_right_8_f28_left8_f12)",
+      "true_pose": [
+        0.4485,
+        -0.0036,
+        -0.1477
+      ],
+      "dist_to_goal": 0.9015,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 29,
+      "selected_action": "right",
+      "selected_plan": "ext_bypass_right_8_f28_left8_f12",
+      "reason": "e3:persist(ext_bypass_right_8_f28_left8_f12)",
+      "true_pose": [
+        0.4489,
+        -0.0037,
+        -0.1952
+      ],
+      "dist_to_goal": 0.9011,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 30,
+      "selected_action": "right",
+      "selected_plan": "ext_bypass_right_8_f28_left8_f12",
+      "reason": "e3:persist(ext_bypass_right_8_f28_left8_f12)",
+      "true_pose": [
+        0.4485,
+        -0.0037,
+        -0.2373
+      ],
+      "dist_to_goal": 0.9015,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 31,
+      "selected_action": "right",
+      "selected_plan": "ext_bypass_right_8_f28_left8_f12",
+      "reason": "e3:persist(ext_bypass_right_8_f28_left8_f12)",
+      "true_pose": [
+        0.4486,
+        -0.0037,
+        -0.2843
+      ],
+      "dist_to_goal": 0.9014,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 32,
+      "selected_action": "right",
+      "selected_plan": "ext_bypass_right_8_f28_left8_f12",
+      "reason": "e3:persist(ext_bypass_right_8_f28_left8_f12)",
+      "true_pose": [
+        0.4486,
+        -0.0037,
+        -0.3314
+      ],
+      "dist_to_goal": 0.9014,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 33,
+      "selected_action": "right",
+      "selected_plan": "ext_bypass_right_8_f28_left8_f12",
+      "reason": "e3:persist(ext_bypass_right_8_f28_left8_f12)",
+      "true_pose": [
+        0.4486,
+        -0.0037,
+        -0.3784
+      ],
+      "dist_to_goal": 0.9014,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 34,
+      "selected_action": "forward",
+      "selected_plan": "ext_bypass_right_8_f28_left8_f12",
+      "reason": "e3:persist(ext_bypass_right_8_f28_left8_f12)",
+      "true_pose": [
+        0.4586,
+        -0.0077,
+        -0.3784
+      ],
+      "dist_to_goal": 0.8914,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 35,
+      "selected_action": "forward",
+      "selected_plan": "ext_bypass_right_8_f28_left8_f12",
+      "reason": "e3:persist(ext_bypass_right_8_f28_left8_f12)",
+      "true_pose": [
+        0.4725,
+        -0.0133,
+        -0.3785
+      ],
+      "dist_to_goal": 0.8777,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 36,
+      "selected_action": "forward",
+      "selected_plan": "ext_bypass_right_8_f28_left8_f12",
+      "reason": "e3:persist(ext_bypass_right_8_f28_left8_f12)",
+      "true_pose": [
+        0.4875,
+        -0.0196,
+        -0.382
+      ],
+      "dist_to_goal": 0.8628,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 37,
+      "selected_action": "forward",
+      "selected_plan": "ext_bypass_right_8_f28_left8_f12",
+      "reason": "e3:persist(ext_bypass_right_8_f28_left8_f12)",
+      "true_pose": [
+        0.5032,
+        -0.026,
+        -0.3822
+      ],
+      "dist_to_goal": 0.8472,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 38,
+      "selected_action": "forward",
+      "selected_plan": "g41_forward_40",
+      "reason": "e3:C_explicit_voi(g41_forward_40,J=0.098)",
+      "true_pose": [
+        0.5192,
+        -0.0324,
+        -0.3822
+      ],
+      "dist_to_goal": 0.8314,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 39,
+      "selected_action": "forward",
+      "selected_plan": "g41_forward_40",
+      "reason": "e3:persist(g41_forward_40)",
+      "true_pose": [
+        0.5353,
+        -0.0389,
+        -0.3822
+      ],
+      "dist_to_goal": 0.8157,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 40,
+      "selected_action": "forward",
+      "selected_plan": "g41_forward_40",
+      "reason": "e3:persist(g41_forward_40)",
+      "true_pose": [
+        0.5513,
+        -0.0454,
+        -0.3824
+      ],
+      "dist_to_goal": 0.8,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 41,
+      "selected_action": "forward",
+      "selected_plan": "g41_forward_40",
+      "reason": "e3:persist(g41_forward_40)",
+      "true_pose": [
+        0.5674,
+        -0.0519,
+        -0.3826
+      ],
+      "dist_to_goal": 0.7843,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 42,
+      "selected_action": "forward",
+      "selected_plan": "g41_forward_34",
+      "reason": "e3:C_explicit_voi(g41_forward_34,J=-0.033)",
+      "true_pose": [
+        0.5835,
+        -0.0584,
+        -0.3826
+      ],
+      "dist_to_goal": 0.7687,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 43,
+      "selected_action": "forward",
+      "selected_plan": "g41_forward_34",
+      "reason": "e3:persist(g41_forward_34)",
+      "true_pose": [
+        0.5996,
+        -0.0649,
+        -0.3826
+      ],
+      "dist_to_goal": 0.7532,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 44,
+      "selected_action": "right",
+      "selected_plan": "scurve_right_6_f9_left6_f8",
+      "reason": "e3:C_explicit_voi(scurve_right_6_f9_left6_f8,J=-0.413)",
+      "true_pose": [
+        0.6055,
+        -0.0674,
+        -0.4316
+      ],
+      "dist_to_goal": 0.7475,
+      "contacts": 0,
+      "protection_reason": "plan_invalidated_occupied"
+    },
+    {
+      "t": 45,
+      "selected_action": "right",
+      "selected_plan": "scurve_right_6_f9_left6_f8",
+      "reason": "e3:persist(scurve_right_6_f9_left6_f8)",
+      "true_pose": [
+        0.6077,
+        -0.0685,
+        -0.4792
+      ],
+      "dist_to_goal": 0.7455,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 46,
+      "selected_action": "right",
+      "selected_plan": "scurve_right_6_f9_left6_f8",
+      "reason": "e3:persist(scurve_right_6_f9_left6_f8)",
+      "true_pose": [
+        0.6084,
+        -0.0689,
+        -0.5267
+      ],
+      "dist_to_goal": 0.7448,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 47,
+      "selected_action": "right",
+      "selected_plan": "scurve_right_6_f9_left6_f8",
+      "reason": "e3:persist(scurve_right_6_f9_left6_f8)",
+      "true_pose": [
+        0.6087,
+        -0.0691,
+        -0.5752
+      ],
+      "dist_to_goal": 0.7445,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 48,
+      "selected_action": "right",
+      "selected_plan": "tactile_2d_escape_right",
+      "reason": "p7_1:tactile_2d_escape_right",
+      "true_pose": [
+        0.6087,
+        -0.0691,
+        -0.5752
+      ],
+      "dist_to_goal": 0.7445,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 49,
+      "selected_action": "right",
+      "selected_plan": "tactile_2d_escape_right",
+      "reason": "p7_1:tactile_2d_escape_right",
+      "true_pose": [
+        0.6087,
+        -0.0691,
+        -0.5752
+      ],
+      "dist_to_goal": 0.7445,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 50,
+      "selected_action": "right",
+      "selected_plan": "tactile_2d_escape_right",
+      "reason": "p7_1:tactile_2d_escape_right",
+      "true_pose": [
+        0.6087,
+        -0.0691,
+        -0.5751
+      ],
+      "dist_to_goal": 0.7445,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 51,
+      "selected_action": "right",
+      "selected_plan": "tactile_2d_escape_right",
+      "reason": "p7_1:tactile_2d_escape_right",
+      "true_pose": [
+        0.6087,
+        -0.0691,
+        -0.5751
+      ],
+      "dist_to_goal": 0.7445,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 52,
+      "selected_action": "right",
+      "selected_plan": "tactile_2d_escape_right",
+      "reason": "p7_1:tactile_2d_escape_right",
+      "true_pose": [
+        0.6087,
+        -0.0691,
+        -0.5751
+      ],
+      "dist_to_goal": 0.7445,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 53,
+      "selected_action": "right",
+      "selected_plan": "tactile_2d_escape_right",
+      "reason": "p7_1:tactile_2d_escape_right",
+      "true_pose": [
+        0.6087,
+        -0.0691,
+        -0.5751
+      ],
+      "dist_to_goal": 0.7445,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 54,
+      "selected_action": "right",
+      "selected_plan": "tactile_2d_escape_right",
+      "reason": "p7_1:tactile_2d_escape_right",
+      "true_pose": [
+        0.6087,
+        -0.0691,
+        -0.5751
+      ],
+      "dist_to_goal": 0.7445,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 55,
+      "selected_action": "right",
+      "selected_plan": "tactile_2d_escape_right",
+      "reason": "p7_1:tactile_2d_escape_right",
+      "true_pose": [
+        0.6087,
+        -0.0691,
+        -0.5751
+      ],
+      "dist_to_goal": 0.7445,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 56,
+      "selected_action": "right",
+      "selected_plan": "tactile_2d_escape_right",
+      "reason": "p7_1:tactile_2d_escape_right",
+      "true_pose": [
+        0.6072,
+        -0.0684,
+        -0.5563
+      ],
+      "dist_to_goal": 0.7459,
+      "contacts": 1,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 57,
+      "selected_action": "right",
+      "selected_plan": "tactile_2d_escape_right",
+      "reason": "p7_1:tactile_2d_escape_right",
+      "true_pose": [
+        0.6045,
+        -0.0669,
+        -0.5161
+      ],
+      "dist_to_goal": 0.7485,
+      "contacts": 1,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 58,
+      "selected_action": "right",
+      "selected_plan": "tactile_2d_escape_right",
+      "reason": "p7_1:tactile_2d_escape_right",
+      "true_pose": [
+        0.6004,
+        -0.0648,
+        -0.4606
+      ],
+      "dist_to_goal": 0.7524,
+      "contacts": 1,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 59,
+      "selected_action": "brake",
+      "selected_plan": "tactile_2d_escape_right",
+      "reason": "p5_2:bilateral_tactile_stop",
+      "true_pose": [
+        0.5941,
+        -0.0619,
+        -0.3992
+      ],
+      "dist_to_goal": 0.7585,
+      "contacts": 1,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 60,
+      "selected_action": "brake",
+      "selected_plan": "tactile_2d_escape_right",
+      "reason": "p5_2:bilateral_tactile_stop",
+      "true_pose": [
+        0.5855,
+        -0.0588,
+        -0.3415
+      ],
+      "dist_to_goal": 0.7667,
+      "contacts": 1,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 61,
+      "selected_action": "brake",
+      "selected_plan": "tactile_2d_escape_right",
+      "reason": "p5_2:bilateral_tactile_stop",
+      "true_pose": [
+        0.5755,
+        -0.0556,
+        -0.2945
+      ],
+      "dist_to_goal": 0.7765,
+      "contacts": 1,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 62,
+      "selected_action": "brake",
+      "selected_plan": "tactile_2d_escape_right",
+      "reason": "p5_2:bilateral_tactile_stop",
+      "true_pose": [
+        0.5645,
+        -0.0527,
+        -0.2562
+      ],
+      "dist_to_goal": 0.7873,
+      "contacts": 1,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 63,
+      "selected_action": "brake",
+      "selected_plan": "tactile_2d_escape_right",
+      "reason": "p5_2:bilateral_tactile_stop",
+      "true_pose": [
+        0.5533,
+        -0.0502,
+        -0.2219
+      ],
+      "dist_to_goal": 0.7983,
+      "contacts": 1,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 64,
+      "selected_action": "brake",
+      "selected_plan": "tactile_2d_escape_right",
+      "reason": "p5_2:bilateral_tactile_stop",
+      "true_pose": [
+        0.5419,
+        -0.048,
+        -0.1884
+      ],
+      "dist_to_goal": 0.8095,
+      "contacts": 1,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 65,
+      "selected_action": "brake",
+      "selected_plan": "tactile_2d_escape_right",
+      "reason": "p5_2:bilateral_tactile_stop",
+      "true_pose": [
+        0.531,
+        -0.0464,
+        -0.1531
+      ],
+      "dist_to_goal": 0.8203,
+      "contacts": 1,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 66,
+      "selected_action": "brake",
+      "selected_plan": "tactile_2d_escape_right",
+      "reason": "p5_2:bilateral_tactile_stop",
+      "true_pose": [
+        0.5211,
+        -0.0452,
+        -0.1157
+      ],
+      "dist_to_goal": 0.8301,
+      "contacts": 1,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 67,
+      "selected_action": "brake",
+      "selected_plan": "tactile_2d_escape_right",
+      "reason": "p5_2:bilateral_tactile_stop",
+      "true_pose": [
+        0.5125,
+        -0.0445,
+        -0.0772
+      ],
+      "dist_to_goal": 0.8387,
+      "contacts": 1,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 68,
+      "selected_action": "brake",
+      "selected_plan": "tactile_2d_escape_right",
+      "reason": "p5_2:bilateral_tactile_stop",
+      "true_pose": [
+        0.5055,
+        -0.0442,
+        -0.0396
+      ],
+      "dist_to_goal": 0.8457,
+      "contacts": 1,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 69,
+      "selected_action": "brake",
+      "selected_plan": "tactile_2d_escape_right",
+      "reason": "p5_2:bilateral_tactile_stop",
+      "true_pose": [
+        0.5003,
+        -0.0441,
+        -0.0057
+      ],
+      "dist_to_goal": 0.8509,
+      "contacts": 1,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 70,
+      "selected_action": "brake",
+      "selected_plan": "tactile_2d_escape_right",
+      "reason": "p5_2:bilateral_tactile_stop",
+      "true_pose": [
+        0.4971,
+        -0.0442,
+        0.0191
+      ],
+      "dist_to_goal": 0.8541,
+      "contacts": 1,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 71,
+      "selected_action": "brake",
+      "selected_plan": "tactile_2d_escape_right",
+      "reason": "p5_2:bilateral_tactile_stop",
+      "true_pose": [
+        0.4959,
+        -0.0442,
+        0.0294
+      ],
+      "dist_to_goal": 0.8553,
+      "contacts": 1,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 72,
+      "selected_action": "right",
+      "selected_plan": "tactile_2d_escape_right",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.4959,
+        -0.0442,
+        0.0294
+      ],
+      "dist_to_goal": 0.8552,
+      "contacts": 1,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 73,
+      "selected_action": "right",
+      "selected_plan": "tactile_2d_escape_right",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.4959,
+        -0.0442,
+        0.0294
+      ],
+      "dist_to_goal": 0.8552,
+      "contacts": 1,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 74,
+      "selected_action": "right",
+      "selected_plan": "tactile_2d_escape_right",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.4959,
+        -0.0442,
+        0.0294
+      ],
+      "dist_to_goal": 0.8552,
+      "contacts": 1,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 75,
+      "selected_action": "right",
+      "selected_plan": "tactile_2d_escape_right",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.4959,
+        -0.0442,
+        0.0294
+      ],
+      "dist_to_goal": 0.8552,
+      "contacts": 1,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 76,
+      "selected_action": "right",
+      "selected_plan": "tactile_2d_escape_right",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.4959,
+        -0.0442,
+        0.0294
+      ],
+      "dist_to_goal": 0.8552,
+      "contacts": 1,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 77,
+      "selected_action": "right",
+      "selected_plan": "tactile_2d_escape_right",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.4959,
+        -0.0442,
+        0.0294
+      ],
+      "dist_to_goal": 0.8552,
+      "contacts": 1,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 78,
+      "selected_action": "right",
+      "selected_plan": "tactile_2d_escape_right",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.4959,
+        -0.0442,
+        0.0294
+      ],
+      "dist_to_goal": 0.8552,
+      "contacts": 1,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 79,
+      "selected_action": "right",
+      "selected_plan": "tactile_2d_escape_right",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.4959,
+        -0.0442,
+        0.0294
+      ],
+      "dist_to_goal": 0.8552,
+      "contacts": 1,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 80,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:abstain(no_safe)",
+      "true_pose": [
+        0.4959,
+        -0.0442,
+        0.0294
+      ],
+      "dist_to_goal": 0.8552,
+      "contacts": 1,
+      "protection_reason": null
+    },
+    {
+      "t": 81,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:abstain(no_safe)",
+      "true_pose": [
+        0.4959,
+        -0.0442,
+        0.0294
+      ],
+      "dist_to_goal": 0.8552,
+      "contacts": 1,
+      "protection_reason": null
+    },
+    {
+      "t": 82,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:abstain(no_safe)",
+      "true_pose": [
+        0.4959,
+        -0.0442,
+        0.0294
+      ],
+      "dist_to_goal": 0.8552,
+      "contacts": 1,
+      "protection_reason": null
+    },
+    {
+      "t": 83,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:abstain(no_safe)",
+      "true_pose": [
+        0.4959,
+        -0.0442,
+        0.0294
+      ],
+      "dist_to_goal": 0.8552,
+      "contacts": 1,
+      "protection_reason": null
+    },
+    {
+      "t": 84,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:abstain(no_safe)",
+      "true_pose": [
+        0.4959,
+        -0.0442,
+        0.0294
+      ],
+      "dist_to_goal": 0.8552,
+      "contacts": 1,
+      "protection_reason": null
+    },
+    {
+      "t": 85,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:abstain(no_safe)",
+      "true_pose": [
+        0.4959,
+        -0.0442,
+        0.0294
+      ],
+      "dist_to_goal": 0.8552,
+      "contacts": 1,
+      "protection_reason": null
+    },
+    {
+      "t": 86,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:abstain(no_safe)",
+      "true_pose": [
+        0.4959,
+        -0.0442,
+        0.0294
+      ],
+      "dist_to_goal": 0.8552,
+      "contacts": 1,
+      "protection_reason": null
+    },
+    {
+      "t": 87,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:abstain(no_safe)",
+      "true_pose": [
+        0.4959,
+        -0.0442,
+        0.0294
+      ],
+      "dist_to_goal": 0.8552,
+      "contacts": 1,
+      "protection_reason": null
+    },
+    {
+      "t": 88,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:abstain(no_safe)",
+      "true_pose": [
+        0.4959,
+        -0.0442,
+        0.0294
+      ],
+      "dist_to_goal": 0.8552,
+      "contacts": 1,
+      "protection_reason": null
+    },
+    {
+      "t": 89,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:abstain(no_safe)",
+      "true_pose": [
+        0.4959,
+        -0.0442,
+        0.0294
+      ],
+      "dist_to_goal": 0.8552,
+      "contacts": 1,
+      "protection_reason": null
+    },
+    {
+      "t": 90,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:abstain(no_safe)",
+      "true_pose": [
+        0.4959,
+        -0.0442,
+        0.0294
+      ],
+      "dist_to_goal": 0.8552,
+      "contacts": 1,
+      "protection_reason": null
+    },
+    {
+      "t": 91,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:abstain(no_safe)",
+      "true_pose": [
+        0.4959,
+        -0.0442,
+        0.0295
+      ],
+      "dist_to_goal": 0.8552,
+      "contacts": 1,
+      "protection_reason": null
+    },
+    {
+      "t": 92,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:abstain(no_safe)",
+      "true_pose": [
+        0.4959,
+        -0.0442,
+        0.0295
+      ],
+      "dist_to_goal": 0.8552,
+      "contacts": 1,
+      "protection_reason": null
+    },
+    {
+      "t": 93,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:abstain(no_safe)",
+      "true_pose": [
+        0.4959,
+        -0.0442,
+        0.0295
+      ],
+      "dist_to_goal": 0.8552,
+      "contacts": 1,
+      "protection_reason": null
+    },
+    {
+      "t": 94,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:abstain(no_safe)",
+      "true_pose": [
+        0.4959,
+        -0.0442,
+        0.0295
+      ],
+      "dist_to_goal": 0.8552,
+      "contacts": 1,
+      "protection_reason": null
+    },
+    {
+      "t": 95,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:abstain(no_safe)",
+      "true_pose": [
+        0.4959,
+        -0.0442,
+        0.0295
+      ],
+      "dist_to_goal": 0.8552,
+      "contacts": 1,
+      "protection_reason": null
+    },
+    {
+      "t": 96,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:abstain(no_safe)",
+      "true_pose": [
+        0.4959,
+        -0.0442,
+        0.0295
+      ],
+      "dist_to_goal": 0.8552,
+      "contacts": 1,
+      "protection_reason": null
+    },
+    {
+      "t": 97,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:abstain(no_safe)",
+      "true_pose": [
+        0.4959,
+        -0.0442,
+        0.0295
+      ],
+      "dist_to_goal": 0.8552,
+      "contacts": 1,
+      "protection_reason": null
+    },
+    {
+      "t": 98,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:abstain(no_safe)",
+      "true_pose": [
+        0.4959,
+        -0.0442,
+        0.0295
+      ],
+      "dist_to_goal": 0.8553,
+      "contacts": 1,
+      "protection_reason": null
+    },
+    {
+      "t": 99,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:abstain(no_safe)",
+      "true_pose": [
+        0.4959,
+        -0.0442,
+        0.0295
+      ],
+      "dist_to_goal": 0.8553,
+      "contacts": 1,
+      "protection_reason": null
+    },
+    {
+      "t": 100,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:abstain(no_safe)",
+      "true_pose": [
+        0.4959,
+        -0.0442,
+        0.0295
+      ],
+      "dist_to_goal": 0.8552,
+      "contacts": 1,
+      "protection_reason": null
+    },
+    {
+      "t": 101,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:abstain(no_safe)",
+      "true_pose": [
+        0.4959,
+        -0.0442,
+        0.0295
+      ],
+      "dist_to_goal": 0.8552,
+      "contacts": 1,
+      "protection_reason": null
+    },
+    {
+      "t": 102,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:abstain(no_safe)",
+      "true_pose": [
+        0.4959,
+        -0.0442,
+        0.0295
+      ],
+      "dist_to_goal": 0.8552,
+      "contacts": 1,
+      "protection_reason": null
+    },
+    {
+      "t": 103,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:abstain(no_safe)",
+      "true_pose": [
+        0.4959,
+        -0.0442,
+        0.0295
+      ],
+      "dist_to_goal": 0.8553,
+      "contacts": 1,
+      "protection_reason": null
+    },
+    {
+      "t": 104,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:abstain(no_safe)",
+      "true_pose": [
+        0.4959,
+        -0.0442,
+        0.0295
+      ],
+      "dist_to_goal": 0.8553,
+      "contacts": 1,
+      "protection_reason": null
+    },
+    {
+      "t": 105,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:abstain(no_safe)",
+      "true_pose": [
+        0.4959,
+        -0.0442,
+        0.0295
+      ],
+      "dist_to_goal": 0.8553,
+      "contacts": 1,
+      "protection_reason": null
+    },
+    {
+      "t": 106,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:abstain(no_safe)",
+      "true_pose": [
+        0.4959,
+        -0.0442,
+        0.0295
+      ],
+      "dist_to_goal": 0.8553,
+      "contacts": 1,
+      "protection_reason": null
+    },
+    {
+      "t": 107,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:abstain(no_safe)",
+      "true_pose": [
+        0.4959,
+        -0.0442,
+        0.0295
+      ],
+      "dist_to_goal": 0.8553,
+      "contacts": 1,
+      "protection_reason": null
+    },
+    {
+      "t": 108,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:abstain(no_safe)",
+      "true_pose": [
+        0.4959,
+        -0.0442,
+        0.0295
+      ],
+      "dist_to_goal": 0.8553,
+      "contacts": 1,
+      "protection_reason": null
+    },
+    {
+      "t": 109,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:abstain(no_safe)",
+      "true_pose": [
+        0.4959,
+        -0.0442,
+        0.0295
+      ],
+      "dist_to_goal": 0.8553,
+      "contacts": 1,
+      "protection_reason": null
+    },
+    {
+      "t": 110,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:abstain(no_safe)",
+      "true_pose": [
+        0.4959,
+        -0.0442,
+        0.0295
+      ],
+      "dist_to_goal": 0.8553,
+      "contacts": 1,
+      "protection_reason": null
+    },
+    {
+      "t": 111,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:abstain(no_safe)",
+      "true_pose": [
+        0.4959,
+        -0.0442,
+        0.0295
+      ],
+      "dist_to_goal": 0.8553,
+      "contacts": 1,
+      "protection_reason": null
+    },
+    {
+      "t": 112,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:abstain(no_safe)",
+      "true_pose": [
+        0.4959,
+        -0.0442,
+        0.0295
+      ],
+      "dist_to_goal": 0.8553,
+      "contacts": 1,
+      "protection_reason": null
+    },
+    {
+      "t": 113,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:abstain(no_safe)",
+      "true_pose": [
+        0.4959,
+        -0.0442,
+        0.0295
+      ],
+      "dist_to_goal": 0.8553,
+      "contacts": 1,
+      "protection_reason": null
+    },
+    {
+      "t": 114,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:abstain(no_safe)",
+      "true_pose": [
+        0.4959,
+        -0.0442,
+        0.0295
+      ],
+      "dist_to_goal": 0.8553,
+      "contacts": 1,
+      "protection_reason": null
+    },
+    {
+      "t": 115,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:abstain(no_safe)",
+      "true_pose": [
+        0.4959,
+        -0.0442,
+        0.0295
+      ],
+      "dist_to_goal": 0.8553,
+      "contacts": 1,
+      "protection_reason": null
+    },
+    {
+      "t": 116,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:abstain(no_safe)",
+      "true_pose": [
+        0.4959,
+        -0.0442,
+        0.0295
+      ],
+      "dist_to_goal": 0.8553,
+      "contacts": 1,
+      "protection_reason": null
+    },
+    {
+      "t": 117,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:abstain(no_safe)",
+      "true_pose": [
+        0.4959,
+        -0.0442,
+        0.0295
+      ],
+      "dist_to_goal": 0.8553,
+      "contacts": 1,
+      "protection_reason": null
+    },
+    {
+      "t": 118,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:abstain(no_safe)",
+      "true_pose": [
+        0.4959,
+        -0.0442,
+        0.0295
+      ],
+      "dist_to_goal": 0.8553,
+      "contacts": 1,
+      "protection_reason": null
+    },
+    {
+      "t": 119,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:abstain(no_safe)",
+      "true_pose": [
+        0.4959,
+        -0.0442,
+        0.0295
+      ],
+      "dist_to_goal": 0.8553,
+      "contacts": 1,
+      "protection_reason": null
+    },
+    {
+      "t": 120,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:abstain(no_safe)",
+      "true_pose": [
+        0.4959,
+        -0.0442,
+        0.0295
+      ],
+      "dist_to_goal": 0.8553,
+      "contacts": 1,
+      "protection_reason": null
+    },
+    {
+      "t": 121,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:abstain(no_safe)",
+      "true_pose": [
+        0.4959,
+        -0.0442,
+        0.0295
+      ],
+      "dist_to_goal": 0.8553,
+      "contacts": 1,
+      "protection_reason": null
+    },
+    {
+      "t": 122,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:abstain(no_safe)",
+      "true_pose": [
+        0.4959,
+        -0.0442,
+        0.0295
+      ],
+      "dist_to_goal": 0.8553,
+      "contacts": 1,
+      "protection_reason": null
+    },
+    {
+      "t": 123,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:abstain(no_safe)",
+      "true_pose": [
+        0.4959,
+        -0.0442,
+        0.0295
+      ],
+      "dist_to_goal": 0.8553,
+      "contacts": 1,
+      "protection_reason": null
+    },
+    {
+      "t": 124,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:abstain(no_safe)",
+      "true_pose": [
+        0.4959,
+        -0.0442,
+        0.0295
+      ],
+      "dist_to_goal": 0.8553,
+      "contacts": 1,
+      "protection_reason": null
+    },
+    {
+      "t": 125,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:abstain(no_safe)",
+      "true_pose": [
+        0.4959,
+        -0.0442,
+        0.0295
+      ],
+      "dist_to_goal": 0.8553,
+      "contacts": 1,
+      "protection_reason": null
+    },
+    {
+      "t": 126,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:abstain(no_safe)",
+      "true_pose": [
+        0.4959,
+        -0.0442,
+        0.0295
+      ],
+      "dist_to_goal": 0.8553,
+      "contacts": 1,
+      "protection_reason": null
+    },
+    {
+      "t": 127,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:abstain(no_safe)",
+      "true_pose": [
+        0.4959,
+        -0.0442,
+        0.0295
+      ],
+      "dist_to_goal": 0.8553,
+      "contacts": 1,
+      "protection_reason": null
+    },
+    {
+      "t": 128,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:abstain(no_safe)",
+      "true_pose": [
+        0.4959,
+        -0.0442,
+        0.0295
+      ],
+      "dist_to_goal": 0.8553,
+      "contacts": 1,
+      "protection_reason": null
+    },
+    {
+      "t": 129,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:abstain(no_safe)",
+      "true_pose": [
+        0.4959,
+        -0.0442,
+        0.0295
+      ],
+      "dist_to_goal": 0.8553,
+      "contacts": 1,
+      "protection_reason": null
+    },
+    {
+      "t": 130,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:abstain(no_safe)",
+      "true_pose": [
+        0.4959,
+        -0.0442,
+        0.0295
+      ],
+      "dist_to_goal": 0.8553,
+      "contacts": 1,
+      "protection_reason": null
+    },
+    {
+      "t": 131,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:abstain(no_safe)",
+      "true_pose": [
+        0.4959,
+        -0.0442,
+        0.0295
+      ],
+      "dist_to_goal": 0.8553,
+      "contacts": 1,
+      "protection_reason": null
+    },
+    {
+      "t": 132,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:abstain(no_safe)",
+      "true_pose": [
+        0.4959,
+        -0.0442,
+        0.0295
+      ],
+      "dist_to_goal": 0.8553,
+      "contacts": 1,
+      "protection_reason": null
+    },
+    {
+      "t": 133,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:abstain(no_safe)",
+      "true_pose": [
+        0.4959,
+        -0.0442,
+        0.0295
+      ],
+      "dist_to_goal": 0.8553,
+      "contacts": 1,
+      "protection_reason": null
+    },
+    {
+      "t": 134,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:abstain(no_safe)",
+      "true_pose": [
+        0.4959,
+        -0.0442,
+        0.0295
+      ],
+      "dist_to_goal": 0.8553,
+      "contacts": 1,
+      "protection_reason": null
+    },
+    {
+      "t": 135,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:abstain(no_safe)",
+      "true_pose": [
+        0.4959,
+        -0.0442,
+        0.0295
+      ],
+      "dist_to_goal": 0.8553,
+      "contacts": 1,
+      "protection_reason": null
+    },
+    {
+      "t": 136,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:abstain(no_safe)",
+      "true_pose": [
+        0.4959,
+        -0.0442,
+        0.0295
+      ],
+      "dist_to_goal": 0.8553,
+      "contacts": 1,
+      "protection_reason": null
+    },
+    {
+      "t": 137,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:abstain(no_safe)",
+      "true_pose": [
+        0.4959,
+        -0.0442,
+        0.0295
+      ],
+      "dist_to_goal": 0.8553,
+      "contacts": 1,
+      "protection_reason": null
+    },
+    {
+      "t": 138,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:abstain(no_safe)",
+      "true_pose": [
+        0.4959,
+        -0.0443,
+        0.0295
+      ],
+      "dist_to_goal": 0.8553,
+      "contacts": 1,
+      "protection_reason": null
+    },
+    {
+      "t": 139,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:abstain(no_safe)",
+      "true_pose": [
+        0.4959,
+        -0.0443,
+        0.0295
+      ],
+      "dist_to_goal": 0.8553,
+      "contacts": 1,
+      "protection_reason": null
+    },
+    {
+      "t": 140,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:abstain(no_safe)",
+      "true_pose": [
+        0.4959,
+        -0.0443,
+        0.0295
+      ],
+      "dist_to_goal": 0.8553,
+      "contacts": 1,
+      "protection_reason": null
+    },
+    {
+      "t": 141,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:abstain(no_safe)",
+      "true_pose": [
+        0.4959,
+        -0.0442,
+        0.0295
+      ],
+      "dist_to_goal": 0.8553,
+      "contacts": 1,
+      "protection_reason": null
+    },
+    {
+      "t": 142,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:abstain(no_safe)",
+      "true_pose": [
+        0.4959,
+        -0.0442,
+        0.0295
+      ],
+      "dist_to_goal": 0.8553,
+      "contacts": 1,
+      "protection_reason": null
+    },
+    {
+      "t": 143,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:abstain(no_safe)",
+      "true_pose": [
+        0.4959,
+        -0.0442,
+        0.0295
+      ],
+      "dist_to_goal": 0.8553,
+      "contacts": 1,
+      "protection_reason": null
+    },
+    {
+      "t": 144,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:abstain(no_safe)",
+      "true_pose": [
+        0.4959,
+        -0.0442,
+        0.0295
+      ],
+      "dist_to_goal": 0.8553,
+      "contacts": 1,
+      "protection_reason": null
+    },
+    {
+      "t": 145,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:abstain(no_safe)",
+      "true_pose": [
+        0.4959,
+        -0.0442,
+        0.0295
+      ],
+      "dist_to_goal": 0.8553,
+      "contacts": 1,
+      "protection_reason": null
+    },
+    {
+      "t": 146,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:abstain(no_safe)",
+      "true_pose": [
+        0.4959,
+        -0.0443,
+        0.0295
+      ],
+      "dist_to_goal": 0.8553,
+      "contacts": 1,
+      "protection_reason": null
+    },
+    {
+      "t": 147,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:abstain(no_safe)",
+      "true_pose": [
+        0.4959,
+        -0.0443,
+        0.0295
+      ],
+      "dist_to_goal": 0.8553,
+      "contacts": 1,
+      "protection_reason": null
+    },
+    {
+      "t": 148,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:abstain(no_safe)",
+      "true_pose": [
+        0.4959,
+        -0.0443,
+        0.0295
+      ],
+      "dist_to_goal": 0.8553,
+      "contacts": 1,
+      "protection_reason": null
+    },
+    {
+      "t": 149,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:abstain(no_safe)",
+      "true_pose": [
+        0.4959,
+        -0.0443,
+        0.0295
+      ],
+      "dist_to_goal": 0.8553,
+      "contacts": 1,
+      "protection_reason": null
+    },
+    {
+      "t": 150,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:abstain(no_safe)",
+      "true_pose": [
+        0.4959,
+        -0.0443,
+        0.0295
+      ],
+      "dist_to_goal": 0.8553,
+      "contacts": 1,
+      "protection_reason": null
+    },
+    {
+      "t": 151,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:abstain(no_safe)",
+      "true_pose": [
+        0.4959,
+        -0.0443,
+        0.0295
+      ],
+      "dist_to_goal": 0.8553,
+      "contacts": 1,
+      "protection_reason": null
+    },
+    {
+      "t": 152,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:abstain(no_safe)",
+      "true_pose": [
+        0.4959,
+        -0.0443,
+        0.0295
+      ],
+      "dist_to_goal": 0.8553,
+      "contacts": 1,
+      "protection_reason": null
+    },
+    {
+      "t": 153,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:abstain(no_safe)",
+      "true_pose": [
+        0.4959,
+        -0.0443,
+        0.0295
+      ],
+      "dist_to_goal": 0.8553,
+      "contacts": 1,
+      "protection_reason": null
+    },
+    {
+      "t": 154,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:abstain(no_safe)",
+      "true_pose": [
+        0.4959,
+        -0.0443,
+        0.0295
+      ],
+      "dist_to_goal": 0.8553,
+      "contacts": 1,
+      "protection_reason": null
+    },
+    {
+      "t": 155,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:abstain(no_safe)",
+      "true_pose": [
+        0.4959,
+        -0.0443,
+        0.0295
+      ],
+      "dist_to_goal": 0.8553,
+      "contacts": 1,
+      "protection_reason": null
+    },
+    {
+      "t": 156,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:abstain(no_safe)",
+      "true_pose": [
+        0.4959,
+        -0.0443,
+        0.0295
+      ],
+      "dist_to_goal": 0.8553,
+      "contacts": 1,
+      "protection_reason": null
+    },
+    {
+      "t": 157,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:abstain(no_safe)",
+      "true_pose": [
+        0.4959,
+        -0.0443,
+        0.0295
+      ],
+      "dist_to_goal": 0.8553,
+      "contacts": 1,
+      "protection_reason": null
+    },
+    {
+      "t": 158,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:abstain(no_safe)",
+      "true_pose": [
+        0.4959,
+        -0.0443,
+        0.0295
+      ],
+      "dist_to_goal": 0.8553,
+      "contacts": 1,
+      "protection_reason": null
+    },
+    {
+      "t": 159,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:abstain(no_safe)",
+      "true_pose": [
+        0.4959,
+        -0.0443,
+        0.0295
+      ],
+      "dist_to_goal": 0.8553,
+      "contacts": 1,
+      "protection_reason": null
+    },
+    {
+      "t": 160,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:abstain(no_safe)",
+      "true_pose": [
+        0.4959,
+        -0.0443,
+        0.0295
+      ],
+      "dist_to_goal": 0.8553,
+      "contacts": 1,
+      "protection_reason": null
+    },
+    {
+      "t": 161,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:abstain(no_safe)",
+      "true_pose": [
+        0.4959,
+        -0.0443,
+        0.0295
+      ],
+      "dist_to_goal": 0.8553,
+      "contacts": 1,
+      "protection_reason": null
+    },
+    {
+      "t": 162,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:abstain(no_safe)",
+      "true_pose": [
+        0.4959,
+        -0.0443,
+        0.0295
+      ],
+      "dist_to_goal": 0.8553,
+      "contacts": 1,
+      "protection_reason": null
+    },
+    {
+      "t": 163,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:abstain(no_safe)",
+      "true_pose": [
+        0.4959,
+        -0.0443,
+        0.0295
+      ],
+      "dist_to_goal": 0.8553,
+      "contacts": 1,
+      "protection_reason": null
+    },
+    {
+      "t": 164,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:abstain(no_safe)",
+      "true_pose": [
+        0.4959,
+        -0.0443,
+        0.0295
+      ],
+      "dist_to_goal": 0.8553,
+      "contacts": 1,
+      "protection_reason": null
+    },
+    {
+      "t": 165,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:abstain(no_safe)",
+      "true_pose": [
+        0.4959,
+        -0.0443,
+        0.0295
+      ],
+      "dist_to_goal": 0.8553,
+      "contacts": 1,
+      "protection_reason": null
+    },
+    {
+      "t": 166,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:abstain(no_safe)",
+      "true_pose": [
+        0.4959,
+        -0.0443,
+        0.0295
+      ],
+      "dist_to_goal": 0.8553,
+      "contacts": 1,
+      "protection_reason": null
+    },
+    {
+      "t": 167,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:abstain(no_safe)",
+      "true_pose": [
+        0.4959,
+        -0.0443,
+        0.0295
+      ],
+      "dist_to_goal": 0.8553,
+      "contacts": 1,
+      "protection_reason": null
+    },
+    {
+      "t": 168,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:abstain(no_safe)",
+      "true_pose": [
+        0.4959,
+        -0.0443,
+        0.0295
+      ],
+      "dist_to_goal": 0.8553,
+      "contacts": 1,
+      "protection_reason": null
+    },
+    {
+      "t": 169,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:abstain(no_safe)",
+      "true_pose": [
+        0.4959,
+        -0.0443,
+        0.0295
+      ],
+      "dist_to_goal": 0.8553,
+      "contacts": 1,
+      "protection_reason": null
+    },
+    {
+      "t": 170,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:abstain(no_safe)",
+      "true_pose": [
+        0.4959,
+        -0.0443,
+        0.0295
+      ],
+      "dist_to_goal": 0.8553,
+      "contacts": 1,
+      "protection_reason": null
+    },
+    {
+      "t": 171,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:abstain(no_safe)",
+      "true_pose": [
+        0.4959,
+        -0.0443,
+        0.0295
+      ],
+      "dist_to_goal": 0.8553,
+      "contacts": 1,
+      "protection_reason": null
+    },
+    {
+      "t": 172,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:abstain(no_safe)",
+      "true_pose": [
+        0.4959,
+        -0.0443,
+        0.0295
+      ],
+      "dist_to_goal": 0.8553,
+      "contacts": 1,
+      "protection_reason": null
+    },
+    {
+      "t": 173,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:abstain(no_safe)",
+      "true_pose": [
+        0.4959,
+        -0.0443,
+        0.0295
+      ],
+      "dist_to_goal": 0.8553,
+      "contacts": 1,
+      "protection_reason": null
+    },
+    {
+      "t": 174,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:abstain(no_safe)",
+      "true_pose": [
+        0.4959,
+        -0.0443,
+        0.0295
+      ],
+      "dist_to_goal": 0.8553,
+      "contacts": 1,
+      "protection_reason": null
+    },
+    {
+      "t": 175,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:abstain(no_safe)",
+      "true_pose": [
+        0.4959,
+        -0.0443,
+        0.0295
+      ],
+      "dist_to_goal": 0.8553,
+      "contacts": 1,
+      "protection_reason": null
+    },
+    {
+      "t": 176,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:abstain(no_safe)",
+      "true_pose": [
+        0.4959,
+        -0.0443,
+        0.0295
+      ],
+      "dist_to_goal": 0.8553,
+      "contacts": 1,
+      "protection_reason": null
+    },
+    {
+      "t": 177,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:abstain(no_safe)",
+      "true_pose": [
+        0.4959,
+        -0.0443,
+        0.0295
+      ],
+      "dist_to_goal": 0.8553,
+      "contacts": 1,
+      "protection_reason": null
+    },
+    {
+      "t": 178,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:abstain(no_safe)",
+      "true_pose": [
+        0.4959,
+        -0.0443,
+        0.0295
+      ],
+      "dist_to_goal": 0.8553,
+      "contacts": 1,
+      "protection_reason": null
+    },
+    {
+      "t": 179,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:abstain(no_safe)",
+      "true_pose": [
+        0.4959,
+        -0.0443,
+        0.0295
+      ],
+      "dist_to_goal": 0.8553,
+      "contacts": 1,
+      "protection_reason": null
+    },
+    {
+      "t": 180,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:abstain(no_safe)",
+      "true_pose": [
+        0.4959,
+        -0.0443,
+        0.0295
+      ],
+      "dist_to_goal": 0.8553,
+      "contacts": 1,
+      "protection_reason": null
+    },
+    {
+      "t": 181,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:abstain(no_safe)",
+      "true_pose": [
+        0.4959,
+        -0.0443,
+        0.0295
+      ],
+      "dist_to_goal": 0.8553,
+      "contacts": 1,
+      "protection_reason": null
+    },
+    {
+      "t": 182,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:abstain(no_safe)",
+      "true_pose": [
+        0.4959,
+        -0.0443,
+        0.0295
+      ],
+      "dist_to_goal": 0.8553,
+      "contacts": 1,
+      "protection_reason": null
+    },
+    {
+      "t": 183,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:abstain(no_safe)",
+      "true_pose": [
+        0.4959,
+        -0.0443,
+        0.0295
+      ],
+      "dist_to_goal": 0.8553,
+      "contacts": 1,
+      "protection_reason": null
+    },
+    {
+      "t": 184,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:abstain(no_safe)",
+      "true_pose": [
+        0.4959,
+        -0.0443,
+        0.0295
+      ],
+      "dist_to_goal": 0.8553,
+      "contacts": 1,
+      "protection_reason": null
+    },
+    {
+      "t": 185,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:abstain(no_safe)",
+      "true_pose": [
+        0.4959,
+        -0.0443,
+        0.0295
+      ],
+      "dist_to_goal": 0.8553,
+      "contacts": 1,
+      "protection_reason": null
+    },
+    {
+      "t": 186,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:abstain(no_safe)",
+      "true_pose": [
+        0.4959,
+        -0.0443,
+        0.0295
+      ],
+      "dist_to_goal": 0.8553,
+      "contacts": 1,
+      "protection_reason": null
+    },
+    {
+      "t": 187,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:abstain(no_safe)",
+      "true_pose": [
+        0.4959,
+        -0.0443,
+        0.0295
+      ],
+      "dist_to_goal": 0.8553,
+      "contacts": 1,
+      "protection_reason": null
+    },
+    {
+      "t": 188,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:abstain(no_safe)",
+      "true_pose": [
+        0.4959,
+        -0.0443,
+        0.0295
+      ],
+      "dist_to_goal": 0.8553,
+      "contacts": 1,
+      "protection_reason": null
+    },
+    {
+      "t": 189,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:abstain(no_safe)",
+      "true_pose": [
+        0.4959,
+        -0.0443,
+        0.0295
+      ],
+      "dist_to_goal": 0.8553,
+      "contacts": 1,
+      "protection_reason": null
+    },
+    {
+      "t": 190,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:abstain(no_safe)",
+      "true_pose": [
+        0.4959,
+        -0.0443,
+        0.0295
+      ],
+      "dist_to_goal": 0.8553,
+      "contacts": 1,
+      "protection_reason": null
+    },
+    {
+      "t": 191,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:abstain(no_safe)",
+      "true_pose": [
+        0.4959,
+        -0.0443,
+        0.0295
+      ],
+      "dist_to_goal": 0.8553,
+      "contacts": 1,
+      "protection_reason": null
+    },
+    {
+      "t": 192,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:abstain(no_safe)",
+      "true_pose": [
+        0.4959,
+        -0.0443,
+        0.0295
+      ],
+      "dist_to_goal": 0.8553,
+      "contacts": 1,
+      "protection_reason": null
+    },
+    {
+      "t": 193,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:abstain(no_safe)",
+      "true_pose": [
+        0.4959,
+        -0.0443,
+        0.0295
+      ],
+      "dist_to_goal": 0.8553,
+      "contacts": 1,
+      "protection_reason": null
+    },
+    {
+      "t": 194,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:abstain(no_safe)",
+      "true_pose": [
+        0.4959,
+        -0.0443,
+        0.0295
+      ],
+      "dist_to_goal": 0.8553,
+      "contacts": 1,
+      "protection_reason": null
+    },
+    {
+      "t": 195,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:abstain(no_safe)",
+      "true_pose": [
+        0.4959,
+        -0.0443,
+        0.0295
+      ],
+      "dist_to_goal": 0.8553,
+      "contacts": 1,
+      "protection_reason": null
+    },
+    {
+      "t": 196,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:abstain(no_safe)",
+      "true_pose": [
+        0.4959,
+        -0.0443,
+        0.0295
+      ],
+      "dist_to_goal": 0.8553,
+      "contacts": 1,
+      "protection_reason": null
+    },
+    {
+      "t": 197,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:abstain(no_safe)",
+      "true_pose": [
+        0.4959,
+        -0.0443,
+        0.0295
+      ],
+      "dist_to_goal": 0.8553,
+      "contacts": 1,
+      "protection_reason": null
+    },
+    {
+      "t": 198,
+      "selected_action": "left",
+      "selected_plan": "hold_brake",
+      "reason": "p5_2:tactile_verified_left",
+      "true_pose": [
+        0.4959,
+        -0.0443,
+        0.0296
+      ],
+      "dist_to_goal": 0.8553,
+      "contacts": 1,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 199,
+      "selected_action": "left",
+      "selected_plan": "hold_brake",
+      "reason": "p5_2:tactile_verified_left",
+      "true_pose": [
+        0.4959,
+        -0.0443,
+        0.0296
+      ],
+      "dist_to_goal": 0.8553,
+      "contacts": 1,
+      "protection_reason": "whisker"
+    }
+  ]
+}

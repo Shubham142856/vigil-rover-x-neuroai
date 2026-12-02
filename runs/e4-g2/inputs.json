@@ -1,0 +1,23 @@
+{
+  "verified": true,
+  "g0_inputs_verified": 7,
+  "g1_artifacts_verified": 34,
+  "confirm_e3_count": 30,
+  "sealed_final_disjoint": true,
+  "hashes": {
+    "runs\\p712-phase-e3\\weights_e3_conv.npz": "b1bfb5a80138b93f852146d16924ae09b444ba84c717f13bec36e2c318c5428d",
+    "runs\\p712-phase-e3\\weights_e3_rand_enc.npz": "ffc75645c3b94f88fd92b1c79a4269eb96ab1c993d4e402901ebd48106616fae",
+    "runs\\p712-phase-e3\\weights_e3_relational.npz": "396fe0795ec41e2b06242a367962e31e4c271334528d4df4f6a6ccc542417cea",
+    "runs\\p712-phase-d\\weights_cond_D.npz": "c06c0aaf496ced77035fb9a02c8a78734f0fc44f0ab68334facecc069c5e9672",
+    "runs\\p712-phase-e\\weights_phase_e_rec.npz": "4ff94a769cf7c3cd0b023484b22a6de2c38aab67a1f8b4f18ca9ded8372f96f7",
+    "runs\\p712-phase-e3\\e3_manifests.json": "142aa9a97a0699ef6ab58ed54fd89ad7b9498c4ec4d78e8685ca84bfa71c312d",
+    "runs\\p712-phase-e3\\confirm_e3_eval.json": "1b26c5193f821840092e679728d0a5d7bf25dcf88cc318730481d416d1ec31d8",
+    "VIGIL_NEURO_FINAL/p712_phase_e3_geometry.py": "9c55bf0af9e0a5fd26888ea5b70cd1063bd894541b5786bab0a062c65f04062d",
+    "VIGIL_NEURO_FINAL/p712_phase_e3_eval.py": "0673a71afc122fb24c65da95df7c51f6ec03faf0489aa05dc7b355b33055bdc5",
+    "VIGIL_NEURO_FINAL/e4_frozen_panel.py": "4a6c72362cbe198bb4ad1b4496dea9e042ee06f8dad1e74eceb91cb294bc9bc4",
+    "VIGIL_NEURO_FINAL/e4_delivery_witness.py": "7faac6f518c6dcf22f31add7d33b69820ee2736288357b3e3384cc06603cdf94",
+    "runs/e4-g0-corrected/leaderboard.json": "496eb13d02e609a70f2bb5336baced1670a878ae6dfff2829b8947cfdcf7263c",
+    "runs/e4-g1/evidence_summary.json": "b8b3e1954cc5a8f8850509b0943c0f8b1ee618620ba4e0d7be28f1239ee61591",
+    "runs/e4-g1/timing_50ms_serial.json": "12323dc88e5989ef597e2b3cd28f32632ad499490517a9104e3232d0729a1572"
+  }
+}

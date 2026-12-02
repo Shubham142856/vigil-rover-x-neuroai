@@ -1,0 +1,142 @@
+{
+  "g0_hash_verification": "ok (0 mismatches)",
+  "g0_controller_summary": {
+    "A_frozen_e2": {
+      "old": 7,
+      "new": 10,
+      "gained": 3,
+      "lost": 0,
+      "old_contacts": 2,
+      "contacts": 0
+    },
+    "B_geom_no_info": {
+      "old": 1,
+      "new": 2,
+      "gained": 1,
+      "lost": 0,
+      "old_contacts": 0,
+      "contacts": 0
+    },
+    "C_explicit_voi": {
+      "old": 5,
+      "new": 6,
+      "gained": 1,
+      "lost": 0,
+      "old_contacts": 0,
+      "contacts": 0
+    },
+    "D_learned_existing": {
+      "old": 5,
+      "new": 5,
+      "gained": 0,
+      "lost": 0,
+      "old_contacts": 0,
+      "contacts": 0
+    },
+    "E_learned_relational": {
+      "old": 4,
+      "new": 5,
+      "gained": 1,
+      "lost": 0,
+      "old_contacts": 0,
+      "contacts": 0
+    },
+    "F_control_conventional": {
+      "old": 5,
+      "new": 7,
+      "gained": 2,
+      "lost": 0,
+      "old_contacts": 0,
+      "contacts": 0
+    },
+    "F_control_random_enc": {
+      "old": 4,
+      "new": 4,
+      "gained": 0,
+      "lost": 0,
+      "old_contacts": 1,
+      "contacts": 0
+    },
+    "Blind_Fixed_Right": {
+      "old": 0,
+      "new": 0,
+      "gained": 0,
+      "lost": 0,
+      "old_contacts": 14,
+      "contacts": 14
+    }
+  },
+  "search_counts": {
+    "realized_lattice": 18,
+    "expanded": 14,
+    "grid_astar": 12
+  },
+  "union_solved_count": 23,
+  "priority_new5": [
+    {
+      "seed": 912004,
+      "variant": "right_open_left_blocked",
+      "family": "variable_baffle_gate"
+    },
+    {
+      "seed": 912102,
+      "variant": "right_open_left_blocked",
+      "family": "alcove_junction"
+    },
+    {
+      "seed": 912104,
+      "variant": "left_open_right_blocked",
+      "family": "alcove_junction"
+    },
+    {
+      "seed": 912203,
+      "variant": "left_open_right_blocked",
+      "family": "moving_occluded_hazard"
+    },
+    {
+      "seed": 912204,
+      "variant": "left_open_right_blocked",
+      "family": "moving_occluded_hazard"
+    }
+  ],
+  "frozen_union_18_count": 18,
+  "unsolved_7": [
+    {
+      "seed": 912003,
+      "variant": "left_open_right_blocked",
+      "family": "variable_baffle_gate"
+    },
+    {
+      "seed": 912101,
+      "variant": "right_open_left_blocked",
+      "family": "alcove_junction"
+    },
+    {
+      "seed": 912103,
+      "variant": "right_open_left_blocked",
+      "family": "alcove_junction"
+    },
+    {
+      "seed": 912200,
+      "variant": "left_open_right_blocked",
+      "family": "moving_occluded_hazard"
+    },
+    {
+      "seed": 912201,
+      "variant": "right_open_left_blocked",
+      "family": "moving_occluded_hazard"
+    },
+    {
+      "seed": 912202,
+      "variant": "right_open_left_blocked",
+      "family": "moving_occluded_hazard"
+    },
+    {
+      "seed": 912203,
+      "variant": "right_open_left_blocked",
+      "family": "moving_occluded_hazard"
+    }
+  ],
+  "distinct_winning_sequences_verified": 62,
+  "unsuccessful_ledger_rows": 201
+}

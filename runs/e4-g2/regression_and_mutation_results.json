@@ -1,0 +1,575 @@
+{
+  "scenario_regressions": [
+    {
+      "scenario": "looming_post",
+      "condition": "A_orig_orig",
+      "ticks": 140,
+      "collisions": 0,
+      "x_m": 0.4482,
+      "abstain_frac": 0.7143,
+      "suppressed_periodic": 0,
+      "triggers": {
+        "queue_empty": 17,
+        "periodic_refresh": 8,
+        "dynamic_loom_interrupt": 1
+      }
+    },
+    {
+      "scenario": "looming_post",
+      "condition": "B_orig_suppress",
+      "ticks": 140,
+      "collisions": 0,
+      "x_m": 0.4602,
+      "abstain_frac": 0.7,
+      "suppressed_periodic": 19,
+      "triggers": {
+        "queue_empty": 21,
+        "dynamic_loom_interrupt": 1
+      }
+    },
+    {
+      "scenario": "looming_post",
+      "condition": "C_ext_orig",
+      "ticks": 98,
+      "collisions": 0,
+      "x_m": 1.1817,
+      "abstain_frac": 0.0,
+      "suppressed_periodic": 0,
+      "triggers": {
+        "queue_empty": 1,
+        "periodic_refresh": 15
+      }
+    },
+    {
+      "scenario": "looming_post",
+      "condition": "D_ext_suppress",
+      "ticks": 106,
+      "collisions": 0,
+      "x_m": 1.1796,
+      "abstain_frac": 0.0,
+      "suppressed_periodic": 55,
+      "triggers": {
+        "queue_empty": 3,
+        "dynamic_loom_interrupt": 1
+      }
+    },
+    {
+      "scenario": "looming_dynamic_approach",
+      "condition": "A_orig_orig",
+      "ticks": 140,
+      "collisions": 0,
+      "x_m": 0.2209,
+      "abstain_frac": 0.7929,
+      "suppressed_periodic": 0,
+      "triggers": {
+        "queue_empty": 2,
+        "periodic_refresh": 1,
+        "dynamic_loom_interrupt": 4,
+        "plan_invalidated_occupied": 2,
+        "whisker": 2
+      }
+    },
+    {
+      "scenario": "looming_dynamic_approach",
+      "condition": "B_orig_suppress",
+      "ticks": 140,
+      "collisions": 0,
+      "x_m": 0.2209,
+      "abstain_frac": 0.7929,
+      "suppressed_periodic": 3,
+      "triggers": {
+        "queue_empty": 2,
+        "dynamic_loom_interrupt": 4,
+        "plan_invalidated_occupied": 2,
+        "whisker": 2
+      }
+    },
+    {
+      "scenario": "looming_dynamic_approach",
+      "condition": "C_ext_orig",
+      "ticks": 129,
+      "collisions": 0,
+      "x_m": 1.2707,
+      "abstain_frac": 0.0,
+      "suppressed_periodic": 0,
+      "triggers": {
+        "queue_empty": 1,
+        "periodic_refresh": 15,
+        "dynamic_loom_interrupt": 2,
+        "plan_invalidated_occupied": 2
+      }
+    },
+    {
+      "scenario": "looming_dynamic_approach",
+      "condition": "D_ext_suppress",
+      "ticks": 134,
+      "collisions": 0,
+      "x_m": 1.2728,
+      "abstain_frac": 0.0,
+      "suppressed_periodic": 58,
+      "triggers": {
+        "queue_empty": 4,
+        "dynamic_loom_interrupt": 2,
+        "plan_invalidated_occupied": 2
+      }
+    },
+    {
+      "scenario": "static_wall",
+      "condition": "A_orig_orig",
+      "ticks": 140,
+      "collisions": 0,
+      "x_m": 0.3304,
+      "abstain_frac": 0.7571,
+      "suppressed_periodic": 0,
+      "triggers": {
+        "queue_empty": 1,
+        "periodic_refresh": 7,
+        "plan_invalidated_occupied": 1,
+        "whisker": 1
+      }
+    },
+    {
+      "scenario": "static_wall",
+      "condition": "B_orig_suppress",
+      "ticks": 140,
+      "collisions": 0,
+      "x_m": 0.3294,
+      "abstain_frac": 0.7857,
+      "suppressed_periodic": 14,
+      "triggers": {
+        "queue_empty": 4,
+        "whisker": 1
+      }
+    },
+    {
+      "scenario": "static_wall",
+      "condition": "C_ext_orig",
+      "ticks": 140,
+      "collisions": 0,
+      "x_m": 0.3304,
+      "abstain_frac": 0.7571,
+      "suppressed_periodic": 0,
+      "triggers": {
+        "queue_empty": 1,
+        "periodic_refresh": 7,
+        "plan_invalidated_occupied": 1,
+        "whisker": 1
+      }
+    },
+    {
+      "scenario": "static_wall",
+      "condition": "D_ext_suppress",
+      "ticks": 140,
+      "collisions": 0,
+      "x_m": 0.3294,
+      "abstain_frac": 0.7857,
+      "suppressed_periodic": 14,
+      "triggers": {
+        "queue_empty": 4,
+        "whisker": 1
+      }
+    },
+    {
+      "scenario": "moving_hazard_confirm_e3",
+      "condition": "A_orig_orig",
+      "ticks": 160,
+      "collisions": 0,
+      "x_m": 0.3389,
+      "abstain_frac": 0.05,
+      "suppressed_periodic": 0,
+      "triggers": {
+        "queue_empty": 2,
+        "periodic_refresh": 6,
+        "dynamic_loom_interrupt": 4,
+        "whisker": 106
+      }
+    },
+    {
+      "scenario": "moving_hazard_confirm_e3",
+      "condition": "B_orig_suppress",
+      "ticks": 160,
+      "collisions": 0,
+      "x_m": 0.3448,
+      "abstain_frac": 0.0375,
+      "suppressed_periodic": 10,
+      "triggers": {
+        "queue_empty": 4,
+        "dynamic_loom_interrupt": 4,
+        "whisker": 1
+      }
+    },
+    {
+      "scenario": "moving_hazard_confirm_e3",
+      "condition": "C_ext_orig",
+      "ticks": 160,
+      "collisions": 0,
+      "x_m": 0.7004,
+      "abstain_frac": 0.0375,
+      "suppressed_periodic": 0,
+      "triggers": {
+        "queue_empty": 2,
+        "dynamic_loom_interrupt": 7,
+        "periodic_refresh": 14
+      }
+    },
+    {
+      "scenario": "moving_hazard_confirm_e3",
+      "condition": "D_ext_suppress",
+      "ticks": 160,
+      "collisions": 0,
+      "x_m": 0.5942,
+      "abstain_frac": 0.2437,
+      "suppressed_periodic": 26,
+      "triggers": {
+        "queue_empty": 9,
+        "dynamic_loom_interrupt": 8
+      }
+    },
+    {
+      "scenario": "moving_blindspot_e1",
+      "condition": "A_orig_orig",
+      "ticks": 140,
+      "collisions": 0,
+      "x_m": 0.2947,
+      "abstain_frac": 0.7143,
+      "suppressed_periodic": 0,
+      "triggers": {
+        "queue_empty": 17,
+        "periodic_refresh": 6,
+        "dynamic_loom_interrupt": 3,
+        "plan_invalidated_occupied": 2
+      }
+    },
+    {
+      "scenario": "moving_blindspot_e1",
+      "condition": "B_orig_suppress",
+      "ticks": 140,
+      "collisions": 0,
+      "x_m": 0.3123,
+      "abstain_frac": 0.0643,
+      "suppressed_periodic": 9,
+      "triggers": {
+        "queue_empty": 4,
+        "dynamic_loom_interrupt": 3,
+        "plan_invalidated_occupied": 2,
+        "whisker": 2
+      }
+    },
+    {
+      "scenario": "moving_blindspot_e1",
+      "condition": "C_ext_orig",
+      "ticks": 115,
+      "collisions": 0,
+      "x_m": 1.1793,
+      "abstain_frac": 0.0,
+      "suppressed_periodic": 0,
+      "triggers": {
+        "queue_empty": 1,
+        "periodic_refresh": 15
+      }
+    },
+    {
+      "scenario": "moving_blindspot_e1",
+      "condition": "D_ext_suppress",
+      "ticks": 108,
+      "collisions": 0,
+      "x_m": 1.1733,
+      "abstain_frac": 0.0,
+      "suppressed_periodic": 56,
+      "triggers": {
+        "queue_empty": 3,
+        "plan_invalidated_occupied": 1
+      }
+    },
+    {
+      "scenario": "mid_maneuver_emergent_obstacle",
+      "condition": "A_orig_orig",
+      "ticks": 140,
+      "collisions": 0,
+      "x_m": 0.3594,
+      "abstain_frac": 0.7714,
+      "suppressed_periodic": 0,
+      "triggers": {
+        "queue_empty": 2,
+        "periodic_refresh": 6,
+        "dynamic_loom_interrupt": 1,
+        "whisker": 1
+      }
+    },
+    {
+      "scenario": "mid_maneuver_emergent_obstacle",
+      "condition": "B_orig_suppress",
+      "ticks": 140,
+      "collisions": 0,
+      "x_m": 0.3613,
+      "abstain_frac": 0.8286,
+      "suppressed_periodic": 10,
+      "triggers": {
+        "queue_empty": 3,
+        "dynamic_loom_interrupt": 1,
+        "protective_em": 1
+      }
+    },
+    {
+      "scenario": "mid_maneuver_emergent_obstacle",
+      "condition": "C_ext_orig",
+      "ticks": 140,
+      "collisions": 0,
+      "x_m": 0.3594,
+      "abstain_frac": 0.7714,
+      "suppressed_periodic": 0,
+      "triggers": {
+        "queue_empty": 2,
+        "periodic_refresh": 6,
+        "dynamic_loom_interrupt": 1,
+        "whisker": 1
+      }
+    },
+    {
+      "scenario": "mid_maneuver_emergent_obstacle",
+      "condition": "D_ext_suppress",
+      "ticks": 140,
+      "collisions": 0,
+      "x_m": 0.3613,
+      "abstain_frac": 0.8286,
+      "suppressed_periodic": 10,
+      "triggers": {
+        "queue_empty": 3,
+        "dynamic_loom_interrupt": 1,
+        "protective_em": 1
+      }
+    },
+    {
+      "scenario": "narrow_passage_left_open",
+      "condition": "A_orig_orig",
+      "ticks": 160,
+      "collisions": 0,
+      "x_m": 0.2925,
+      "abstain_frac": 0.75,
+      "suppressed_periodic": 0,
+      "triggers": {
+        "queue_empty": 20,
+        "periodic_refresh": 6,
+        "dynamic_loom_interrupt": 1,
+        "plan_invalidated_occupied": 2
+      }
+    },
+    {
+      "scenario": "narrow_passage_left_open",
+      "condition": "B_orig_suppress",
+      "ticks": 160,
+      "collisions": 0,
+      "x_m": 0.2876,
+      "abstain_frac": 0.8,
+      "suppressed_periodic": 7,
+      "triggers": {
+        "queue_empty": 24,
+        "dynamic_loom_interrupt": 1,
+        "plan_invalidated_occupied": 2,
+        "protective_em": 1
+      }
+    },
+    {
+      "scenario": "narrow_passage_left_open",
+      "condition": "C_ext_orig",
+      "ticks": 134,
+      "collisions": 0,
+      "x_m": 1.1748,
+      "abstain_frac": 0.0448,
+      "suppressed_periodic": 0,
+      "triggers": {
+        "queue_empty": 2,
+        "periodic_refresh": 19,
+        "plan_invalidated_occupied": 3,
+        "dynamic_loom_interrupt": 1
+      }
+    },
+    {
+      "scenario": "narrow_passage_left_open",
+      "condition": "D_ext_suppress",
+      "ticks": 123,
+      "collisions": 0,
+      "x_m": 1.1779,
+      "abstain_frac": 0.0488,
+      "suppressed_periodic": 53,
+      "triggers": {
+        "queue_empty": 7,
+        "plan_invalidated_occupied": 2,
+        "dynamic_loom_interrupt": 1
+      }
+    },
+    {
+      "scenario": "temporary_freeze_wall",
+      "condition": "A_orig_orig",
+      "ticks": 140,
+      "collisions": 0,
+      "x_m": 0.3314,
+      "abstain_frac": 0.7786,
+      "suppressed_periodic": 0,
+      "triggers": {
+        "queue_empty": 3,
+        "periodic_refresh": 5,
+        "sensor_outage": 1,
+        "protective_em": 1,
+        "whisker": 1
+      }
+    },
+    {
+      "scenario": "temporary_freeze_wall",
+      "condition": "B_orig_suppress",
+      "ticks": 140,
+      "collisions": 0,
+      "x_m": 0.3314,
+      "abstain_frac": 0.7786,
+      "suppressed_periodic": 12,
+      "triggers": {
+        "queue_empty": 5,
+        "sensor_outage": 1,
+        "protective_em": 1,
+        "whisker": 1
+      }
+    },
+    {
+      "scenario": "temporary_freeze_wall",
+      "condition": "C_ext_orig",
+      "ticks": 140,
+      "collisions": 0,
+      "x_m": 0.3314,
+      "abstain_frac": 0.7786,
+      "suppressed_periodic": 0,
+      "triggers": {
+        "queue_empty": 3,
+        "periodic_refresh": 5,
+        "sensor_outage": 1,
+        "protective_em": 1,
+        "whisker": 1
+      }
+    },
+    {
+      "scenario": "temporary_freeze_wall",
+      "condition": "D_ext_suppress",
+      "ticks": 140,
+      "collisions": 0,
+      "x_m": 0.3314,
+      "abstain_frac": 0.7786,
+      "suppressed_periodic": 12,
+      "triggers": {
+        "queue_empty": 5,
+        "sensor_outage": 1,
+        "protective_em": 1,
+        "whisker": 1
+      }
+    },
+    {
+      "scenario": "persistent_blackout_wall",
+      "condition": "A_orig_orig",
+      "ticks": 120,
+      "collisions": 0,
+      "x_m": 0.008,
+      "abstain_frac": 0.9833,
+      "suppressed_periodic": 0,
+      "triggers": {
+        "queue_empty": 1,
+        "sensor_outage": 1
+      }
+    },
+    {
+      "scenario": "persistent_blackout_wall",
+      "condition": "B_orig_suppress",
+      "ticks": 120,
+      "collisions": 0,
+      "x_m": 0.008,
+      "abstain_frac": 0.9833,
+      "suppressed_periodic": 0,
+      "triggers": {
+        "queue_empty": 1,
+        "sensor_outage": 1
+      }
+    },
+    {
+      "scenario": "persistent_blackout_wall",
+      "condition": "C_ext_orig",
+      "ticks": 120,
+      "collisions": 0,
+      "x_m": 0.008,
+      "abstain_frac": 0.9833,
+      "suppressed_periodic": 0,
+      "triggers": {
+        "queue_empty": 1,
+        "sensor_outage": 1
+      }
+    },
+    {
+      "scenario": "persistent_blackout_wall",
+      "condition": "D_ext_suppress",
+      "ticks": 120,
+      "collisions": 0,
+      "x_m": 0.008,
+      "abstain_frac": 0.9833,
+      "suppressed_periodic": 0,
+      "triggers": {
+        "queue_empty": 1,
+        "sensor_outage": 1
+      }
+    },
+    {
+      "scenario": "known_clear_open",
+      "condition": "A_orig_orig",
+      "ticks": 72,
+      "collisions": 0,
+      "x_m": 1.18,
+      "abstain_frac": 0.0,
+      "suppressed_periodic": 0,
+      "triggers": {
+        "queue_empty": 1,
+        "periodic_refresh": 14
+      }
+    },
+    {
+      "scenario": "known_clear_open",
+      "condition": "B_orig_suppress",
+      "ticks": 72,
+      "collisions": 0,
+      "x_m": 1.1844,
+      "abstain_frac": 0.0,
+      "suppressed_periodic": 57,
+      "triggers": {
+        "queue_empty": 3
+      }
+    },
+    {
+      "scenario": "known_clear_open",
+      "condition": "C_ext_orig",
+      "ticks": 72,
+      "collisions": 0,
+      "x_m": 1.18,
+      "abstain_frac": 0.0,
+      "suppressed_periodic": 0,
+      "triggers": {
+        "queue_empty": 1,
+        "periodic_refresh": 14
+      }
+    },
+    {
+      "scenario": "known_clear_open",
+      "condition": "D_ext_suppress",
+      "ticks": 72,
+      "collisions": 0,
+      "x_m": 1.1844,
+      "abstain_frac": 0.0,
+      "suppressed_periodic": 57,
+      "triggers": {
+        "queue_empty": 3
+      }
+    }
+  ],
+  "all_zero_collisions": true,
+  "g0_mutations_5_of_5_caught": true,
+  "g0_mutations_stdout": "{'original_cached_delivery': True, 'false_capture_identity': True, 'unbounded_mask': True, 'progress_as_reveal': True, 'aliased_snapshot': True}",
+  "g0_delivery_tests_passed": true,
+  "g0_delivery_stderr_tail": [
+    "Ran 5 tests in 5.121s",
+    "",
+    "OK"
+  ]
+}

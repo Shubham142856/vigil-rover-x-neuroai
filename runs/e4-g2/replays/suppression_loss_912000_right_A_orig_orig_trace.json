@@ -1,0 +1,1884 @@
+{
+  "label": "suppression_loss_912000_right",
+  "condition": "A_orig_orig",
+  "seed": 912000,
+  "variant": "right_open_left_blocked",
+  "goal": true,
+  "collisions": 0,
+  "along_goal_m": 1.36,
+  "ticks": 141,
+  "trace": [
+    {
+      "tick": 0,
+      "action": "forward",
+      "reason": "e3:C_explicit_voi(fwd_24,J=0.575)",
+      "plan": "fwd_24",
+      "pose": [
+        0.0012,
+        0.0,
+        0.0
+      ],
+      "events": [
+        {
+          "tick": 0,
+          "trigger": "queue_empty",
+          "outcome": "replaced",
+          "plan_name": "",
+          "trans_in_plan": 0,
+          "remaining_len": 0
+        }
+      ]
+    },
+    {
+      "tick": 1,
+      "action": "forward",
+      "reason": "e3:persist(fwd_24)",
+      "plan": "fwd_24",
+      "pose": [
+        0.0043,
+        0.0,
+        0.0
+      ],
+      "events": []
+    },
+    {
+      "tick": 2,
+      "action": "forward",
+      "reason": "e3:persist(fwd_24)",
+      "plan": "fwd_24",
+      "pose": [
+        0.0095,
+        0.0,
+        0.0
+      ],
+      "events": []
+    },
+    {
+      "tick": 3,
+      "action": "forward",
+      "reason": "e3:persist(fwd_24)",
+      "plan": "fwd_24",
+      "pose": [
+        0.0167,
+        0.0,
+        0.0
+      ],
+      "events": []
+    },
+    {
+      "tick": 4,
+      "action": "forward",
+      "reason": "e3:persist(fwd_24)",
+      "plan": "fwd_24",
+      "pose": [
+        0.0258,
+        0.0,
+        0.0
+      ],
+      "events": []
+    },
+    {
+      "tick": 5,
+      "action": "forward",
+      "reason": "e3:C_explicit_voi(fwd_24,J=0.499)",
+      "plan": "fwd_24",
+      "pose": [
+        0.037,
+        0.0,
+        0.0
+      ],
+      "events": [
+        {
+          "tick": 5,
+          "trigger": "periodic_refresh",
+          "outcome": "replaced",
+          "plan_name": "fwd_24",
+          "trans_in_plan": 5,
+          "remaining_len": 19
+        }
+      ]
+    },
+    {
+      "tick": 6,
+      "action": "forward",
+      "reason": "e3:persist(fwd_24)",
+      "plan": "fwd_24",
+      "pose": [
+        0.0501,
+        0.0,
+        0.0
+      ],
+      "events": []
+    },
+    {
+      "tick": 7,
+      "action": "forward",
+      "reason": "e3:persist(fwd_24)",
+      "plan": "fwd_24",
+      "pose": [
+        0.0653,
+        0.0,
+        0.0
+      ],
+      "events": []
+    },
+    {
+      "tick": 8,
+      "action": "forward",
+      "reason": "e3:persist(fwd_24)",
+      "plan": "fwd_24",
+      "pose": [
+        0.0824,
+        0.0,
+        0.0
+      ],
+      "events": []
+    },
+    {
+      "tick": 9,
+      "action": "forward",
+      "reason": "e3:persist(fwd_24)",
+      "plan": "fwd_24",
+      "pose": [
+        0.0998,
+        0.0,
+        0.0
+      ],
+      "events": []
+    },
+    {
+      "tick": 10,
+      "action": "forward",
+      "reason": "e3:C_explicit_voi(fwd_16,J=0.397)",
+      "plan": "fwd_16",
+      "pose": [
+        0.1173,
+        0.0,
+        0.0
+      ],
+      "events": [
+        {
+          "tick": 10,
+          "trigger": "periodic_refresh",
+          "outcome": "replaced",
+          "plan_name": "fwd_24",
+          "trans_in_plan": 5,
+          "remaining_len": 19
+        }
+      ]
+    },
+    {
+      "tick": 11,
+      "action": "forward",
+      "reason": "e3:persist(fwd_16)",
+      "plan": "fwd_16",
+      "pose": [
+        0.1348,
+        0.0,
+        0.0
+      ],
+      "events": []
+    },
+    {
+      "tick": 12,
+      "action": "forward",
+      "reason": "e3:persist(fwd_16)",
+      "plan": "fwd_16",
+      "pose": [
+        0.1523,
+        0.0,
+        0.0
+      ],
+      "events": []
+    },
+    {
+      "tick": 13,
+      "action": "forward",
+      "reason": "e3:persist(fwd_16)",
+      "plan": "fwd_16",
+      "pose": [
+        0.1698,
+        0.0,
+        0.0
+      ],
+      "events": []
+    },
+    {
+      "tick": 14,
+      "action": "forward",
+      "reason": "e3:persist(fwd_16)",
+      "plan": "fwd_16",
+      "pose": [
+        0.1873,
+        0.0,
+        0.0
+      ],
+      "events": []
+    },
+    {
+      "tick": 15,
+      "action": "right",
+      "reason": "e3:C_explicit_voi(curve_right_7_f12,J=0.381)",
+      "plan": "curve_right_7_f12",
+      "pose": [
+        0.2036,
+        -0.0003,
+        -0.05
+      ],
+      "events": [
+        {
+          "tick": 15,
+          "trigger": "periodic_refresh",
+          "outcome": "replaced",
+          "plan_name": "fwd_16",
+          "trans_in_plan": 5,
+          "remaining_len": 11
+        }
+      ]
+    },
+    {
+      "tick": 16,
+      "action": "right",
+      "reason": "e3:persist(curve_right_7_f12)",
+      "plan": "curve_right_7_f12",
+      "pose": [
+        0.2179,
+        -0.0013,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 17,
+      "action": "right",
+      "reason": "e3:persist(curve_right_7_f12)",
+      "plan": "curve_right_7_f12",
+      "pose": [
+        0.2302,
+        -0.0028,
+        -0.1499
+      ],
+      "events": []
+    },
+    {
+      "tick": 18,
+      "action": "right",
+      "reason": "e3:persist(curve_right_7_f12)",
+      "plan": "curve_right_7_f12",
+      "pose": [
+        0.2403,
+        -0.0046,
+        -0.1999
+      ],
+      "events": []
+    },
+    {
+      "tick": 19,
+      "action": "right",
+      "reason": "e3:persist(curve_right_7_f12)",
+      "plan": "curve_right_7_f12",
+      "pose": [
+        0.2485,
+        -0.0064,
+        -0.2498
+      ],
+      "events": []
+    },
+    {
+      "tick": 20,
+      "action": "right",
+      "reason": "e3:C_explicit_voi(scurve_right_8_f10_left8_f8,J=0.305)",
+      "plan": "scurve_right_8_f10_left8_f8",
+      "pose": [
+        0.2546,
+        -0.0081,
+        -0.2998
+      ],
+      "events": [
+        {
+          "tick": 20,
+          "trigger": "plan_invalidated_occupied",
+          "outcome": "replaced",
+          "plan_name": "curve_right_7_f12",
+          "trans_in_plan": 0,
+          "remaining_len": 14
+        }
+      ]
+    },
+    {
+      "tick": 21,
+      "action": "right",
+      "reason": "e3:persist(scurve_right_8_f10_left8_f8)",
+      "plan": "scurve_right_8_f10_left8_f8",
+      "pose": [
+        0.2587,
+        -0.0094,
+        -0.3498
+      ],
+      "events": []
+    },
+    {
+      "tick": 22,
+      "action": "right",
+      "reason": "e3:persist(scurve_right_8_f10_left8_f8)",
+      "plan": "scurve_right_8_f10_left8_f8",
+      "pose": [
+        0.2609,
+        -0.0103,
+        -0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 23,
+      "action": "right",
+      "reason": "e3:persist(scurve_right_8_f10_left8_f8)",
+      "plan": "scurve_right_8_f10_left8_f8",
+      "pose": [
+        0.2613,
+        -0.0104,
+        -0.4497
+      ],
+      "events": []
+    },
+    {
+      "tick": 24,
+      "action": "right",
+      "reason": "e3:persist(scurve_right_8_f10_left8_f8)",
+      "plan": "scurve_right_8_f10_left8_f8",
+      "pose": [
+        0.2613,
+        -0.0104,
+        -0.4997
+      ],
+      "events": []
+    },
+    {
+      "tick": 25,
+      "action": "right",
+      "reason": "e3:persist(scurve_right_8_f10_left8_f8)",
+      "plan": "scurve_right_8_f10_left8_f8",
+      "pose": [
+        0.2613,
+        -0.0104,
+        -0.5496
+      ],
+      "events": []
+    },
+    {
+      "tick": 26,
+      "action": "right",
+      "reason": "e3:persist(scurve_right_8_f10_left8_f8)",
+      "plan": "scurve_right_8_f10_left8_f8",
+      "pose": [
+        0.2613,
+        -0.0104,
+        -0.5996
+      ],
+      "events": []
+    },
+    {
+      "tick": 27,
+      "action": "right",
+      "reason": "e3:persist(scurve_right_8_f10_left8_f8)",
+      "plan": "scurve_right_8_f10_left8_f8",
+      "pose": [
+        0.2613,
+        -0.0104,
+        -0.6496
+      ],
+      "events": []
+    },
+    {
+      "tick": 28,
+      "action": "forward",
+      "reason": "e3:persist(scurve_right_8_f10_left8_f8)",
+      "plan": "scurve_right_8_f10_left8_f8",
+      "pose": [
+        0.2622,
+        -0.0111,
+        -0.6496
+      ],
+      "events": []
+    },
+    {
+      "tick": 29,
+      "action": "right",
+      "reason": "e3:C_explicit_voi(continue_right_4_f10_left14_f10,J=0.213)",
+      "plan": "continue_right_4_f10_left14_f10",
+      "pose": [
+        0.2629,
+        -0.0116,
+        -0.6995
+      ],
+      "events": [
+        {
+          "tick": 29,
+          "trigger": "dynamic_loom_interrupt",
+          "outcome": "replaced",
+          "plan_name": "scurve_right_8_f10_left8_f8",
+          "trans_in_plan": 1,
+          "remaining_len": 25
+        }
+      ]
+    },
+    {
+      "tick": 30,
+      "action": "right",
+      "reason": "e3:persist(continue_right_4_f10_left14_f10)",
+      "plan": "continue_right_4_f10_left14_f10",
+      "pose": [
+        0.2629,
+        -0.0116,
+        -0.7495
+      ],
+      "events": []
+    },
+    {
+      "tick": 31,
+      "action": "right",
+      "reason": "e3:persist(continue_right_4_f10_left14_f10)",
+      "plan": "continue_right_4_f10_left14_f10",
+      "pose": [
+        0.2629,
+        -0.0116,
+        -0.7995
+      ],
+      "events": []
+    },
+    {
+      "tick": 32,
+      "action": "right",
+      "reason": "e3:persist(continue_right_4_f10_left14_f10)",
+      "plan": "continue_right_4_f10_left14_f10",
+      "pose": [
+        0.2629,
+        -0.0116,
+        -0.8494
+      ],
+      "events": []
+    },
+    {
+      "tick": 33,
+      "action": "forward",
+      "reason": "e3:persist(continue_right_4_f10_left14_f10)",
+      "plan": "continue_right_4_f10_left14_f10",
+      "pose": [
+        0.2636,
+        -0.0125,
+        -0.8494
+      ],
+      "events": []
+    },
+    {
+      "tick": 34,
+      "action": "forward",
+      "reason": "e3:persist(continue_right_4_f10_left14_f10)",
+      "plan": "continue_right_4_f10_left14_f10",
+      "pose": [
+        0.2657,
+        -0.0149,
+        -0.8494
+      ],
+      "events": []
+    },
+    {
+      "tick": 35,
+      "action": "forward",
+      "reason": "e3:persist(continue_right_4_f10_left14_f10)",
+      "plan": "continue_right_4_f10_left14_f10",
+      "pose": [
+        0.2691,
+        -0.0188,
+        -0.8494
+      ],
+      "events": []
+    },
+    {
+      "tick": 36,
+      "action": "forward",
+      "reason": "e3:persist(continue_right_4_f10_left14_f10)",
+      "plan": "continue_right_4_f10_left14_f10",
+      "pose": [
+        0.2739,
+        -0.0242,
+        -0.8494
+      ],
+      "events": []
+    },
+    {
+      "tick": 37,
+      "action": "forward",
+      "reason": "e3:persist(continue_right_4_f10_left14_f10)",
+      "plan": "continue_right_4_f10_left14_f10",
+      "pose": [
+        0.2799,
+        -0.031,
+        -0.8494
+      ],
+      "events": []
+    },
+    {
+      "tick": 38,
+      "action": "left",
+      "reason": "e3:C_explicit_voi(curve_left_7_f12,J=0.029)",
+      "plan": "curve_left_7_f12",
+      "pose": [
+        0.2859,
+        -0.0376,
+        -0.7995
+      ],
+      "events": [
+        {
+          "tick": 38,
+          "trigger": "periodic_refresh",
+          "outcome": "replaced",
+          "plan_name": "continue_right_4_f10_left14_f10",
+          "trans_in_plan": 5,
+          "remaining_len": 29
+        }
+      ]
+    },
+    {
+      "tick": 39,
+      "action": "left",
+      "reason": "e3:persist(curve_left_7_f12)",
+      "plan": "curve_left_7_f12",
+      "pose": [
+        0.2907,
+        -0.0424,
+        -0.7495
+      ],
+      "events": []
+    },
+    {
+      "tick": 40,
+      "action": "left",
+      "reason": "e3:persist(curve_left_7_f12)",
+      "plan": "curve_left_7_f12",
+      "pose": [
+        0.2943,
+        -0.0456,
+        -0.6995
+      ],
+      "events": []
+    },
+    {
+      "tick": 41,
+      "action": "left",
+      "reason": "e3:persist(curve_left_7_f12)",
+      "plan": "curve_left_7_f12",
+      "pose": [
+        0.2965,
+        -0.0474,
+        -0.6496
+      ],
+      "events": []
+    },
+    {
+      "tick": 42,
+      "action": "left",
+      "reason": "e3:persist(curve_left_7_f12)",
+      "plan": "curve_left_7_f12",
+      "pose": [
+        0.2972,
+        -0.0479,
+        -0.5996
+      ],
+      "events": []
+    },
+    {
+      "tick": 43,
+      "action": "left",
+      "reason": "e3:persist(curve_left_7_f12)",
+      "plan": "curve_left_7_f12",
+      "pose": [
+        0.2972,
+        -0.0479,
+        -0.5496
+      ],
+      "events": []
+    },
+    {
+      "tick": 44,
+      "action": "left",
+      "reason": "e3:persist(curve_left_7_f12)",
+      "plan": "curve_left_7_f12",
+      "pose": [
+        0.2972,
+        -0.0479,
+        -0.4997
+      ],
+      "events": []
+    },
+    {
+      "tick": 45,
+      "action": "forward",
+      "reason": "e3:persist(curve_left_7_f12)",
+      "plan": "curve_left_7_f12",
+      "pose": [
+        0.2982,
+        -0.0484,
+        -0.4997
+      ],
+      "events": []
+    },
+    {
+      "tick": 46,
+      "action": "forward",
+      "reason": "e3:persist(curve_left_7_f12)",
+      "plan": "curve_left_7_f12",
+      "pose": [
+        0.301,
+        -0.0499,
+        -0.4997
+      ],
+      "events": []
+    },
+    {
+      "tick": 47,
+      "action": "forward",
+      "reason": "e3:persist(curve_left_7_f12)",
+      "plan": "curve_left_7_f12",
+      "pose": [
+        0.3055,
+        -0.0524,
+        -0.4997
+      ],
+      "events": []
+    },
+    {
+      "tick": 48,
+      "action": "forward",
+      "reason": "e3:persist(curve_left_7_f12)",
+      "plan": "curve_left_7_f12",
+      "pose": [
+        0.3118,
+        -0.0558,
+        -0.4997
+      ],
+      "events": []
+    },
+    {
+      "tick": 49,
+      "action": "forward",
+      "reason": "e3:persist(curve_left_7_f12)",
+      "plan": "curve_left_7_f12",
+      "pose": [
+        0.3199,
+        -0.0602,
+        -0.4997
+      ],
+      "events": []
+    },
+    {
+      "tick": 50,
+      "action": "right",
+      "reason": "e3:C_explicit_voi(continue_right_4_f10_left14_f10,J=0.354)",
+      "plan": "continue_right_4_f10_left14_f10",
+      "pose": [
+        0.3275,
+        -0.0646,
+        -0.5496
+      ],
+      "events": [
+        {
+          "tick": 50,
+          "trigger": "periodic_refresh",
+          "outcome": "replaced",
+          "plan_name": "curve_left_7_f12",
+          "trans_in_plan": 5,
+          "remaining_len": 7
+        }
+      ]
+    },
+    {
+      "tick": 51,
+      "action": "right",
+      "reason": "e3:persist(continue_right_4_f10_left14_f10)",
+      "plan": "continue_right_4_f10_left14_f10",
+      "pose": [
+        0.3333,
+        -0.0683,
+        -0.5996
+      ],
+      "events": []
+    },
+    {
+      "tick": 52,
+      "action": "right",
+      "reason": "e3:persist(continue_right_4_f10_left14_f10)",
+      "plan": "continue_right_4_f10_left14_f10",
+      "pose": [
+        0.3372,
+        -0.0711,
+        -0.6496
+      ],
+      "events": []
+    },
+    {
+      "tick": 53,
+      "action": "right",
+      "reason": "e3:persist(continue_right_4_f10_left14_f10)",
+      "plan": "continue_right_4_f10_left14_f10",
+      "pose": [
+        0.3394,
+        -0.0729,
+        -0.6995
+      ],
+      "events": []
+    },
+    {
+      "tick": 54,
+      "action": "forward",
+      "reason": "e3:persist(continue_right_4_f10_left14_f10)",
+      "plan": "continue_right_4_f10_left14_f10",
+      "pose": [
+        0.3419,
+        -0.0749,
+        -0.6995
+      ],
+      "events": []
+    },
+    {
+      "tick": 55,
+      "action": "forward",
+      "reason": "e3:persist(continue_right_4_f10_left14_f10)",
+      "plan": "continue_right_4_f10_left14_f10",
+      "pose": [
+        0.3458,
+        -0.0782,
+        -0.6995
+      ],
+      "events": []
+    },
+    {
+      "tick": 56,
+      "action": "forward",
+      "reason": "e3:persist(continue_right_4_f10_left14_f10)",
+      "plan": "continue_right_4_f10_left14_f10",
+      "pose": [
+        0.3513,
+        -0.0828,
+        -0.6995
+      ],
+      "events": []
+    },
+    {
+      "tick": 57,
+      "action": "forward",
+      "reason": "e3:persist(continue_right_4_f10_left14_f10)",
+      "plan": "continue_right_4_f10_left14_f10",
+      "pose": [
+        0.3583,
+        -0.0887,
+        -0.6995
+      ],
+      "events": []
+    },
+    {
+      "tick": 58,
+      "action": "forward",
+      "reason": "e3:persist(continue_right_4_f10_left14_f10)",
+      "plan": "continue_right_4_f10_left14_f10",
+      "pose": [
+        0.3668,
+        -0.0959,
+        -0.6995
+      ],
+      "events": []
+    },
+    {
+      "tick": 59,
+      "action": "left",
+      "reason": "e3:C_explicit_voi(continue_left_4_f10_left14_f10,J=0.524)",
+      "plan": "continue_left_4_f10_left14_f10",
+      "pose": [
+        0.3753,
+        -0.1027,
+        -0.6496
+      ],
+      "events": [
+        {
+          "tick": 59,
+          "trigger": "periodic_refresh",
+          "outcome": "replaced",
+          "plan_name": "continue_right_4_f10_left14_f10",
+          "trans_in_plan": 5,
+          "remaining_len": 29
+        }
+      ]
+    },
+    {
+      "tick": 60,
+      "action": "left",
+      "reason": "e3:persist(continue_left_4_f10_left14_f10)",
+      "plan": "continue_left_4_f10_left14_f10",
+      "pose": [
+        0.3824,
+        -0.1079,
+        -0.5996
+      ],
+      "events": []
+    },
+    {
+      "tick": 61,
+      "action": "left",
+      "reason": "e3:persist(continue_left_4_f10_left14_f10)",
+      "plan": "continue_left_4_f10_left14_f10",
+      "pose": [
+        0.3881,
+        -0.1117,
+        -0.5496
+      ],
+      "events": []
+    },
+    {
+      "tick": 62,
+      "action": "left",
+      "reason": "e3:persist(continue_left_4_f10_left14_f10)",
+      "plan": "continue_left_4_f10_left14_f10",
+      "pose": [
+        0.3923,
+        -0.1141,
+        -0.4997
+      ],
+      "events": []
+    },
+    {
+      "tick": 63,
+      "action": "forward",
+      "reason": "e3:persist(continue_left_4_f10_left14_f10)",
+      "plan": "continue_left_4_f10_left14_f10",
+      "pose": [
+        0.3968,
+        -0.1166,
+        -0.4997
+      ],
+      "events": []
+    },
+    {
+      "tick": 64,
+      "action": "forward",
+      "reason": "e3:persist(continue_left_4_f10_left14_f10)",
+      "plan": "continue_left_4_f10_left14_f10",
+      "pose": [
+        0.4031,
+        -0.12,
+        -0.4997
+      ],
+      "events": []
+    },
+    {
+      "tick": 65,
+      "action": "forward",
+      "reason": "e3:persist(continue_left_4_f10_left14_f10)",
+      "plan": "continue_left_4_f10_left14_f10",
+      "pose": [
+        0.4111,
+        -0.1244,
+        -0.4997
+      ],
+      "events": []
+    },
+    {
+      "tick": 66,
+      "action": "forward",
+      "reason": "e3:persist(continue_left_4_f10_left14_f10)",
+      "plan": "continue_left_4_f10_left14_f10",
+      "pose": [
+        0.4209,
+        -0.1297,
+        -0.4997
+      ],
+      "events": []
+    },
+    {
+      "tick": 67,
+      "action": "forward",
+      "reason": "e3:persist(continue_left_4_f10_left14_f10)",
+      "plan": "continue_left_4_f10_left14_f10",
+      "pose": [
+        0.4325,
+        -0.1361,
+        -0.4997
+      ],
+      "events": []
+    },
+    {
+      "tick": 68,
+      "action": "left",
+      "reason": "e3:C_explicit_voi(continue_left_4_f10_left14_f10,J=0.564)",
+      "plan": "continue_left_4_f10_left14_f10",
+      "pose": [
+        0.4439,
+        -0.142,
+        -0.4497
+      ],
+      "events": [
+        {
+          "tick": 68,
+          "trigger": "periodic_refresh",
+          "outcome": "replaced",
+          "plan_name": "continue_left_4_f10_left14_f10",
+          "trans_in_plan": 5,
+          "remaining_len": 29
+        }
+      ]
+    },
+    {
+      "tick": 69,
+      "action": "left",
+      "reason": "e3:persist(continue_left_4_f10_left14_f10)",
+      "plan": "continue_left_4_f10_left14_f10",
+      "pose": [
+        0.4537,
+        -0.1465,
+        -0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 70,
+      "action": "left",
+      "reason": "e3:persist(continue_left_4_f10_left14_f10)",
+      "plan": "continue_left_4_f10_left14_f10",
+      "pose": [
+        0.4619,
+        -0.1498,
+        -0.3498
+      ],
+      "events": []
+    },
+    {
+      "tick": 71,
+      "action": "left",
+      "reason": "e3:persist(continue_left_4_f10_left14_f10)",
+      "plan": "continue_left_4_f10_left14_f10",
+      "pose": [
+        0.4684,
+        -0.152,
+        -0.2998
+      ],
+      "events": []
+    },
+    {
+      "tick": 72,
+      "action": "forward",
+      "reason": "e3:persist(continue_left_4_f10_left14_f10)",
+      "plan": "continue_left_4_f10_left14_f10",
+      "pose": [
+        0.4752,
+        -0.1541,
+        -0.2998
+      ],
+      "events": []
+    },
+    {
+      "tick": 73,
+      "action": "forward",
+      "reason": "e3:persist(continue_left_4_f10_left14_f10)",
+      "plan": "continue_left_4_f10_left14_f10",
+      "pose": [
+        0.484,
+        -0.1568,
+        -0.2998
+      ],
+      "events": []
+    },
+    {
+      "tick": 74,
+      "action": "forward",
+      "reason": "e3:persist(continue_left_4_f10_left14_f10)",
+      "plan": "continue_left_4_f10_left14_f10",
+      "pose": [
+        0.4946,
+        -0.1601,
+        -0.2998
+      ],
+      "events": []
+    },
+    {
+      "tick": 75,
+      "action": "forward",
+      "reason": "e3:persist(continue_left_4_f10_left14_f10)",
+      "plan": "continue_left_4_f10_left14_f10",
+      "pose": [
+        0.5072,
+        -0.164,
+        -0.2998
+      ],
+      "events": []
+    },
+    {
+      "tick": 76,
+      "action": "forward",
+      "reason": "e3:persist(continue_left_4_f10_left14_f10)",
+      "plan": "continue_left_4_f10_left14_f10",
+      "pose": [
+        0.5217,
+        -0.1685,
+        -0.2998
+      ],
+      "events": []
+    },
+    {
+      "tick": 77,
+      "action": "left",
+      "reason": "e3:C_explicit_voi(continue_left_4_f10_left13_f10,J=0.442)",
+      "plan": "continue_left_4_f10_left13_f10",
+      "pose": [
+        0.5359,
+        -0.1725,
+        -0.2498
+      ],
+      "events": [
+        {
+          "tick": 77,
+          "trigger": "periodic_refresh",
+          "outcome": "replaced",
+          "plan_name": "continue_left_4_f10_left14_f10",
+          "trans_in_plan": 5,
+          "remaining_len": 29
+        }
+      ]
+    },
+    {
+      "tick": 78,
+      "action": "left",
+      "reason": "e3:persist(continue_left_4_f10_left13_f10)",
+      "plan": "continue_left_4_f10_left13_f10",
+      "pose": [
+        0.5484,
+        -0.1755,
+        -0.1999
+      ],
+      "events": []
+    },
+    {
+      "tick": 79,
+      "action": "left",
+      "reason": "e3:persist(continue_left_4_f10_left13_f10)",
+      "plan": "continue_left_4_f10_left13_f10",
+      "pose": [
+        0.5591,
+        -0.1774,
+        -0.1499
+      ],
+      "events": []
+    },
+    {
+      "tick": 80,
+      "action": "left",
+      "reason": "e3:persist(continue_left_4_f10_left13_f10)",
+      "plan": "continue_left_4_f10_left13_f10",
+      "pose": [
+        0.5678,
+        -0.1785,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 81,
+      "action": "forward",
+      "reason": "e3:persist(continue_left_4_f10_left13_f10)",
+      "plan": "continue_left_4_f10_left13_f10",
+      "pose": [
+        0.577,
+        -0.1795,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 82,
+      "action": "forward",
+      "reason": "e3:persist(continue_left_4_f10_left13_f10)",
+      "plan": "continue_left_4_f10_left13_f10",
+      "pose": [
+        0.5881,
+        -0.1806,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 83,
+      "action": "forward",
+      "reason": "e3:persist(continue_left_4_f10_left13_f10)",
+      "plan": "continue_left_4_f10_left13_f10",
+      "pose": [
+        0.6012,
+        -0.1819,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 84,
+      "action": "forward",
+      "reason": "e3:persist(continue_left_4_f10_left13_f10)",
+      "plan": "continue_left_4_f10_left13_f10",
+      "pose": [
+        0.6163,
+        -0.1834,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 85,
+      "action": "forward",
+      "reason": "e3:persist(continue_left_4_f10_left13_f10)",
+      "plan": "continue_left_4_f10_left13_f10",
+      "pose": [
+        0.6332,
+        -0.1851,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 86,
+      "action": "left",
+      "reason": "e3:C_explicit_voi(goal_align_left_10_f20,J=0.508)",
+      "plan": "goal_align_left_10_f20",
+      "pose": [
+        0.6495,
+        -0.1864,
+        -0.05
+      ],
+      "events": [
+        {
+          "tick": 86,
+          "trigger": "periodic_refresh",
+          "outcome": "replaced",
+          "plan_name": "continue_left_4_f10_left13_f10",
+          "trans_in_plan": 5,
+          "remaining_len": 28
+        }
+      ]
+    },
+    {
+      "tick": 87,
+      "action": "left",
+      "reason": "e3:persist(goal_align_left_10_f20)",
+      "plan": "goal_align_left_10_f20",
+      "pose": [
+        0.6638,
+        -0.1868,
+        0.0
+      ],
+      "events": []
+    },
+    {
+      "tick": 88,
+      "action": "left",
+      "reason": "e3:persist(goal_align_left_10_f20)",
+      "plan": "goal_align_left_10_f20",
+      "pose": [
+        0.6761,
+        -0.1866,
+        0.05
+      ],
+      "events": []
+    },
+    {
+      "tick": 89,
+      "action": "left",
+      "reason": "e3:persist(goal_align_left_10_f20)",
+      "plan": "goal_align_left_10_f20",
+      "pose": [
+        0.6864,
+        -0.1859,
+        0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 90,
+      "action": "left",
+      "reason": "e3:persist(goal_align_left_10_f20)",
+      "plan": "goal_align_left_10_f20",
+      "pose": [
+        0.6947,
+        -0.1849,
+        0.1499
+      ],
+      "events": []
+    },
+    {
+      "tick": 91,
+      "action": "left",
+      "reason": "e3:persist(goal_align_left_10_f20)",
+      "plan": "goal_align_left_10_f20",
+      "pose": [
+        0.7009,
+        -0.1838,
+        0.1999
+      ],
+      "events": []
+    },
+    {
+      "tick": 92,
+      "action": "left",
+      "reason": "e3:persist(goal_align_left_10_f20)",
+      "plan": "goal_align_left_10_f20",
+      "pose": [
+        0.7052,
+        -0.1828,
+        0.2498
+      ],
+      "events": []
+    },
+    {
+      "tick": 93,
+      "action": "left",
+      "reason": "e3:persist(goal_align_left_10_f20)",
+      "plan": "goal_align_left_10_f20",
+      "pose": [
+        0.7074,
+        -0.1822,
+        0.2998
+      ],
+      "events": []
+    },
+    {
+      "tick": 94,
+      "action": "left",
+      "reason": "e3:persist(goal_align_left_10_f20)",
+      "plan": "goal_align_left_10_f20",
+      "pose": [
+        0.7078,
+        -0.1821,
+        0.3498
+      ],
+      "events": []
+    },
+    {
+      "tick": 95,
+      "action": "left",
+      "reason": "e3:persist(goal_align_left_10_f20)",
+      "plan": "goal_align_left_10_f20",
+      "pose": [
+        0.7078,
+        -0.1821,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 96,
+      "action": "forward",
+      "reason": "e3:persist(goal_align_left_10_f20)",
+      "plan": "goal_align_left_10_f20",
+      "pose": [
+        0.7089,
+        -0.1816,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 97,
+      "action": "forward",
+      "reason": "e3:persist(goal_align_left_10_f20)",
+      "plan": "goal_align_left_10_f20",
+      "pose": [
+        0.7118,
+        -0.1804,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 98,
+      "action": "forward",
+      "reason": "e3:persist(goal_align_left_10_f20)",
+      "plan": "goal_align_left_10_f20",
+      "pose": [
+        0.7166,
+        -0.1784,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 99,
+      "action": "forward",
+      "reason": "e3:persist(goal_align_left_10_f20)",
+      "plan": "goal_align_left_10_f20",
+      "pose": [
+        0.7232,
+        -0.1756,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 100,
+      "action": "forward",
+      "reason": "e3:persist(goal_align_left_10_f20)",
+      "plan": "goal_align_left_10_f20",
+      "pose": [
+        0.7316,
+        -0.172,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 101,
+      "action": "forward",
+      "reason": "e3:C_explicit_voi(fwd_24,J=0.548)",
+      "plan": "fwd_24",
+      "pose": [
+        0.7419,
+        -0.1677,
+        0.3997
+      ],
+      "events": [
+        {
+          "tick": 101,
+          "trigger": "periodic_refresh",
+          "outcome": "replaced",
+          "plan_name": "goal_align_left_10_f20",
+          "trans_in_plan": 5,
+          "remaining_len": 15
+        }
+      ]
+    },
+    {
+      "tick": 102,
+      "action": "forward",
+      "reason": "e3:persist(fwd_24)",
+      "plan": "fwd_24",
+      "pose": [
+        0.754,
+        -0.1626,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 103,
+      "action": "forward",
+      "reason": "e3:persist(fwd_24)",
+      "plan": "fwd_24",
+      "pose": [
+        0.768,
+        -0.1567,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 104,
+      "action": "forward",
+      "reason": "e3:persist(fwd_24)",
+      "plan": "fwd_24",
+      "pose": [
+        0.7837,
+        -0.15,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 105,
+      "action": "forward",
+      "reason": "e3:persist(fwd_24)",
+      "plan": "fwd_24",
+      "pose": [
+        0.7998,
+        -0.1432,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 106,
+      "action": "forward",
+      "reason": "e3:C_explicit_voi(fwd_24,J=0.575)",
+      "plan": "fwd_24",
+      "pose": [
+        0.8159,
+        -0.1364,
+        0.3997
+      ],
+      "events": [
+        {
+          "tick": 106,
+          "trigger": "periodic_refresh",
+          "outcome": "replaced",
+          "plan_name": "fwd_24",
+          "trans_in_plan": 5,
+          "remaining_len": 19
+        }
+      ]
+    },
+    {
+      "tick": 107,
+      "action": "forward",
+      "reason": "e3:persist(fwd_24)",
+      "plan": "fwd_24",
+      "pose": [
+        0.832,
+        -0.1296,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 108,
+      "action": "forward",
+      "reason": "e3:persist(fwd_24)",
+      "plan": "fwd_24",
+      "pose": [
+        0.8482,
+        -0.1228,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 109,
+      "action": "forward",
+      "reason": "e3:persist(fwd_24)",
+      "plan": "fwd_24",
+      "pose": [
+        0.8643,
+        -0.116,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 110,
+      "action": "forward",
+      "reason": "e3:persist(fwd_24)",
+      "plan": "fwd_24",
+      "pose": [
+        0.8804,
+        -0.1092,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 111,
+      "action": "forward",
+      "reason": "e3:C_explicit_voi(fwd_24,J=0.584)",
+      "plan": "fwd_24",
+      "pose": [
+        0.8965,
+        -0.1024,
+        0.3997
+      ],
+      "events": [
+        {
+          "tick": 111,
+          "trigger": "periodic_refresh",
+          "outcome": "replaced",
+          "plan_name": "fwd_24",
+          "trans_in_plan": 5,
+          "remaining_len": 19
+        }
+      ]
+    },
+    {
+      "tick": 112,
+      "action": "forward",
+      "reason": "e3:persist(fwd_24)",
+      "plan": "fwd_24",
+      "pose": [
+        0.9126,
+        -0.0956,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 113,
+      "action": "forward",
+      "reason": "e3:persist(fwd_24)",
+      "plan": "fwd_24",
+      "pose": [
+        0.9287,
+        -0.0888,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 114,
+      "action": "forward",
+      "reason": "e3:persist(fwd_24)",
+      "plan": "fwd_24",
+      "pose": [
+        0.9448,
+        -0.082,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 115,
+      "action": "forward",
+      "reason": "e3:persist(fwd_24)",
+      "plan": "fwd_24",
+      "pose": [
+        0.961,
+        -0.0752,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 116,
+      "action": "forward",
+      "reason": "e3:C_explicit_voi(fwd_24,J=0.599)",
+      "plan": "fwd_24",
+      "pose": [
+        0.9771,
+        -0.0684,
+        0.3997
+      ],
+      "events": [
+        {
+          "tick": 116,
+          "trigger": "periodic_refresh",
+          "outcome": "replaced",
+          "plan_name": "fwd_24",
+          "trans_in_plan": 5,
+          "remaining_len": 19
+        }
+      ]
+    },
+    {
+      "tick": 117,
+      "action": "forward",
+      "reason": "e3:persist(fwd_24)",
+      "plan": "fwd_24",
+      "pose": [
+        0.9932,
+        -0.0615,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 118,
+      "action": "forward",
+      "reason": "e3:persist(fwd_24)",
+      "plan": "fwd_24",
+      "pose": [
+        1.0093,
+        -0.0547,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 119,
+      "action": "forward",
+      "reason": "e3:persist(fwd_24)",
+      "plan": "fwd_24",
+      "pose": [
+        1.0254,
+        -0.0479,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 120,
+      "action": "forward",
+      "reason": "e3:persist(fwd_24)",
+      "plan": "fwd_24",
+      "pose": [
+        1.0415,
+        -0.0411,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 121,
+      "action": "forward",
+      "reason": "e3:C_explicit_voi(fwd_16,J=0.476)",
+      "plan": "fwd_16",
+      "pose": [
+        1.0576,
+        -0.0343,
+        0.3997
+      ],
+      "events": [
+        {
+          "tick": 121,
+          "trigger": "periodic_refresh",
+          "outcome": "replaced",
+          "plan_name": "fwd_24",
+          "trans_in_plan": 5,
+          "remaining_len": 19
+        }
+      ]
+    },
+    {
+      "tick": 122,
+      "action": "forward",
+      "reason": "e3:persist(fwd_16)",
+      "plan": "fwd_16",
+      "pose": [
+        1.0737,
+        -0.0275,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 123,
+      "action": "forward",
+      "reason": "e3:persist(fwd_16)",
+      "plan": "fwd_16",
+      "pose": [
+        1.0899,
+        -0.0207,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 124,
+      "action": "forward",
+      "reason": "e3:persist(fwd_16)",
+      "plan": "fwd_16",
+      "pose": [
+        1.106,
+        -0.0139,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 125,
+      "action": "forward",
+      "reason": "e3:persist(fwd_16)",
+      "plan": "fwd_16",
+      "pose": [
+        1.1221,
+        -0.0071,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 126,
+      "action": "forward",
+      "reason": "e3:C_explicit_voi(fwd_16,J=0.423)",
+      "plan": "fwd_16",
+      "pose": [
+        1.1382,
+        -0.0003,
+        0.3997
+      ],
+      "events": [
+        {
+          "tick": 126,
+          "trigger": "periodic_refresh",
+          "outcome": "replaced",
+          "plan_name": "fwd_16",
+          "trans_in_plan": 5,
+          "remaining_len": 11
+        }
+      ]
+    },
+    {
+      "tick": 127,
+      "action": "forward",
+      "reason": "e3:persist(fwd_16)",
+      "plan": "fwd_16",
+      "pose": [
+        1.1543,
+        0.0065,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 128,
+      "action": "forward",
+      "reason": "e3:persist(fwd_16)",
+      "plan": "fwd_16",
+      "pose": [
+        1.1704,
+        0.0133,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 129,
+      "action": "forward",
+      "reason": "e3:persist(fwd_16)",
+      "plan": "fwd_16",
+      "pose": [
+        1.1865,
+        0.0201,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 130,
+      "action": "forward",
+      "reason": "e3:persist(fwd_16)",
+      "plan": "fwd_16",
+      "pose": [
+        1.2026,
+        0.0269,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 131,
+      "action": "forward",
+      "reason": "e3:C_explicit_voi(fwd_8,J=0.326)",
+      "plan": "fwd_8",
+      "pose": [
+        1.2188,
+        0.0338,
+        0.3997
+      ],
+      "events": [
+        {
+          "tick": 131,
+          "trigger": "periodic_refresh",
+          "outcome": "replaced",
+          "plan_name": "fwd_16",
+          "trans_in_plan": 5,
+          "remaining_len": 11
+        }
+      ]
+    },
+    {
+      "tick": 132,
+      "action": "forward",
+      "reason": "e3:persist(fwd_8)",
+      "plan": "fwd_8",
+      "pose": [
+        1.2349,
+        0.0406,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 133,
+      "action": "forward",
+      "reason": "e3:persist(fwd_8)",
+      "plan": "fwd_8",
+      "pose": [
+        1.251,
+        0.0474,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 134,
+      "action": "forward",
+      "reason": "e3:persist(fwd_8)",
+      "plan": "fwd_8",
+      "pose": [
+        1.2671,
+        0.0542,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 135,
+      "action": "forward",
+      "reason": "e3:persist(fwd_8)",
+      "plan": "fwd_8",
+      "pose": [
+        1.2832,
+        0.061,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 136,
+      "action": "forward",
+      "reason": "e3:C_explicit_voi(fwd_8,J=0.176)",
+      "plan": "fwd_8",
+      "pose": [
+        1.2993,
+        0.0678,
+        0.3997
+      ],
+      "events": [
+        {
+          "tick": 136,
+          "trigger": "periodic_refresh",
+          "outcome": "replaced",
+          "plan_name": "fwd_8",
+          "trans_in_plan": 5,
+          "remaining_len": 3
+        }
+      ]
+    },
+    {
+      "tick": 137,
+      "action": "forward",
+      "reason": "e3:persist(fwd_8)",
+      "plan": "fwd_8",
+      "pose": [
+        1.3154,
+        0.0746,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 138,
+      "action": "forward",
+      "reason": "e3:persist(fwd_8)",
+      "plan": "fwd_8",
+      "pose": [
+        1.3316,
+        0.0814,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 139,
+      "action": "forward",
+      "reason": "e3:persist(fwd_8)",
+      "plan": "fwd_8",
+      "pose": [
+        1.3477,
+        0.0882,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 140,
+      "action": "forward",
+      "reason": "e3:persist(fwd_8)",
+      "plan": "fwd_8",
+      "pose": [
+        1.3638,
+        0.095,
+        0.3997
+      ],
+      "events": []
+    }
+  ]
+}

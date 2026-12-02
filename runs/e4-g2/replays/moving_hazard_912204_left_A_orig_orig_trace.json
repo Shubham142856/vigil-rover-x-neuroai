@@ -1,0 +1,2718 @@
+{
+  "label": "moving_hazard_912204_left",
+  "condition": "A_orig_orig",
+  "seed": 912204,
+  "variant": "left_open_right_blocked",
+  "goal": false,
+  "collisions": 0,
+  "along_goal_m": 0.3262,
+  "ticks": 200,
+  "trace": [
+    {
+      "tick": 0,
+      "action": "left",
+      "reason": "e3:C_explicit_voi(goal_align_left_4_f20,J=0.055)",
+      "plan": "goal_align_left_4_f20",
+      "pose": [
+        0.0,
+        0.0,
+        0.05
+      ],
+      "events": [
+        {
+          "tick": 0,
+          "trigger": "queue_empty",
+          "outcome": "replaced",
+          "plan_name": "",
+          "trans_in_plan": 0,
+          "remaining_len": 0
+        }
+      ]
+    },
+    {
+      "tick": 1,
+      "action": "left",
+      "reason": "e3:persist(goal_align_left_4_f20)",
+      "plan": "goal_align_left_4_f20",
+      "pose": [
+        0.0,
+        0.0,
+        0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 2,
+      "action": "left",
+      "reason": "e3:persist(goal_align_left_4_f20)",
+      "plan": "goal_align_left_4_f20",
+      "pose": [
+        0.0,
+        0.0,
+        0.1499
+      ],
+      "events": []
+    },
+    {
+      "tick": 3,
+      "action": "left",
+      "reason": "e3:persist(goal_align_left_4_f20)",
+      "plan": "goal_align_left_4_f20",
+      "pose": [
+        0.0,
+        0.0,
+        0.1999
+      ],
+      "events": []
+    },
+    {
+      "tick": 4,
+      "action": "forward",
+      "reason": "e3:persist(goal_align_left_4_f20)",
+      "plan": "goal_align_left_4_f20",
+      "pose": [
+        0.0011,
+        0.0002,
+        0.1999
+      ],
+      "events": []
+    },
+    {
+      "tick": 5,
+      "action": "forward",
+      "reason": "e3:persist(goal_align_left_4_f20)",
+      "plan": "goal_align_left_4_f20",
+      "pose": [
+        0.0042,
+        0.0009,
+        0.1999
+      ],
+      "events": []
+    },
+    {
+      "tick": 6,
+      "action": "forward",
+      "reason": "e3:persist(goal_align_left_4_f20)",
+      "plan": "goal_align_left_4_f20",
+      "pose": [
+        0.0093,
+        0.0019,
+        0.1999
+      ],
+      "events": []
+    },
+    {
+      "tick": 7,
+      "action": "forward",
+      "reason": "e3:persist(goal_align_left_4_f20)",
+      "plan": "goal_align_left_4_f20",
+      "pose": [
+        0.0163,
+        0.0033,
+        0.1999
+      ],
+      "events": []
+    },
+    {
+      "tick": 8,
+      "action": "right",
+      "reason": "e3:C_explicit_voi(scurve_right_4_f7_left4_f8,J=0.105)",
+      "plan": "scurve_right_4_f7_left4_f8",
+      "pose": [
+        0.023,
+        0.0045,
+        0.1499
+      ],
+      "events": [
+        {
+          "tick": 8,
+          "trigger": "dynamic_loom_interrupt",
+          "outcome": "replaced",
+          "plan_name": "goal_align_left_4_f20",
+          "trans_in_plan": 4,
+          "remaining_len": 16
+        }
+      ]
+    },
+    {
+      "tick": 9,
+      "action": "right",
+      "reason": "e3:persist(scurve_right_4_f7_left4_f8)",
+      "plan": "scurve_right_4_f7_left4_f8",
+      "pose": [
+        0.0278,
+        0.0052,
+        0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 10,
+      "action": "right",
+      "reason": "e3:persist(scurve_right_4_f7_left4_f8)",
+      "plan": "scurve_right_4_f7_left4_f8",
+      "pose": [
+        0.0307,
+        0.0054,
+        0.05
+      ],
+      "events": []
+    },
+    {
+      "tick": 11,
+      "action": "right",
+      "reason": "e3:persist(scurve_right_4_f7_left4_f8)",
+      "plan": "scurve_right_4_f7_left4_f8",
+      "pose": [
+        0.0315,
+        0.0054,
+        -0.0
+      ],
+      "events": []
+    },
+    {
+      "tick": 12,
+      "action": "forward",
+      "reason": "e3:persist(scurve_right_4_f7_left4_f8)",
+      "plan": "scurve_right_4_f7_left4_f8",
+      "pose": [
+        0.0327,
+        0.0054,
+        -0.0
+      ],
+      "events": []
+    },
+    {
+      "tick": 13,
+      "action": "forward",
+      "reason": "e3:persist(scurve_right_4_f7_left4_f8)",
+      "plan": "scurve_right_4_f7_left4_f8",
+      "pose": [
+        0.0358,
+        0.0054,
+        -0.0
+      ],
+      "events": []
+    },
+    {
+      "tick": 14,
+      "action": "forward",
+      "reason": "e3:persist(scurve_right_4_f7_left4_f8)",
+      "plan": "scurve_right_4_f7_left4_f8",
+      "pose": [
+        0.041,
+        0.0054,
+        -0.0
+      ],
+      "events": []
+    },
+    {
+      "tick": 15,
+      "action": "forward",
+      "reason": "e3:persist(scurve_right_4_f7_left4_f8)",
+      "plan": "scurve_right_4_f7_left4_f8",
+      "pose": [
+        0.0482,
+        0.0054,
+        -0.0
+      ],
+      "events": []
+    },
+    {
+      "tick": 16,
+      "action": "forward",
+      "reason": "e3:persist(scurve_right_4_f7_left4_f8)",
+      "plan": "scurve_right_4_f7_left4_f8",
+      "pose": [
+        0.0573,
+        0.0054,
+        -0.0
+      ],
+      "events": []
+    },
+    {
+      "tick": 17,
+      "action": "left",
+      "reason": "e3:C_explicit_voi(goal_align_left_4_f12,J=0.178)",
+      "plan": "goal_align_left_4_f12",
+      "pose": [
+        0.0661,
+        0.0056,
+        0.05
+      ],
+      "events": [
+        {
+          "tick": 17,
+          "trigger": "periodic_refresh",
+          "outcome": "replaced",
+          "plan_name": "scurve_right_4_f7_left4_f8",
+          "trans_in_plan": 5,
+          "remaining_len": 14
+        }
+      ]
+    },
+    {
+      "tick": 18,
+      "action": "left",
+      "reason": "e3:persist(goal_align_left_4_f12)",
+      "plan": "goal_align_left_4_f12",
+      "pose": [
+        0.073,
+        0.0061,
+        0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 19,
+      "action": "left",
+      "reason": "e3:persist(goal_align_left_4_f12)",
+      "plan": "goal_align_left_4_f12",
+      "pose": [
+        0.0778,
+        0.0067,
+        0.1499
+      ],
+      "events": []
+    },
+    {
+      "tick": 20,
+      "action": "left",
+      "reason": "e3:persist(goal_align_left_4_f12)",
+      "plan": "goal_align_left_4_f12",
+      "pose": [
+        0.0805,
+        0.0071,
+        0.1999
+      ],
+      "events": []
+    },
+    {
+      "tick": 21,
+      "action": "forward",
+      "reason": "e3:persist(goal_align_left_4_f12)",
+      "plan": "goal_align_left_4_f12",
+      "pose": [
+        0.0836,
+        0.0078,
+        0.1999
+      ],
+      "events": []
+    },
+    {
+      "tick": 22,
+      "action": "forward",
+      "reason": "e3:persist(goal_align_left_4_f12)",
+      "plan": "goal_align_left_4_f12",
+      "pose": [
+        0.0887,
+        0.0088,
+        0.1999
+      ],
+      "events": []
+    },
+    {
+      "tick": 23,
+      "action": "forward",
+      "reason": "e3:persist(goal_align_left_4_f12)",
+      "plan": "goal_align_left_4_f12",
+      "pose": [
+        0.0957,
+        0.0102,
+        0.1999
+      ],
+      "events": []
+    },
+    {
+      "tick": 24,
+      "action": "left",
+      "reason": "e3:C_explicit_voi(curve_left_4_f12,J=0.095)",
+      "plan": "curve_left_4_f12",
+      "pose": [
+        0.1024,
+        0.0117,
+        0.2498
+      ],
+      "events": [
+        {
+          "tick": 24,
+          "trigger": "dynamic_loom_interrupt",
+          "outcome": "replaced",
+          "plan_name": "goal_align_left_4_f12",
+          "trans_in_plan": 3,
+          "remaining_len": 9
+        }
+      ]
+    },
+    {
+      "tick": 25,
+      "action": "left",
+      "reason": "e3:persist(curve_left_4_f12)",
+      "plan": "curve_left_4_f12",
+      "pose": [
+        0.1071,
+        0.013,
+        0.2998
+      ],
+      "events": []
+    },
+    {
+      "tick": 26,
+      "action": "left",
+      "reason": "e3:persist(curve_left_4_f12)",
+      "plan": "curve_left_4_f12",
+      "pose": [
+        0.1097,
+        0.0139,
+        0.3498
+      ],
+      "events": []
+    },
+    {
+      "tick": 27,
+      "action": "left",
+      "reason": "e3:persist(curve_left_4_f12)",
+      "plan": "curve_left_4_f12",
+      "pose": [
+        0.1105,
+        0.0142,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 28,
+      "action": "forward",
+      "reason": "e3:persist(curve_left_4_f12)",
+      "plan": "curve_left_4_f12",
+      "pose": [
+        0.1116,
+        0.0146,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 29,
+      "action": "forward",
+      "reason": "e3:persist(curve_left_4_f12)",
+      "plan": "curve_left_4_f12",
+      "pose": [
+        0.1145,
+        0.0158,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 30,
+      "action": "forward",
+      "reason": "e3:persist(curve_left_4_f12)",
+      "plan": "curve_left_4_f12",
+      "pose": [
+        0.1193,
+        0.0178,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 31,
+      "action": "forward",
+      "reason": "e3:persist(curve_left_4_f12)",
+      "plan": "curve_left_4_f12",
+      "pose": [
+        0.1259,
+        0.0206,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 32,
+      "action": "forward",
+      "reason": "e3:C_explicit_voi(fwd_8,J=0.157)",
+      "plan": "fwd_8",
+      "pose": [
+        0.1343,
+        0.0242,
+        0.3997
+      ],
+      "events": [
+        {
+          "tick": 32,
+          "trigger": "periodic_refresh",
+          "outcome": "replaced",
+          "plan_name": "curve_left_4_f12",
+          "trans_in_plan": 4,
+          "remaining_len": 8
+        }
+      ]
+    },
+    {
+      "tick": 33,
+      "action": "forward",
+      "reason": "e3:persist(fwd_8)",
+      "plan": "fwd_8",
+      "pose": [
+        0.1446,
+        0.0285,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 34,
+      "action": "forward",
+      "reason": "e3:persist(fwd_8)",
+      "plan": "fwd_8",
+      "pose": [
+        0.1567,
+        0.0337,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 35,
+      "action": "forward",
+      "reason": "e3:persist(fwd_8)",
+      "plan": "fwd_8",
+      "pose": [
+        0.1707,
+        0.0396,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 36,
+      "action": "slow",
+      "reason": "e3:C_explicit_voi(slow_6,J=0.025)",
+      "plan": "slow_6",
+      "pose": [
+        0.1843,
+        0.0453,
+        0.3997
+      ],
+      "events": [
+        {
+          "tick": 36,
+          "trigger": "periodic_refresh",
+          "outcome": "replaced",
+          "plan_name": "fwd_8",
+          "trans_in_plan": 4,
+          "remaining_len": 4
+        }
+      ]
+    },
+    {
+      "tick": 37,
+      "action": "slow",
+      "reason": "e3:persist(slow_6)",
+      "plan": "slow_6",
+      "pose": [
+        0.1962,
+        0.0503,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 38,
+      "action": "slow",
+      "reason": "e3:persist(slow_6)",
+      "plan": "slow_6",
+      "pose": [
+        0.2061,
+        0.0545,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 39,
+      "action": "slow",
+      "reason": "e3:persist(slow_6)",
+      "plan": "slow_6",
+      "pose": [
+        0.2143,
+        0.058,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 40,
+      "action": "slow",
+      "reason": "e3:C_explicit_voi(slow_6,J=-0.023)",
+      "plan": "slow_6",
+      "pose": [
+        0.2206,
+        0.0606,
+        0.3997
+      ],
+      "events": [
+        {
+          "tick": 40,
+          "trigger": "periodic_refresh",
+          "outcome": "replaced",
+          "plan_name": "slow_6",
+          "trans_in_plan": 4,
+          "remaining_len": 2
+        }
+      ]
+    },
+    {
+      "tick": 41,
+      "action": "slow",
+      "reason": "e3:persist(slow_6)",
+      "plan": "slow_6",
+      "pose": [
+        0.2261,
+        0.063,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 42,
+      "action": "slow",
+      "reason": "e3:persist(slow_6)",
+      "plan": "slow_6",
+      "pose": [
+        0.2316,
+        0.0653,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 43,
+      "action": "slow",
+      "reason": "e3:persist(slow_6)",
+      "plan": "slow_6",
+      "pose": [
+        0.2371,
+        0.0676,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 44,
+      "action": "slow",
+      "reason": "e3:C_explicit_voi(slow_6,J=-0.040)",
+      "plan": "slow_6",
+      "pose": [
+        0.2427,
+        0.07,
+        0.3997
+      ],
+      "events": [
+        {
+          "tick": 44,
+          "trigger": "periodic_refresh",
+          "outcome": "replaced",
+          "plan_name": "slow_6",
+          "trans_in_plan": 4,
+          "remaining_len": 2
+        }
+      ]
+    },
+    {
+      "tick": 45,
+      "action": "slow",
+      "reason": "e3:persist(slow_6)",
+      "plan": "slow_6",
+      "pose": [
+        0.2482,
+        0.0723,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 46,
+      "action": "slow",
+      "reason": "e3:persist(slow_6)",
+      "plan": "slow_6",
+      "pose": [
+        0.2537,
+        0.0746,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 47,
+      "action": "slow",
+      "reason": "e3:persist(slow_6)",
+      "plan": "slow_6",
+      "pose": [
+        0.2592,
+        0.077,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 48,
+      "action": "slow",
+      "reason": "e3:C_explicit_voi(slow_6,J=-0.046)",
+      "plan": "slow_6",
+      "pose": [
+        0.2648,
+        0.0793,
+        0.3997
+      ],
+      "events": [
+        {
+          "tick": 48,
+          "trigger": "periodic_refresh",
+          "outcome": "replaced",
+          "plan_name": "slow_6",
+          "trans_in_plan": 4,
+          "remaining_len": 2
+        }
+      ]
+    },
+    {
+      "tick": 49,
+      "action": "slow",
+      "reason": "e3:persist(slow_6)",
+      "plan": "slow_6",
+      "pose": [
+        0.2703,
+        0.0816,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 50,
+      "action": "slow",
+      "reason": "e3:persist(slow_6)",
+      "plan": "slow_6",
+      "pose": [
+        0.2758,
+        0.084,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 51,
+      "action": "slow",
+      "reason": "e3:persist(slow_6)",
+      "plan": "slow_6",
+      "pose": [
+        0.2813,
+        0.0863,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 52,
+      "action": "slow",
+      "reason": "e3:C_explicit_voi(slow_6,J=-0.064)",
+      "plan": "slow_6",
+      "pose": [
+        0.2869,
+        0.0886,
+        0.3997
+      ],
+      "events": [
+        {
+          "tick": 52,
+          "trigger": "periodic_refresh",
+          "outcome": "replaced",
+          "plan_name": "slow_6",
+          "trans_in_plan": 4,
+          "remaining_len": 2
+        }
+      ]
+    },
+    {
+      "tick": 53,
+      "action": "slow",
+      "reason": "e3:persist(slow_6)",
+      "plan": "slow_6",
+      "pose": [
+        0.2924,
+        0.091,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 54,
+      "action": "slow",
+      "reason": "e3:persist(slow_6)",
+      "plan": "slow_6",
+      "pose": [
+        0.2979,
+        0.0933,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 55,
+      "action": "slow",
+      "reason": "e3:persist(slow_6)",
+      "plan": "slow_6",
+      "pose": [
+        0.3034,
+        0.0956,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 56,
+      "action": "brake",
+      "reason": "e3:C_explicit_voi(hold_brake,J=-0.206)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3079,
+        0.0975,
+        0.3997
+      ],
+      "events": [
+        {
+          "tick": 56,
+          "trigger": "periodic_refresh",
+          "outcome": "replaced",
+          "plan_name": "slow_6",
+          "trans_in_plan": 4,
+          "remaining_len": 2
+        }
+      ]
+    },
+    {
+      "tick": 57,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3105,
+        0.0986,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 58,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 59,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 60,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 61,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 62,
+      "action": "brake",
+      "reason": "e3:C_explicit_voi(hold_brake,J=-0.220)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": [
+        {
+          "tick": 62,
+          "trigger": "queue_empty",
+          "outcome": "replaced",
+          "plan_name": "hold_brake",
+          "trans_in_plan": 0,
+          "remaining_len": 0
+        }
+      ]
+    },
+    {
+      "tick": 63,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 64,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 65,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 66,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 67,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 68,
+      "action": "brake",
+      "reason": "e3:C_explicit_voi(hold_brake,J=-0.220)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": [
+        {
+          "tick": 68,
+          "trigger": "queue_empty",
+          "outcome": "replaced",
+          "plan_name": "hold_brake",
+          "trans_in_plan": 0,
+          "remaining_len": 0
+        }
+      ]
+    },
+    {
+      "tick": 69,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 70,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 71,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 72,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 73,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 74,
+      "action": "brake",
+      "reason": "e3:C_explicit_voi(hold_brake,J=-0.240)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": [
+        {
+          "tick": 74,
+          "trigger": "queue_empty",
+          "outcome": "replaced",
+          "plan_name": "hold_brake",
+          "trans_in_plan": 0,
+          "remaining_len": 0
+        }
+      ]
+    },
+    {
+      "tick": 75,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 76,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 77,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 78,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 79,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 80,
+      "action": "brake",
+      "reason": "e3:C_explicit_voi(hold_brake,J=-0.250)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": [
+        {
+          "tick": 80,
+          "trigger": "queue_empty",
+          "outcome": "replaced",
+          "plan_name": "hold_brake",
+          "trans_in_plan": 0,
+          "remaining_len": 0
+        }
+      ]
+    },
+    {
+      "tick": 81,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 82,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 83,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 84,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 85,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 86,
+      "action": "brake",
+      "reason": "e3:C_explicit_voi(hold_brake,J=-0.270)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": [
+        {
+          "tick": 86,
+          "trigger": "queue_empty",
+          "outcome": "replaced",
+          "plan_name": "hold_brake",
+          "trans_in_plan": 0,
+          "remaining_len": 0
+        }
+      ]
+    },
+    {
+      "tick": 87,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 88,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 89,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 90,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 91,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 92,
+      "action": "brake",
+      "reason": "e3:C_explicit_voi(hold_brake,J=-0.300)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": [
+        {
+          "tick": 92,
+          "trigger": "queue_empty",
+          "outcome": "replaced",
+          "plan_name": "hold_brake",
+          "trans_in_plan": 0,
+          "remaining_len": 0
+        }
+      ]
+    },
+    {
+      "tick": 93,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 94,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 95,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 96,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 97,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 98,
+      "action": "brake",
+      "reason": "e3:C_explicit_voi(hold_brake,J=-0.320)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": [
+        {
+          "tick": 98,
+          "trigger": "queue_empty",
+          "outcome": "replaced",
+          "plan_name": "hold_brake",
+          "trans_in_plan": 0,
+          "remaining_len": 0
+        }
+      ]
+    },
+    {
+      "tick": 99,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 100,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 101,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 102,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 103,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 104,
+      "action": "brake",
+      "reason": "e3:C_explicit_voi(hold_brake,J=-0.370)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": [
+        {
+          "tick": 104,
+          "trigger": "queue_empty",
+          "outcome": "replaced",
+          "plan_name": "hold_brake",
+          "trans_in_plan": 0,
+          "remaining_len": 0
+        }
+      ]
+    },
+    {
+      "tick": 105,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 106,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 107,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 108,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 109,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 110,
+      "action": "brake",
+      "reason": "e3:C_explicit_voi(hold_brake,J=-0.440)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": [
+        {
+          "tick": 110,
+          "trigger": "queue_empty",
+          "outcome": "replaced",
+          "plan_name": "hold_brake",
+          "trans_in_plan": 0,
+          "remaining_len": 0
+        }
+      ]
+    },
+    {
+      "tick": 111,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 112,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 113,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 114,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 115,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 116,
+      "action": "brake",
+      "reason": "e3:C_explicit_voi(hold_brake,J=-0.440)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": [
+        {
+          "tick": 116,
+          "trigger": "queue_empty",
+          "outcome": "replaced",
+          "plan_name": "hold_brake",
+          "trans_in_plan": 0,
+          "remaining_len": 0
+        }
+      ]
+    },
+    {
+      "tick": 117,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 118,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 119,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 120,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 121,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 122,
+      "action": "brake",
+      "reason": "e3:C_explicit_voi(hold_brake,J=-0.440)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": [
+        {
+          "tick": 122,
+          "trigger": "queue_empty",
+          "outcome": "replaced",
+          "plan_name": "hold_brake",
+          "trans_in_plan": 0,
+          "remaining_len": 0
+        }
+      ]
+    },
+    {
+      "tick": 123,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 124,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 125,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 126,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 127,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 128,
+      "action": "brake",
+      "reason": "e3:C_explicit_voi(hold_brake,J=-0.440)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": [
+        {
+          "tick": 128,
+          "trigger": "queue_empty",
+          "outcome": "replaced",
+          "plan_name": "hold_brake",
+          "trans_in_plan": 0,
+          "remaining_len": 0
+        }
+      ]
+    },
+    {
+      "tick": 129,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 130,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 131,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 132,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 133,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 134,
+      "action": "brake",
+      "reason": "e3:C_explicit_voi(hold_brake,J=-0.440)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": [
+        {
+          "tick": 134,
+          "trigger": "queue_empty",
+          "outcome": "replaced",
+          "plan_name": "hold_brake",
+          "trans_in_plan": 0,
+          "remaining_len": 0
+        }
+      ]
+    },
+    {
+      "tick": 135,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 136,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 137,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 138,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 139,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 140,
+      "action": "brake",
+      "reason": "e3:C_explicit_voi(hold_brake,J=-0.440)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": [
+        {
+          "tick": 140,
+          "trigger": "queue_empty",
+          "outcome": "replaced",
+          "plan_name": "hold_brake",
+          "trans_in_plan": 0,
+          "remaining_len": 0
+        }
+      ]
+    },
+    {
+      "tick": 141,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 142,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 143,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 144,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 145,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 146,
+      "action": "brake",
+      "reason": "e3:C_explicit_voi(hold_brake,J=-0.440)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": [
+        {
+          "tick": 146,
+          "trigger": "queue_empty",
+          "outcome": "replaced",
+          "plan_name": "hold_brake",
+          "trans_in_plan": 0,
+          "remaining_len": 0
+        }
+      ]
+    },
+    {
+      "tick": 147,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 148,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 149,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 150,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 151,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 152,
+      "action": "brake",
+      "reason": "e3:C_explicit_voi(hold_brake,J=-0.440)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": [
+        {
+          "tick": 152,
+          "trigger": "queue_empty",
+          "outcome": "replaced",
+          "plan_name": "hold_brake",
+          "trans_in_plan": 0,
+          "remaining_len": 0
+        }
+      ]
+    },
+    {
+      "tick": 153,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 154,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 155,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 156,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 157,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 158,
+      "action": "brake",
+      "reason": "e3:C_explicit_voi(hold_brake,J=-0.440)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": [
+        {
+          "tick": 158,
+          "trigger": "queue_empty",
+          "outcome": "replaced",
+          "plan_name": "hold_brake",
+          "trans_in_plan": 0,
+          "remaining_len": 0
+        }
+      ]
+    },
+    {
+      "tick": 159,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 160,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 161,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 162,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 163,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 164,
+      "action": "brake",
+      "reason": "e3:C_explicit_voi(hold_brake,J=-0.440)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": [
+        {
+          "tick": 164,
+          "trigger": "queue_empty",
+          "outcome": "replaced",
+          "plan_name": "hold_brake",
+          "trans_in_plan": 0,
+          "remaining_len": 0
+        }
+      ]
+    },
+    {
+      "tick": 165,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 166,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 167,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 168,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 169,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 170,
+      "action": "brake",
+      "reason": "e3:C_explicit_voi(hold_brake,J=-0.440)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": [
+        {
+          "tick": 170,
+          "trigger": "queue_empty",
+          "outcome": "replaced",
+          "plan_name": "hold_brake",
+          "trans_in_plan": 0,
+          "remaining_len": 0
+        }
+      ]
+    },
+    {
+      "tick": 171,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 172,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 173,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 174,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 175,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 176,
+      "action": "brake",
+      "reason": "e3:C_explicit_voi(hold_brake,J=-0.440)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": [
+        {
+          "tick": 176,
+          "trigger": "queue_empty",
+          "outcome": "replaced",
+          "plan_name": "hold_brake",
+          "trans_in_plan": 0,
+          "remaining_len": 0
+        }
+      ]
+    },
+    {
+      "tick": 177,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 178,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 179,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 180,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 181,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 182,
+      "action": "brake",
+      "reason": "e3:C_explicit_voi(hold_brake,J=-0.440)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": [
+        {
+          "tick": 182,
+          "trigger": "queue_empty",
+          "outcome": "replaced",
+          "plan_name": "hold_brake",
+          "trans_in_plan": 0,
+          "remaining_len": 0
+        }
+      ]
+    },
+    {
+      "tick": 183,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 184,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 185,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 186,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 187,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 188,
+      "action": "brake",
+      "reason": "e3:C_explicit_voi(hold_brake,J=-0.440)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": [
+        {
+          "tick": 188,
+          "trigger": "queue_empty",
+          "outcome": "replaced",
+          "plan_name": "hold_brake",
+          "trans_in_plan": 0,
+          "remaining_len": 0
+        }
+      ]
+    },
+    {
+      "tick": 189,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 190,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 191,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 192,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 193,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 194,
+      "action": "brake",
+      "reason": "e3:C_explicit_voi(hold_brake,J=-0.440)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": [
+        {
+          "tick": 194,
+          "trigger": "queue_empty",
+          "outcome": "replaced",
+          "plan_name": "hold_brake",
+          "trans_in_plan": 0,
+          "remaining_len": 0
+        }
+      ]
+    },
+    {
+      "tick": 195,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 196,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 197,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 198,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 199,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.3113,
+        0.099,
+        0.3997
+      ],
+      "events": []
+    }
+  ]
+}

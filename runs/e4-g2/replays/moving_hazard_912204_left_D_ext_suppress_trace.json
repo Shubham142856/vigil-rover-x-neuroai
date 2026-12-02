@@ -1,0 +1,2970 @@
+{
+  "label": "moving_hazard_912204_left",
+  "condition": "D_ext_suppress",
+  "seed": 912204,
+  "variant": "left_open_right_blocked",
+  "goal": false,
+  "collisions": 0,
+  "along_goal_m": 0.8973,
+  "ticks": 200,
+  "trace": [
+    {
+      "tick": 0,
+      "action": "right",
+      "reason": "e3:C_explicit_voi(ext_bypass_right_8_f28_left8_f12,J=0.209)",
+      "plan": "ext_bypass_right_8_f28_left8_f12",
+      "pose": [
+        0.0,
+        0.0,
+        -0.05
+      ],
+      "events": [
+        {
+          "tick": 0,
+          "trigger": "queue_empty",
+          "outcome": "replaced",
+          "plan_name": "",
+          "trans_in_plan": 0,
+          "remaining_len": 0
+        }
+      ]
+    },
+    {
+      "tick": 1,
+      "action": "right",
+      "reason": "e3:persist(ext_bypass_right_8_f28_left8_f12)",
+      "plan": "ext_bypass_right_8_f28_left8_f12",
+      "pose": [
+        0.0,
+        0.0,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 2,
+      "action": "right",
+      "reason": "e3:persist(ext_bypass_right_8_f28_left8_f12)",
+      "plan": "ext_bypass_right_8_f28_left8_f12",
+      "pose": [
+        0.0,
+        0.0,
+        -0.1499
+      ],
+      "events": []
+    },
+    {
+      "tick": 3,
+      "action": "right",
+      "reason": "e3:persist(ext_bypass_right_8_f28_left8_f12)",
+      "plan": "ext_bypass_right_8_f28_left8_f12",
+      "pose": [
+        0.0,
+        0.0,
+        -0.1999
+      ],
+      "events": []
+    },
+    {
+      "tick": 4,
+      "action": "right",
+      "reason": "e3:persist(ext_bypass_right_8_f28_left8_f12)",
+      "plan": "ext_bypass_right_8_f28_left8_f12",
+      "pose": [
+        0.0,
+        0.0,
+        -0.2498
+      ],
+      "events": []
+    },
+    {
+      "tick": 5,
+      "action": "right",
+      "reason": "e3:persist(ext_bypass_right_8_f28_left8_f12)",
+      "plan": "ext_bypass_right_8_f28_left8_f12",
+      "pose": [
+        0.0,
+        0.0,
+        -0.2998
+      ],
+      "events": []
+    },
+    {
+      "tick": 6,
+      "action": "right",
+      "reason": "e3:persist(ext_bypass_right_8_f28_left8_f12)",
+      "plan": "ext_bypass_right_8_f28_left8_f12",
+      "pose": [
+        0.0,
+        0.0,
+        -0.3498
+      ],
+      "events": []
+    },
+    {
+      "tick": 7,
+      "action": "right",
+      "reason": "e3:persist(ext_bypass_right_8_f28_left8_f12)",
+      "plan": "ext_bypass_right_8_f28_left8_f12",
+      "pose": [
+        0.0,
+        0.0,
+        -0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 8,
+      "action": "forward",
+      "reason": "e3:persist(ext_bypass_right_8_f28_left8_f12)",
+      "plan": "ext_bypass_right_8_f28_left8_f12",
+      "pose": [
+        0.0011,
+        -0.0005,
+        -0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 9,
+      "action": "forward",
+      "reason": "e3:persist(ext_bypass_right_8_f28_left8_f12)",
+      "plan": "ext_bypass_right_8_f28_left8_f12",
+      "pose": [
+        0.004,
+        -0.0017,
+        -0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 10,
+      "action": "forward",
+      "reason": "e3:persist(ext_bypass_right_8_f28_left8_f12)",
+      "plan": "ext_bypass_right_8_f28_left8_f12",
+      "pose": [
+        0.0087,
+        -0.0037,
+        -0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 11,
+      "action": "forward",
+      "reason": "e3:persist(ext_bypass_right_8_f28_left8_f12)",
+      "plan": "ext_bypass_right_8_f28_left8_f12",
+      "pose": [
+        0.0153,
+        -0.0065,
+        -0.3997
+      ],
+      "events": []
+    },
+    {
+      "tick": 12,
+      "action": "forward",
+      "reason": "e3:persist(ext_bypass_right_8_f28_left8_f12)",
+      "plan": "ext_bypass_right_8_f28_left8_f12",
+      "pose": [
+        0.0238,
+        -0.01,
+        -0.3997
+      ],
+      "events": [
+        {
+          "tick": 12,
+          "trigger": "periodic_refresh",
+          "outcome": "suppressed_continue",
+          "plan_name": "ext_bypass_right_8_f28_left8_f12",
+          "trans_in_plan": 4,
+          "remaining_len": 44
+        }
+      ]
+    },
+    {
+      "tick": 13,
+      "action": "forward",
+      "reason": "e3:persist(ext_bypass_right_8_f28_left8_f12)",
+      "plan": "ext_bypass_right_8_f28_left8_f12",
+      "pose": [
+        0.0341,
+        -0.0144,
+        -0.3997
+      ],
+      "events": [
+        {
+          "tick": 13,
+          "trigger": "periodic_refresh",
+          "outcome": "suppressed_continue",
+          "plan_name": "ext_bypass_right_8_f28_left8_f12",
+          "trans_in_plan": 5,
+          "remaining_len": 43
+        }
+      ]
+    },
+    {
+      "tick": 14,
+      "action": "forward",
+      "reason": "e3:persist(ext_bypass_right_8_f28_left8_f12)",
+      "plan": "ext_bypass_right_8_f28_left8_f12",
+      "pose": [
+        0.0462,
+        -0.0195,
+        -0.3997
+      ],
+      "events": [
+        {
+          "tick": 14,
+          "trigger": "periodic_refresh",
+          "outcome": "suppressed_continue",
+          "plan_name": "ext_bypass_right_8_f28_left8_f12",
+          "trans_in_plan": 6,
+          "remaining_len": 42
+        }
+      ]
+    },
+    {
+      "tick": 15,
+      "action": "forward",
+      "reason": "e3:persist(ext_bypass_right_8_f28_left8_f12)",
+      "plan": "ext_bypass_right_8_f28_left8_f12",
+      "pose": [
+        0.0602,
+        -0.0254,
+        -0.3997
+      ],
+      "events": [
+        {
+          "tick": 15,
+          "trigger": "periodic_refresh",
+          "outcome": "suppressed_continue",
+          "plan_name": "ext_bypass_right_8_f28_left8_f12",
+          "trans_in_plan": 7,
+          "remaining_len": 41
+        }
+      ]
+    },
+    {
+      "tick": 16,
+      "action": "forward",
+      "reason": "e3:persist(ext_bypass_right_8_f28_left8_f12)",
+      "plan": "ext_bypass_right_8_f28_left8_f12",
+      "pose": [
+        0.0759,
+        -0.0321,
+        -0.3997
+      ],
+      "events": [
+        {
+          "tick": 16,
+          "trigger": "periodic_refresh",
+          "outcome": "suppressed_continue",
+          "plan_name": "ext_bypass_right_8_f28_left8_f12",
+          "trans_in_plan": 8,
+          "remaining_len": 40
+        }
+      ]
+    },
+    {
+      "tick": 17,
+      "action": "forward",
+      "reason": "e3:persist(ext_bypass_right_8_f28_left8_f12)",
+      "plan": "ext_bypass_right_8_f28_left8_f12",
+      "pose": [
+        0.092,
+        -0.0389,
+        -0.3997
+      ],
+      "events": [
+        {
+          "tick": 17,
+          "trigger": "periodic_refresh",
+          "outcome": "suppressed_continue",
+          "plan_name": "ext_bypass_right_8_f28_left8_f12",
+          "trans_in_plan": 9,
+          "remaining_len": 39
+        }
+      ]
+    },
+    {
+      "tick": 18,
+      "action": "forward",
+      "reason": "e3:persist(ext_bypass_right_8_f28_left8_f12)",
+      "plan": "ext_bypass_right_8_f28_left8_f12",
+      "pose": [
+        0.1081,
+        -0.0457,
+        -0.3997
+      ],
+      "events": [
+        {
+          "tick": 18,
+          "trigger": "periodic_refresh",
+          "outcome": "suppressed_continue",
+          "plan_name": "ext_bypass_right_8_f28_left8_f12",
+          "trans_in_plan": 10,
+          "remaining_len": 38
+        }
+      ]
+    },
+    {
+      "tick": 19,
+      "action": "forward",
+      "reason": "e3:persist(ext_bypass_right_8_f28_left8_f12)",
+      "plan": "ext_bypass_right_8_f28_left8_f12",
+      "pose": [
+        0.1242,
+        -0.0525,
+        -0.3997
+      ],
+      "events": [
+        {
+          "tick": 19,
+          "trigger": "periodic_refresh",
+          "outcome": "suppressed_continue",
+          "plan_name": "ext_bypass_right_8_f28_left8_f12",
+          "trans_in_plan": 11,
+          "remaining_len": 37
+        }
+      ]
+    },
+    {
+      "tick": 20,
+      "action": "forward",
+      "reason": "e3:persist(ext_bypass_right_8_f28_left8_f12)",
+      "plan": "ext_bypass_right_8_f28_left8_f12",
+      "pose": [
+        0.1403,
+        -0.0593,
+        -0.3997
+      ],
+      "events": [
+        {
+          "tick": 20,
+          "trigger": "periodic_refresh",
+          "outcome": "suppressed_continue",
+          "plan_name": "ext_bypass_right_8_f28_left8_f12",
+          "trans_in_plan": 12,
+          "remaining_len": 36
+        }
+      ]
+    },
+    {
+      "tick": 21,
+      "action": "forward",
+      "reason": "e3:persist(ext_bypass_right_8_f28_left8_f12)",
+      "plan": "ext_bypass_right_8_f28_left8_f12",
+      "pose": [
+        0.1564,
+        -0.0661,
+        -0.3997
+      ],
+      "events": [
+        {
+          "tick": 21,
+          "trigger": "periodic_refresh",
+          "outcome": "suppressed_continue",
+          "plan_name": "ext_bypass_right_8_f28_left8_f12",
+          "trans_in_plan": 13,
+          "remaining_len": 35
+        }
+      ]
+    },
+    {
+      "tick": 22,
+      "action": "forward",
+      "reason": "e3:persist(ext_bypass_right_8_f28_left8_f12)",
+      "plan": "ext_bypass_right_8_f28_left8_f12",
+      "pose": [
+        0.1725,
+        -0.0729,
+        -0.3997
+      ],
+      "events": [
+        {
+          "tick": 22,
+          "trigger": "periodic_refresh",
+          "outcome": "suppressed_continue",
+          "plan_name": "ext_bypass_right_8_f28_left8_f12",
+          "trans_in_plan": 14,
+          "remaining_len": 34
+        }
+      ]
+    },
+    {
+      "tick": 23,
+      "action": "forward",
+      "reason": "e3:persist(ext_bypass_right_8_f28_left8_f12)",
+      "plan": "ext_bypass_right_8_f28_left8_f12",
+      "pose": [
+        0.1887,
+        -0.0797,
+        -0.3997
+      ],
+      "events": [
+        {
+          "tick": 23,
+          "trigger": "periodic_refresh",
+          "outcome": "suppressed_continue",
+          "plan_name": "ext_bypass_right_8_f28_left8_f12",
+          "trans_in_plan": 15,
+          "remaining_len": 33
+        }
+      ]
+    },
+    {
+      "tick": 24,
+      "action": "forward",
+      "reason": "e3:persist(ext_bypass_right_8_f28_left8_f12)",
+      "plan": "ext_bypass_right_8_f28_left8_f12",
+      "pose": [
+        0.2048,
+        -0.0865,
+        -0.3997
+      ],
+      "events": [
+        {
+          "tick": 24,
+          "trigger": "periodic_refresh",
+          "outcome": "suppressed_continue",
+          "plan_name": "ext_bypass_right_8_f28_left8_f12",
+          "trans_in_plan": 16,
+          "remaining_len": 32
+        }
+      ]
+    },
+    {
+      "tick": 25,
+      "action": "forward",
+      "reason": "e3:persist(ext_bypass_right_8_f28_left8_f12)",
+      "plan": "ext_bypass_right_8_f28_left8_f12",
+      "pose": [
+        0.2209,
+        -0.0933,
+        -0.3997
+      ],
+      "events": [
+        {
+          "tick": 25,
+          "trigger": "periodic_refresh",
+          "outcome": "suppressed_continue",
+          "plan_name": "ext_bypass_right_8_f28_left8_f12",
+          "trans_in_plan": 17,
+          "remaining_len": 31
+        }
+      ]
+    },
+    {
+      "tick": 26,
+      "action": "forward",
+      "reason": "e3:persist(ext_bypass_right_8_f28_left8_f12)",
+      "plan": "ext_bypass_right_8_f28_left8_f12",
+      "pose": [
+        0.237,
+        -0.1001,
+        -0.3997
+      ],
+      "events": [
+        {
+          "tick": 26,
+          "trigger": "periodic_refresh",
+          "outcome": "suppressed_continue",
+          "plan_name": "ext_bypass_right_8_f28_left8_f12",
+          "trans_in_plan": 18,
+          "remaining_len": 30
+        }
+      ]
+    },
+    {
+      "tick": 27,
+      "action": "forward",
+      "reason": "e3:persist(ext_bypass_right_8_f28_left8_f12)",
+      "plan": "ext_bypass_right_8_f28_left8_f12",
+      "pose": [
+        0.2531,
+        -0.1069,
+        -0.3997
+      ],
+      "events": [
+        {
+          "tick": 27,
+          "trigger": "periodic_refresh",
+          "outcome": "suppressed_continue",
+          "plan_name": "ext_bypass_right_8_f28_left8_f12",
+          "trans_in_plan": 19,
+          "remaining_len": 29
+        }
+      ]
+    },
+    {
+      "tick": 28,
+      "action": "forward",
+      "reason": "e3:persist(ext_bypass_right_8_f28_left8_f12)",
+      "plan": "ext_bypass_right_8_f28_left8_f12",
+      "pose": [
+        0.2692,
+        -0.1137,
+        -0.3997
+      ],
+      "events": [
+        {
+          "tick": 28,
+          "trigger": "periodic_refresh",
+          "outcome": "suppressed_continue",
+          "plan_name": "ext_bypass_right_8_f28_left8_f12",
+          "trans_in_plan": 20,
+          "remaining_len": 28
+        }
+      ]
+    },
+    {
+      "tick": 29,
+      "action": "forward",
+      "reason": "e3:persist(ext_bypass_right_8_f28_left8_f12)",
+      "plan": "ext_bypass_right_8_f28_left8_f12",
+      "pose": [
+        0.2853,
+        -0.1205,
+        -0.3997
+      ],
+      "events": [
+        {
+          "tick": 29,
+          "trigger": "periodic_refresh",
+          "outcome": "suppressed_continue",
+          "plan_name": "ext_bypass_right_8_f28_left8_f12",
+          "trans_in_plan": 21,
+          "remaining_len": 27
+        }
+      ]
+    },
+    {
+      "tick": 30,
+      "action": "forward",
+      "reason": "e3:persist(ext_bypass_right_8_f28_left8_f12)",
+      "plan": "ext_bypass_right_8_f28_left8_f12",
+      "pose": [
+        0.3014,
+        -0.1274,
+        -0.3997
+      ],
+      "events": [
+        {
+          "tick": 30,
+          "trigger": "periodic_refresh",
+          "outcome": "suppressed_continue",
+          "plan_name": "ext_bypass_right_8_f28_left8_f12",
+          "trans_in_plan": 22,
+          "remaining_len": 26
+        }
+      ]
+    },
+    {
+      "tick": 31,
+      "action": "forward",
+      "reason": "e3:persist(ext_bypass_right_8_f28_left8_f12)",
+      "plan": "ext_bypass_right_8_f28_left8_f12",
+      "pose": [
+        0.3176,
+        -0.1342,
+        -0.3997
+      ],
+      "events": [
+        {
+          "tick": 31,
+          "trigger": "periodic_refresh",
+          "outcome": "suppressed_continue",
+          "plan_name": "ext_bypass_right_8_f28_left8_f12",
+          "trans_in_plan": 23,
+          "remaining_len": 25
+        }
+      ]
+    },
+    {
+      "tick": 32,
+      "action": "forward",
+      "reason": "e3:persist(ext_bypass_right_8_f28_left8_f12)",
+      "plan": "ext_bypass_right_8_f28_left8_f12",
+      "pose": [
+        0.3337,
+        -0.141,
+        -0.3997
+      ],
+      "events": [
+        {
+          "tick": 32,
+          "trigger": "periodic_refresh",
+          "outcome": "suppressed_continue",
+          "plan_name": "ext_bypass_right_8_f28_left8_f12",
+          "trans_in_plan": 24,
+          "remaining_len": 24
+        }
+      ]
+    },
+    {
+      "tick": 33,
+      "action": "forward",
+      "reason": "e3:persist(ext_bypass_right_8_f28_left8_f12)",
+      "plan": "ext_bypass_right_8_f28_left8_f12",
+      "pose": [
+        0.3498,
+        -0.1478,
+        -0.3997
+      ],
+      "events": [
+        {
+          "tick": 33,
+          "trigger": "periodic_refresh",
+          "outcome": "suppressed_continue",
+          "plan_name": "ext_bypass_right_8_f28_left8_f12",
+          "trans_in_plan": 25,
+          "remaining_len": 23
+        }
+      ]
+    },
+    {
+      "tick": 34,
+      "action": "forward",
+      "reason": "e3:persist(ext_bypass_right_8_f28_left8_f12)",
+      "plan": "ext_bypass_right_8_f28_left8_f12",
+      "pose": [
+        0.3659,
+        -0.1546,
+        -0.3997
+      ],
+      "events": [
+        {
+          "tick": 34,
+          "trigger": "periodic_refresh",
+          "outcome": "suppressed_continue",
+          "plan_name": "ext_bypass_right_8_f28_left8_f12",
+          "trans_in_plan": 26,
+          "remaining_len": 22
+        }
+      ]
+    },
+    {
+      "tick": 35,
+      "action": "forward",
+      "reason": "e3:persist(ext_bypass_right_8_f28_left8_f12)",
+      "plan": "ext_bypass_right_8_f28_left8_f12",
+      "pose": [
+        0.382,
+        -0.1614,
+        -0.3997
+      ],
+      "events": [
+        {
+          "tick": 35,
+          "trigger": "periodic_refresh",
+          "outcome": "suppressed_continue",
+          "plan_name": "ext_bypass_right_8_f28_left8_f12",
+          "trans_in_plan": 27,
+          "remaining_len": 21
+        }
+      ]
+    },
+    {
+      "tick": 36,
+      "action": "left",
+      "reason": "e3:persist(ext_bypass_right_8_f28_left8_f12)",
+      "plan": "ext_bypass_right_8_f28_left8_f12",
+      "pose": [
+        0.3972,
+        -0.1674,
+        -0.3498
+      ],
+      "events": []
+    },
+    {
+      "tick": 37,
+      "action": "left",
+      "reason": "e3:persist(ext_bypass_right_8_f28_left8_f12)",
+      "plan": "ext_bypass_right_8_f28_left8_f12",
+      "pose": [
+        0.4107,
+        -0.1721,
+        -0.2998
+      ],
+      "events": []
+    },
+    {
+      "tick": 38,
+      "action": "left",
+      "reason": "e3:C_explicit_voi(continue_left_4_f10_left14_f10,J=0.519)",
+      "plan": "continue_left_4_f10_left14_f10",
+      "pose": [
+        0.4226,
+        -0.1755,
+        -0.2498
+      ],
+      "events": [
+        {
+          "tick": 38,
+          "trigger": "plan_invalidated_occupied",
+          "outcome": "replaced",
+          "plan_name": "ext_bypass_right_8_f28_left8_f12",
+          "trans_in_plan": 28,
+          "remaining_len": 18
+        }
+      ]
+    },
+    {
+      "tick": 39,
+      "action": "slow",
+      "reason": "e3:C_explicit_voi(slow_6,J=-0.123)",
+      "plan": "slow_6",
+      "pose": [
+        0.4326,
+        -0.178,
+        -0.2498
+      ],
+      "events": [
+        {
+          "tick": 39,
+          "trigger": "plan_invalidated_occupied",
+          "outcome": "replaced",
+          "plan_name": "continue_left_4_f10_left14_f10",
+          "trans_in_plan": 0,
+          "remaining_len": 37
+        }
+      ]
+    },
+    {
+      "tick": 40,
+      "action": "slow",
+      "reason": "e3:persist(slow_6)",
+      "plan": "slow_6",
+      "pose": [
+        0.4407,
+        -0.1801,
+        -0.2498
+      ],
+      "events": []
+    },
+    {
+      "tick": 41,
+      "action": "slow",
+      "reason": "e3:persist(slow_6)",
+      "plan": "slow_6",
+      "pose": [
+        0.4469,
+        -0.1817,
+        -0.2498
+      ],
+      "events": []
+    },
+    {
+      "tick": 42,
+      "action": "slow",
+      "reason": "e3:persist(slow_6)",
+      "plan": "slow_6",
+      "pose": [
+        0.4527,
+        -0.1832,
+        -0.2498
+      ],
+      "events": []
+    },
+    {
+      "tick": 43,
+      "action": "slow",
+      "reason": "e3:persist(slow_6)",
+      "plan": "slow_6",
+      "pose": [
+        0.4585,
+        -0.1846,
+        -0.2498
+      ],
+      "events": [
+        {
+          "tick": 43,
+          "trigger": "periodic_refresh",
+          "outcome": "suppressed_continue",
+          "plan_name": "slow_6",
+          "trans_in_plan": 4,
+          "remaining_len": 2
+        }
+      ]
+    },
+    {
+      "tick": 44,
+      "action": "slow",
+      "reason": "e3:persist(slow_6)",
+      "plan": "slow_6",
+      "pose": [
+        0.4643,
+        -0.1861,
+        -0.2498
+      ],
+      "events": [
+        {
+          "tick": 44,
+          "trigger": "periodic_refresh",
+          "outcome": "suppressed_continue",
+          "plan_name": "slow_6",
+          "trans_in_plan": 5,
+          "remaining_len": 1
+        }
+      ]
+    },
+    {
+      "tick": 45,
+      "action": "slow",
+      "reason": "e3:C_explicit_voi(slow_6,J=-0.140)",
+      "plan": "slow_6",
+      "pose": [
+        0.4701,
+        -0.1876,
+        -0.2498
+      ],
+      "events": [
+        {
+          "tick": 45,
+          "trigger": "queue_empty",
+          "outcome": "replaced",
+          "plan_name": "slow_6",
+          "trans_in_plan": 6,
+          "remaining_len": 0
+        }
+      ]
+    },
+    {
+      "tick": 46,
+      "action": "slow",
+      "reason": "e3:persist(slow_6)",
+      "plan": "slow_6",
+      "pose": [
+        0.476,
+        -0.1891,
+        -0.2498
+      ],
+      "events": []
+    },
+    {
+      "tick": 47,
+      "action": "slow",
+      "reason": "e3:persist(slow_6)",
+      "plan": "slow_6",
+      "pose": [
+        0.4818,
+        -0.1906,
+        -0.2498
+      ],
+      "events": []
+    },
+    {
+      "tick": 48,
+      "action": "slow",
+      "reason": "e3:persist(slow_6)",
+      "plan": "slow_6",
+      "pose": [
+        0.4876,
+        -0.1921,
+        -0.2498
+      ],
+      "events": []
+    },
+    {
+      "tick": 49,
+      "action": "slow",
+      "reason": "e3:persist(slow_6)",
+      "plan": "slow_6",
+      "pose": [
+        0.4934,
+        -0.1935,
+        -0.2498
+      ],
+      "events": [
+        {
+          "tick": 49,
+          "trigger": "periodic_refresh",
+          "outcome": "suppressed_continue",
+          "plan_name": "slow_6",
+          "trans_in_plan": 4,
+          "remaining_len": 2
+        }
+      ]
+    },
+    {
+      "tick": 50,
+      "action": "slow",
+      "reason": "e3:persist(slow_6)",
+      "plan": "slow_6",
+      "pose": [
+        0.4992,
+        -0.195,
+        -0.2498
+      ],
+      "events": [
+        {
+          "tick": 50,
+          "trigger": "periodic_refresh",
+          "outcome": "suppressed_continue",
+          "plan_name": "slow_6",
+          "trans_in_plan": 5,
+          "remaining_len": 1
+        }
+      ]
+    },
+    {
+      "tick": 51,
+      "action": "left",
+      "reason": "e3:C_explicit_voi(curve_left_7_f12,J=0.189)",
+      "plan": "curve_left_7_f12",
+      "pose": [
+        0.5039,
+        -0.1961,
+        -0.1999
+      ],
+      "events": [
+        {
+          "tick": 51,
+          "trigger": "queue_empty",
+          "outcome": "replaced",
+          "plan_name": "slow_6",
+          "trans_in_plan": 6,
+          "remaining_len": 0
+        }
+      ]
+    },
+    {
+      "tick": 52,
+      "action": "left",
+      "reason": "e3:persist(curve_left_7_f12)",
+      "plan": "curve_left_7_f12",
+      "pose": [
+        0.5067,
+        -0.1966,
+        -0.1499
+      ],
+      "events": []
+    },
+    {
+      "tick": 53,
+      "action": "left",
+      "reason": "e3:persist(curve_left_7_f12)",
+      "plan": "curve_left_7_f12",
+      "pose": [
+        0.5075,
+        -0.1968,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 54,
+      "action": "slow",
+      "reason": "e3:C_explicit_voi(slow_6,J=-0.117)",
+      "plan": "slow_6",
+      "pose": [
+        0.5087,
+        -0.1969,
+        -0.0999
+      ],
+      "events": [
+        {
+          "tick": 54,
+          "trigger": "plan_invalidated_occupied",
+          "outcome": "replaced",
+          "plan_name": "curve_left_7_f12",
+          "trans_in_plan": 0,
+          "remaining_len": 16
+        }
+      ]
+    },
+    {
+      "tick": 55,
+      "action": "slow",
+      "reason": "e3:persist(slow_6)",
+      "plan": "slow_6",
+      "pose": [
+        0.5118,
+        -0.1972,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 56,
+      "action": "slow",
+      "reason": "e3:persist(slow_6)",
+      "plan": "slow_6",
+      "pose": [
+        0.517,
+        -0.1977,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 57,
+      "action": "slow",
+      "reason": "e3:persist(slow_6)",
+      "plan": "slow_6",
+      "pose": [
+        0.5229,
+        -0.1983,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 58,
+      "action": "slow",
+      "reason": "e3:persist(slow_6)",
+      "plan": "slow_6",
+      "pose": [
+        0.5289,
+        -0.1989,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 59,
+      "action": "slow",
+      "reason": "e3:persist(slow_6)",
+      "plan": "slow_6",
+      "pose": [
+        0.5349,
+        -0.1995,
+        -0.0999
+      ],
+      "events": [
+        {
+          "tick": 59,
+          "trigger": "periodic_refresh",
+          "outcome": "suppressed_continue",
+          "plan_name": "slow_6",
+          "trans_in_plan": 5,
+          "remaining_len": 1
+        }
+      ]
+    },
+    {
+      "tick": 60,
+      "action": "slow",
+      "reason": "e3:C_explicit_voi(slow_6,J=-0.113)",
+      "plan": "slow_6",
+      "pose": [
+        0.5408,
+        -0.2001,
+        -0.0999
+      ],
+      "events": [
+        {
+          "tick": 60,
+          "trigger": "queue_empty",
+          "outcome": "replaced",
+          "plan_name": "slow_6",
+          "trans_in_plan": 6,
+          "remaining_len": 0
+        }
+      ]
+    },
+    {
+      "tick": 61,
+      "action": "slow",
+      "reason": "e3:persist(slow_6)",
+      "plan": "slow_6",
+      "pose": [
+        0.5468,
+        -0.2007,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 62,
+      "action": "slow",
+      "reason": "e3:persist(slow_6)",
+      "plan": "slow_6",
+      "pose": [
+        0.5528,
+        -0.2013,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 63,
+      "action": "slow",
+      "reason": "e3:persist(slow_6)",
+      "plan": "slow_6",
+      "pose": [
+        0.5587,
+        -0.2019,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 64,
+      "action": "slow",
+      "reason": "e3:persist(slow_6)",
+      "plan": "slow_6",
+      "pose": [
+        0.5647,
+        -0.2025,
+        -0.0999
+      ],
+      "events": [
+        {
+          "tick": 64,
+          "trigger": "periodic_refresh",
+          "outcome": "suppressed_continue",
+          "plan_name": "slow_6",
+          "trans_in_plan": 4,
+          "remaining_len": 2
+        }
+      ]
+    },
+    {
+      "tick": 65,
+      "action": "slow",
+      "reason": "e3:persist(slow_6)",
+      "plan": "slow_6",
+      "pose": [
+        0.5707,
+        -0.2031,
+        -0.0999
+      ],
+      "events": [
+        {
+          "tick": 65,
+          "trigger": "periodic_refresh",
+          "outcome": "suppressed_continue",
+          "plan_name": "slow_6",
+          "trans_in_plan": 5,
+          "remaining_len": 1
+        }
+      ]
+    },
+    {
+      "tick": 66,
+      "action": "left",
+      "reason": "e3:C_explicit_voi(curve_left_7_f12,J=0.254)",
+      "plan": "curve_left_7_f12",
+      "pose": [
+        0.5755,
+        -0.2035,
+        -0.05
+      ],
+      "events": [
+        {
+          "tick": 66,
+          "trigger": "queue_empty",
+          "outcome": "replaced",
+          "plan_name": "slow_6",
+          "trans_in_plan": 6,
+          "remaining_len": 0
+        }
+      ]
+    },
+    {
+      "tick": 67,
+      "action": "left",
+      "reason": "e3:persist(curve_left_7_f12)",
+      "plan": "curve_left_7_f12",
+      "pose": [
+        0.5783,
+        -0.2036,
+        0.0
+      ],
+      "events": []
+    },
+    {
+      "tick": 68,
+      "action": "left",
+      "reason": "e3:C_explicit_voi(curve_left_4_f12,J=0.263)",
+      "plan": "curve_left_4_f12",
+      "pose": [
+        0.5792,
+        -0.2036,
+        0.05
+      ],
+      "events": [
+        {
+          "tick": 68,
+          "trigger": "plan_invalidated_occupied",
+          "outcome": "replaced",
+          "plan_name": "curve_left_7_f12",
+          "trans_in_plan": 0,
+          "remaining_len": 17
+        }
+      ]
+    },
+    {
+      "tick": 69,
+      "action": "left",
+      "reason": "e3:persist(curve_left_4_f12)",
+      "plan": "curve_left_4_f12",
+      "pose": [
+        0.5792,
+        -0.2036,
+        0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 70,
+      "action": "left",
+      "reason": "e3:persist(curve_left_4_f12)",
+      "plan": "curve_left_4_f12",
+      "pose": [
+        0.5792,
+        -0.2036,
+        0.1499
+      ],
+      "events": []
+    },
+    {
+      "tick": 71,
+      "action": "left",
+      "reason": "e3:persist(curve_left_4_f12)",
+      "plan": "curve_left_4_f12",
+      "pose": [
+        0.5792,
+        -0.2036,
+        0.1999
+      ],
+      "events": []
+    },
+    {
+      "tick": 72,
+      "action": "forward",
+      "reason": "e3:persist(curve_left_4_f12)",
+      "plan": "curve_left_4_f12",
+      "pose": [
+        0.5803,
+        -0.2033,
+        0.1999
+      ],
+      "events": []
+    },
+    {
+      "tick": 73,
+      "action": "forward",
+      "reason": "e3:persist(curve_left_4_f12)",
+      "plan": "curve_left_4_f12",
+      "pose": [
+        0.5834,
+        -0.2027,
+        0.1999
+      ],
+      "events": []
+    },
+    {
+      "tick": 74,
+      "action": "forward",
+      "reason": "e3:persist(curve_left_4_f12)",
+      "plan": "curve_left_4_f12",
+      "pose": [
+        0.5885,
+        -0.2017,
+        0.1999
+      ],
+      "events": []
+    },
+    {
+      "tick": 75,
+      "action": "forward",
+      "reason": "e3:persist(curve_left_4_f12)",
+      "plan": "curve_left_4_f12",
+      "pose": [
+        0.5955,
+        -0.2003,
+        0.1999
+      ],
+      "events": []
+    },
+    {
+      "tick": 76,
+      "action": "forward",
+      "reason": "e3:persist(curve_left_4_f12)",
+      "plan": "curve_left_4_f12",
+      "pose": [
+        0.6045,
+        -0.1984,
+        0.1999
+      ],
+      "events": []
+    },
+    {
+      "tick": 77,
+      "action": "forward",
+      "reason": "e3:persist(curve_left_4_f12)",
+      "plan": "curve_left_4_f12",
+      "pose": [
+        0.6154,
+        -0.1962,
+        0.1999
+      ],
+      "events": [
+        {
+          "tick": 77,
+          "trigger": "periodic_refresh",
+          "outcome": "suppressed_continue",
+          "plan_name": "curve_left_4_f12",
+          "trans_in_plan": 5,
+          "remaining_len": 7
+        }
+      ]
+    },
+    {
+      "tick": 78,
+      "action": "brake",
+      "reason": "e3:C_explicit_voi(hold_brake,J=-0.142)",
+      "plan": "hold_brake",
+      "pose": [
+        0.626,
+        -0.1941,
+        0.1999
+      ],
+      "events": [
+        {
+          "tick": 78,
+          "trigger": "dynamic_loom_interrupt",
+          "outcome": "replaced",
+          "plan_name": "curve_left_4_f12",
+          "trans_in_plan": 6,
+          "remaining_len": 6
+        }
+      ]
+    },
+    {
+      "tick": 79,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.6347,
+        -0.1923,
+        0.1999
+      ],
+      "events": []
+    },
+    {
+      "tick": 80,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.6414,
+        -0.191,
+        0.1999
+      ],
+      "events": []
+    },
+    {
+      "tick": 81,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.6461,
+        -0.19,
+        0.1999
+      ],
+      "events": []
+    },
+    {
+      "tick": 82,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.6489,
+        -0.1894,
+        0.1999
+      ],
+      "events": []
+    },
+    {
+      "tick": 83,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.6497,
+        -0.1893,
+        0.1999
+      ],
+      "events": []
+    },
+    {
+      "tick": 84,
+      "action": "forward",
+      "reason": "e3:C_explicit_voi(fwd_16,J=0.157)",
+      "plan": "fwd_16",
+      "pose": [
+        0.6508,
+        -0.189,
+        0.1999
+      ],
+      "events": [
+        {
+          "tick": 84,
+          "trigger": "queue_empty",
+          "outcome": "replaced",
+          "plan_name": "hold_brake",
+          "trans_in_plan": 0,
+          "remaining_len": 0
+        }
+      ]
+    },
+    {
+      "tick": 85,
+      "action": "forward",
+      "reason": "e3:persist(fwd_16)",
+      "plan": "fwd_16",
+      "pose": [
+        0.6539,
+        -0.1884,
+        0.1999
+      ],
+      "events": []
+    },
+    {
+      "tick": 86,
+      "action": "forward",
+      "reason": "e3:persist(fwd_16)",
+      "plan": "fwd_16",
+      "pose": [
+        0.659,
+        -0.1874,
+        0.1999
+      ],
+      "events": []
+    },
+    {
+      "tick": 87,
+      "action": "forward",
+      "reason": "e3:persist(fwd_16)",
+      "plan": "fwd_16",
+      "pose": [
+        0.666,
+        -0.186,
+        0.1999
+      ],
+      "events": []
+    },
+    {
+      "tick": 88,
+      "action": "forward",
+      "reason": "e3:persist(fwd_16)",
+      "plan": "fwd_16",
+      "pose": [
+        0.675,
+        -0.1841,
+        0.1999
+      ],
+      "events": [
+        {
+          "tick": 88,
+          "trigger": "periodic_refresh",
+          "outcome": "suppressed_continue",
+          "plan_name": "fwd_16",
+          "trans_in_plan": 4,
+          "remaining_len": 12
+        }
+      ]
+    },
+    {
+      "tick": 89,
+      "action": "forward",
+      "reason": "e3:persist(fwd_16)",
+      "plan": "fwd_16",
+      "pose": [
+        0.6859,
+        -0.1819,
+        0.1999
+      ],
+      "events": [
+        {
+          "tick": 89,
+          "trigger": "periodic_refresh",
+          "outcome": "suppressed_continue",
+          "plan_name": "fwd_16",
+          "trans_in_plan": 5,
+          "remaining_len": 11
+        }
+      ]
+    },
+    {
+      "tick": 90,
+      "action": "forward",
+      "reason": "e3:persist(fwd_16)",
+      "plan": "fwd_16",
+      "pose": [
+        0.6988,
+        -0.1793,
+        0.1999
+      ],
+      "events": [
+        {
+          "tick": 90,
+          "trigger": "periodic_refresh",
+          "outcome": "suppressed_continue",
+          "plan_name": "fwd_16",
+          "trans_in_plan": 6,
+          "remaining_len": 10
+        }
+      ]
+    },
+    {
+      "tick": 91,
+      "action": "forward",
+      "reason": "e3:persist(fwd_16)",
+      "plan": "fwd_16",
+      "pose": [
+        0.7137,
+        -0.1763,
+        0.1999
+      ],
+      "events": [
+        {
+          "tick": 91,
+          "trigger": "periodic_refresh",
+          "outcome": "suppressed_continue",
+          "plan_name": "fwd_16",
+          "trans_in_plan": 7,
+          "remaining_len": 9
+        }
+      ]
+    },
+    {
+      "tick": 92,
+      "action": "forward",
+      "reason": "e3:persist(fwd_16)",
+      "plan": "fwd_16",
+      "pose": [
+        0.7304,
+        -0.1729,
+        0.1999
+      ],
+      "events": [
+        {
+          "tick": 92,
+          "trigger": "periodic_refresh",
+          "outcome": "suppressed_continue",
+          "plan_name": "fwd_16",
+          "trans_in_plan": 8,
+          "remaining_len": 8
+        }
+      ]
+    },
+    {
+      "tick": 93,
+      "action": "forward",
+      "reason": "e3:persist(fwd_16)",
+      "plan": "fwd_16",
+      "pose": [
+        0.7476,
+        -0.1695,
+        0.1999
+      ],
+      "events": [
+        {
+          "tick": 93,
+          "trigger": "periodic_refresh",
+          "outcome": "suppressed_continue",
+          "plan_name": "fwd_16",
+          "trans_in_plan": 9,
+          "remaining_len": 7
+        }
+      ]
+    },
+    {
+      "tick": 94,
+      "action": "forward",
+      "reason": "e3:persist(fwd_16)",
+      "plan": "fwd_16",
+      "pose": [
+        0.7647,
+        -0.166,
+        0.1999
+      ],
+      "events": [
+        {
+          "tick": 94,
+          "trigger": "periodic_refresh",
+          "outcome": "suppressed_continue",
+          "plan_name": "fwd_16",
+          "trans_in_plan": 10,
+          "remaining_len": 6
+        }
+      ]
+    },
+    {
+      "tick": 95,
+      "action": "forward",
+      "reason": "e3:persist(fwd_16)",
+      "plan": "fwd_16",
+      "pose": [
+        0.7818,
+        -0.1625,
+        0.1999
+      ],
+      "events": [
+        {
+          "tick": 95,
+          "trigger": "periodic_refresh",
+          "outcome": "suppressed_continue",
+          "plan_name": "fwd_16",
+          "trans_in_plan": 11,
+          "remaining_len": 5
+        }
+      ]
+    },
+    {
+      "tick": 96,
+      "action": "forward",
+      "reason": "e3:persist(fwd_16)",
+      "plan": "fwd_16",
+      "pose": [
+        0.799,
+        -0.159,
+        0.1999
+      ],
+      "events": [
+        {
+          "tick": 96,
+          "trigger": "periodic_refresh",
+          "outcome": "suppressed_continue",
+          "plan_name": "fwd_16",
+          "trans_in_plan": 12,
+          "remaining_len": 4
+        }
+      ]
+    },
+    {
+      "tick": 97,
+      "action": "forward",
+      "reason": "e3:persist(fwd_16)",
+      "plan": "fwd_16",
+      "pose": [
+        0.8161,
+        -0.1556,
+        0.1999
+      ],
+      "events": [
+        {
+          "tick": 97,
+          "trigger": "periodic_refresh",
+          "outcome": "suppressed_continue",
+          "plan_name": "fwd_16",
+          "trans_in_plan": 13,
+          "remaining_len": 3
+        }
+      ]
+    },
+    {
+      "tick": 98,
+      "action": "brake",
+      "reason": "e3:C_explicit_voi(hold_brake,J=-0.143)",
+      "plan": "hold_brake",
+      "pose": [
+        0.8321,
+        -0.1523,
+        0.1999
+      ],
+      "events": [
+        {
+          "tick": 98,
+          "trigger": "dynamic_loom_interrupt",
+          "outcome": "replaced",
+          "plan_name": "fwd_16",
+          "trans_in_plan": 14,
+          "remaining_len": 2
+        }
+      ]
+    },
+    {
+      "tick": 99,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.8462,
+        -0.1495,
+        0.1999
+      ],
+      "events": []
+    },
+    {
+      "tick": 100,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.8583,
+        -0.147,
+        0.1999
+      ],
+      "events": []
+    },
+    {
+      "tick": 101,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.8684,
+        -0.145,
+        0.1999
+      ],
+      "events": []
+    },
+    {
+      "tick": 102,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.8765,
+        -0.1433,
+        0.1999
+      ],
+      "events": []
+    },
+    {
+      "tick": 103,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.8827,
+        -0.1421,
+        0.1999
+      ],
+      "events": []
+    },
+    {
+      "tick": 104,
+      "action": "slow",
+      "reason": "e3:C_explicit_voi(slow_6,J=-0.108)",
+      "plan": "slow_6",
+      "pose": [
+        0.8886,
+        -0.1409,
+        0.1999
+      ],
+      "events": [
+        {
+          "tick": 104,
+          "trigger": "queue_empty",
+          "outcome": "replaced",
+          "plan_name": "hold_brake",
+          "trans_in_plan": 0,
+          "remaining_len": 0
+        }
+      ]
+    },
+    {
+      "tick": 105,
+      "action": "slow",
+      "reason": "e3:persist(slow_6)",
+      "plan": "slow_6",
+      "pose": [
+        0.8945,
+        -0.1397,
+        0.1999
+      ],
+      "events": []
+    },
+    {
+      "tick": 106,
+      "action": "slow",
+      "reason": "e3:persist(slow_6)",
+      "plan": "slow_6",
+      "pose": [
+        0.9004,
+        -0.1385,
+        0.1999
+      ],
+      "events": []
+    },
+    {
+      "tick": 107,
+      "action": "slow",
+      "reason": "e3:persist(slow_6)",
+      "plan": "slow_6",
+      "pose": [
+        0.9062,
+        -0.1373,
+        0.1999
+      ],
+      "events": []
+    },
+    {
+      "tick": 108,
+      "action": "slow",
+      "reason": "e3:persist(slow_6)",
+      "plan": "slow_6",
+      "pose": [
+        0.9121,
+        -0.1361,
+        0.1999
+      ],
+      "events": [
+        {
+          "tick": 108,
+          "trigger": "periodic_refresh",
+          "outcome": "suppressed_continue",
+          "plan_name": "slow_6",
+          "trans_in_plan": 4,
+          "remaining_len": 2
+        }
+      ]
+    },
+    {
+      "tick": 109,
+      "action": "slow",
+      "reason": "e3:persist(slow_6)",
+      "plan": "slow_6",
+      "pose": [
+        0.918,
+        -0.1349,
+        0.1999
+      ],
+      "events": [
+        {
+          "tick": 109,
+          "trigger": "periodic_refresh",
+          "outcome": "suppressed_continue",
+          "plan_name": "slow_6",
+          "trans_in_plan": 5,
+          "remaining_len": 1
+        }
+      ]
+    },
+    {
+      "tick": 110,
+      "action": "slow",
+      "reason": "e3:C_explicit_voi(slow_6,J=-0.111)",
+      "plan": "slow_6",
+      "pose": [
+        0.9239,
+        -0.1337,
+        0.1999
+      ],
+      "events": [
+        {
+          "tick": 110,
+          "trigger": "queue_empty",
+          "outcome": "replaced",
+          "plan_name": "slow_6",
+          "trans_in_plan": 6,
+          "remaining_len": 0
+        }
+      ]
+    },
+    {
+      "tick": 111,
+      "action": "slow",
+      "reason": "e3:persist(slow_6)",
+      "plan": "slow_6",
+      "pose": [
+        0.9297,
+        -0.1325,
+        0.1999
+      ],
+      "events": []
+    },
+    {
+      "tick": 112,
+      "action": "slow",
+      "reason": "e3:persist(slow_6)",
+      "plan": "slow_6",
+      "pose": [
+        0.9356,
+        -0.1314,
+        0.1999
+      ],
+      "events": []
+    },
+    {
+      "tick": 113,
+      "action": "slow",
+      "reason": "e3:persist(slow_6)",
+      "plan": "slow_6",
+      "pose": [
+        0.9415,
+        -0.1302,
+        0.1999
+      ],
+      "events": []
+    },
+    {
+      "tick": 114,
+      "action": "slow",
+      "reason": "e3:persist(slow_6)",
+      "plan": "slow_6",
+      "pose": [
+        0.9474,
+        -0.129,
+        0.1999
+      ],
+      "events": [
+        {
+          "tick": 114,
+          "trigger": "periodic_refresh",
+          "outcome": "suppressed_continue",
+          "plan_name": "slow_6",
+          "trans_in_plan": 4,
+          "remaining_len": 2
+        }
+      ]
+    },
+    {
+      "tick": 115,
+      "action": "slow",
+      "reason": "e3:persist(slow_6)",
+      "plan": "slow_6",
+      "pose": [
+        0.9533,
+        -0.1278,
+        0.1999
+      ],
+      "events": [
+        {
+          "tick": 115,
+          "trigger": "periodic_refresh",
+          "outcome": "suppressed_continue",
+          "plan_name": "slow_6",
+          "trans_in_plan": 5,
+          "remaining_len": 1
+        }
+      ]
+    },
+    {
+      "tick": 116,
+      "action": "brake",
+      "reason": "e3:C_explicit_voi(hold_brake,J=-0.257)",
+      "plan": "hold_brake",
+      "pose": [
+        0.958,
+        -0.1268,
+        0.1999
+      ],
+      "events": [
+        {
+          "tick": 116,
+          "trigger": "queue_empty",
+          "outcome": "replaced",
+          "plan_name": "slow_6",
+          "trans_in_plan": 6,
+          "remaining_len": 0
+        }
+      ]
+    },
+    {
+      "tick": 117,
+      "action": "brake",
+      "reason": "e3:persist(hold_brake)",
+      "plan": "hold_brake",
+      "pose": [
+        0.9608,
+        -0.1263,
+        0.1999
+      ],
+      "events": []
+    },
+    {
+      "tick": 118,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "hold_brake",
+      "pose": [
+        0.9616,
+        -0.1261,
+        0.1999
+      ],
+      "events": [
+        {
+          "tick": 118,
+          "trigger": "whisker",
+          "outcome": "replaced",
+          "plan_name": "hold_brake",
+          "trans_in_plan": 0,
+          "remaining_len": 4
+        }
+      ]
+    },
+    {
+      "tick": 119,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "hold_brake",
+      "pose": [
+        0.9616,
+        -0.1261,
+        0.1999
+      ],
+      "events": []
+    },
+    {
+      "tick": 120,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "hold_brake",
+      "pose": [
+        0.9616,
+        -0.1261,
+        0.1999
+      ],
+      "events": []
+    },
+    {
+      "tick": 121,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "hold_brake",
+      "pose": [
+        0.9616,
+        -0.1261,
+        0.1999
+      ],
+      "events": []
+    },
+    {
+      "tick": 122,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "hold_brake",
+      "pose": [
+        0.9616,
+        -0.1261,
+        0.1999
+      ],
+      "events": []
+    },
+    {
+      "tick": 123,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "hold_brake",
+      "pose": [
+        0.9616,
+        -0.1261,
+        0.1999
+      ],
+      "events": []
+    },
+    {
+      "tick": 124,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "hold_brake",
+      "pose": [
+        0.9616,
+        -0.1261,
+        0.1999
+      ],
+      "events": []
+    },
+    {
+      "tick": 125,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "hold_brake",
+      "pose": [
+        0.9616,
+        -0.1261,
+        0.1999
+      ],
+      "events": []
+    },
+    {
+      "tick": 126,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "hold_brake",
+      "pose": [
+        0.9616,
+        -0.1261,
+        0.1999
+      ],
+      "events": []
+    },
+    {
+      "tick": 127,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "hold_brake",
+      "pose": [
+        0.9616,
+        -0.1261,
+        0.1999
+      ],
+      "events": []
+    },
+    {
+      "tick": 128,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "hold_brake",
+      "pose": [
+        0.9616,
+        -0.1261,
+        0.1999
+      ],
+      "events": []
+    },
+    {
+      "tick": 129,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "hold_brake",
+      "pose": [
+        0.9616,
+        -0.1261,
+        0.1999
+      ],
+      "events": []
+    },
+    {
+      "tick": 130,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "hold_brake",
+      "pose": [
+        0.9616,
+        -0.1261,
+        0.1999
+      ],
+      "events": []
+    },
+    {
+      "tick": 131,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "hold_brake",
+      "pose": [
+        0.9616,
+        -0.1261,
+        0.1999
+      ],
+      "events": []
+    },
+    {
+      "tick": 132,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "hold_brake",
+      "pose": [
+        0.9616,
+        -0.1261,
+        0.1999
+      ],
+      "events": []
+    },
+    {
+      "tick": 133,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "hold_brake",
+      "pose": [
+        0.9616,
+        -0.1261,
+        0.1999
+      ],
+      "events": []
+    },
+    {
+      "tick": 134,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "hold_brake",
+      "pose": [
+        0.9616,
+        -0.1261,
+        0.1999
+      ],
+      "events": []
+    },
+    {
+      "tick": 135,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "hold_brake",
+      "pose": [
+        0.9616,
+        -0.1261,
+        0.1999
+      ],
+      "events": []
+    },
+    {
+      "tick": 136,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "hold_brake",
+      "pose": [
+        0.9616,
+        -0.1261,
+        0.1999
+      ],
+      "events": []
+    },
+    {
+      "tick": 137,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "hold_brake",
+      "pose": [
+        0.9616,
+        -0.1261,
+        0.1999
+      ],
+      "events": []
+    },
+    {
+      "tick": 138,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "hold_brake",
+      "pose": [
+        0.9616,
+        -0.1261,
+        0.1999
+      ],
+      "events": []
+    },
+    {
+      "tick": 139,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "hold_brake",
+      "pose": [
+        0.9616,
+        -0.1261,
+        0.1999
+      ],
+      "events": []
+    },
+    {
+      "tick": 140,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "hold_brake",
+      "pose": [
+        0.9616,
+        -0.1261,
+        0.1999
+      ],
+      "events": []
+    },
+    {
+      "tick": 141,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "hold_brake",
+      "pose": [
+        0.9616,
+        -0.1261,
+        0.1999
+      ],
+      "events": []
+    },
+    {
+      "tick": 142,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "hold_brake",
+      "pose": [
+        0.9616,
+        -0.1261,
+        0.1999
+      ],
+      "events": []
+    },
+    {
+      "tick": 143,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "hold_brake",
+      "pose": [
+        0.9616,
+        -0.1261,
+        0.1999
+      ],
+      "events": []
+    },
+    {
+      "tick": 144,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "hold_brake",
+      "pose": [
+        0.9616,
+        -0.1261,
+        0.1999
+      ],
+      "events": []
+    },
+    {
+      "tick": 145,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "hold_brake",
+      "pose": [
+        0.9616,
+        -0.1261,
+        0.1999
+      ],
+      "events": []
+    },
+    {
+      "tick": 146,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "hold_brake",
+      "pose": [
+        0.9616,
+        -0.1261,
+        0.1999
+      ],
+      "events": []
+    },
+    {
+      "tick": 147,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "hold_brake",
+      "pose": [
+        0.9616,
+        -0.1261,
+        0.1999
+      ],
+      "events": []
+    },
+    {
+      "tick": 148,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "hold_brake",
+      "pose": [
+        0.9616,
+        -0.1261,
+        0.1999
+      ],
+      "events": []
+    },
+    {
+      "tick": 149,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "hold_brake",
+      "pose": [
+        0.9616,
+        -0.1261,
+        0.1999
+      ],
+      "events": []
+    },
+    {
+      "tick": 150,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "hold_brake",
+      "pose": [
+        0.9616,
+        -0.1261,
+        0.1999
+      ],
+      "events": []
+    },
+    {
+      "tick": 151,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "hold_brake",
+      "pose": [
+        0.9616,
+        -0.1261,
+        0.1999
+      ],
+      "events": []
+    },
+    {
+      "tick": 152,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "hold_brake",
+      "pose": [
+        0.9616,
+        -0.1261,
+        0.1999
+      ],
+      "events": []
+    },
+    {
+      "tick": 153,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "hold_brake",
+      "pose": [
+        0.9616,
+        -0.1261,
+        0.1999
+      ],
+      "events": []
+    },
+    {
+      "tick": 154,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "hold_brake",
+      "pose": [
+        0.9616,
+        -0.1261,
+        0.1999
+      ],
+      "events": []
+    },
+    {
+      "tick": 155,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "hold_brake",
+      "pose": [
+        0.9616,
+        -0.1261,
+        0.1999
+      ],
+      "events": []
+    },
+    {
+      "tick": 156,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "hold_brake",
+      "pose": [
+        0.9616,
+        -0.1261,
+        0.1999
+      ],
+      "events": []
+    },
+    {
+      "tick": 157,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "hold_brake",
+      "pose": [
+        0.9616,
+        -0.1261,
+        0.1999
+      ],
+      "events": []
+    },
+    {
+      "tick": 158,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "hold_brake",
+      "pose": [
+        0.9616,
+        -0.1261,
+        0.1999
+      ],
+      "events": []
+    },
+    {
+      "tick": 159,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "hold_brake",
+      "pose": [
+        0.9616,
+        -0.1261,
+        0.1999
+      ],
+      "events": []
+    },
+    {
+      "tick": 160,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "hold_brake",
+      "pose": [
+        0.9616,
+        -0.1261,
+        0.1999
+      ],
+      "events": []
+    },
+    {
+      "tick": 161,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "hold_brake",
+      "pose": [
+        0.9616,
+        -0.1261,
+        0.1999
+      ],
+      "events": []
+    },
+    {
+      "tick": 162,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "hold_brake",
+      "pose": [
+        0.9616,
+        -0.1261,
+        0.1999
+      ],
+      "events": []
+    },
+    {
+      "tick": 163,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "hold_brake",
+      "pose": [
+        0.9616,
+        -0.1261,
+        0.1999
+      ],
+      "events": []
+    },
+    {
+      "tick": 164,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "hold_brake",
+      "pose": [
+        0.9616,
+        -0.1261,
+        0.1999
+      ],
+      "events": []
+    },
+    {
+      "tick": 165,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "hold_brake",
+      "pose": [
+        0.9616,
+        -0.1261,
+        0.1999
+      ],
+      "events": []
+    },
+    {
+      "tick": 166,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "hold_brake",
+      "pose": [
+        0.9616,
+        -0.1261,
+        0.1999
+      ],
+      "events": []
+    },
+    {
+      "tick": 167,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "hold_brake",
+      "pose": [
+        0.9616,
+        -0.1261,
+        0.1999
+      ],
+      "events": []
+    },
+    {
+      "tick": 168,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "hold_brake",
+      "pose": [
+        0.9616,
+        -0.1261,
+        0.1999
+      ],
+      "events": []
+    },
+    {
+      "tick": 169,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "hold_brake",
+      "pose": [
+        0.9616,
+        -0.1261,
+        0.1999
+      ],
+      "events": []
+    },
+    {
+      "tick": 170,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "hold_brake",
+      "pose": [
+        0.9616,
+        -0.1261,
+        0.1999
+      ],
+      "events": []
+    },
+    {
+      "tick": 171,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "hold_brake",
+      "pose": [
+        0.9616,
+        -0.1261,
+        0.1999
+      ],
+      "events": []
+    },
+    {
+      "tick": 172,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "hold_brake",
+      "pose": [
+        0.9616,
+        -0.1261,
+        0.1999
+      ],
+      "events": []
+    },
+    {
+      "tick": 173,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "hold_brake",
+      "pose": [
+        0.9616,
+        -0.1261,
+        0.1999
+      ],
+      "events": []
+    },
+    {
+      "tick": 174,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "hold_brake",
+      "pose": [
+        0.9616,
+        -0.1261,
+        0.1999
+      ],
+      "events": []
+    },
+    {
+      "tick": 175,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "hold_brake",
+      "pose": [
+        0.9616,
+        -0.1261,
+        0.1999
+      ],
+      "events": []
+    },
+    {
+      "tick": 176,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "hold_brake",
+      "pose": [
+        0.9616,
+        -0.1261,
+        0.1999
+      ],
+      "events": []
+    },
+    {
+      "tick": 177,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "hold_brake",
+      "pose": [
+        0.9616,
+        -0.1261,
+        0.1999
+      ],
+      "events": []
+    },
+    {
+      "tick": 178,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "hold_brake",
+      "pose": [
+        0.9616,
+        -0.1261,
+        0.1999
+      ],
+      "events": []
+    },
+    {
+      "tick": 179,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "hold_brake",
+      "pose": [
+        0.9616,
+        -0.1261,
+        0.1999
+      ],
+      "events": []
+    },
+    {
+      "tick": 180,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "hold_brake",
+      "pose": [
+        0.9616,
+        -0.1261,
+        0.1999
+      ],
+      "events": []
+    },
+    {
+      "tick": 181,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "hold_brake",
+      "pose": [
+        0.9616,
+        -0.1261,
+        0.1999
+      ],
+      "events": []
+    },
+    {
+      "tick": 182,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "hold_brake",
+      "pose": [
+        0.9616,
+        -0.1261,
+        0.1999
+      ],
+      "events": []
+    },
+    {
+      "tick": 183,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "hold_brake",
+      "pose": [
+        0.9616,
+        -0.1261,
+        0.1999
+      ],
+      "events": []
+    },
+    {
+      "tick": 184,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "hold_brake",
+      "pose": [
+        0.9616,
+        -0.1261,
+        0.1999
+      ],
+      "events": []
+    },
+    {
+      "tick": 185,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "hold_brake",
+      "pose": [
+        0.9616,
+        -0.1261,
+        0.1999
+      ],
+      "events": []
+    },
+    {
+      "tick": 186,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "hold_brake",
+      "pose": [
+        0.9616,
+        -0.1261,
+        0.1999
+      ],
+      "events": []
+    },
+    {
+      "tick": 187,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "hold_brake",
+      "pose": [
+        0.9616,
+        -0.1261,
+        0.1999
+      ],
+      "events": []
+    },
+    {
+      "tick": 188,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "hold_brake",
+      "pose": [
+        0.9616,
+        -0.1261,
+        0.1999
+      ],
+      "events": []
+    },
+    {
+      "tick": 189,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "hold_brake",
+      "pose": [
+        0.9616,
+        -0.1261,
+        0.1999
+      ],
+      "events": []
+    },
+    {
+      "tick": 190,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "hold_brake",
+      "pose": [
+        0.9616,
+        -0.1261,
+        0.1999
+      ],
+      "events": []
+    },
+    {
+      "tick": 191,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "hold_brake",
+      "pose": [
+        0.9616,
+        -0.1261,
+        0.1999
+      ],
+      "events": []
+    },
+    {
+      "tick": 192,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "hold_brake",
+      "pose": [
+        0.9616,
+        -0.1261,
+        0.1999
+      ],
+      "events": []
+    },
+    {
+      "tick": 193,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "hold_brake",
+      "pose": [
+        0.9616,
+        -0.1261,
+        0.1999
+      ],
+      "events": []
+    },
+    {
+      "tick": 194,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "hold_brake",
+      "pose": [
+        0.9616,
+        -0.1261,
+        0.1999
+      ],
+      "events": []
+    },
+    {
+      "tick": 195,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "hold_brake",
+      "pose": [
+        0.9616,
+        -0.1261,
+        0.1999
+      ],
+      "events": []
+    },
+    {
+      "tick": 196,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "hold_brake",
+      "pose": [
+        0.9616,
+        -0.1261,
+        0.1999
+      ],
+      "events": []
+    },
+    {
+      "tick": 197,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "hold_brake",
+      "pose": [
+        0.9616,
+        -0.1261,
+        0.1999
+      ],
+      "events": []
+    },
+    {
+      "tick": 198,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "hold_brake",
+      "pose": [
+        0.9616,
+        -0.1261,
+        0.1999
+      ],
+      "events": []
+    },
+    {
+      "tick": 199,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "hold_brake",
+      "pose": [
+        0.9616,
+        -0.1261,
+        0.1999
+      ],
+      "events": []
+    }
+  ]
+}

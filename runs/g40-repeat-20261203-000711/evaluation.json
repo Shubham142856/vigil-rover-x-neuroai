@@ -1,0 +1,32 @@
+{
+  "episodes": 30,
+  "counts": {
+    "matched_prior_trained_actions": 30,
+    "changed_actions": 26,
+    "trained_only_goals": 5,
+    "flat_only_goals": 1,
+    "trained_goals": 5,
+    "trained_contacts": 0,
+    "trained_calls": 716,
+    "flat_goals": 1,
+    "flat_contacts": 0,
+    "flat_calls": 540
+  },
+  "families": {
+    "variable_baffle_gate": {
+      "trained_goals": 3,
+      "flat_goals": 1
+    },
+    "alcove_junction": {
+      "trained_goals": 1,
+      "flat_goals": 0
+    },
+    "moving_occluded_hazard": {
+      "trained_goals": 1,
+      "flat_goals": 0
+    }
+  },
+  "serial_ticks": 2952,
+  "missed": 0,
+  "peak_ms": 38.21
+}

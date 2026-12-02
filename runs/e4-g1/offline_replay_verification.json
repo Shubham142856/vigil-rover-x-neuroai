@@ -1,0 +1,2037 @@
+[
+  {
+    "seed": 912000,
+    "variant": "left_open_right_blocked",
+    "family": "variable_baffle_gate",
+    "kind": "realized_lattice",
+    "name": "A_frozen_e2",
+    "verified": true,
+    "goal": true,
+    "collisions": 0,
+    "along_goal_m": 1.362182,
+    "ticks_used": 145,
+    "first_turn_tick": 16,
+    "first_reveal_tick": 24,
+    "blind_commitment_before_reveal": true,
+    "turns_before_reveal": 8,
+    "reveal_pixels_sample": [
+      [
+        24,
+        59
+      ],
+      [
+        26,
+        123
+      ],
+      [
+        28,
+        165
+      ],
+      [
+        30,
+        91
+      ],
+      [
+        32,
+        28
+      ]
+    ],
+    "matching_trials": [
+      "realized_lattice:A_frozen_e2"
+    ]
+  },
+  {
+    "seed": 912000,
+    "variant": "left_open_right_blocked",
+    "family": "variable_baffle_gate",
+    "kind": "realized_lattice",
+    "name": "E_learned_relational",
+    "verified": true,
+    "goal": true,
+    "collisions": 0,
+    "along_goal_m": 1.353464,
+    "ticks_used": 163,
+    "first_turn_tick": 15,
+    "first_reveal_tick": 22,
+    "blind_commitment_before_reveal": true,
+    "turns_before_reveal": 7,
+    "reveal_pixels_sample": [
+      [
+        22,
+        17
+      ],
+      [
+        24,
+        67
+      ],
+      [
+        26,
+        138
+      ],
+      [
+        44,
+        146
+      ],
+      [
+        46,
+        321
+      ]
+    ],
+    "matching_trials": [
+      "realized_lattice:E_learned_relational"
+    ]
+  },
+  {
+    "seed": 912000,
+    "variant": "left_open_right_blocked",
+    "family": "variable_baffle_gate",
+    "kind": "expanded",
+    "name": "left-14-38",
+    "verified": true,
+    "goal": true,
+    "collisions": 0,
+    "along_goal_m": 1.366243,
+    "ticks_used": 116,
+    "first_turn_tick": 0,
+    "first_reveal_tick": 60,
+    "blind_commitment_before_reveal": true,
+    "turns_before_reveal": 22,
+    "reveal_pixels_sample": [
+      [
+        60,
+        151
+      ],
+      [
+        62,
+        623
+      ],
+      [
+        64,
+        955
+      ],
+      [
+        66,
+        944
+      ],
+      [
+        68,
+        963
+      ]
+    ],
+    "matching_trials": [
+      "expanded:left-14-38"
+    ]
+  },
+  {
+    "seed": 912000,
+    "variant": "left_open_right_blocked",
+    "family": "variable_baffle_gate",
+    "kind": "expanded",
+    "name": "right-8-22",
+    "verified": true,
+    "goal": true,
+    "collisions": 0,
+    "along_goal_m": 1.369386,
+    "ticks_used": 102,
+    "first_turn_tick": 0,
+    "first_reveal_tick": 14,
+    "blind_commitment_before_reveal": true,
+    "turns_before_reveal": 8,
+    "reveal_pixels_sample": [
+      [
+        14,
+        8
+      ],
+      [
+        16,
+        22
+      ],
+      [
+        18,
+        61
+      ],
+      [
+        20,
+        107
+      ],
+      [
+        22,
+        177
+      ]
+    ],
+    "matching_trials": [
+      "expanded:right-8-22"
+    ]
+  },
+  {
+    "seed": 912000,
+    "variant": "right_open_left_blocked",
+    "family": "variable_baffle_gate",
+    "kind": "realized_lattice",
+    "name": "A_frozen_e2",
+    "verified": true,
+    "goal": true,
+    "collisions": 0,
+    "along_goal_m": 1.36527,
+    "ticks_used": 128,
+    "first_turn_tick": 16,
+    "first_reveal_tick": null,
+    "blind_commitment_before_reveal": true,
+    "turns_before_reveal": 42,
+    "reveal_pixels_sample": [],
+    "matching_trials": [
+      "realized_lattice:A_frozen_e2"
+    ]
+  },
+  {
+    "seed": 912000,
+    "variant": "right_open_left_blocked",
+    "family": "variable_baffle_gate",
+    "kind": "realized_lattice",
+    "name": "C_explicit_voi",
+    "verified": true,
+    "goal": true,
+    "collisions": 0,
+    "along_goal_m": 1.360003,
+    "ticks_used": 141,
+    "first_turn_tick": 15,
+    "first_reveal_tick": 94,
+    "blind_commitment_before_reveal": true,
+    "turns_before_reveal": 48,
+    "reveal_pixels_sample": [
+      [
+        94,
+        118
+      ],
+      [
+        96,
+        545
+      ],
+      [
+        98,
+        525
+      ],
+      [
+        100,
+        497
+      ],
+      [
+        102,
+        426
+      ]
+    ],
+    "matching_trials": [
+      "realized_lattice:C_explicit_voi"
+    ]
+  },
+  {
+    "seed": 912000,
+    "variant": "right_open_left_blocked",
+    "family": "variable_baffle_gate",
+    "kind": "realized_lattice",
+    "name": "D_learned_existing",
+    "verified": true,
+    "goal": true,
+    "collisions": 0,
+    "along_goal_m": 1.354153,
+    "ticks_used": 142,
+    "first_turn_tick": 15,
+    "first_reveal_tick": 94,
+    "blind_commitment_before_reveal": true,
+    "turns_before_reveal": 48,
+    "reveal_pixels_sample": [
+      [
+        94,
+        118
+      ],
+      [
+        96,
+        545
+      ],
+      [
+        98,
+        525
+      ],
+      [
+        100,
+        497
+      ],
+      [
+        102,
+        426
+      ]
+    ],
+    "matching_trials": [
+      "realized_lattice:D_learned_existing",
+      "realized_lattice:E_learned_relational",
+      "realized_lattice:F_control_conventional",
+      "realized_lattice:F_control_random_enc"
+    ]
+  },
+  {
+    "seed": 912000,
+    "variant": "right_open_left_blocked",
+    "family": "variable_baffle_gate",
+    "kind": "expanded",
+    "name": "right-8-22",
+    "verified": true,
+    "goal": true,
+    "collisions": 0,
+    "along_goal_m": 1.369386,
+    "ticks_used": 102,
+    "first_turn_tick": 0,
+    "first_reveal_tick": 48,
+    "blind_commitment_before_reveal": true,
+    "turns_before_reveal": 16,
+    "reveal_pixels_sample": [
+      [
+        48,
+        71
+      ]
+    ],
+    "matching_trials": [
+      "expanded:right-8-22"
+    ]
+  },
+  {
+    "seed": 912001,
+    "variant": "left_open_right_blocked",
+    "family": "variable_baffle_gate",
+    "kind": "realized_lattice",
+    "name": "C_explicit_voi",
+    "verified": true,
+    "goal": true,
+    "collisions": 0,
+    "along_goal_m": 1.388225,
+    "ticks_used": 125,
+    "first_turn_tick": 0,
+    "first_reveal_tick": 70,
+    "blind_commitment_before_reveal": true,
+    "turns_before_reveal": 29,
+    "reveal_pixels_sample": [
+      [
+        70,
+        177
+      ],
+      [
+        72,
+        582
+      ],
+      [
+        74,
+        875
+      ],
+      [
+        76,
+        888
+      ],
+      [
+        78,
+        877
+      ]
+    ],
+    "matching_trials": [
+      "realized_lattice:C_explicit_voi"
+    ]
+  },
+  {
+    "seed": 912001,
+    "variant": "left_open_right_blocked",
+    "family": "variable_baffle_gate",
+    "kind": "realized_lattice",
+    "name": "D_learned_existing",
+    "verified": true,
+    "goal": true,
+    "collisions": 0,
+    "along_goal_m": 1.390037,
+    "ticks_used": 123,
+    "first_turn_tick": 0,
+    "first_reveal_tick": 70,
+    "blind_commitment_before_reveal": true,
+    "turns_before_reveal": 29,
+    "reveal_pixels_sample": [
+      [
+        70,
+        177
+      ],
+      [
+        72,
+        582
+      ],
+      [
+        74,
+        875
+      ],
+      [
+        76,
+        888
+      ],
+      [
+        78,
+        877
+      ]
+    ],
+    "matching_trials": [
+      "realized_lattice:D_learned_existing"
+    ]
+  },
+  {
+    "seed": 912001,
+    "variant": "left_open_right_blocked",
+    "family": "variable_baffle_gate",
+    "kind": "realized_lattice",
+    "name": "E_learned_relational",
+    "verified": true,
+    "goal": true,
+    "collisions": 0,
+    "along_goal_m": 1.391689,
+    "ticks_used": 174,
+    "first_turn_tick": 0,
+    "first_reveal_tick": 116,
+    "blind_commitment_before_reveal": true,
+    "turns_before_reveal": 72,
+    "reveal_pixels_sample": [
+      [
+        116,
+        59
+      ],
+      [
+        118,
+        433
+      ],
+      [
+        120,
+        755
+      ],
+      [
+        122,
+        807
+      ],
+      [
+        124,
+        829
+      ]
+    ],
+    "matching_trials": [
+      "realized_lattice:E_learned_relational",
+      "realized_lattice:F_control_conventional"
+    ]
+  },
+  {
+    "seed": 912001,
+    "variant": "left_open_right_blocked",
+    "family": "variable_baffle_gate",
+    "kind": "realized_lattice",
+    "name": "F_control_random_enc",
+    "verified": true,
+    "goal": true,
+    "collisions": 0,
+    "along_goal_m": 1.38472,
+    "ticks_used": 174,
+    "first_turn_tick": 0,
+    "first_reveal_tick": 110,
+    "blind_commitment_before_reveal": true,
+    "turns_before_reveal": 70,
+    "reveal_pixels_sample": [
+      [
+        110,
+        87
+      ],
+      [
+        112,
+        23
+      ],
+      [
+        130,
+        76
+      ],
+      [
+        132,
+        444
+      ],
+      [
+        134,
+        679
+      ]
+    ],
+    "matching_trials": [
+      "realized_lattice:F_control_random_enc"
+    ]
+  },
+  {
+    "seed": 912001,
+    "variant": "left_open_right_blocked",
+    "family": "variable_baffle_gate",
+    "kind": "expanded",
+    "name": "left-14-38",
+    "verified": true,
+    "goal": true,
+    "collisions": 0,
+    "along_goal_m": 1.39201,
+    "ticks_used": 117,
+    "first_turn_tick": 0,
+    "first_reveal_tick": 62,
+    "blind_commitment_before_reveal": true,
+    "turns_before_reveal": 24,
+    "reveal_pixels_sample": [
+      [
+        62,
+        98
+      ],
+      [
+        64,
+        458
+      ],
+      [
+        66,
+        691
+      ],
+      [
+        68,
+        700
+      ],
+      [
+        70,
+        705
+      ]
+    ],
+    "matching_trials": [
+      "expanded:left-14-38"
+    ]
+  },
+  {
+    "seed": 912001,
+    "variant": "right_open_left_blocked",
+    "family": "variable_baffle_gate",
+    "kind": "realized_lattice",
+    "name": "F_control_conventional",
+    "verified": true,
+    "goal": true,
+    "collisions": 0,
+    "along_goal_m": 1.38724,
+    "ticks_used": 198,
+    "first_turn_tick": 0,
+    "first_reveal_tick": 22,
+    "blind_commitment_before_reveal": true,
+    "turns_before_reveal": 11,
+    "reveal_pixels_sample": [
+      [
+        22,
+        44
+      ],
+      [
+        24,
+        84
+      ],
+      [
+        26,
+        136
+      ],
+      [
+        28,
+        187
+      ],
+      [
+        30,
+        173
+      ]
+    ],
+    "matching_trials": [
+      "realized_lattice:F_control_conventional"
+    ]
+  },
+  {
+    "seed": 912002,
+    "variant": "left_open_right_blocked",
+    "family": "variable_baffle_gate",
+    "kind": "realized_lattice",
+    "name": "B_geom_no_info",
+    "verified": true,
+    "goal": true,
+    "collisions": 0,
+    "along_goal_m": 1.289734,
+    "ticks_used": 132,
+    "first_turn_tick": 0,
+    "first_reveal_tick": 24,
+    "blind_commitment_before_reveal": true,
+    "turns_before_reveal": 10,
+    "reveal_pixels_sample": [
+      [
+        24,
+        90
+      ],
+      [
+        26,
+        175
+      ],
+      [
+        28,
+        293
+      ],
+      [
+        30,
+        428
+      ],
+      [
+        32,
+        375
+      ]
+    ],
+    "matching_trials": [
+      "realized_lattice:B_geom_no_info"
+    ]
+  },
+  {
+    "seed": 912002,
+    "variant": "left_open_right_blocked",
+    "family": "variable_baffle_gate",
+    "kind": "realized_lattice",
+    "name": "C_explicit_voi",
+    "verified": true,
+    "goal": true,
+    "collisions": 0,
+    "along_goal_m": 1.297083,
+    "ticks_used": 197,
+    "first_turn_tick": 0,
+    "first_reveal_tick": 30,
+    "blind_commitment_before_reveal": true,
+    "turns_before_reveal": 13,
+    "reveal_pixels_sample": [
+      [
+        30,
+        16
+      ],
+      [
+        32,
+        46
+      ],
+      [
+        34,
+        113
+      ],
+      [
+        36,
+        184
+      ],
+      [
+        38,
+        294
+      ]
+    ],
+    "matching_trials": [
+      "realized_lattice:C_explicit_voi"
+    ]
+  },
+  {
+    "seed": 912002,
+    "variant": "left_open_right_blocked",
+    "family": "variable_baffle_gate",
+    "kind": "expanded",
+    "name": "right-14-38",
+    "verified": true,
+    "goal": true,
+    "collisions": 0,
+    "along_goal_m": 1.298502,
+    "ticks_used": 112,
+    "first_turn_tick": 0,
+    "first_reveal_tick": 8,
+    "blind_commitment_before_reveal": true,
+    "turns_before_reveal": 8,
+    "reveal_pixels_sample": [
+      [
+        8,
+        17
+      ],
+      [
+        10,
+        18
+      ],
+      [
+        12,
+        38
+      ],
+      [
+        14,
+        61
+      ],
+      [
+        16,
+        60
+      ]
+    ],
+    "matching_trials": [
+      "expanded:right-14-38"
+    ]
+  },
+  {
+    "seed": 912002,
+    "variant": "left_open_right_blocked",
+    "family": "variable_baffle_gate",
+    "kind": "grid_astar",
+    "name": "0.11",
+    "verified": true,
+    "goal": true,
+    "collisions": 0,
+    "along_goal_m": 1.29623,
+    "ticks_used": 188,
+    "first_turn_tick": 0,
+    "first_reveal_tick": 8,
+    "blind_commitment_before_reveal": true,
+    "turns_before_reveal": 8,
+    "reveal_pixels_sample": [
+      [
+        8,
+        17
+      ],
+      [
+        10,
+        18
+      ],
+      [
+        12,
+        27
+      ],
+      [
+        14,
+        38
+      ],
+      [
+        16,
+        46
+      ]
+    ],
+    "matching_trials": [
+      "grid_astar:0.11"
+    ]
+  },
+  {
+    "seed": 912002,
+    "variant": "right_open_left_blocked",
+    "family": "variable_baffle_gate",
+    "kind": "realized_lattice",
+    "name": "B_geom_no_info",
+    "verified": true,
+    "goal": true,
+    "collisions": 0,
+    "along_goal_m": 1.290858,
+    "ticks_used": 128,
+    "first_turn_tick": 0,
+    "first_reveal_tick": 72,
+    "blind_commitment_before_reveal": true,
+    "turns_before_reveal": 36,
+    "reveal_pixels_sample": [
+      [
+        72,
+        26
+      ],
+      [
+        74,
+        403
+      ],
+      [
+        76,
+        784
+      ],
+      [
+        78,
+        779
+      ],
+      [
+        80,
+        793
+      ]
+    ],
+    "matching_trials": [
+      "realized_lattice:B_geom_no_info"
+    ]
+  },
+  {
+    "seed": 912002,
+    "variant": "right_open_left_blocked",
+    "family": "variable_baffle_gate",
+    "kind": "expanded",
+    "name": "right-14-38",
+    "verified": true,
+    "goal": true,
+    "collisions": 0,
+    "along_goal_m": 1.298502,
+    "ticks_used": 112,
+    "first_turn_tick": 0,
+    "first_reveal_tick": 66,
+    "blind_commitment_before_reveal": true,
+    "turns_before_reveal": 28,
+    "reveal_pixels_sample": [
+      [
+        66,
+        121
+      ],
+      [
+        68,
+        109
+      ],
+      [
+        70,
+        94
+      ],
+      [
+        72,
+        67
+      ],
+      [
+        74,
+        9
+      ]
+    ],
+    "matching_trials": [
+      "expanded:right-14-38"
+    ]
+  },
+  {
+    "seed": 912002,
+    "variant": "right_open_left_blocked",
+    "family": "variable_baffle_gate",
+    "kind": "grid_astar",
+    "name": "0.11",
+    "verified": true,
+    "goal": true,
+    "collisions": 0,
+    "along_goal_m": 1.296607,
+    "ticks_used": 113,
+    "first_turn_tick": 0,
+    "first_reveal_tick": 52,
+    "blind_commitment_before_reveal": true,
+    "turns_before_reveal": 26,
+    "reveal_pixels_sample": [
+      [
+        52,
+        269
+      ],
+      [
+        54,
+        648
+      ],
+      [
+        56,
+        783
+      ],
+      [
+        58,
+        773
+      ],
+      [
+        60,
+        752
+      ]
+    ],
+    "matching_trials": [
+      "grid_astar:0.11"
+    ]
+  },
+  {
+    "seed": 912003,
+    "variant": "right_open_left_blocked",
+    "family": "variable_baffle_gate",
+    "kind": "realized_lattice",
+    "name": "C_explicit_voi",
+    "verified": true,
+    "goal": true,
+    "collisions": 0,
+    "along_goal_m": 1.218221,
+    "ticks_used": 143,
+    "first_turn_tick": 0,
+    "first_reveal_tick": 90,
+    "blind_commitment_before_reveal": true,
+    "turns_before_reveal": 37,
+    "reveal_pixels_sample": [
+      [
+        90,
+        459
+      ],
+      [
+        92,
+        724
+      ],
+      [
+        94,
+        697
+      ],
+      [
+        96,
+        607
+      ],
+      [
+        98,
+        421
+      ]
+    ],
+    "matching_trials": [
+      "realized_lattice:C_explicit_voi"
+    ]
+  },
+  {
+    "seed": 912003,
+    "variant": "right_open_left_blocked",
+    "family": "variable_baffle_gate",
+    "kind": "grid_astar",
+    "name": "0.11",
+    "verified": true,
+    "goal": true,
+    "collisions": 0,
+    "along_goal_m": 1.208014,
+    "ticks_used": 112,
+    "first_turn_tick": 0,
+    "first_reveal_tick": 54,
+    "blind_commitment_before_reveal": true,
+    "turns_before_reveal": 22,
+    "reveal_pixels_sample": [
+      [
+        54,
+        345
+      ],
+      [
+        56,
+        866
+      ],
+      [
+        58,
+        1064
+      ],
+      [
+        60,
+        1069
+      ],
+      [
+        62,
+        1041
+      ]
+    ],
+    "matching_trials": [
+      "grid_astar:0.11"
+    ]
+  },
+  {
+    "seed": 912004,
+    "variant": "left_open_right_blocked",
+    "family": "variable_baffle_gate",
+    "kind": "realized_lattice",
+    "name": "F_control_conventional",
+    "verified": true,
+    "goal": true,
+    "collisions": 0,
+    "along_goal_m": 1.290856,
+    "ticks_used": 154,
+    "first_turn_tick": 9,
+    "first_reveal_tick": 108,
+    "blind_commitment_before_reveal": true,
+    "turns_before_reveal": 42,
+    "reveal_pixels_sample": [
+      [
+        108,
+        151
+      ],
+      [
+        110,
+        567
+      ],
+      [
+        112,
+        808
+      ],
+      [
+        114,
+        753
+      ],
+      [
+        116,
+        635
+      ]
+    ],
+    "matching_trials": [
+      "realized_lattice:F_control_conventional"
+    ]
+  },
+  {
+    "seed": 912004,
+    "variant": "left_open_right_blocked",
+    "family": "variable_baffle_gate",
+    "kind": "grid_astar",
+    "name": "0.11",
+    "verified": true,
+    "goal": true,
+    "collisions": 0,
+    "along_goal_m": 1.295914,
+    "ticks_used": 115,
+    "first_turn_tick": 0,
+    "first_reveal_tick": 50,
+    "blind_commitment_before_reveal": true,
+    "turns_before_reveal": 18,
+    "reveal_pixels_sample": [
+      [
+        50,
+        228
+      ],
+      [
+        52,
+        462
+      ],
+      [
+        54,
+        643
+      ],
+      [
+        56,
+        643
+      ],
+      [
+        58,
+        598
+      ]
+    ],
+    "matching_trials": [
+      "grid_astar:0.11"
+    ]
+  },
+  {
+    "seed": 912004,
+    "variant": "right_open_left_blocked",
+    "family": "variable_baffle_gate",
+    "kind": "grid_astar",
+    "name": "0.11",
+    "verified": true,
+    "goal": true,
+    "collisions": 0,
+    "along_goal_m": 1.293991,
+    "ticks_used": 104,
+    "first_turn_tick": 0,
+    "first_reveal_tick": 38,
+    "blind_commitment_before_reveal": true,
+    "turns_before_reveal": 10,
+    "reveal_pixels_sample": [
+      [
+        38,
+        58
+      ],
+      [
+        52,
+        33
+      ],
+      [
+        54,
+        569
+      ],
+      [
+        56,
+        1007
+      ],
+      [
+        58,
+        1354
+      ]
+    ],
+    "matching_trials": [
+      "grid_astar:0.11"
+    ]
+  },
+  {
+    "seed": 912100,
+    "variant": "left_open_right_blocked",
+    "family": "alcove_junction",
+    "kind": "realized_lattice",
+    "name": "A_frozen_e2",
+    "verified": true,
+    "goal": true,
+    "collisions": 0,
+    "along_goal_m": 1.35457,
+    "ticks_used": 127,
+    "first_turn_tick": 12,
+    "first_reveal_tick": 20,
+    "blind_commitment_before_reveal": true,
+    "turns_before_reveal": 8,
+    "reveal_pixels_sample": [
+      [
+        20,
+        36
+      ],
+      [
+        22,
+        70
+      ],
+      [
+        24,
+        96
+      ],
+      [
+        26,
+        60
+      ],
+      [
+        28,
+        25
+      ]
+    ],
+    "matching_trials": [
+      "realized_lattice:A_frozen_e2"
+    ]
+  },
+  {
+    "seed": 912100,
+    "variant": "left_open_right_blocked",
+    "family": "alcove_junction",
+    "kind": "realized_lattice",
+    "name": "F_control_conventional",
+    "verified": true,
+    "goal": true,
+    "collisions": 0,
+    "along_goal_m": 1.355366,
+    "ticks_used": 136,
+    "first_turn_tick": 9,
+    "first_reveal_tick": 18,
+    "blind_commitment_before_reveal": true,
+    "turns_before_reveal": 5,
+    "reveal_pixels_sample": [
+      [
+        18,
+        20
+      ],
+      [
+        20,
+        80
+      ],
+      [
+        22,
+        175
+      ],
+      [
+        24,
+        240
+      ],
+      [
+        26,
+        144
+      ]
+    ],
+    "matching_trials": [
+      "realized_lattice:F_control_conventional"
+    ]
+  },
+  {
+    "seed": 912100,
+    "variant": "left_open_right_blocked",
+    "family": "alcove_junction",
+    "kind": "expanded",
+    "name": "left-14-38",
+    "verified": true,
+    "goal": true,
+    "collisions": 0,
+    "along_goal_m": 1.353681,
+    "ticks_used": 116,
+    "first_turn_tick": 0,
+    "first_reveal_tick": null,
+    "blind_commitment_before_reveal": true,
+    "turns_before_reveal": 28,
+    "reveal_pixels_sample": [],
+    "matching_trials": [
+      "expanded:left-14-38"
+    ]
+  },
+  {
+    "seed": 912100,
+    "variant": "left_open_right_blocked",
+    "family": "alcove_junction",
+    "kind": "expanded",
+    "name": "right-8-22",
+    "verified": true,
+    "goal": true,
+    "collisions": 0,
+    "along_goal_m": 1.353513,
+    "ticks_used": 100,
+    "first_turn_tick": 0,
+    "first_reveal_tick": 12,
+    "blind_commitment_before_reveal": true,
+    "turns_before_reveal": 8,
+    "reveal_pixels_sample": [
+      [
+        12,
+        9
+      ],
+      [
+        14,
+        18
+      ],
+      [
+        16,
+        41
+      ],
+      [
+        18,
+        78
+      ],
+      [
+        20,
+        123
+      ]
+    ],
+    "matching_trials": [
+      "expanded:right-8-22"
+    ]
+  },
+  {
+    "seed": 912100,
+    "variant": "left_open_right_blocked",
+    "family": "alcove_junction",
+    "kind": "grid_astar",
+    "name": "0.11",
+    "verified": true,
+    "goal": true,
+    "collisions": 0,
+    "along_goal_m": 1.35525,
+    "ticks_used": 116,
+    "first_turn_tick": 0,
+    "first_reveal_tick": 14,
+    "blind_commitment_before_reveal": true,
+    "turns_before_reveal": 5,
+    "reveal_pixels_sample": [
+      [
+        14,
+        18
+      ],
+      [
+        16,
+        24
+      ],
+      [
+        18,
+        42
+      ],
+      [
+        20,
+        87
+      ],
+      [
+        22,
+        126
+      ]
+    ],
+    "matching_trials": [
+      "grid_astar:0.11"
+    ]
+  },
+  {
+    "seed": 912100,
+    "variant": "right_open_left_blocked",
+    "family": "alcove_junction",
+    "kind": "realized_lattice",
+    "name": "A_frozen_e2",
+    "verified": true,
+    "goal": true,
+    "collisions": 0,
+    "along_goal_m": 1.363563,
+    "ticks_used": 141,
+    "first_turn_tick": 12,
+    "first_reveal_tick": null,
+    "blind_commitment_before_reveal": true,
+    "turns_before_reveal": 53,
+    "reveal_pixels_sample": [],
+    "matching_trials": [
+      "realized_lattice:A_frozen_e2"
+    ]
+  },
+  {
+    "seed": 912100,
+    "variant": "right_open_left_blocked",
+    "family": "alcove_junction",
+    "kind": "realized_lattice",
+    "name": "C_explicit_voi",
+    "verified": true,
+    "goal": true,
+    "collisions": 0,
+    "along_goal_m": 1.35331,
+    "ticks_used": 150,
+    "first_turn_tick": 12,
+    "first_reveal_tick": null,
+    "blind_commitment_before_reveal": true,
+    "turns_before_reveal": 60,
+    "reveal_pixels_sample": [],
+    "matching_trials": [
+      "realized_lattice:C_explicit_voi"
+    ]
+  },
+  {
+    "seed": 912100,
+    "variant": "right_open_left_blocked",
+    "family": "alcove_junction",
+    "kind": "realized_lattice",
+    "name": "D_learned_existing",
+    "verified": true,
+    "goal": true,
+    "collisions": 0,
+    "along_goal_m": 1.352558,
+    "ticks_used": 129,
+    "first_turn_tick": 12,
+    "first_reveal_tick": null,
+    "blind_commitment_before_reveal": true,
+    "turns_before_reveal": 47,
+    "reveal_pixels_sample": [],
+    "matching_trials": [
+      "realized_lattice:D_learned_existing"
+    ]
+  },
+  {
+    "seed": 912100,
+    "variant": "right_open_left_blocked",
+    "family": "alcove_junction",
+    "kind": "realized_lattice",
+    "name": "E_learned_relational",
+    "verified": true,
+    "goal": true,
+    "collisions": 0,
+    "along_goal_m": 1.364047,
+    "ticks_used": 145,
+    "first_turn_tick": 9,
+    "first_reveal_tick": null,
+    "blind_commitment_before_reveal": true,
+    "turns_before_reveal": 68,
+    "reveal_pixels_sample": [],
+    "matching_trials": [
+      "realized_lattice:E_learned_relational",
+      "realized_lattice:F_control_random_enc"
+    ]
+  },
+  {
+    "seed": 912100,
+    "variant": "right_open_left_blocked",
+    "family": "alcove_junction",
+    "kind": "realized_lattice",
+    "name": "F_control_conventional",
+    "verified": true,
+    "goal": true,
+    "collisions": 0,
+    "along_goal_m": 1.362665,
+    "ticks_used": 128,
+    "first_turn_tick": 9,
+    "first_reveal_tick": null,
+    "blind_commitment_before_reveal": true,
+    "turns_before_reveal": 47,
+    "reveal_pixels_sample": [],
+    "matching_trials": [
+      "realized_lattice:F_control_conventional"
+    ]
+  },
+  {
+    "seed": 912100,
+    "variant": "right_open_left_blocked",
+    "family": "alcove_junction",
+    "kind": "expanded",
+    "name": "right-8-22",
+    "verified": true,
+    "goal": true,
+    "collisions": 0,
+    "along_goal_m": 1.353513,
+    "ticks_used": 100,
+    "first_turn_tick": 0,
+    "first_reveal_tick": null,
+    "blind_commitment_before_reveal": true,
+    "turns_before_reveal": 16,
+    "reveal_pixels_sample": [],
+    "matching_trials": [
+      "expanded:right-8-22"
+    ]
+  },
+  {
+    "seed": 912100,
+    "variant": "right_open_left_blocked",
+    "family": "alcove_junction",
+    "kind": "grid_astar",
+    "name": "0.11",
+    "verified": true,
+    "goal": true,
+    "collisions": 0,
+    "along_goal_m": 1.357027,
+    "ticks_used": 96,
+    "first_turn_tick": 0,
+    "first_reveal_tick": null,
+    "blind_commitment_before_reveal": true,
+    "turns_before_reveal": 22,
+    "reveal_pixels_sample": [],
+    "matching_trials": [
+      "grid_astar:0.11"
+    ]
+  },
+  {
+    "seed": 912101,
+    "variant": "left_open_right_blocked",
+    "family": "alcove_junction",
+    "kind": "realized_lattice",
+    "name": "A_frozen_e2",
+    "verified": true,
+    "goal": true,
+    "collisions": 0,
+    "along_goal_m": 1.389278,
+    "ticks_used": 131,
+    "first_turn_tick": 16,
+    "first_reveal_tick": null,
+    "blind_commitment_before_reveal": true,
+    "turns_before_reveal": 41,
+    "reveal_pixels_sample": [],
+    "matching_trials": [
+      "realized_lattice:A_frozen_e2"
+    ]
+  },
+  {
+    "seed": 912102,
+    "variant": "left_open_right_blocked",
+    "family": "alcove_junction",
+    "kind": "realized_lattice",
+    "name": "D_learned_existing",
+    "verified": true,
+    "goal": true,
+    "collisions": 0,
+    "along_goal_m": 1.216712,
+    "ticks_used": 161,
+    "first_turn_tick": 0,
+    "first_reveal_tick": null,
+    "blind_commitment_before_reveal": true,
+    "turns_before_reveal": 70,
+    "reveal_pixels_sample": [],
+    "matching_trials": [
+      "realized_lattice:D_learned_existing"
+    ]
+  },
+  {
+    "seed": 912102,
+    "variant": "left_open_right_blocked",
+    "family": "alcove_junction",
+    "kind": "expanded",
+    "name": "left-8-38",
+    "verified": true,
+    "goal": true,
+    "collisions": 0,
+    "along_goal_m": 1.209541,
+    "ticks_used": 92,
+    "first_turn_tick": 0,
+    "first_reveal_tick": null,
+    "blind_commitment_before_reveal": true,
+    "turns_before_reveal": 16,
+    "reveal_pixels_sample": [],
+    "matching_trials": [
+      "expanded:left-8-38"
+    ]
+  },
+  {
+    "seed": 912102,
+    "variant": "left_open_right_blocked",
+    "family": "alcove_junction",
+    "kind": "expanded",
+    "name": "left-14-22",
+    "verified": true,
+    "goal": true,
+    "collisions": 0,
+    "along_goal_m": 1.215141,
+    "ticks_used": 107,
+    "first_turn_tick": 0,
+    "first_reveal_tick": null,
+    "blind_commitment_before_reveal": true,
+    "turns_before_reveal": 28,
+    "reveal_pixels_sample": [],
+    "matching_trials": [
+      "expanded:left-14-22"
+    ]
+  },
+  {
+    "seed": 912102,
+    "variant": "left_open_right_blocked",
+    "family": "alcove_junction",
+    "kind": "grid_astar",
+    "name": "0.11",
+    "verified": true,
+    "goal": true,
+    "collisions": 0,
+    "along_goal_m": 1.219315,
+    "ticks_used": 103,
+    "first_turn_tick": 0,
+    "first_reveal_tick": null,
+    "blind_commitment_before_reveal": true,
+    "turns_before_reveal": 33,
+    "reveal_pixels_sample": [],
+    "matching_trials": [
+      "grid_astar:0.11"
+    ]
+  },
+  {
+    "seed": 912102,
+    "variant": "right_open_left_blocked",
+    "family": "alcove_junction",
+    "kind": "expanded",
+    "name": "left-8-38",
+    "verified": true,
+    "goal": true,
+    "collisions": 0,
+    "along_goal_m": 1.209541,
+    "ticks_used": 92,
+    "first_turn_tick": 0,
+    "first_reveal_tick": 8,
+    "blind_commitment_before_reveal": true,
+    "turns_before_reveal": 8,
+    "reveal_pixels_sample": [
+      [
+        8,
+        27
+      ],
+      [
+        10,
+        38
+      ],
+      [
+        12,
+        33
+      ],
+      [
+        14,
+        64
+      ],
+      [
+        16,
+        90
+      ]
+    ],
+    "matching_trials": [
+      "expanded:left-8-38"
+    ]
+  },
+  {
+    "seed": 912102,
+    "variant": "right_open_left_blocked",
+    "family": "alcove_junction",
+    "kind": "expanded",
+    "name": "left-14-22",
+    "verified": true,
+    "goal": true,
+    "collisions": 0,
+    "along_goal_m": 1.215141,
+    "ticks_used": 107,
+    "first_turn_tick": 0,
+    "first_reveal_tick": 8,
+    "blind_commitment_before_reveal": true,
+    "turns_before_reveal": 8,
+    "reveal_pixels_sample": [
+      [
+        8,
+        27
+      ],
+      [
+        10,
+        58
+      ],
+      [
+        12,
+        86
+      ],
+      [
+        14,
+        133
+      ],
+      [
+        16,
+        140
+      ]
+    ],
+    "matching_trials": [
+      "expanded:left-14-22"
+    ]
+  },
+  {
+    "seed": 912102,
+    "variant": "right_open_left_blocked",
+    "family": "alcove_junction",
+    "kind": "grid_astar",
+    "name": "0.11",
+    "verified": true,
+    "goal": true,
+    "collisions": 0,
+    "along_goal_m": 1.212686,
+    "ticks_used": 119,
+    "first_turn_tick": 0,
+    "first_reveal_tick": 8,
+    "blind_commitment_before_reveal": true,
+    "turns_before_reveal": 8,
+    "reveal_pixels_sample": [
+      [
+        8,
+        27
+      ],
+      [
+        10,
+        38
+      ],
+      [
+        12,
+        50
+      ],
+      [
+        14,
+        60
+      ],
+      [
+        16,
+        93
+      ]
+    ],
+    "matching_trials": [
+      "grid_astar:0.11"
+    ]
+  },
+  {
+    "seed": 912103,
+    "variant": "left_open_right_blocked",
+    "family": "alcove_junction",
+    "kind": "realized_lattice",
+    "name": "A_frozen_e2",
+    "verified": true,
+    "goal": true,
+    "collisions": 0,
+    "along_goal_m": 1.569024,
+    "ticks_used": 140,
+    "first_turn_tick": 0,
+    "first_reveal_tick": 12,
+    "blind_commitment_before_reveal": true,
+    "turns_before_reveal": 5,
+    "reveal_pixels_sample": [
+      [
+        12,
+        18
+      ],
+      [
+        14,
+        55
+      ],
+      [
+        16,
+        120
+      ],
+      [
+        18,
+        235
+      ],
+      [
+        20,
+        239
+      ]
+    ],
+    "matching_trials": [
+      "realized_lattice:A_frozen_e2"
+    ]
+  },
+  {
+    "seed": 912103,
+    "variant": "left_open_right_blocked",
+    "family": "alcove_junction",
+    "kind": "expanded",
+    "name": "left-14-38",
+    "verified": true,
+    "goal": true,
+    "collisions": 0,
+    "along_goal_m": 1.247192,
+    "ticks_used": 109,
+    "first_turn_tick": 0,
+    "first_reveal_tick": null,
+    "blind_commitment_before_reveal": true,
+    "turns_before_reveal": 28,
+    "reveal_pixels_sample": [],
+    "matching_trials": [
+      "expanded:left-14-38"
+    ]
+  },
+  {
+    "seed": 912104,
+    "variant": "left_open_right_blocked",
+    "family": "alcove_junction",
+    "kind": "grid_astar",
+    "name": "0.11",
+    "verified": true,
+    "goal": true,
+    "collisions": 0,
+    "along_goal_m": 1.29059,
+    "ticks_used": 106,
+    "first_turn_tick": 0,
+    "first_reveal_tick": null,
+    "blind_commitment_before_reveal": true,
+    "turns_before_reveal": 30,
+    "reveal_pixels_sample": [],
+    "matching_trials": [
+      "grid_astar:0.11"
+    ]
+  },
+  {
+    "seed": 912104,
+    "variant": "right_open_left_blocked",
+    "family": "alcove_junction",
+    "kind": "realized_lattice",
+    "name": "A_frozen_e2",
+    "verified": true,
+    "goal": true,
+    "collisions": 0,
+    "along_goal_m": 1.298648,
+    "ticks_used": 136,
+    "first_turn_tick": 6,
+    "first_reveal_tick": null,
+    "blind_commitment_before_reveal": true,
+    "turns_before_reveal": 47,
+    "reveal_pixels_sample": [],
+    "matching_trials": [
+      "realized_lattice:A_frozen_e2"
+    ]
+  },
+  {
+    "seed": 912104,
+    "variant": "right_open_left_blocked",
+    "family": "alcove_junction",
+    "kind": "grid_astar",
+    "name": "0.11",
+    "verified": true,
+    "goal": true,
+    "collisions": 0,
+    "along_goal_m": 1.289327,
+    "ticks_used": 118,
+    "first_turn_tick": 0,
+    "first_reveal_tick": null,
+    "blind_commitment_before_reveal": true,
+    "turns_before_reveal": 40,
+    "reveal_pixels_sample": [],
+    "matching_trials": [
+      "grid_astar:0.11"
+    ]
+  },
+  {
+    "seed": 912200,
+    "variant": "right_open_left_blocked",
+    "family": "moving_occluded_hazard",
+    "kind": "realized_lattice",
+    "name": "C_explicit_voi",
+    "verified": true,
+    "goal": true,
+    "collisions": 0,
+    "along_goal_m": 1.239755,
+    "ticks_used": 126,
+    "first_turn_tick": 0,
+    "first_reveal_tick": 86,
+    "blind_commitment_before_reveal": true,
+    "turns_before_reveal": 34,
+    "reveal_pixels_sample": [
+      [
+        86,
+        49
+      ],
+      [
+        88,
+        39
+      ],
+      [
+        90,
+        6
+      ]
+    ],
+    "matching_trials": [
+      "realized_lattice:C_explicit_voi",
+      "realized_lattice:D_learned_existing"
+    ]
+  },
+  {
+    "seed": 912200,
+    "variant": "right_open_left_blocked",
+    "family": "moving_occluded_hazard",
+    "kind": "realized_lattice",
+    "name": "E_learned_relational",
+    "verified": true,
+    "goal": true,
+    "collisions": 0,
+    "along_goal_m": 1.24773,
+    "ticks_used": 126,
+    "first_turn_tick": 0,
+    "first_reveal_tick": 80,
+    "blind_commitment_before_reveal": true,
+    "turns_before_reveal": 36,
+    "reveal_pixels_sample": [
+      [
+        80,
+        126
+      ],
+      [
+        82,
+        271
+      ],
+      [
+        84,
+        224
+      ],
+      [
+        86,
+        194
+      ],
+      [
+        88,
+        133
+      ]
+    ],
+    "matching_trials": [
+      "realized_lattice:E_learned_relational",
+      "realized_lattice:F_control_conventional",
+      "realized_lattice:F_control_random_enc"
+    ]
+  },
+  {
+    "seed": 912200,
+    "variant": "right_open_left_blocked",
+    "family": "moving_occluded_hazard",
+    "kind": "expanded",
+    "name": "right-14-22",
+    "verified": true,
+    "goal": true,
+    "collisions": 0,
+    "along_goal_m": 1.244464,
+    "ticks_used": 107,
+    "first_turn_tick": 0,
+    "first_reveal_tick": 46,
+    "blind_commitment_before_reveal": true,
+    "turns_before_reveal": 24,
+    "reveal_pixels_sample": [
+      [
+        46,
+        71
+      ],
+      [
+        48,
+        34
+      ],
+      [
+        52,
+        5
+      ],
+      [
+        54,
+        28
+      ],
+      [
+        56,
+        71
+      ]
+    ],
+    "matching_trials": [
+      "expanded:right-14-22"
+    ]
+  },
+  {
+    "seed": 912201,
+    "variant": "left_open_right_blocked",
+    "family": "moving_occluded_hazard",
+    "kind": "realized_lattice",
+    "name": "A_frozen_e2",
+    "verified": true,
+    "goal": true,
+    "collisions": 0,
+    "along_goal_m": 1.037911,
+    "ticks_used": 129,
+    "first_turn_tick": 0,
+    "first_reveal_tick": null,
+    "blind_commitment_before_reveal": true,
+    "turns_before_reveal": 40,
+    "reveal_pixels_sample": [],
+    "matching_trials": [
+      "realized_lattice:A_frozen_e2"
+    ]
+  },
+  {
+    "seed": 912202,
+    "variant": "left_open_right_blocked",
+    "family": "moving_occluded_hazard",
+    "kind": "realized_lattice",
+    "name": "A_frozen_e2",
+    "verified": true,
+    "goal": true,
+    "collisions": 0,
+    "along_goal_m": 1.427259,
+    "ticks_used": 195,
+    "first_turn_tick": 8,
+    "first_reveal_tick": null,
+    "blind_commitment_before_reveal": true,
+    "turns_before_reveal": 91,
+    "reveal_pixels_sample": [],
+    "matching_trials": [
+      "realized_lattice:A_frozen_e2"
+    ]
+  },
+  {
+    "seed": 912202,
+    "variant": "left_open_right_blocked",
+    "family": "moving_occluded_hazard",
+    "kind": "expanded",
+    "name": "left-8-38",
+    "verified": true,
+    "goal": true,
+    "collisions": 0,
+    "along_goal_m": 1.411907,
+    "ticks_used": 104,
+    "first_turn_tick": 0,
+    "first_reveal_tick": null,
+    "blind_commitment_before_reveal": true,
+    "turns_before_reveal": 16,
+    "reveal_pixels_sample": [],
+    "matching_trials": [
+      "expanded:left-8-38"
+    ]
+  },
+  {
+    "seed": 912202,
+    "variant": "left_open_right_blocked",
+    "family": "moving_occluded_hazard",
+    "kind": "expanded",
+    "name": "left-14-22",
+    "verified": true,
+    "goal": true,
+    "collisions": 0,
+    "along_goal_m": 1.417735,
+    "ticks_used": 119,
+    "first_turn_tick": 0,
+    "first_reveal_tick": 66,
+    "blind_commitment_before_reveal": true,
+    "turns_before_reveal": 28,
+    "reveal_pixels_sample": [
+      [
+        66,
+        255
+      ],
+      [
+        68,
+        148
+      ],
+      [
+        70,
+        19
+      ]
+    ],
+    "matching_trials": [
+      "expanded:left-14-22"
+    ]
+  },
+  {
+    "seed": 912202,
+    "variant": "left_open_right_blocked",
+    "family": "moving_occluded_hazard",
+    "kind": "grid_astar",
+    "name": "0.11",
+    "verified": true,
+    "goal": true,
+    "collisions": 0,
+    "along_goal_m": 1.422088,
+    "ticks_used": 117,
+    "first_turn_tick": 0,
+    "first_reveal_tick": null,
+    "blind_commitment_before_reveal": true,
+    "turns_before_reveal": 34,
+    "reveal_pixels_sample": [],
+    "matching_trials": [
+      "grid_astar:0.11"
+    ]
+  },
+  {
+    "seed": 912203,
+    "variant": "left_open_right_blocked",
+    "family": "moving_occluded_hazard",
+    "kind": "expanded",
+    "name": "left-14-38",
+    "verified": true,
+    "goal": true,
+    "collisions": 0,
+    "along_goal_m": 1.170653,
+    "ticks_used": 104,
+    "first_turn_tick": 0,
+    "first_reveal_tick": null,
+    "blind_commitment_before_reveal": true,
+    "turns_before_reveal": 28,
+    "reveal_pixels_sample": [],
+    "matching_trials": [
+      "expanded:left-14-38"
+    ]
+  },
+  {
+    "seed": 912204,
+    "variant": "left_open_right_blocked",
+    "family": "moving_occluded_hazard",
+    "kind": "expanded",
+    "name": "left-14-38",
+    "verified": true,
+    "goal": true,
+    "collisions": 0,
+    "along_goal_m": 1.25915,
+    "ticks_used": 109,
+    "first_turn_tick": 0,
+    "first_reveal_tick": 62,
+    "blind_commitment_before_reveal": true,
+    "turns_before_reveal": 24,
+    "reveal_pixels_sample": [
+      [
+        62,
+        9
+      ],
+      [
+        64,
+        297
+      ],
+      [
+        66,
+        623
+      ],
+      [
+        68,
+        634
+      ],
+      [
+        70,
+        643
+      ]
+    ],
+    "matching_trials": [
+      "expanded:left-14-38"
+    ]
+  },
+  {
+    "seed": 912204,
+    "variant": "right_open_left_blocked",
+    "family": "moving_occluded_hazard",
+    "kind": "realized_lattice",
+    "name": "A_frozen_e2",
+    "verified": true,
+    "goal": true,
+    "collisions": 0,
+    "along_goal_m": 1.254952,
+    "ticks_used": 114,
+    "first_turn_tick": 0,
+    "first_reveal_tick": 72,
+    "blind_commitment_before_reveal": true,
+    "turns_before_reveal": 26,
+    "reveal_pixels_sample": [
+      [
+        72,
+        10
+      ],
+      [
+        74,
+        314
+      ],
+      [
+        76,
+        284
+      ],
+      [
+        78,
+        201
+      ],
+      [
+        80,
+        162
+      ]
+    ],
+    "matching_trials": [
+      "realized_lattice:A_frozen_e2"
+    ]
+  }
+]

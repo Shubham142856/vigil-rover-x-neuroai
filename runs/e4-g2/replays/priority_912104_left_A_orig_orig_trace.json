@@ -1,0 +1,2520 @@
+{
+  "label": "priority_912104_left",
+  "condition": "A_orig_orig",
+  "seed": 912104,
+  "variant": "left_open_right_blocked",
+  "goal": false,
+  "collisions": 0,
+  "along_goal_m": 0.3628,
+  "ticks": 200,
+  "trace": [
+    {
+      "tick": 0,
+      "action": "forward",
+      "reason": "e3:C_explicit_voi(fwd_24,J=0.099)",
+      "plan": "fwd_24",
+      "pose": [
+        0.0012,
+        0.0,
+        0.0
+      ],
+      "events": [
+        {
+          "tick": 0,
+          "trigger": "queue_empty",
+          "outcome": "replaced",
+          "plan_name": "",
+          "trans_in_plan": 0,
+          "remaining_len": 0
+        }
+      ]
+    },
+    {
+      "tick": 1,
+      "action": "forward",
+      "reason": "e3:persist(fwd_24)",
+      "plan": "fwd_24",
+      "pose": [
+        0.0043,
+        0.0,
+        0.0
+      ],
+      "events": []
+    },
+    {
+      "tick": 2,
+      "action": "forward",
+      "reason": "e3:persist(fwd_24)",
+      "plan": "fwd_24",
+      "pose": [
+        0.0095,
+        0.0,
+        0.0
+      ],
+      "events": []
+    },
+    {
+      "tick": 3,
+      "action": "forward",
+      "reason": "e3:persist(fwd_24)",
+      "plan": "fwd_24",
+      "pose": [
+        0.0167,
+        0.0,
+        0.0
+      ],
+      "events": []
+    },
+    {
+      "tick": 4,
+      "action": "forward",
+      "reason": "e3:persist(fwd_24)",
+      "plan": "fwd_24",
+      "pose": [
+        0.0258,
+        0.0,
+        0.0
+      ],
+      "events": []
+    },
+    {
+      "tick": 5,
+      "action": "forward",
+      "reason": "e3:C_explicit_voi(fwd_16,J=0.324)",
+      "plan": "fwd_16",
+      "pose": [
+        0.037,
+        0.0,
+        0.0
+      ],
+      "events": [
+        {
+          "tick": 5,
+          "trigger": "periodic_refresh",
+          "outcome": "replaced",
+          "plan_name": "fwd_24",
+          "trans_in_plan": 5,
+          "remaining_len": 19
+        }
+      ]
+    },
+    {
+      "tick": 6,
+      "action": "left",
+      "reason": "e3:C_explicit_voi(goal_align_left_2_f12,J=0.273)",
+      "plan": "goal_align_left_2_f12",
+      "pose": [
+        0.0478,
+        0.0002,
+        0.05
+      ],
+      "events": [
+        {
+          "tick": 6,
+          "trigger": "dynamic_loom_interrupt",
+          "outcome": "replaced",
+          "plan_name": "fwd_16",
+          "trans_in_plan": 1,
+          "remaining_len": 15
+        }
+      ]
+    },
+    {
+      "tick": 7,
+      "action": "left",
+      "reason": "e3:persist(goal_align_left_2_f12)",
+      "plan": "goal_align_left_2_f12",
+      "pose": [
+        0.0566,
+        0.0008,
+        0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 8,
+      "action": "right",
+      "reason": "e3:C_explicit_voi(scurve_right_4_f7_left4_f8,J=0.122)",
+      "plan": "scurve_right_4_f7_left4_f8",
+      "pose": [
+        0.0634,
+        0.0014,
+        0.05
+      ],
+      "events": [
+        {
+          "tick": 8,
+          "trigger": "dynamic_loom_interrupt",
+          "outcome": "replaced",
+          "plan_name": "goal_align_left_2_f12",
+          "trans_in_plan": 0,
+          "remaining_len": 12
+        }
+      ]
+    },
+    {
+      "tick": 9,
+      "action": "right",
+      "reason": "e3:persist(scurve_right_4_f7_left4_f8)",
+      "plan": "scurve_right_4_f7_left4_f8",
+      "pose": [
+        0.0683,
+        0.0015,
+        0.0
+      ],
+      "events": []
+    },
+    {
+      "tick": 10,
+      "action": "right",
+      "reason": "e3:persist(scurve_right_4_f7_left4_f8)",
+      "plan": "scurve_right_4_f7_left4_f8",
+      "pose": [
+        0.0711,
+        0.0015,
+        -0.05
+      ],
+      "events": []
+    },
+    {
+      "tick": 11,
+      "action": "right",
+      "reason": "e3:persist(scurve_right_4_f7_left4_f8)",
+      "plan": "scurve_right_4_f7_left4_f8",
+      "pose": [
+        0.0719,
+        0.0014,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 12,
+      "action": "forward",
+      "reason": "e3:persist(scurve_right_4_f7_left4_f8)",
+      "plan": "scurve_right_4_f7_left4_f8",
+      "pose": [
+        0.0731,
+        0.0013,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 13,
+      "action": "forward",
+      "reason": "e3:persist(scurve_right_4_f7_left4_f8)",
+      "plan": "scurve_right_4_f7_left4_f8",
+      "pose": [
+        0.0762,
+        0.001,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 14,
+      "action": "forward",
+      "reason": "e3:persist(scurve_right_4_f7_left4_f8)",
+      "plan": "scurve_right_4_f7_left4_f8",
+      "pose": [
+        0.0814,
+        0.0005,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 15,
+      "action": "forward",
+      "reason": "e3:persist(scurve_right_4_f7_left4_f8)",
+      "plan": "scurve_right_4_f7_left4_f8",
+      "pose": [
+        0.0885,
+        -0.0002,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 16,
+      "action": "forward",
+      "reason": "e3:persist(scurve_right_4_f7_left4_f8)",
+      "plan": "scurve_right_4_f7_left4_f8",
+      "pose": [
+        0.0976,
+        -0.0011,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 17,
+      "action": "forward",
+      "reason": "e3:C_explicit_voi(fwd_8,J=0.194)",
+      "plan": "fwd_8",
+      "pose": [
+        0.1087,
+        -0.0023,
+        -0.0999
+      ],
+      "events": [
+        {
+          "tick": 17,
+          "trigger": "periodic_refresh",
+          "outcome": "replaced",
+          "plan_name": "scurve_right_4_f7_left4_f8",
+          "trans_in_plan": 5,
+          "remaining_len": 14
+        }
+      ]
+    },
+    {
+      "tick": 18,
+      "action": "forward",
+      "reason": "e3:persist(fwd_8)",
+      "plan": "fwd_8",
+      "pose": [
+        0.1218,
+        -0.0036,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 19,
+      "action": "forward",
+      "reason": "e3:persist(fwd_8)",
+      "plan": "fwd_8",
+      "pose": [
+        0.1369,
+        -0.0051,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 20,
+      "action": "forward",
+      "reason": "e3:persist(fwd_8)",
+      "plan": "fwd_8",
+      "pose": [
+        0.1539,
+        -0.0068,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 21,
+      "action": "forward",
+      "reason": "e3:C_explicit_voi(fwd_8,J=0.191)",
+      "plan": "fwd_8",
+      "pose": [
+        0.1713,
+        -0.0085,
+        -0.0999
+      ],
+      "events": [
+        {
+          "tick": 21,
+          "trigger": "periodic_refresh",
+          "outcome": "replaced",
+          "plan_name": "fwd_8",
+          "trans_in_plan": 4,
+          "remaining_len": 4
+        }
+      ]
+    },
+    {
+      "tick": 22,
+      "action": "forward",
+      "reason": "e3:persist(fwd_8)",
+      "plan": "fwd_8",
+      "pose": [
+        0.1887,
+        -0.0103,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 23,
+      "action": "forward",
+      "reason": "e3:persist(fwd_8)",
+      "plan": "fwd_8",
+      "pose": [
+        0.2061,
+        -0.012,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 24,
+      "action": "forward",
+      "reason": "e3:persist(fwd_8)",
+      "plan": "fwd_8",
+      "pose": [
+        0.2235,
+        -0.0138,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 25,
+      "action": "slow",
+      "reason": "e3:C_explicit_voi(slow_6,J=0.046)",
+      "plan": "slow_6",
+      "pose": [
+        0.2397,
+        -0.0154,
+        -0.0999
+      ],
+      "events": [
+        {
+          "tick": 25,
+          "trigger": "periodic_refresh",
+          "outcome": "replaced",
+          "plan_name": "fwd_8",
+          "trans_in_plan": 4,
+          "remaining_len": 4
+        }
+      ]
+    },
+    {
+      "tick": 26,
+      "action": "slow",
+      "reason": "e3:persist(slow_6)",
+      "plan": "slow_6",
+      "pose": [
+        0.254,
+        -0.0168,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 27,
+      "action": "slow",
+      "reason": "e3:persist(slow_6)",
+      "plan": "slow_6",
+      "pose": [
+        0.2662,
+        -0.0181,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 28,
+      "action": "slow",
+      "reason": "e3:persist(slow_6)",
+      "plan": "slow_6",
+      "pose": [
+        0.2765,
+        -0.0191,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 29,
+      "action": "slow",
+      "reason": "e3:C_explicit_voi(slow_6,J=-0.003)",
+      "plan": "slow_6",
+      "pose": [
+        0.2848,
+        -0.0199,
+        -0.0999
+      ],
+      "events": [
+        {
+          "tick": 29,
+          "trigger": "periodic_refresh",
+          "outcome": "replaced",
+          "plan_name": "slow_6",
+          "trans_in_plan": 4,
+          "remaining_len": 2
+        }
+      ]
+    },
+    {
+      "tick": 30,
+      "action": "slow",
+      "reason": "e3:persist(slow_6)",
+      "plan": "slow_6",
+      "pose": [
+        0.2912,
+        -0.0206,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 31,
+      "action": "slow",
+      "reason": "e3:persist(slow_6)",
+      "plan": "slow_6",
+      "pose": [
+        0.2972,
+        -0.0212,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 32,
+      "action": "slow",
+      "reason": "e3:persist(slow_6)",
+      "plan": "slow_6",
+      "pose": [
+        0.3032,
+        -0.0218,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 33,
+      "action": "slow",
+      "reason": "e3:C_explicit_voi(slow_6,J=-0.024)",
+      "plan": "slow_6",
+      "pose": [
+        0.3091,
+        -0.0224,
+        -0.0999
+      ],
+      "events": [
+        {
+          "tick": 33,
+          "trigger": "periodic_refresh",
+          "outcome": "replaced",
+          "plan_name": "slow_6",
+          "trans_in_plan": 4,
+          "remaining_len": 2
+        }
+      ]
+    },
+    {
+      "tick": 34,
+      "action": "slow",
+      "reason": "e3:persist(slow_6)",
+      "plan": "slow_6",
+      "pose": [
+        0.3151,
+        -0.023,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 35,
+      "action": "slow",
+      "reason": "e3:persist(slow_6)",
+      "plan": "slow_6",
+      "pose": [
+        0.3211,
+        -0.0236,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 36,
+      "action": "slow",
+      "reason": "e3:persist(slow_6)",
+      "plan": "slow_6",
+      "pose": [
+        0.327,
+        -0.0242,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 37,
+      "action": "slow",
+      "reason": "e3:C_explicit_voi(slow_6,J=-0.056)",
+      "plan": "slow_6",
+      "pose": [
+        0.333,
+        -0.0247,
+        -0.0999
+      ],
+      "events": [
+        {
+          "tick": 37,
+          "trigger": "periodic_refresh",
+          "outcome": "replaced",
+          "plan_name": "slow_6",
+          "trans_in_plan": 4,
+          "remaining_len": 2
+        }
+      ]
+    },
+    {
+      "tick": 38,
+      "action": "slow",
+      "reason": "e3:persist(slow_6)",
+      "plan": "slow_6",
+      "pose": [
+        0.339,
+        -0.0253,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 39,
+      "action": "slow",
+      "reason": "e3:persist(slow_6)",
+      "plan": "slow_6",
+      "pose": [
+        0.3449,
+        -0.0259,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 40,
+      "action": "slow",
+      "reason": "e3:persist(slow_6)",
+      "plan": "slow_6",
+      "pose": [
+        0.3509,
+        -0.0265,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 41,
+      "action": "slow",
+      "reason": "e3:C_explicit_voi(slow_6,J=-0.066)",
+      "plan": "slow_6",
+      "pose": [
+        0.3569,
+        -0.0271,
+        -0.0999
+      ],
+      "events": [
+        {
+          "tick": 41,
+          "trigger": "periodic_refresh",
+          "outcome": "replaced",
+          "plan_name": "slow_6",
+          "trans_in_plan": 4,
+          "remaining_len": 2
+        }
+      ]
+    },
+    {
+      "tick": 42,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3617,
+        -0.0276,
+        -0.0999
+      ],
+      "events": [
+        {
+          "tick": 42,
+          "trigger": "whisker",
+          "outcome": "replaced",
+          "plan_name": "slow_6",
+          "trans_in_plan": 1,
+          "remaining_len": 5
+        }
+      ]
+    },
+    {
+      "tick": 43,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3645,
+        -0.0279,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 44,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 45,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 46,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 47,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 48,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 49,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 50,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 51,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 52,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 53,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 54,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 55,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 56,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 57,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 58,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 59,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 60,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 61,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 62,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 63,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 64,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 65,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 66,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 67,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 68,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 69,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 70,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 71,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 72,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 73,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 74,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 75,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 76,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 77,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 78,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 79,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 80,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 81,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 82,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 83,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 84,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 85,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 86,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 87,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 88,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 89,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 90,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 91,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 92,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 93,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 94,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 95,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 96,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 97,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 98,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 99,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 100,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 101,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 102,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 103,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 104,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 105,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 106,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 107,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 108,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 109,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 110,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 111,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 112,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 113,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 114,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 115,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 116,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 117,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 118,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 119,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 120,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 121,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 122,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 123,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 124,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 125,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 126,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 127,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 128,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 129,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 130,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 131,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 132,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 133,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 134,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 135,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 136,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 137,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 138,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 139,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 140,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 141,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 142,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 143,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 144,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 145,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 146,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 147,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 148,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 149,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 150,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 151,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 152,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 153,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 154,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 155,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 156,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 157,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 158,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 159,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 160,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 161,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 162,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 163,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 164,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 165,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 166,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 167,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 168,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 169,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 170,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 171,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 172,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 173,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 174,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 175,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 176,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 177,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 178,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 179,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 180,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 181,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 182,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 183,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 184,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 185,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 186,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 187,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 188,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 189,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 190,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 191,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 192,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 193,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 194,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 195,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 196,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 197,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 198,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    },
+    {
+      "tick": 199,
+      "action": "right",
+      "reason": "p5_2:tactile_verified_right",
+      "plan": "slow_6",
+      "pose": [
+        0.3653,
+        -0.028,
+        -0.0999
+      ],
+      "events": []
+    }
+  ]
+}

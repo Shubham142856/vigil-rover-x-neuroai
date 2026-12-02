@@ -1,0 +1,9 @@
+{
+  "runs\\p712-phase-e3\\weights_e3_conv.npz": "b1bfb5a80138b93f852146d16924ae09b444ba84c717f13bec36e2c318c5428d",
+  "runs\\p712-phase-e3\\weights_e3_rand_enc.npz": "ffc75645c3b94f88fd92b1c79a4269eb96ab1c993d4e402901ebd48106616fae",
+  "runs\\p712-phase-e3\\weights_e3_relational.npz": "396fe0795ec41e2b06242a367962e31e4c271334528d4df4f6a6ccc542417cea",
+  "runs\\p712-phase-d\\weights_cond_D.npz": "c06c0aaf496ced77035fb9a02c8a78734f0fc44f0ab68334facecc069c5e9672",
+  "runs\\p712-phase-e\\weights_phase_e_rec.npz": "4ff94a769cf7c3cd0b023484b22a6de2c38aab67a1f8b4f18ca9ded8372f96f7",
+  "runs\\p712-phase-e3\\e3_manifests.json": "142aa9a97a0699ef6ab58ed54fd89ad7b9498c4ec4d78e8685ca84bfa71c312d",
+  "runs\\p712-phase-e3\\confirm_e3_eval.json": "1b26c5193f821840092e679728d0a5d7bf25dcf88cc318730481d416d1ec31d8"
+}

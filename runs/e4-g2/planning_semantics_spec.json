@@ -1,0 +1,70 @@
+{
+  "experiment": "VIGIL Rover X E.4-G2 Controlled Sensorimotor Planning Experiment",
+  "zero_retraining": true,
+  "baseline_controller": "C_explicit_voi (GeneralizedNavigationPlanner, zero modification)",
+  "factorial_design": {
+    "A_orig_orig": {
+      "extended_repertoire": false,
+      "suppress_periodic_refresh": false,
+      "role": "Frozen C_explicit_voi baseline control"
+    },
+    "B_orig_suppress": {
+      "extended_repertoire": false,
+      "suppress_periodic_refresh": true,
+      "role": "Main effect of suppressing periodic_refresh only"
+    },
+    "C_ext_orig": {
+      "extended_repertoire": true,
+      "suppress_periodic_refresh": false,
+      "role": "Main effect of symmetric extended kinodynamic repertoire only"
+    },
+    "D_ext_suppress": {
+      "extended_repertoire": true,
+      "suppress_periodic_refresh": true,
+      "role": "Combined repertoire extension + periodic_refresh suppression + interaction"
+    }
+  },
+  "1_queue_continuation_semantics": {
+    "action_execution": "Pops plan[0] each step when no interruption fires; increments steps_in_plan += 1 and trans_in_plan += 1 if act in ('forward', 'slow').",
+    "reason_tag": "e3:persist(<plan_name>)"
+  },
+  "2_refresh_and_suppression_semantics": {
+    "eff_refresh_formula": "4 if (abs(vis_out['residual_lc4']) >= 0.25 or vis_out['lateral_imbalance'] >= 0.45) else 5",
+    "periodic_refresh_condition": "trans_in_plan >= eff_refresh and plan[0] in ('forward', 'slow')",
+    "suppression_rule": "Under suppress_periodic_refresh=True, periodic_refresh logs trigger='periodic_refresh', outcome='suppressed_continue' and continues ongoing plan ONLY IF Stage-0 protection, dynamic_loom_interrupt, and plan_invalidated_occupied have NOT fired.",
+    "parity_note_for_condition_a": "ExperimentalE4G2Planner evaluates rem_chk before periodic_refresh so an unsafe plan at eff_refresh logs 'plan_invalidated_occupied'; total need_replan boolean and resulting action sequence remain identical to frozen GeneralizedNavigationPlanner."
+  },
+  "3_unconditional_protection_gates": {
+    "whisker_contact": "whisker_left or whisker_right immediately delegates to MotionLatticePlanner(..., deadline_ms=0.0) in protective mode, interrupting any ongoing plan.",
+    "sensor_outage": "not integrity.camera_healthy immediately delegates to MotionLatticePlanner(..., deadline_ms=0.0) in abstain mode, interrupting any ongoing plan.",
+    "emergency_stop": "_dynamic_threat_check em_stop immediately clears plan and returns ('brake', 'e3:protect(...)').",
+    "dynamic_looming": "dyn_loom and plan[0] in ('forward', 'slow') immediately interrupts ongoing forward/slow plan with trigger='dynamic_loom_interrupt'."
+  },
+  "4_occupancy_validity_and_horizon": {
+    "lookahead_check": "occ_map.evaluate_sequence(plan[:min(len(plan), 14)], append_brake_tail=True)",
+    "invalidation_trigger": "If not rem_chk['safe'], ongoing plan immediately replans with trigger='plan_invalidated_occupied' regardless of suppress_periodic_refresh.",
+    "unknown_conservatism": "Unknown/stale cells remain high entropy (>=0.50 binary entropy, unk_frac penalty -0.35); unknown is never treated as free."
+  },
+  "5_extended_repertoire_kinematics": {
+    "kinematic_basis": "Differential-drive steps (~0.35 m/s forward, ~0.05 rad/tick turn); zero world coordinates, zero seed/scenario branching, zero named prefix bonus.",
+    "extended_families": {
+      "ext_bypass": "k_turn in (8, 12, 16), k_chord in (20, 28, 36): (side)*k_turn + (forward)*k_chord + (other)*k_turn + (forward)*12",
+      "ext_flank": "k_turn in (12, 16), k_chord in (22, 32): (side)*k_turn + (forward)*k_chord"
+    },
+    "mirror_symmetry": "Every left-turn extended maneuver has an exact mirror-paired right-turn twin.",
+    "deliberation_cost": "0.35 * 0.018 * n_turns applied identically to view_*, flank_*, and ext_* when forward_clear is False."
+  },
+  "6_scoring_weights_unchanged": {
+    "j_geom": "1.55*goal_prog - 0.22*yaw_err + 0.42*min(0.25, min_clearance_m) - 0.35*unk_frac - (0.008*len + 0.012*n_turns) - (0.08 if a0=='brake' else 0.0)",
+    "voi_term": "+ 0.85*voi - (0.35*0.018*n_turns if nm.startswith(('view_', 'flank_', 'ext_')) else 0.0) when not roi['forward_clear']"
+  },
+  "7_dataset_and_sealing": {
+    "dev_suite": "confirm_e3 (30 episodes across variable_baffle_gate, alcove_junction, moving_occluded_hazard), horizon=200",
+    "final_suite": "Sealed/untouched (seeds 871072..871095 not evaluated)"
+  },
+  "8_timing_and_deadline_protocol": {
+    "behavioral_runs": "deadline_ms=float('inf') across 8 workers",
+    "serial_timing_runs": "1 worker uncontended, deadline_ms=50.0 ms after all parallel jobs exit",
+    "overrun_audit_target": "Investigate E_learned_relational max_tick_ms=52.857 ms and deadline_fallback_ticks_total=0 from runs/e4-g1/timing_50ms_serial.json without modifying frozen code"
+  }
+}

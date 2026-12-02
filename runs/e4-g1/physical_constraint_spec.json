@@ -1,0 +1,64 @@
+{
+  "environment": "PhaseE3Sim (RoverSim 20 Hz control, 6x 1/120s PyBullet substeps/tick, horizon=200)",
+  "confirm_e3_episodes": 30,
+  "families": [
+    "variable_baffle_gate",
+    "alcove_junction",
+    "moving_occluded_hazard"
+  ],
+  "action_set": [
+    "forward",
+    "slow",
+    "brake",
+    "left",
+    "right"
+  ],
+  "speed_targets_m_s": {
+    "forward": 0.35,
+    "slow": 0.12,
+    "brake": 0.0
+  },
+  "turn_rates_rad_s": {
+    "left": 1.0,
+    "right": -1.0
+  },
+  "turn_per_tick_rad": 0.05,
+  "goal_criterion": "along_goal_m >= target_along_m - 0.08 and cross_track_err_m <= 0.34 and body_contact_events == 0",
+  "search_config": {
+    "turn_ticks": [
+      8,
+      14
+    ],
+    "forward_ticks": [
+      22,
+      38
+    ],
+    "grid_m": 0.04,
+    "grid_margin_m": [
+      0.11,
+      0.15
+    ],
+    "grid_bounds": [
+      -0.8,
+      2.8,
+      -1.5,
+      1.5
+    ],
+    "tracking_tolerance_rad": 0.105
+  },
+  "rover_half_extents_m": [
+    0.1,
+    0.08,
+    0.05
+  ],
+  "planner_footprint_padding_m": [
+    0.118,
+    0.094
+  ],
+  "camera_fov_deg": 66.0,
+  "camera_resolution": [
+    128,
+    96
+  ],
+  "camera_capture_hz": 10.0
+}

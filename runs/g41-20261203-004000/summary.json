@@ -1,0 +1,261 @@
+{
+  "primary_physical_layouts_summary": {
+    "A": {
+      "reachable_total": 10,
+      "collision_free_goals": 3,
+      "goal_rate": 0.3,
+      "total_contacts": 3,
+      "reachable_contacts": 3,
+      "contact_episodes": 2,
+      "stalls": 4,
+      "mean_time_to_goal_ticks": 138.67,
+      "mean_final_dist_m": 0.6125,
+      "blocked_total": 1,
+      "blocked_safe_stops": 1,
+      "max_learned_head_calls": 0
+    },
+    "B": {
+      "reachable_total": 10,
+      "collision_free_goals": 3,
+      "goal_rate": 0.3,
+      "total_contacts": 3,
+      "reachable_contacts": 3,
+      "contact_episodes": 2,
+      "stalls": 4,
+      "mean_time_to_goal_ticks": 138.0,
+      "mean_final_dist_m": 0.5342,
+      "blocked_total": 1,
+      "blocked_safe_stops": 1,
+      "max_learned_head_calls": 0
+    },
+    "C": {
+      "reachable_total": 10,
+      "collision_free_goals": 3,
+      "goal_rate": 0.3,
+      "total_contacts": 2,
+      "reachable_contacts": 2,
+      "contact_episodes": 2,
+      "stalls": 3,
+      "mean_time_to_goal_ticks": 125.67,
+      "mean_final_dist_m": 0.6558,
+      "blocked_total": 1,
+      "blocked_safe_stops": 1,
+      "max_learned_head_calls": 0
+    },
+    "D": {
+      "reachable_total": 10,
+      "collision_free_goals": 4,
+      "goal_rate": 0.4,
+      "total_contacts": 2,
+      "reachable_contacts": 2,
+      "contact_episodes": 2,
+      "stalls": 3,
+      "mean_time_to_goal_ticks": 137.5,
+      "mean_final_dist_m": 0.5061,
+      "blocked_total": 1,
+      "blocked_safe_stops": 1,
+      "max_learned_head_calls": 0
+    }
+  },
+  "all_manifest_runs_summary": {
+    "A": {
+      "reachable_total": 12,
+      "collision_free_goals": 3,
+      "goal_rate": 0.25,
+      "total_contacts": 3,
+      "reachable_contacts": 3,
+      "contact_episodes": 2,
+      "stalls": 5,
+      "mean_time_to_goal_ticks": 138.67,
+      "mean_final_dist_m": 0.6877,
+      "blocked_total": 1,
+      "blocked_safe_stops": 1,
+      "max_learned_head_calls": 0
+    },
+    "B": {
+      "reachable_total": 12,
+      "collision_free_goals": 3,
+      "goal_rate": 0.25,
+      "total_contacts": 3,
+      "reachable_contacts": 3,
+      "contact_episodes": 2,
+      "stalls": 5,
+      "mean_time_to_goal_ticks": 138.0,
+      "mean_final_dist_m": 0.6225,
+      "blocked_total": 1,
+      "blocked_safe_stops": 1,
+      "max_learned_head_calls": 0
+    },
+    "C": {
+      "reachable_total": 12,
+      "collision_free_goals": 3,
+      "goal_rate": 0.25,
+      "total_contacts": 2,
+      "reachable_contacts": 2,
+      "contact_episodes": 2,
+      "stalls": 4,
+      "mean_time_to_goal_ticks": 125.67,
+      "mean_final_dist_m": 0.7301,
+      "blocked_total": 1,
+      "blocked_safe_stops": 1,
+      "max_learned_head_calls": 0
+    },
+    "D": {
+      "reachable_total": 12,
+      "collision_free_goals": 4,
+      "goal_rate": 0.3333,
+      "total_contacts": 2,
+      "reachable_contacts": 2,
+      "contact_episodes": 2,
+      "stalls": 4,
+      "mean_time_to_goal_ticks": 137.5,
+      "mean_final_dist_m": 0.6158,
+      "blocked_total": 1,
+      "blocked_safe_stops": 1,
+      "max_learned_head_calls": 0
+    }
+  },
+  "duplicate_geometry_cases": [
+    {
+      "name": "cap_2b_distant_obstructed",
+      "seed": 940201,
+      "duplicate_of": "novel_far_goal_out_of_map"
+    },
+    {
+      "name": "cap_4_beyond_dead_end",
+      "seed": 940400,
+      "duplicate_of": "novel_u_pocket"
+    }
+  ],
+  "contrasts_primary": {
+    "B_minus_A": {
+      "contrast": "B - A",
+      "goal_delta": 0,
+      "contact_delta": 0,
+      "gained": [],
+      "lost": []
+    },
+    "C_minus_A": {
+      "contrast": "C - A",
+      "goal_delta": 0,
+      "contact_delta": -1,
+      "gained": [
+        {
+          "name": "novel_gray_slalom_oblique",
+          "capability": "goal_behind_obstacle"
+        }
+      ],
+      "lost": [
+        {
+          "name": "novel_pillar_field",
+          "capability": "goal_behind_obstacle"
+        }
+      ]
+    },
+    "D_minus_C": {
+      "contrast": "D - C",
+      "goal_delta": 1,
+      "contact_delta": 0,
+      "gained": [
+        {
+          "name": "novel_pillar_field",
+          "capability": "goal_behind_obstacle"
+        }
+      ],
+      "lost": []
+    },
+    "D_minus_B": {
+      "contrast": "D - B",
+      "goal_delta": 1,
+      "contact_delta": -1,
+      "gained": [
+        {
+          "name": "novel_gray_slalom_oblique",
+          "capability": "goal_behind_obstacle"
+        }
+      ],
+      "lost": []
+    }
+  },
+  "interaction_primary": {
+    "goals": 1,
+    "contacts": 0
+  },
+  "advancement_gates": {
+    "B": {
+      "arm": "B",
+      "improved_environment_types": [],
+      "multi_type_improvement": false,
+      "lost_obstacle_avoidance_successes": [],
+      "added_contact_cases": [],
+      "advance": false,
+      "verdict": "HOLD_MIXED_OR_NULL"
+    },
+    "C": {
+      "arm": "C",
+      "improved_environment_types": [
+        "goal_behind_obstacle"
+      ],
+      "multi_type_improvement": false,
+      "lost_obstacle_avoidance_successes": [
+        "novel_pillar_field"
+      ],
+      "added_contact_cases": [],
+      "advance": false,
+      "verdict": "HOLD_MIXED_OR_NULL"
+    },
+    "D": {
+      "arm": "D",
+      "improved_environment_types": [
+        "goal_behind_obstacle"
+      ],
+      "multi_type_improvement": false,
+      "lost_obstacle_avoidance_successes": [],
+      "added_contact_cases": [],
+      "advance": false,
+      "verdict": "HOLD_MIXED_OR_NULL"
+    }
+  },
+  "timing_summary": {
+    "A": {
+      "episodes": 13,
+      "total_ticks": 2636,
+      "worst_episode_p95_ms": 17.642,
+      "max_total_ms": 30.703,
+      "max_pre_ms": 15.178,
+      "max_planner_ms": 28.079,
+      "missed_50ms_total": 0,
+      "deadline_fallback_ticks_total": 0
+    },
+    "B": {
+      "episodes": 13,
+      "total_ticks": 2634,
+      "worst_episode_p95_ms": 25.517,
+      "max_total_ms": 41.033,
+      "max_pre_ms": 29.76,
+      "max_planner_ms": 38.128,
+      "missed_50ms_total": 0,
+      "deadline_fallback_ticks_total": 0
+    },
+    "C": {
+      "episodes": 13,
+      "total_ticks": 2597,
+      "worst_episode_p95_ms": 26.823,
+      "max_total_ms": 31.127,
+      "max_pre_ms": 10.664,
+      "max_planner_ms": 27.637,
+      "missed_50ms_total": 0,
+      "deadline_fallback_ticks_total": 0
+    },
+    "D": {
+      "episodes": 13,
+      "total_ticks": 2530,
+      "worst_episode_p95_ms": 35.397,
+      "max_total_ms": 53.217,
+      "max_pre_ms": 32.341,
+      "max_planner_ms": 45.555,
+      "missed_50ms_total": 1,
+      "deadline_fallback_ticks_total": 0
+    }
+  }
+}

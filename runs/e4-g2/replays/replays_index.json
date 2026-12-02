@@ -1,0 +1,102 @@
+{
+  "priority_912102_right": {
+    "A_orig_orig": {
+      "frames_npz": "replays/priority_912102_right_A_orig_orig_frames.npz",
+      "trace_json": "replays/priority_912102_right_A_orig_orig_trace.json",
+      "goal": false,
+      "collisions": 0,
+      "along_goal_m": 0.2888,
+      "ticks": 200,
+      "saved_frames": 100
+    },
+    "C_ext_orig": {
+      "frames_npz": "replays/priority_912102_right_C_ext_orig_frames.npz",
+      "trace_json": "replays/priority_912102_right_C_ext_orig_trace.json",
+      "goal": true,
+      "collisions": 0,
+      "along_goal_m": 1.2149,
+      "ticks": 138,
+      "saved_frames": 70
+    }
+  },
+  "priority_912104_left": {
+    "A_orig_orig": {
+      "frames_npz": "replays/priority_912104_left_A_orig_orig_frames.npz",
+      "trace_json": "replays/priority_912104_left_A_orig_orig_trace.json",
+      "goal": false,
+      "collisions": 0,
+      "along_goal_m": 0.3628,
+      "ticks": 200,
+      "saved_frames": 100
+    },
+    "D_ext_suppress": {
+      "frames_npz": "replays/priority_912104_left_D_ext_suppress_frames.npz",
+      "trace_json": "replays/priority_912104_left_D_ext_suppress_trace.json",
+      "goal": true,
+      "collisions": 0,
+      "along_goal_m": 1.2929,
+      "ticks": 194,
+      "saved_frames": 98
+    }
+  },
+  "suppression_loss_912000_right": {
+    "A_orig_orig": {
+      "frames_npz": "replays/suppression_loss_912000_right_A_orig_orig_frames.npz",
+      "trace_json": "replays/suppression_loss_912000_right_A_orig_orig_trace.json",
+      "goal": true,
+      "collisions": 0,
+      "along_goal_m": 1.36,
+      "ticks": 141,
+      "saved_frames": 71
+    },
+    "B_orig_suppress": {
+      "frames_npz": "replays/suppression_loss_912000_right_B_orig_suppress_frames.npz",
+      "trace_json": "replays/suppression_loss_912000_right_B_orig_suppress_trace.json",
+      "goal": false,
+      "collisions": 0,
+      "along_goal_m": 0.4329,
+      "ticks": 200,
+      "saved_frames": 100
+    }
+  },
+  "suppression_win_912001_right": {
+    "A_orig_orig": {
+      "frames_npz": "replays/suppression_win_912001_right_A_orig_orig_frames.npz",
+      "trace_json": "replays/suppression_win_912001_right_A_orig_orig_trace.json",
+      "goal": false,
+      "collisions": 0,
+      "along_goal_m": 0.9741,
+      "ticks": 200,
+      "saved_frames": 100
+    },
+    "B_orig_suppress": {
+      "frames_npz": "replays/suppression_win_912001_right_B_orig_suppress_frames.npz",
+      "trace_json": "replays/suppression_win_912001_right_B_orig_suppress_trace.json",
+      "goal": true,
+      "collisions": 0,
+      "along_goal_m": 1.3863,
+      "ticks": 142,
+      "saved_frames": 72
+    }
+  },
+  "moving_hazard_912204_left": {
+    "A_orig_orig": {
+      "frames_npz": "replays/moving_hazard_912204_left_A_orig_orig_frames.npz",
+      "trace_json": "replays/moving_hazard_912204_left_A_orig_orig_trace.json",
+      "goal": false,
+      "collisions": 0,
+      "along_goal_m": 0.3262,
+      "ticks": 200,
+      "saved_frames": 100
+    },
+    "D_ext_suppress": {
+      "frames_npz": "replays/moving_hazard_912204_left_D_ext_suppress_frames.npz",
+      "trace_json": "replays/moving_hazard_912204_left_D_ext_suppress_trace.json",
+      "goal": false,
+      "collisions": 0,
+      "along_goal_m": 0.8973,
+      "ticks": 200,
+      "saved_frames": 100
+    }
+  }
+}

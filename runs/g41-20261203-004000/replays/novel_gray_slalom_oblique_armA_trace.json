@@ -1,0 +1,3370 @@
+{
+  "name": "novel_gray_slalom_oblique",
+  "arm": "A",
+  "goal_reached": false,
+  "contacts": 0,
+  "final_dist_to_goal_m": 0.5948,
+  "ticks": 240,
+  "trace": [
+    {
+      "t": 0,
+      "selected_action": "right",
+      "selected_plan": "ext_flank_right_12_f22",
+      "reason": "e3:C_explicit_voi(ext_flank_right_12_f22,J=0.297)",
+      "true_pose": [
+        0.0,
+        -0.0,
+        -0.0481
+      ],
+      "dist_to_goal": 1.4515,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 1,
+      "selected_action": "right",
+      "selected_plan": "ext_flank_right_12_f22",
+      "reason": "e3:persist(ext_flank_right_12_f22)",
+      "true_pose": [
+        -0.0,
+        -0.0,
+        -0.0958
+      ],
+      "dist_to_goal": 1.4515,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 2,
+      "selected_action": "right",
+      "selected_plan": "ext_flank_right_12_f22",
+      "reason": "e3:persist(ext_flank_right_12_f22)",
+      "true_pose": [
+        -0.0,
+        -0.0,
+        -0.1435
+      ],
+      "dist_to_goal": 1.4515,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 3,
+      "selected_action": "right",
+      "selected_plan": "ext_flank_right_12_f22",
+      "reason": "e3:persist(ext_flank_right_12_f22)",
+      "true_pose": [
+        -0.0,
+        0.0,
+        -0.1914
+      ],
+      "dist_to_goal": 1.4515,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 4,
+      "selected_action": "right",
+      "selected_plan": "ext_flank_right_12_f22",
+      "reason": "e3:persist(ext_flank_right_12_f22)",
+      "true_pose": [
+        -0.0,
+        0.0,
+        -0.2389
+      ],
+      "dist_to_goal": 1.4515,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 5,
+      "selected_action": "right",
+      "selected_plan": "ext_flank_right_12_f22",
+      "reason": "e3:persist(ext_flank_right_12_f22)",
+      "true_pose": [
+        -0.0,
+        0.0001,
+        -0.2866
+      ],
+      "dist_to_goal": 1.4516,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 6,
+      "selected_action": "right",
+      "selected_plan": "ext_flank_right_12_f22",
+      "reason": "e3:persist(ext_flank_right_12_f22)",
+      "true_pose": [
+        -0.0,
+        0.0,
+        -0.3346
+      ],
+      "dist_to_goal": 1.4516,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 7,
+      "selected_action": "right",
+      "selected_plan": "ext_flank_right_12_f22",
+      "reason": "e3:persist(ext_flank_right_12_f22)",
+      "true_pose": [
+        -0.0,
+        0.0,
+        -0.3823
+      ],
+      "dist_to_goal": 1.4516,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 8,
+      "selected_action": "right",
+      "selected_plan": "ext_flank_right_12_f22",
+      "reason": "e3:persist(ext_flank_right_12_f22)",
+      "true_pose": [
+        -0.0,
+        0.0,
+        -0.43
+      ],
+      "dist_to_goal": 1.4516,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 9,
+      "selected_action": "right",
+      "selected_plan": "ext_flank_right_12_f22",
+      "reason": "e3:persist(ext_flank_right_12_f22)",
+      "true_pose": [
+        -0.0,
+        0.0,
+        -0.478
+      ],
+      "dist_to_goal": 1.4516,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 10,
+      "selected_action": "right",
+      "selected_plan": "ext_flank_right_12_f22",
+      "reason": "e3:persist(ext_flank_right_12_f22)",
+      "true_pose": [
+        -0.0,
+        0.0,
+        -0.5259
+      ],
+      "dist_to_goal": 1.4516,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 11,
+      "selected_action": "right",
+      "selected_plan": "ext_flank_right_12_f22",
+      "reason": "e3:persist(ext_flank_right_12_f22)",
+      "true_pose": [
+        -0.0,
+        0.0,
+        -0.5738
+      ],
+      "dist_to_goal": 1.4516,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 12,
+      "selected_action": "forward",
+      "selected_plan": "ext_flank_right_12_f22",
+      "reason": "e3:persist(ext_flank_right_12_f22)",
+      "true_pose": [
+        0.009,
+        -0.0059,
+        -0.5737
+      ],
+      "dist_to_goal": 1.4411,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 13,
+      "selected_action": "forward",
+      "selected_plan": "ext_flank_right_12_f22",
+      "reason": "e3:persist(ext_flank_right_12_f22)",
+      "true_pose": [
+        0.0216,
+        -0.014,
+        -0.5736
+      ],
+      "dist_to_goal": 1.4267,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 14,
+      "selected_action": "forward",
+      "selected_plan": "ext_flank_right_12_f22",
+      "reason": "e3:persist(ext_flank_right_12_f22)",
+      "true_pose": [
+        0.0354,
+        -0.0229,
+        -0.5735
+      ],
+      "dist_to_goal": 1.4108,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 15,
+      "selected_action": "forward",
+      "selected_plan": "ext_flank_right_12_f22",
+      "reason": "e3:persist(ext_flank_right_12_f22)",
+      "true_pose": [
+        0.0497,
+        -0.0321,
+        -0.5735
+      ],
+      "dist_to_goal": 1.3944,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 16,
+      "selected_action": "right",
+      "selected_plan": "continue_right_4_f10_left5_f10",
+      "reason": "e3:C_explicit_voi(continue_right_4_f10_left5_f10,J=0.502)",
+      "true_pose": [
+        0.0549,
+        -0.0357,
+        -0.6227
+      ],
+      "dist_to_goal": 1.3883,
+      "contacts": 0,
+      "protection_reason": "plan_invalidated_occupied"
+    },
+    {
+      "t": 17,
+      "selected_action": "right",
+      "selected_plan": "continue_right_4_f10_left5_f10",
+      "reason": "e3:persist(continue_right_4_f10_left5_f10)",
+      "true_pose": [
+        0.0568,
+        -0.0371,
+        -0.6711
+      ],
+      "dist_to_goal": 1.3861,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 18,
+      "selected_action": "right",
+      "selected_plan": "continue_right_4_f10_left5_f10",
+      "reason": "e3:persist(continue_right_4_f10_left5_f10)",
+      "true_pose": [
+        0.0574,
+        -0.0377,
+        -0.7175
+      ],
+      "dist_to_goal": 1.3854,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 19,
+      "selected_action": "right",
+      "selected_plan": "continue_right_4_f10_left5_f10",
+      "reason": "e3:persist(continue_right_4_f10_left5_f10)",
+      "true_pose": [
+        0.0576,
+        -0.0379,
+        -0.7649
+      ],
+      "dist_to_goal": 1.3851,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 20,
+      "selected_action": "forward",
+      "selected_plan": "continue_right_4_f10_left5_f10",
+      "reason": "e3:persist(continue_right_4_f10_left5_f10)",
+      "true_pose": [
+        0.0648,
+        -0.0455,
+        -0.766
+      ],
+      "dist_to_goal": 1.376,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 21,
+      "selected_action": "forward",
+      "selected_plan": "continue_right_4_f10_left5_f10",
+      "reason": "e3:persist(continue_right_4_f10_left5_f10)",
+      "true_pose": [
+        0.0755,
+        -0.0559,
+        -0.7659
+      ],
+      "dist_to_goal": 1.3627,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 22,
+      "selected_action": "forward",
+      "selected_plan": "continue_right_4_f10_left5_f10",
+      "reason": "e3:persist(continue_right_4_f10_left5_f10)",
+      "true_pose": [
+        0.0874,
+        -0.0673,
+        -0.7659
+      ],
+      "dist_to_goal": 1.348,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 23,
+      "selected_action": "forward",
+      "selected_plan": "continue_right_4_f10_left5_f10",
+      "reason": "e3:persist(continue_right_4_f10_left5_f10)",
+      "true_pose": [
+        0.0996,
+        -0.0792,
+        -0.7658
+      ],
+      "dist_to_goal": 1.333,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 24,
+      "selected_action": "forward",
+      "selected_plan": "continue_right_4_f10_left5_f10",
+      "reason": "e3:persist(continue_right_4_f10_left5_f10)",
+      "true_pose": [
+        0.1121,
+        -0.0912,
+        -0.7658
+      ],
+      "dist_to_goal": 1.3177,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 25,
+      "selected_action": "forward",
+      "selected_plan": "fwd_24",
+      "reason": "e3:C_explicit_voi(fwd_24,J=0.386)",
+      "true_pose": [
+        0.1245,
+        -0.1032,
+        -0.7657
+      ],
+      "dist_to_goal": 1.3025,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 26,
+      "selected_action": "forward",
+      "selected_plan": "fwd_24",
+      "reason": "e3:persist(fwd_24)",
+      "true_pose": [
+        0.137,
+        -0.1153,
+        -0.7656
+      ],
+      "dist_to_goal": 1.2873,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 27,
+      "selected_action": "forward",
+      "selected_plan": "fwd_24",
+      "reason": "e3:persist(fwd_24)",
+      "true_pose": [
+        0.1495,
+        -0.1274,
+        -0.7655
+      ],
+      "dist_to_goal": 1.2721,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 28,
+      "selected_action": "forward",
+      "selected_plan": "fwd_24",
+      "reason": "e3:persist(fwd_24)",
+      "true_pose": [
+        0.162,
+        -0.1395,
+        -0.7653
+      ],
+      "dist_to_goal": 1.2569,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 29,
+      "selected_action": "forward",
+      "selected_plan": "fwd_24",
+      "reason": "e3:C_explicit_voi(fwd_24,J=0.380)",
+      "true_pose": [
+        0.1746,
+        -0.1515,
+        -0.7651
+      ],
+      "dist_to_goal": 1.2418,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 30,
+      "selected_action": "forward",
+      "selected_plan": "fwd_24",
+      "reason": "e3:persist(fwd_24)",
+      "true_pose": [
+        0.1853,
+        -0.1635,
+        -0.7675
+      ],
+      "dist_to_goal": 1.2286,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 31,
+      "selected_action": "forward",
+      "selected_plan": "fwd_24",
+      "reason": "e3:persist(fwd_24)",
+      "true_pose": [
+        0.1945,
+        -0.1756,
+        -0.7716
+      ],
+      "dist_to_goal": 1.2169,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 32,
+      "selected_action": "forward",
+      "selected_plan": "fwd_24",
+      "reason": "e3:persist(fwd_24)",
+      "true_pose": [
+        0.2069,
+        -0.1877,
+        -0.7715
+      ],
+      "dist_to_goal": 1.202,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 33,
+      "selected_action": "forward",
+      "selected_plan": "fwd_24",
+      "reason": "e3:C_explicit_voi(fwd_24,J=0.358)",
+      "true_pose": [
+        0.2194,
+        -0.1999,
+        -0.7715
+      ],
+      "dist_to_goal": 1.1873,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 34,
+      "selected_action": "forward",
+      "selected_plan": "fwd_24",
+      "reason": "e3:persist(fwd_24)",
+      "true_pose": [
+        0.2318,
+        -0.212,
+        -0.7712
+      ],
+      "dist_to_goal": 1.1726,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 35,
+      "selected_action": "forward",
+      "selected_plan": "fwd_24",
+      "reason": "e3:persist(fwd_24)",
+      "true_pose": [
+        0.2443,
+        -0.2242,
+        -0.7708
+      ],
+      "dist_to_goal": 1.158,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 36,
+      "selected_action": "forward",
+      "selected_plan": "fwd_24",
+      "reason": "e3:persist(fwd_24)",
+      "true_pose": [
+        0.2567,
+        -0.2363,
+        -0.7703
+      ],
+      "dist_to_goal": 1.1434,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 37,
+      "selected_action": "left",
+      "selected_plan": "goal_align_left_12_f20",
+      "reason": "e3:C_explicit_voi(goal_align_left_12_f20,J=0.351)",
+      "true_pose": [
+        0.2615,
+        -0.2407,
+        -0.7205
+      ],
+      "dist_to_goal": 1.138,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 38,
+      "selected_action": "left",
+      "selected_plan": "goal_align_left_12_f20",
+      "reason": "e3:persist(goal_align_left_12_f20)",
+      "true_pose": [
+        0.2633,
+        -0.2423,
+        -0.6725
+      ],
+      "dist_to_goal": 1.1358,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 39,
+      "selected_action": "left",
+      "selected_plan": "goal_align_left_12_f20",
+      "reason": "e3:persist(goal_align_left_12_f20)",
+      "true_pose": [
+        0.2641,
+        -0.2429,
+        -0.6245
+      ],
+      "dist_to_goal": 1.135,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 40,
+      "selected_action": "left",
+      "selected_plan": "goal_align_left_12_f20",
+      "reason": "e3:persist(goal_align_left_12_f20)",
+      "true_pose": [
+        0.2644,
+        -0.2431,
+        -0.5765
+      ],
+      "dist_to_goal": 1.1346,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 41,
+      "selected_action": "left",
+      "selected_plan": "goal_align_left_12_f20",
+      "reason": "e3:persist(goal_align_left_12_f20)",
+      "true_pose": [
+        0.2645,
+        -0.2432,
+        -0.5284
+      ],
+      "dist_to_goal": 1.1345,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 42,
+      "selected_action": "left",
+      "selected_plan": "goal_align_left_12_f20",
+      "reason": "e3:persist(goal_align_left_12_f20)",
+      "true_pose": [
+        0.2646,
+        -0.2432,
+        -0.4819
+      ],
+      "dist_to_goal": 1.1344,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 43,
+      "selected_action": "left",
+      "selected_plan": "goal_align_left_12_f20",
+      "reason": "e3:persist(goal_align_left_12_f20)",
+      "true_pose": [
+        0.2647,
+        -0.2432,
+        -0.4342
+      ],
+      "dist_to_goal": 1.1343,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 44,
+      "selected_action": "left",
+      "selected_plan": "goal_align_left_12_f20",
+      "reason": "e3:persist(goal_align_left_12_f20)",
+      "true_pose": [
+        0.2647,
+        -0.2433,
+        -0.3865
+      ],
+      "dist_to_goal": 1.1343,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 45,
+      "selected_action": "left",
+      "selected_plan": "goal_align_left_12_f20",
+      "reason": "e3:persist(goal_align_left_12_f20)",
+      "true_pose": [
+        0.2647,
+        -0.2433,
+        -0.3388
+      ],
+      "dist_to_goal": 1.1343,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 46,
+      "selected_action": "left",
+      "selected_plan": "goal_align_left_12_f20",
+      "reason": "e3:persist(goal_align_left_12_f20)",
+      "true_pose": [
+        0.2648,
+        -0.2434,
+        -0.2911
+      ],
+      "dist_to_goal": 1.1342,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 47,
+      "selected_action": "left",
+      "selected_plan": "goal_align_left_12_f20",
+      "reason": "e3:persist(goal_align_left_12_f20)",
+      "true_pose": [
+        0.2648,
+        -0.2434,
+        -0.2433
+      ],
+      "dist_to_goal": 1.1342,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 48,
+      "selected_action": "left",
+      "selected_plan": "goal_align_left_12_f20",
+      "reason": "e3:persist(goal_align_left_12_f20)",
+      "true_pose": [
+        0.2648,
+        -0.2435,
+        -0.1956
+      ],
+      "dist_to_goal": 1.1342,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 49,
+      "selected_action": "forward",
+      "selected_plan": "goal_align_left_12_f20",
+      "reason": "e3:persist(goal_align_left_12_f20)",
+      "true_pose": [
+        0.2754,
+        -0.2456,
+        -0.1956
+      ],
+      "dist_to_goal": 1.1233,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 50,
+      "selected_action": "forward",
+      "selected_plan": "goal_align_left_12_f20",
+      "reason": "e3:persist(goal_align_left_12_f20)",
+      "true_pose": [
+        0.29,
+        -0.2485,
+        -0.1955
+      ],
+      "dist_to_goal": 1.1084,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 51,
+      "selected_action": "forward",
+      "selected_plan": "goal_align_left_12_f20",
+      "reason": "e3:persist(goal_align_left_12_f20)",
+      "true_pose": [
+        0.3062,
+        -0.2517,
+        -0.1954
+      ],
+      "dist_to_goal": 1.092,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 52,
+      "selected_action": "right",
+      "selected_plan": "scurve_right_4_f7_left4_f8",
+      "reason": "e3:C_explicit_voi(scurve_right_4_f7_left4_f8,J=0.371)",
+      "true_pose": [
+        0.3122,
+        -0.253,
+        -0.2441
+      ],
+      "dist_to_goal": 1.0859,
+      "contacts": 0,
+      "protection_reason": "dynamic_loom_interrupt"
+    },
+    {
+      "t": 53,
+      "selected_action": "right",
+      "selected_plan": "scurve_right_4_f7_left4_f8",
+      "reason": "e3:persist(scurve_right_4_f7_left4_f8)",
+      "true_pose": [
+        0.3144,
+        -0.2536,
+        -0.292
+      ],
+      "dist_to_goal": 1.0836,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 54,
+      "selected_action": "right",
+      "selected_plan": "scurve_right_4_f7_left4_f8",
+      "reason": "e3:persist(scurve_right_4_f7_left4_f8)",
+      "true_pose": [
+        0.3152,
+        -0.2539,
+        -0.3398
+      ],
+      "dist_to_goal": 1.0827,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 55,
+      "selected_action": "right",
+      "selected_plan": "scurve_right_4_f7_left4_f8",
+      "reason": "e3:persist(scurve_right_4_f7_left4_f8)",
+      "true_pose": [
+        0.3154,
+        -0.254,
+        -0.3878
+      ],
+      "dist_to_goal": 1.0824,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 56,
+      "selected_action": "forward",
+      "selected_plan": "scurve_right_4_f7_left4_f8",
+      "reason": "e3:persist(scurve_right_4_f7_left4_f8)",
+      "true_pose": [
+        0.3255,
+        -0.2582,
+        -0.387
+      ],
+      "dist_to_goal": 1.0718,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 57,
+      "selected_action": "forward",
+      "selected_plan": "scurve_right_4_f7_left4_f8",
+      "reason": "e3:persist(scurve_right_4_f7_left4_f8)",
+      "true_pose": [
+        0.3393,
+        -0.2638,
+        -0.3868
+      ],
+      "dist_to_goal": 1.0572,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 58,
+      "selected_action": "forward",
+      "selected_plan": "scurve_right_4_f7_left4_f8",
+      "reason": "e3:persist(scurve_right_4_f7_left4_f8)",
+      "true_pose": [
+        0.3546,
+        -0.27,
+        -0.3866
+      ],
+      "dist_to_goal": 1.0411,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 59,
+      "selected_action": "forward",
+      "selected_plan": "scurve_right_4_f7_left4_f8",
+      "reason": "e3:persist(scurve_right_4_f7_left4_f8)",
+      "true_pose": [
+        0.3704,
+        -0.2764,
+        -0.3864
+      ],
+      "dist_to_goal": 1.0244,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 60,
+      "selected_action": "forward",
+      "selected_plan": "scurve_right_4_f7_left4_f8",
+      "reason": "e3:persist(scurve_right_4_f7_left4_f8)",
+      "true_pose": [
+        0.3864,
+        -0.2829,
+        -0.3864
+      ],
+      "dist_to_goal": 1.0076,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 61,
+      "selected_action": "forward",
+      "selected_plan": "fwd_16",
+      "reason": "e3:C_explicit_voi(fwd_16,J=0.391)",
+      "true_pose": [
+        0.4024,
+        -0.2895,
+        -0.3866
+      ],
+      "dist_to_goal": 0.9907,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 62,
+      "selected_action": "forward",
+      "selected_plan": "fwd_16",
+      "reason": "e3:persist(fwd_16)",
+      "true_pose": [
+        0.4185,
+        -0.296,
+        -0.3866
+      ],
+      "dist_to_goal": 0.9737,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 63,
+      "selected_action": "forward",
+      "selected_plan": "fwd_16",
+      "reason": "e3:persist(fwd_16)",
+      "true_pose": [
+        0.4346,
+        -0.3026,
+        -0.3868
+      ],
+      "dist_to_goal": 0.9568,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 64,
+      "selected_action": "forward",
+      "selected_plan": "fwd_16",
+      "reason": "e3:persist(fwd_16)",
+      "true_pose": [
+        0.4505,
+        -0.3092,
+        -0.3849
+      ],
+      "dist_to_goal": 0.9401,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 65,
+      "selected_action": "forward",
+      "selected_plan": "fwd_16",
+      "reason": "e3:C_explicit_voi(fwd_16,J=0.363)",
+      "true_pose": [
+        0.466,
+        -0.3155,
+        -0.3814
+      ],
+      "dist_to_goal": 0.9238,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 66,
+      "selected_action": "forward",
+      "selected_plan": "fwd_16",
+      "reason": "e3:persist(fwd_16)",
+      "true_pose": [
+        0.4821,
+        -0.3219,
+        -0.3815
+      ],
+      "dist_to_goal": 0.907,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 67,
+      "selected_action": "forward",
+      "selected_plan": "fwd_16",
+      "reason": "e3:persist(fwd_16)",
+      "true_pose": [
+        0.4982,
+        -0.3284,
+        -0.3816
+      ],
+      "dist_to_goal": 0.8901,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 68,
+      "selected_action": "forward",
+      "selected_plan": "fwd_16",
+      "reason": "e3:persist(fwd_16)",
+      "true_pose": [
+        0.5143,
+        -0.3349,
+        -0.3815
+      ],
+      "dist_to_goal": 0.8733,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 69,
+      "selected_action": "forward",
+      "selected_plan": "fwd_8",
+      "reason": "e3:C_explicit_voi(fwd_8,J=0.229)",
+      "true_pose": [
+        0.5304,
+        -0.3414,
+        -0.3813
+      ],
+      "dist_to_goal": 0.8565,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 70,
+      "selected_action": "forward",
+      "selected_plan": "fwd_8",
+      "reason": "e3:persist(fwd_8)",
+      "true_pose": [
+        0.5466,
+        -0.3479,
+        -0.3811
+      ],
+      "dist_to_goal": 0.8397,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 71,
+      "selected_action": "forward",
+      "selected_plan": "fwd_8",
+      "reason": "e3:persist(fwd_8)",
+      "true_pose": [
+        0.5627,
+        -0.3544,
+        -0.381
+      ],
+      "dist_to_goal": 0.8229,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 72,
+      "selected_action": "forward",
+      "selected_plan": "fwd_8",
+      "reason": "e3:persist(fwd_8)",
+      "true_pose": [
+        0.5788,
+        -0.3609,
+        -0.3816
+      ],
+      "dist_to_goal": 0.8062,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 73,
+      "selected_action": "forward",
+      "selected_plan": "fwd_8",
+      "reason": "e3:persist(fwd_8)",
+      "true_pose": [
+        0.5949,
+        -0.3674,
+        -0.3812
+      ],
+      "dist_to_goal": 0.7894,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 74,
+      "selected_action": "slow",
+      "selected_plan": "slow_6",
+      "reason": "e3:C_explicit_voi(slow_6,J=0.048)",
+      "true_pose": [
+        0.6044,
+        -0.3712,
+        -0.3811
+      ],
+      "dist_to_goal": 0.7796,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 75,
+      "selected_action": "slow",
+      "selected_plan": "slow_6",
+      "reason": "e3:persist(slow_6)",
+      "true_pose": [
+        0.6113,
+        -0.374,
+        -0.381
+      ],
+      "dist_to_goal": 0.7724,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 76,
+      "selected_action": "slow",
+      "selected_plan": "slow_6",
+      "reason": "e3:persist(slow_6)",
+      "true_pose": [
+        0.6174,
+        -0.3764,
+        -0.381
+      ],
+      "dist_to_goal": 0.7662,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 77,
+      "selected_action": "slow",
+      "selected_plan": "slow_6",
+      "reason": "e3:persist(slow_6)",
+      "true_pose": [
+        0.623,
+        -0.3787,
+        -0.3811
+      ],
+      "dist_to_goal": 0.7603,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 78,
+      "selected_action": "slow",
+      "selected_plan": "slow_6",
+      "reason": "e3:persist(slow_6)",
+      "true_pose": [
+        0.6286,
+        -0.3809,
+        -0.381
+      ],
+      "dist_to_goal": 0.7546,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 79,
+      "selected_action": "slow",
+      "selected_plan": "slow_6",
+      "reason": "e3:C_explicit_voi(slow_6,J=-0.005)",
+      "true_pose": [
+        0.6341,
+        -0.3831,
+        -0.3809
+      ],
+      "dist_to_goal": 0.7489,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 80,
+      "selected_action": "slow",
+      "selected_plan": "slow_6",
+      "reason": "e3:persist(slow_6)",
+      "true_pose": [
+        0.6396,
+        -0.3853,
+        -0.3808
+      ],
+      "dist_to_goal": 0.7433,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 81,
+      "selected_action": "slow",
+      "selected_plan": "slow_6",
+      "reason": "e3:persist(slow_6)",
+      "true_pose": [
+        0.645,
+        -0.3875,
+        -0.3807
+      ],
+      "dist_to_goal": 0.7376,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 82,
+      "selected_action": "slow",
+      "selected_plan": "slow_6",
+      "reason": "e3:persist(slow_6)",
+      "true_pose": [
+        0.6505,
+        -0.3897,
+        -0.3806
+      ],
+      "dist_to_goal": 0.732,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 83,
+      "selected_action": "slow",
+      "selected_plan": "slow_6",
+      "reason": "e3:persist(slow_6)",
+      "true_pose": [
+        0.656,
+        -0.3918,
+        -0.3804
+      ],
+      "dist_to_goal": 0.7264,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 84,
+      "selected_action": "slow",
+      "selected_plan": "slow_6",
+      "reason": "e3:C_explicit_voi(slow_6,J=-0.020)",
+      "true_pose": [
+        0.6615,
+        -0.394,
+        -0.3803
+      ],
+      "dist_to_goal": 0.7207,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 85,
+      "selected_action": "slow",
+      "selected_plan": "slow_6",
+      "reason": "e3:persist(slow_6)",
+      "true_pose": [
+        0.6669,
+        -0.3962,
+        -0.3802
+      ],
+      "dist_to_goal": 0.7151,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 86,
+      "selected_action": "slow",
+      "selected_plan": "slow_6",
+      "reason": "e3:persist(slow_6)",
+      "true_pose": [
+        0.6724,
+        -0.3983,
+        -0.38
+      ],
+      "dist_to_goal": 0.7095,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 87,
+      "selected_action": "slow",
+      "selected_plan": "slow_6",
+      "reason": "e3:persist(slow_6)",
+      "true_pose": [
+        0.6779,
+        -0.4005,
+        -0.3799
+      ],
+      "dist_to_goal": 0.7039,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 88,
+      "selected_action": "slow",
+      "selected_plan": "slow_6",
+      "reason": "e3:persist(slow_6)",
+      "true_pose": [
+        0.6834,
+        -0.4027,
+        -0.3799
+      ],
+      "dist_to_goal": 0.6982,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 89,
+      "selected_action": "slow",
+      "selected_plan": "slow_6",
+      "reason": "e3:C_explicit_voi(slow_6,J=-0.026)",
+      "true_pose": [
+        0.6889,
+        -0.4048,
+        -0.38
+      ],
+      "dist_to_goal": 0.6926,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 90,
+      "selected_action": "slow",
+      "selected_plan": "slow_6",
+      "reason": "e3:persist(slow_6)",
+      "true_pose": [
+        0.6943,
+        -0.407,
+        -0.38
+      ],
+      "dist_to_goal": 0.687,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 91,
+      "selected_action": "slow",
+      "selected_plan": "slow_6",
+      "reason": "e3:persist(slow_6)",
+      "true_pose": [
+        0.6998,
+        -0.4092,
+        -0.38
+      ],
+      "dist_to_goal": 0.6814,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 92,
+      "selected_action": "slow",
+      "selected_plan": "slow_6",
+      "reason": "e3:persist(slow_6)",
+      "true_pose": [
+        0.7053,
+        -0.4113,
+        -0.3801
+      ],
+      "dist_to_goal": 0.6758,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 93,
+      "selected_action": "slow",
+      "selected_plan": "slow_6",
+      "reason": "e3:persist(slow_6)",
+      "true_pose": [
+        0.7108,
+        -0.4135,
+        -0.3802
+      ],
+      "dist_to_goal": 0.6702,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 94,
+      "selected_action": "slow",
+      "selected_plan": "slow_6",
+      "reason": "e3:C_explicit_voi(slow_6,J=-0.042)",
+      "true_pose": [
+        0.7163,
+        -0.4157,
+        -0.3803
+      ],
+      "dist_to_goal": 0.6646,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 95,
+      "selected_action": "slow",
+      "selected_plan": "slow_6",
+      "reason": "e3:persist(slow_6)",
+      "true_pose": [
+        0.7217,
+        -0.4178,
+        -0.3805
+      ],
+      "dist_to_goal": 0.659,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 96,
+      "selected_action": "slow",
+      "selected_plan": "slow_6",
+      "reason": "e3:persist(slow_6)",
+      "true_pose": [
+        0.7272,
+        -0.42,
+        -0.3807
+      ],
+      "dist_to_goal": 0.6535,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 97,
+      "selected_action": "slow",
+      "selected_plan": "slow_6",
+      "reason": "e3:persist(slow_6)",
+      "true_pose": [
+        0.7327,
+        -0.4222,
+        -0.3808
+      ],
+      "dist_to_goal": 0.6479,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 98,
+      "selected_action": "slow",
+      "selected_plan": "slow_6",
+      "reason": "e3:persist(slow_6)",
+      "true_pose": [
+        0.7382,
+        -0.4244,
+        -0.381
+      ],
+      "dist_to_goal": 0.6423,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 99,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:C_explicit_voi(hold_brake,J=-0.178)",
+      "true_pose": [
+        0.7402,
+        -0.4252,
+        -0.3812
+      ],
+      "dist_to_goal": 0.6403,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 100,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:persist(hold_brake)",
+      "true_pose": [
+        0.7408,
+        -0.4255,
+        -0.3814
+      ],
+      "dist_to_goal": 0.6396,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 101,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:persist(hold_brake)",
+      "true_pose": [
+        0.741,
+        -0.4255,
+        -0.3816
+      ],
+      "dist_to_goal": 0.6394,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 102,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:persist(hold_brake)",
+      "true_pose": [
+        0.7411,
+        -0.4255,
+        -0.3817
+      ],
+      "dist_to_goal": 0.6394,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 103,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:persist(hold_brake)",
+      "true_pose": [
+        0.7411,
+        -0.4255,
+        -0.3817
+      ],
+      "dist_to_goal": 0.6394,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 104,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:persist(hold_brake)",
+      "true_pose": [
+        0.7411,
+        -0.4255,
+        -0.3817
+      ],
+      "dist_to_goal": 0.6394,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 105,
+      "selected_action": "right",
+      "selected_plan": "continue_right_4_f10_left7_f10",
+      "reason": "e3:C_explicit_voi(continue_right_4_f10_left7_f10,J=0.053)",
+      "true_pose": [
+        0.7411,
+        -0.4258,
+        -0.4266
+      ],
+      "dist_to_goal": 0.6394,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 106,
+      "selected_action": "right",
+      "selected_plan": "continue_right_4_f10_left7_f10",
+      "reason": "e3:persist(continue_right_4_f10_left7_f10)",
+      "true_pose": [
+        0.7406,
+        -0.4271,
+        -0.4528
+      ],
+      "dist_to_goal": 0.6398,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 107,
+      "selected_action": "right",
+      "selected_plan": "continue_right_4_f10_left7_f10",
+      "reason": "e3:persist(continue_right_4_f10_left7_f10)",
+      "true_pose": [
+        0.7399,
+        -0.4285,
+        -0.4691
+      ],
+      "dist_to_goal": 0.6405,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 108,
+      "selected_action": "right",
+      "selected_plan": "continue_right_4_f10_left7_f10",
+      "reason": "e3:persist(continue_right_4_f10_left7_f10)",
+      "true_pose": [
+        0.7397,
+        -0.4301,
+        -0.4982
+      ],
+      "dist_to_goal": 0.6406,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 109,
+      "selected_action": "forward",
+      "selected_plan": "continue_right_4_f10_left7_f10",
+      "reason": "e3:persist(continue_right_4_f10_left7_f10)",
+      "true_pose": [
+        0.7492,
+        -0.4353,
+        -0.4983
+      ],
+      "dist_to_goal": 0.631,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 110,
+      "selected_action": "forward",
+      "selected_plan": "continue_right_4_f10_left7_f10",
+      "reason": "e3:persist(continue_right_4_f10_left7_f10)",
+      "true_pose": [
+        0.7623,
+        -0.4424,
+        -0.4983
+      ],
+      "dist_to_goal": 0.6177,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 111,
+      "selected_action": "brake",
+      "selected_plan": "em_brake",
+      "reason": "e3:protect(ipm_emergency=0.19m)",
+      "true_pose": [
+        0.7672,
+        -0.445,
+        -0.4985
+      ],
+      "dist_to_goal": 0.6128,
+      "contacts": 0,
+      "protection_reason": "protective_em"
+    },
+    {
+      "t": 112,
+      "selected_action": "slow",
+      "selected_plan": "slow_6",
+      "reason": "e3:C_explicit_voi(slow_6,J=-0.095)",
+      "true_pose": [
+        0.7722,
+        -0.4478,
+        -0.4985
+      ],
+      "dist_to_goal": 0.6078,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 113,
+      "selected_action": "slow",
+      "selected_plan": "slow_6",
+      "reason": "e3:persist(slow_6)",
+      "true_pose": [
+        0.7774,
+        -0.4506,
+        -0.4986
+      ],
+      "dist_to_goal": 0.6026,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 114,
+      "selected_action": "slow",
+      "selected_plan": "slow_6",
+      "reason": "e3:persist(slow_6)",
+      "true_pose": [
+        0.7825,
+        -0.4534,
+        -0.4987
+      ],
+      "dist_to_goal": 0.5975,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 115,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.7844,
+        -0.4544,
+        -0.4987
+      ],
+      "dist_to_goal": 0.5956,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 116,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.785,
+        -0.4548,
+        -0.4987
+      ],
+      "dist_to_goal": 0.595,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 117,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.7852,
+        -0.4549,
+        -0.4988
+      ],
+      "dist_to_goal": 0.5948,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 118,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.7852,
+        -0.4549,
+        -0.4988
+      ],
+      "dist_to_goal": 0.5948,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 119,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.7852,
+        -0.4549,
+        -0.4988
+      ],
+      "dist_to_goal": 0.5948,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 120,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.7852,
+        -0.4549,
+        -0.4988
+      ],
+      "dist_to_goal": 0.5948,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 121,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.7852,
+        -0.4549,
+        -0.4988
+      ],
+      "dist_to_goal": 0.5948,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 122,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.7852,
+        -0.4549,
+        -0.4988
+      ],
+      "dist_to_goal": 0.5948,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 123,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.7852,
+        -0.4549,
+        -0.4988
+      ],
+      "dist_to_goal": 0.5948,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 124,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.7852,
+        -0.4549,
+        -0.4988
+      ],
+      "dist_to_goal": 0.5948,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 125,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.7852,
+        -0.4549,
+        -0.4988
+      ],
+      "dist_to_goal": 0.5948,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 126,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.7852,
+        -0.4549,
+        -0.4988
+      ],
+      "dist_to_goal": 0.5948,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 127,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.7852,
+        -0.4549,
+        -0.4988
+      ],
+      "dist_to_goal": 0.5948,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 128,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.7852,
+        -0.4549,
+        -0.4988
+      ],
+      "dist_to_goal": 0.5948,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 129,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.7852,
+        -0.4549,
+        -0.4988
+      ],
+      "dist_to_goal": 0.5948,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 130,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.7852,
+        -0.4549,
+        -0.4988
+      ],
+      "dist_to_goal": 0.5948,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 131,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.7852,
+        -0.4549,
+        -0.4988
+      ],
+      "dist_to_goal": 0.5948,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 132,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.7852,
+        -0.4549,
+        -0.4988
+      ],
+      "dist_to_goal": 0.5948,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 133,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.7852,
+        -0.4549,
+        -0.4988
+      ],
+      "dist_to_goal": 0.5948,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 134,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.7852,
+        -0.4549,
+        -0.4988
+      ],
+      "dist_to_goal": 0.5948,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 135,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.7852,
+        -0.4549,
+        -0.4988
+      ],
+      "dist_to_goal": 0.5948,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 136,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.7852,
+        -0.4549,
+        -0.4988
+      ],
+      "dist_to_goal": 0.5948,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 137,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.7852,
+        -0.4549,
+        -0.4988
+      ],
+      "dist_to_goal": 0.5948,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 138,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.7852,
+        -0.4549,
+        -0.4988
+      ],
+      "dist_to_goal": 0.5948,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 139,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.7852,
+        -0.4549,
+        -0.4988
+      ],
+      "dist_to_goal": 0.5948,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 140,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.7852,
+        -0.4549,
+        -0.4988
+      ],
+      "dist_to_goal": 0.5948,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 141,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.7852,
+        -0.4549,
+        -0.4988
+      ],
+      "dist_to_goal": 0.5948,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 142,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.7852,
+        -0.4549,
+        -0.4988
+      ],
+      "dist_to_goal": 0.5948,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 143,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.7852,
+        -0.4549,
+        -0.4988
+      ],
+      "dist_to_goal": 0.5948,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 144,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.7852,
+        -0.4549,
+        -0.4988
+      ],
+      "dist_to_goal": 0.5948,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 145,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.7852,
+        -0.4549,
+        -0.4988
+      ],
+      "dist_to_goal": 0.5948,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 146,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.7852,
+        -0.4549,
+        -0.4988
+      ],
+      "dist_to_goal": 0.5948,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 147,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.7852,
+        -0.4549,
+        -0.4988
+      ],
+      "dist_to_goal": 0.5948,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 148,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.7852,
+        -0.4549,
+        -0.4988
+      ],
+      "dist_to_goal": 0.5948,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 149,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.7852,
+        -0.4549,
+        -0.4988
+      ],
+      "dist_to_goal": 0.5948,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 150,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.7852,
+        -0.4549,
+        -0.4988
+      ],
+      "dist_to_goal": 0.5948,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 151,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.7852,
+        -0.4549,
+        -0.4988
+      ],
+      "dist_to_goal": 0.5948,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 152,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.7852,
+        -0.4549,
+        -0.4988
+      ],
+      "dist_to_goal": 0.5948,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 153,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.7852,
+        -0.4549,
+        -0.4988
+      ],
+      "dist_to_goal": 0.5948,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 154,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.7852,
+        -0.4549,
+        -0.4988
+      ],
+      "dist_to_goal": 0.5948,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 155,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.7852,
+        -0.4549,
+        -0.4988
+      ],
+      "dist_to_goal": 0.5948,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 156,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.7852,
+        -0.4549,
+        -0.4988
+      ],
+      "dist_to_goal": 0.5948,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 157,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.7852,
+        -0.4549,
+        -0.4988
+      ],
+      "dist_to_goal": 0.5948,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 158,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.7852,
+        -0.4549,
+        -0.4988
+      ],
+      "dist_to_goal": 0.5948,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 159,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.7852,
+        -0.4549,
+        -0.4988
+      ],
+      "dist_to_goal": 0.5948,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 160,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.7852,
+        -0.4549,
+        -0.4988
+      ],
+      "dist_to_goal": 0.5948,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 161,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.7852,
+        -0.4549,
+        -0.4988
+      ],
+      "dist_to_goal": 0.5948,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 162,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.7852,
+        -0.4549,
+        -0.4988
+      ],
+      "dist_to_goal": 0.5948,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 163,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.7852,
+        -0.4549,
+        -0.4988
+      ],
+      "dist_to_goal": 0.5948,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 164,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.7852,
+        -0.4549,
+        -0.4988
+      ],
+      "dist_to_goal": 0.5948,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 165,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.7852,
+        -0.4549,
+        -0.4988
+      ],
+      "dist_to_goal": 0.5948,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 166,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.7852,
+        -0.4549,
+        -0.4988
+      ],
+      "dist_to_goal": 0.5948,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 167,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.7852,
+        -0.4549,
+        -0.4988
+      ],
+      "dist_to_goal": 0.5948,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 168,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.7852,
+        -0.4549,
+        -0.4988
+      ],
+      "dist_to_goal": 0.5948,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 169,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.7852,
+        -0.4549,
+        -0.4988
+      ],
+      "dist_to_goal": 0.5948,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 170,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.7852,
+        -0.4549,
+        -0.4988
+      ],
+      "dist_to_goal": 0.5948,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 171,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.7852,
+        -0.4549,
+        -0.4989
+      ],
+      "dist_to_goal": 0.5948,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 172,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.7852,
+        -0.4549,
+        -0.4989
+      ],
+      "dist_to_goal": 0.5948,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 173,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.7852,
+        -0.4549,
+        -0.4989
+      ],
+      "dist_to_goal": 0.5948,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 174,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.7852,
+        -0.4549,
+        -0.4989
+      ],
+      "dist_to_goal": 0.5948,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 175,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.7852,
+        -0.4549,
+        -0.4989
+      ],
+      "dist_to_goal": 0.5948,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 176,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.7852,
+        -0.4549,
+        -0.4989
+      ],
+      "dist_to_goal": 0.5948,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 177,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.7852,
+        -0.4549,
+        -0.4989
+      ],
+      "dist_to_goal": 0.5948,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 178,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.7852,
+        -0.4549,
+        -0.4989
+      ],
+      "dist_to_goal": 0.5948,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 179,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.7852,
+        -0.4549,
+        -0.4989
+      ],
+      "dist_to_goal": 0.5948,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 180,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.7852,
+        -0.4549,
+        -0.4989
+      ],
+      "dist_to_goal": 0.5948,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 181,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.7852,
+        -0.4549,
+        -0.4989
+      ],
+      "dist_to_goal": 0.5948,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 182,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.7852,
+        -0.4549,
+        -0.4989
+      ],
+      "dist_to_goal": 0.5948,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 183,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.7852,
+        -0.4549,
+        -0.4989
+      ],
+      "dist_to_goal": 0.5948,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 184,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.7852,
+        -0.4549,
+        -0.4989
+      ],
+      "dist_to_goal": 0.5948,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 185,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.7852,
+        -0.4549,
+        -0.4989
+      ],
+      "dist_to_goal": 0.5948,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 186,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.7852,
+        -0.4549,
+        -0.4989
+      ],
+      "dist_to_goal": 0.5948,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 187,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.7852,
+        -0.4549,
+        -0.4989
+      ],
+      "dist_to_goal": 0.5948,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 188,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.7852,
+        -0.4549,
+        -0.4989
+      ],
+      "dist_to_goal": 0.5948,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 189,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.7852,
+        -0.4549,
+        -0.4989
+      ],
+      "dist_to_goal": 0.5948,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 190,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.7852,
+        -0.4549,
+        -0.4989
+      ],
+      "dist_to_goal": 0.5948,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 191,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.7852,
+        -0.4549,
+        -0.4989
+      ],
+      "dist_to_goal": 0.5948,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 192,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.7852,
+        -0.4549,
+        -0.4989
+      ],
+      "dist_to_goal": 0.5948,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 193,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.7852,
+        -0.4549,
+        -0.4989
+      ],
+      "dist_to_goal": 0.5948,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 194,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.7852,
+        -0.4549,
+        -0.4989
+      ],
+      "dist_to_goal": 0.5948,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 195,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.7852,
+        -0.4549,
+        -0.4989
+      ],
+      "dist_to_goal": 0.5948,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 196,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.7852,
+        -0.4549,
+        -0.4989
+      ],
+      "dist_to_goal": 0.5948,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 197,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.7852,
+        -0.4549,
+        -0.4989
+      ],
+      "dist_to_goal": 0.5948,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 198,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.7852,
+        -0.4549,
+        -0.4989
+      ],
+      "dist_to_goal": 0.5948,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 199,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.7852,
+        -0.4549,
+        -0.4989
+      ],
+      "dist_to_goal": 0.5948,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 200,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.7852,
+        -0.4549,
+        -0.4989
+      ],
+      "dist_to_goal": 0.5948,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 201,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.7852,
+        -0.4549,
+        -0.4989
+      ],
+      "dist_to_goal": 0.5948,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 202,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.7852,
+        -0.4549,
+        -0.4989
+      ],
+      "dist_to_goal": 0.5948,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 203,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.7852,
+        -0.4549,
+        -0.4989
+      ],
+      "dist_to_goal": 0.5948,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 204,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.7852,
+        -0.4549,
+        -0.4989
+      ],
+      "dist_to_goal": 0.5948,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 205,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.7852,
+        -0.4549,
+        -0.4989
+      ],
+      "dist_to_goal": 0.5948,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 206,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.7852,
+        -0.4549,
+        -0.4989
+      ],
+      "dist_to_goal": 0.5948,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 207,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.7852,
+        -0.4549,
+        -0.4989
+      ],
+      "dist_to_goal": 0.5948,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 208,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.7852,
+        -0.4549,
+        -0.4989
+      ],
+      "dist_to_goal": 0.5948,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 209,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.7852,
+        -0.4549,
+        -0.4989
+      ],
+      "dist_to_goal": 0.5948,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 210,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.7852,
+        -0.4549,
+        -0.4989
+      ],
+      "dist_to_goal": 0.5948,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 211,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.7852,
+        -0.4549,
+        -0.4989
+      ],
+      "dist_to_goal": 0.5948,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 212,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.7852,
+        -0.4549,
+        -0.4989
+      ],
+      "dist_to_goal": 0.5948,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 213,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.7852,
+        -0.4549,
+        -0.4989
+      ],
+      "dist_to_goal": 0.5948,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 214,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.7852,
+        -0.4549,
+        -0.4989
+      ],
+      "dist_to_goal": 0.5948,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 215,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.7852,
+        -0.4549,
+        -0.4989
+      ],
+      "dist_to_goal": 0.5948,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 216,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.7852,
+        -0.4549,
+        -0.4989
+      ],
+      "dist_to_goal": 0.5948,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 217,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.7852,
+        -0.4549,
+        -0.4989
+      ],
+      "dist_to_goal": 0.5948,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 218,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.7852,
+        -0.4549,
+        -0.4989
+      ],
+      "dist_to_goal": 0.5948,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 219,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.7852,
+        -0.4549,
+        -0.4989
+      ],
+      "dist_to_goal": 0.5948,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 220,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.7852,
+        -0.4549,
+        -0.4989
+      ],
+      "dist_to_goal": 0.5948,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 221,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.7852,
+        -0.4549,
+        -0.4989
+      ],
+      "dist_to_goal": 0.5948,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 222,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.7852,
+        -0.4549,
+        -0.4989
+      ],
+      "dist_to_goal": 0.5948,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 223,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.7852,
+        -0.4549,
+        -0.4989
+      ],
+      "dist_to_goal": 0.5948,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 224,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.7852,
+        -0.4549,
+        -0.4989
+      ],
+      "dist_to_goal": 0.5948,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 225,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.7852,
+        -0.4549,
+        -0.4989
+      ],
+      "dist_to_goal": 0.5948,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 226,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.7852,
+        -0.4549,
+        -0.4989
+      ],
+      "dist_to_goal": 0.5948,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 227,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.7852,
+        -0.4549,
+        -0.4989
+      ],
+      "dist_to_goal": 0.5948,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 228,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.7852,
+        -0.4549,
+        -0.4989
+      ],
+      "dist_to_goal": 0.5948,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 229,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.7852,
+        -0.4549,
+        -0.4989
+      ],
+      "dist_to_goal": 0.5948,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 230,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.7852,
+        -0.4549,
+        -0.4989
+      ],
+      "dist_to_goal": 0.5948,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 231,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.7852,
+        -0.4549,
+        -0.499
+      ],
+      "dist_to_goal": 0.5948,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 232,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.7852,
+        -0.4549,
+        -0.499
+      ],
+      "dist_to_goal": 0.5948,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 233,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.7852,
+        -0.4549,
+        -0.499
+      ],
+      "dist_to_goal": 0.5948,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 234,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.7852,
+        -0.4549,
+        -0.499
+      ],
+      "dist_to_goal": 0.5948,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 235,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.7852,
+        -0.4549,
+        -0.499
+      ],
+      "dist_to_goal": 0.5948,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 236,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.7852,
+        -0.4549,
+        -0.499
+      ],
+      "dist_to_goal": 0.5948,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 237,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.7852,
+        -0.4549,
+        -0.499
+      ],
+      "dist_to_goal": 0.5948,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 238,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.7852,
+        -0.4549,
+        -0.499
+      ],
+      "dist_to_goal": 0.5948,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 239,
+      "selected_action": "right",
+      "selected_plan": "slow_6",
+      "reason": "p5_2:tactile_verified_right",
+      "true_pose": [
+        0.7852,
+        -0.4549,
+        -0.499
+      ],
+      "dist_to_goal": 0.5948,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    }
+  ]
+}

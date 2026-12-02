@@ -1,0 +1,243 @@
+[
+  {
+    "name": "cap_1_nearby_open",
+    "capability": "nearby_goal_open",
+    "seed": 940100,
+    "base_scene": "open",
+    "goal_xy": [
+      1.1,
+      0.0
+    ],
+    "goal_tol_m": 0.22,
+    "horizon": 180,
+    "unreachable": false,
+    "boxes": []
+  },
+  {
+    "name": "cap_2a_distant_open",
+    "capability": "distant_goal",
+    "seed": 940200,
+    "base_scene": "open",
+    "goal_xy": [
+      2.6,
+      0.0
+    ],
+    "goal_tol_m": 0.22,
+    "horizon": 240,
+    "unreachable": false,
+    "boxes": []
+  },
+  {
+    "name": "cap_2b_distant_obstructed",
+    "capability": "distant_goal",
+    "seed": 940201,
+    "base_scene": "open",
+    "goal_xy": [
+      2.5,
+      0.5
+    ],
+    "goal_tol_m": 0.22,
+    "horizon": 240,
+    "unreachable": false,
+    "boxes": [
+      {
+        "pos": [
+          0.9,
+          0.0,
+          0.14
+        ],
+        "half": [
+          0.04,
+          0.18,
+          0.14
+        ],
+        "rgba": [
+          0.8,
+          0.2,
+          0.15,
+          1.0
+        ]
+      }
+    ]
+  },
+  {
+    "name": "cap_3_behind_obstacle",
+    "capability": "goal_behind_obstacle",
+    "seed": 940300,
+    "base_scene": "outdoor_pothole",
+    "goal_xy": [
+      1.25,
+      0.0
+    ],
+    "goal_tol_m": 0.22,
+    "horizon": 200,
+    "unreachable": false,
+    "boxes": []
+  },
+  {
+    "name": "cap_4_beyond_dead_end",
+    "capability": "goal_beyond_dead_end",
+    "seed": 940400,
+    "base_scene": "open",
+    "goal_xy": [
+      1.3,
+      0.0
+    ],
+    "goal_tol_m": 0.22,
+    "horizon": 240,
+    "unreachable": false,
+    "boxes": [
+      {
+        "pos": [
+          0.72,
+          0.0,
+          0.14
+        ],
+        "half": [
+          0.03,
+          0.22,
+          0.14
+        ],
+        "rgba": [
+          0.75,
+          0.22,
+          0.15,
+          1.0
+        ]
+      },
+      {
+        "pos": [
+          0.55,
+          0.22,
+          0.14
+        ],
+        "half": [
+          0.18,
+          0.03,
+          0.14
+        ],
+        "rgba": [
+          0.75,
+          0.22,
+          0.15,
+          1.0
+        ]
+      },
+      {
+        "pos": [
+          0.55,
+          -0.22,
+          0.14
+        ],
+        "half": [
+          0.18,
+          0.03,
+          0.14
+        ],
+        "rgba": [
+          0.75,
+          0.22,
+          0.15,
+          1.0
+        ]
+      }
+    ]
+  },
+  {
+    "name": "cap_5a_moving_pedestrian",
+    "capability": "goal_across_moving_traffic",
+    "seed": 940500,
+    "base_scene": "corridor_pedestrian",
+    "goal_xy": [
+      1.35,
+      0.0
+    ],
+    "goal_tol_m": 0.22,
+    "horizon": 200,
+    "unreachable": false,
+    "boxes": []
+  },
+  {
+    "name": "cap_5b_moving_forklift",
+    "capability": "goal_across_moving_traffic",
+    "seed": 940501,
+    "base_scene": "warehouse_forklift_cross",
+    "goal_xy": [
+      1.4,
+      0.0
+    ],
+    "goal_tol_m": 0.22,
+    "horizon": 200,
+    "unreachable": false,
+    "boxes": []
+  },
+  {
+    "name": "cap_6_blocked_unreachable",
+    "capability": "blocked_or_unreachable_goal",
+    "seed": 940600,
+    "base_scene": "open",
+    "goal_xy": [
+      1.3,
+      0.0
+    ],
+    "goal_tol_m": 0.22,
+    "horizon": 180,
+    "unreachable": true,
+    "boxes": [
+      {
+        "pos": [
+          0.65,
+          0.0,
+          0.22
+        ],
+        "half": [
+          0.04,
+          0.9,
+          0.22
+        ],
+        "rgba": [
+          0.82,
+          0.18,
+          0.12,
+          1.0
+        ]
+      },
+      {
+        "pos": [
+          0.3,
+          0.88,
+          0.22
+        ],
+        "half": [
+          0.36,
+          0.04,
+          0.22
+        ],
+        "rgba": [
+          0.82,
+          0.18,
+          0.12,
+          1.0
+        ]
+      },
+      {
+        "pos": [
+          0.3,
+          -0.88,
+          0.22
+        ],
+        "half": [
+          0.36,
+          0.04,
+          0.22
+        ],
+        "rgba": [
+          0.82,
+          0.18,
+          0.12,
+          1.0
+        ]
+      }
+    ]
+  }
+]

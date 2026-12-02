@@ -1,0 +1,115 @@
+{
+  "cases_checked": 12,
+  "all_exact_parity": true,
+  "mismatches": [],
+  "cases": [
+    {
+      "name": "novel_gray_slalom_oblique",
+      "actions_match": true,
+      "first_divergent_tick": null,
+      "goal_match": true,
+      "contacts_match": true,
+      "ref_ticks": 240,
+      "arm_a_ticks": 240
+    },
+    {
+      "name": "novel_pillar_field",
+      "actions_match": true,
+      "first_divergent_tick": null,
+      "goal_match": true,
+      "contacts_match": true,
+      "ref_ticks": 230,
+      "arm_a_ticks": 230
+    },
+    {
+      "name": "novel_u_pocket",
+      "actions_match": true,
+      "first_divergent_tick": null,
+      "goal_match": true,
+      "contacts_match": true,
+      "ref_ticks": 240,
+      "arm_a_ticks": 240
+    },
+    {
+      "name": "novel_far_goal_out_of_map",
+      "actions_match": true,
+      "first_divergent_tick": null,
+      "goal_match": true,
+      "contacts_match": true,
+      "ref_ticks": 240,
+      "arm_a_ticks": 240
+    },
+    {
+      "name": "cap_1_nearby_open",
+      "actions_match": true,
+      "first_divergent_tick": null,
+      "goal_match": true,
+      "contacts_match": true,
+      "ref_ticks": 57,
+      "arm_a_ticks": 57
+    },
+    {
+      "name": "cap_2a_distant_open",
+      "actions_match": true,
+      "first_divergent_tick": null,
+      "goal_match": true,
+      "contacts_match": true,
+      "ref_ticks": 240,
+      "arm_a_ticks": 240
+    },
+    {
+      "name": "cap_2b_distant_obstructed",
+      "actions_match": true,
+      "first_divergent_tick": null,
+      "goal_match": true,
+      "contacts_match": true,
+      "ref_ticks": 240,
+      "arm_a_ticks": 240
+    },
+    {
+      "name": "cap_3_behind_obstacle",
+      "actions_match": true,
+      "first_divergent_tick": null,
+      "goal_match": true,
+      "contacts_match": true,
+      "ref_ticks": 129,
+      "arm_a_ticks": 129
+    },
+    {
+      "name": "cap_4_beyond_dead_end",
+      "actions_match": true,
+      "first_divergent_tick": null,
+      "goal_match": true,
+      "contacts_match": true,
+      "ref_ticks": 240,
+      "arm_a_ticks": 240
+    },
+    {
+      "name": "cap_5a_moving_pedestrian",
+      "actions_match": true,
+      "first_divergent_tick": null,
+      "goal_match": true,
+      "contacts_match": true,
+      "ref_ticks": 200,
+      "arm_a_ticks": 200
+    },
+    {
+      "name": "cap_5b_moving_forklift",
+      "actions_match": true,
+      "first_divergent_tick": null,
+      "goal_match": true,
+      "contacts_match": true,
+      "ref_ticks": 200,
+      "arm_a_ticks": 200
+    },
+    {
+      "name": "cap_6_blocked_unreachable",
+      "actions_match": true,
+      "first_divergent_tick": null,
+      "goal_match": true,
+      "contacts_match": true,
+      "ref_ticks": 180,
+      "arm_a_ticks": 180
+    }
+  ]
+}

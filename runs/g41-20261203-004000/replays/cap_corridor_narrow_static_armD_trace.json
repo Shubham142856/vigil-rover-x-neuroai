@@ -1,0 +1,2810 @@
+{
+  "name": "cap_corridor_narrow_static",
+  "arm": "D",
+  "goal_reached": false,
+  "contacts": 0,
+  "final_dist_to_goal_m": 0.9067,
+  "ticks": 200,
+  "trace": [
+    {
+      "t": 0,
+      "selected_action": "left",
+      "selected_plan": "ext_bypass_left_8_f36_right8_f12",
+      "reason": "e3:C_explicit_voi(ext_bypass_left_8_f36_right8_f12,J=0.449)",
+      "true_pose": [
+        0.0,
+        -0.0,
+        0.0488
+      ],
+      "dist_to_goal": 1.35,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 1,
+      "selected_action": "left",
+      "selected_plan": "ext_bypass_left_8_f36_right8_f12",
+      "reason": "e3:persist(ext_bypass_left_8_f36_right8_f12)",
+      "true_pose": [
+        0.0,
+        -0.0,
+        0.0961
+      ],
+      "dist_to_goal": 1.35,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 2,
+      "selected_action": "left",
+      "selected_plan": "ext_bypass_left_8_f36_right8_f12",
+      "reason": "e3:persist(ext_bypass_left_8_f36_right8_f12)",
+      "true_pose": [
+        0.0,
+        -0.0,
+        0.1434
+      ],
+      "dist_to_goal": 1.35,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 3,
+      "selected_action": "left",
+      "selected_plan": "ext_bypass_left_8_f36_right8_f12",
+      "reason": "e3:persist(ext_bypass_left_8_f36_right8_f12)",
+      "true_pose": [
+        0.0001,
+        -0.0,
+        0.1908
+      ],
+      "dist_to_goal": 1.3499,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 4,
+      "selected_action": "left",
+      "selected_plan": "ext_bypass_left_8_f36_right8_f12",
+      "reason": "e3:persist(ext_bypass_left_8_f36_right8_f12)",
+      "true_pose": [
+        0.0001,
+        -0.0001,
+        0.2382
+      ],
+      "dist_to_goal": 1.3499,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 5,
+      "selected_action": "left",
+      "selected_plan": "ext_bypass_left_8_f36_right8_f12",
+      "reason": "e3:persist(ext_bypass_left_8_f36_right8_f12)",
+      "true_pose": [
+        0.0001,
+        -0.0001,
+        0.2855
+      ],
+      "dist_to_goal": 1.3499,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 6,
+      "selected_action": "left",
+      "selected_plan": "ext_bypass_left_8_f36_right8_f12",
+      "reason": "e3:persist(ext_bypass_left_8_f36_right8_f12)",
+      "true_pose": [
+        0.0001,
+        -0.0001,
+        0.333
+      ],
+      "dist_to_goal": 1.3499,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 7,
+      "selected_action": "left",
+      "selected_plan": "ext_bypass_left_8_f36_right8_f12",
+      "reason": "e3:persist(ext_bypass_left_8_f36_right8_f12)",
+      "true_pose": [
+        0.0001,
+        0.0,
+        0.3812
+      ],
+      "dist_to_goal": 1.3499,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 8,
+      "selected_action": "forward",
+      "selected_plan": "ext_bypass_left_8_f36_right8_f12",
+      "reason": "e3:persist(ext_bypass_left_8_f36_right8_f12)",
+      "true_pose": [
+        0.0102,
+        0.004,
+        0.3813
+      ],
+      "dist_to_goal": 1.3399,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 9,
+      "selected_action": "left",
+      "selected_plan": "continue_left_4_f10_right8_f10",
+      "reason": "e3:C_explicit_voi(continue_left_4_f10_right8_f10,J=-0.199)",
+      "true_pose": [
+        0.0139,
+        0.0056,
+        0.4296
+      ],
+      "dist_to_goal": 1.3362,
+      "contacts": 0,
+      "protection_reason": "dynamic_loom_interrupt"
+    },
+    {
+      "t": 10,
+      "selected_action": "left",
+      "selected_plan": "continue_left_4_f10_right8_f10",
+      "reason": "e3:persist(continue_left_4_f10_right8_f10)",
+      "true_pose": [
+        0.0152,
+        0.0062,
+        0.4774
+      ],
+      "dist_to_goal": 1.3348,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 11,
+      "selected_action": "left",
+      "selected_plan": "continue_left_4_f10_right8_f10",
+      "reason": "e3:persist(continue_left_4_f10_right8_f10)",
+      "true_pose": [
+        0.0158,
+        0.0064,
+        0.525
+      ],
+      "dist_to_goal": 1.3343,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 12,
+      "selected_action": "left",
+      "selected_plan": "continue_left_4_f10_right8_f10",
+      "reason": "e3:persist(continue_left_4_f10_right8_f10)",
+      "true_pose": [
+        0.016,
+        0.0065,
+        0.5727
+      ],
+      "dist_to_goal": 1.334,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 13,
+      "selected_action": "forward",
+      "selected_plan": "continue_left_4_f10_right8_f10",
+      "reason": "e3:persist(continue_left_4_f10_right8_f10)",
+      "true_pose": [
+        0.0251,
+        0.0124,
+        0.573
+      ],
+      "dist_to_goal": 1.3249,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 14,
+      "selected_action": "left",
+      "selected_plan": "continue_left_4_f10_right12_f10",
+      "reason": "e3:C_explicit_voi(continue_left_4_f10_right12_f10,J=-0.224)",
+      "true_pose": [
+        0.0285,
+        0.0147,
+        0.6217
+      ],
+      "dist_to_goal": 1.3216,
+      "contacts": 0,
+      "protection_reason": "dynamic_loom_interrupt"
+    },
+    {
+      "t": 15,
+      "selected_action": "left",
+      "selected_plan": "continue_left_4_f10_right12_f10",
+      "reason": "e3:persist(continue_left_4_f10_right12_f10)",
+      "true_pose": [
+        0.0297,
+        0.0156,
+        0.6699
+      ],
+      "dist_to_goal": 1.3204,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 16,
+      "selected_action": "left",
+      "selected_plan": "continue_left_4_f10_right12_f10",
+      "reason": "e3:persist(continue_left_4_f10_right12_f10)",
+      "true_pose": [
+        0.0302,
+        0.0159,
+        0.7178
+      ],
+      "dist_to_goal": 1.3199,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 17,
+      "selected_action": "left",
+      "selected_plan": "continue_left_4_f10_right12_f10",
+      "reason": "e3:persist(continue_left_4_f10_right12_f10)",
+      "true_pose": [
+        0.0304,
+        0.016,
+        0.7658
+      ],
+      "dist_to_goal": 1.3197,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 18,
+      "selected_action": "forward",
+      "selected_plan": "continue_left_4_f10_right12_f10",
+      "reason": "e3:persist(continue_left_4_f10_right12_f10)",
+      "true_pose": [
+        0.0382,
+        0.0236,
+        0.7658
+      ],
+      "dist_to_goal": 1.312,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 19,
+      "selected_action": "forward",
+      "selected_plan": "continue_left_4_f10_right12_f10",
+      "reason": "e3:persist(continue_left_4_f10_right12_f10)",
+      "true_pose": [
+        0.049,
+        0.0339,
+        0.7658
+      ],
+      "dist_to_goal": 1.3014,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 20,
+      "selected_action": "right",
+      "selected_plan": "continue_right_4_f10_right14_f10",
+      "reason": "e3:C_explicit_voi(continue_right_4_f10_right14_f10,J=-0.127)",
+      "true_pose": [
+        0.0531,
+        0.0377,
+        0.7166
+      ],
+      "dist_to_goal": 1.2975,
+      "contacts": 0,
+      "protection_reason": "dynamic_loom_interrupt"
+    },
+    {
+      "t": 21,
+      "selected_action": "right",
+      "selected_plan": "continue_right_4_f10_right14_f10",
+      "reason": "e3:persist(continue_right_4_f10_right14_f10)",
+      "true_pose": [
+        0.0546,
+        0.039,
+        0.6684
+      ],
+      "dist_to_goal": 1.296,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 22,
+      "selected_action": "right",
+      "selected_plan": "continue_right_4_f10_right14_f10",
+      "reason": "e3:persist(continue_right_4_f10_right14_f10)",
+      "true_pose": [
+        0.0552,
+        0.0394,
+        0.6198
+      ],
+      "dist_to_goal": 1.2954,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 23,
+      "selected_action": "right",
+      "selected_plan": "continue_right_4_f10_right14_f10",
+      "reason": "e3:persist(continue_right_4_f10_right14_f10)",
+      "true_pose": [
+        0.0554,
+        0.0396,
+        0.5717
+      ],
+      "dist_to_goal": 1.2953,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 24,
+      "selected_action": "forward",
+      "selected_plan": "continue_right_4_f10_right14_f10",
+      "reason": "e3:persist(continue_right_4_f10_right14_f10)",
+      "true_pose": [
+        0.0645,
+        0.0455,
+        0.5714
+      ],
+      "dist_to_goal": 1.2863,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 25,
+      "selected_action": "forward",
+      "selected_plan": "continue_right_4_f10_right14_f10",
+      "reason": "e3:persist(continue_right_4_f10_right14_f10)",
+      "true_pose": [
+        0.0764,
+        0.0531,
+        0.5636
+      ],
+      "dist_to_goal": 1.2747,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 26,
+      "selected_action": "forward",
+      "selected_plan": "continue_right_4_f10_right14_f10",
+      "reason": "e3:persist(continue_right_4_f10_right14_f10)",
+      "true_pose": [
+        0.0903,
+        0.0619,
+        0.5639
+      ],
+      "dist_to_goal": 1.2612,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 27,
+      "selected_action": "forward",
+      "selected_plan": "continue_right_4_f10_right14_f10",
+      "reason": "e3:persist(continue_right_4_f10_right14_f10)",
+      "true_pose": [
+        0.1047,
+        0.0704,
+        0.5603
+      ],
+      "dist_to_goal": 1.2473,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 28,
+      "selected_action": "forward",
+      "selected_plan": "continue_f10_right12_f12",
+      "reason": "e3:C_explicit_voi(continue_f10_right12_f12,J=-0.012)",
+      "true_pose": [
+        0.1193,
+        0.0796,
+        0.5602
+      ],
+      "dist_to_goal": 1.2333,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 29,
+      "selected_action": "forward",
+      "selected_plan": "continue_f10_right12_f12",
+      "reason": "e3:persist(continue_f10_right12_f12)",
+      "true_pose": [
+        0.1331,
+        0.088,
+        0.5716
+      ],
+      "dist_to_goal": 1.22,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 30,
+      "selected_action": "forward",
+      "selected_plan": "continue_f10_right12_f12",
+      "reason": "e3:persist(continue_f10_right12_f12)",
+      "true_pose": [
+        0.1474,
+        0.0972,
+        0.5754
+      ],
+      "dist_to_goal": 1.2066,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 31,
+      "selected_action": "forward",
+      "selected_plan": "continue_f10_right12_f12",
+      "reason": "e3:persist(continue_f10_right12_f12)",
+      "true_pose": [
+        0.1619,
+        0.1066,
+        0.5751
+      ],
+      "dist_to_goal": 1.1929,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 32,
+      "selected_action": "right",
+      "selected_plan": "curve_right_7_f12",
+      "reason": "e3:C_explicit_voi(curve_right_7_f12,J=-0.197)",
+      "true_pose": [
+        0.1674,
+        0.11,
+        0.5252
+      ],
+      "dist_to_goal": 1.1877,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 33,
+      "selected_action": "right",
+      "selected_plan": "curve_right_7_f12",
+      "reason": "e3:persist(curve_right_7_f12)",
+      "true_pose": [
+        0.1695,
+        0.1111,
+        0.4764
+      ],
+      "dist_to_goal": 1.1857,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 34,
+      "selected_action": "right",
+      "selected_plan": "curve_right_7_f12",
+      "reason": "e3:persist(curve_right_7_f12)",
+      "true_pose": [
+        0.1704,
+        0.1115,
+        0.4284
+      ],
+      "dist_to_goal": 1.1849,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 35,
+      "selected_action": "right",
+      "selected_plan": "curve_right_7_f12",
+      "reason": "e3:persist(curve_right_7_f12)",
+      "true_pose": [
+        0.1707,
+        0.1117,
+        0.3804
+      ],
+      "dist_to_goal": 1.1846,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 36,
+      "selected_action": "right",
+      "selected_plan": "curve_right_7_f12",
+      "reason": "e3:persist(curve_right_7_f12)",
+      "true_pose": [
+        0.1708,
+        0.1117,
+        0.3324
+      ],
+      "dist_to_goal": 1.1845,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 37,
+      "selected_action": "right",
+      "selected_plan": "curve_right_7_f12",
+      "reason": "e3:persist(curve_right_7_f12)",
+      "true_pose": [
+        0.1708,
+        0.1117,
+        0.2843
+      ],
+      "dist_to_goal": 1.1844,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 38,
+      "selected_action": "right",
+      "selected_plan": "curve_right_7_f12",
+      "reason": "e3:persist(curve_right_7_f12)",
+      "true_pose": [
+        0.1709,
+        0.1118,
+        0.2362
+      ],
+      "dist_to_goal": 1.1844,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 39,
+      "selected_action": "forward",
+      "selected_plan": "curve_right_7_f12",
+      "reason": "e3:persist(curve_right_7_f12)",
+      "true_pose": [
+        0.1814,
+        0.1143,
+        0.2362
+      ],
+      "dist_to_goal": 1.1742,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 40,
+      "selected_action": "forward",
+      "selected_plan": "curve_right_7_f12",
+      "reason": "e3:persist(curve_right_7_f12)",
+      "true_pose": [
+        0.1959,
+        0.1178,
+        0.2362
+      ],
+      "dist_to_goal": 1.1601,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 41,
+      "selected_action": "forward",
+      "selected_plan": "curve_right_7_f12",
+      "reason": "e3:persist(curve_right_7_f12)",
+      "true_pose": [
+        0.2065,
+        0.1167,
+        0.2643
+      ],
+      "dist_to_goal": 1.1495,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 42,
+      "selected_action": "forward",
+      "selected_plan": "curve_right_7_f12",
+      "reason": "e3:persist(curve_right_7_f12)",
+      "true_pose": [
+        0.2136,
+        0.1127,
+        0.3209
+      ],
+      "dist_to_goal": 1.142,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 43,
+      "selected_action": "right",
+      "selected_plan": "scurve_right_6_f9_left6_f8",
+      "reason": "e3:C_explicit_voi(scurve_right_6_f9_left6_f8,J=-0.181)",
+      "true_pose": [
+        0.2147,
+        0.1102,
+        0.3097
+      ],
+      "dist_to_goal": 1.1406,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 44,
+      "selected_action": "right",
+      "selected_plan": "scurve_right_6_f9_left6_f8",
+      "reason": "e3:persist(scurve_right_6_f9_left6_f8)",
+      "true_pose": [
+        0.2142,
+        0.1084,
+        0.2809
+      ],
+      "dist_to_goal": 1.141,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 45,
+      "selected_action": "right",
+      "selected_plan": "scurve_right_6_f9_left6_f8",
+      "reason": "e3:persist(scurve_right_6_f9_left6_f8)",
+      "true_pose": [
+        0.2138,
+        0.1075,
+        0.2409
+      ],
+      "dist_to_goal": 1.1413,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 46,
+      "selected_action": "right",
+      "selected_plan": "scurve_right_6_f9_left6_f8",
+      "reason": "e3:persist(scurve_right_6_f9_left6_f8)",
+      "true_pose": [
+        0.2135,
+        0.1071,
+        0.1959
+      ],
+      "dist_to_goal": 1.1415,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 47,
+      "selected_action": "right",
+      "selected_plan": "scurve_right_6_f9_left6_f8",
+      "reason": "e3:persist(scurve_right_6_f9_left6_f8)",
+      "true_pose": [
+        0.2136,
+        0.1071,
+        0.1486
+      ],
+      "dist_to_goal": 1.1414,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 48,
+      "selected_action": "right",
+      "selected_plan": "scurve_right_6_f9_left6_f8",
+      "reason": "e3:persist(scurve_right_6_f9_left6_f8)",
+      "true_pose": [
+        0.2137,
+        0.1071,
+        0.1009
+      ],
+      "dist_to_goal": 1.1414,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 49,
+      "selected_action": "forward",
+      "selected_plan": "scurve_right_6_f9_left6_f8",
+      "reason": "e3:persist(scurve_right_6_f9_left6_f8)",
+      "true_pose": [
+        0.2241,
+        0.1081,
+        0.1056
+      ],
+      "dist_to_goal": 1.1311,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 50,
+      "selected_action": "left",
+      "selected_plan": "scurve_left_8_f10_right8_f8",
+      "reason": "e3:C_explicit_voi(scurve_left_8_f10_right8_f8,J=-0.217)",
+      "true_pose": [
+        0.228,
+        0.1086,
+        0.1535
+      ],
+      "dist_to_goal": 1.1272,
+      "contacts": 0,
+      "protection_reason": "dynamic_loom_interrupt"
+    },
+    {
+      "t": 51,
+      "selected_action": "left",
+      "selected_plan": "scurve_left_8_f10_right8_f8",
+      "reason": "e3:persist(scurve_left_8_f10_right8_f8)",
+      "true_pose": [
+        0.2295,
+        0.1088,
+        0.2011
+      ],
+      "dist_to_goal": 1.1258,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 52,
+      "selected_action": "left",
+      "selected_plan": "scurve_left_8_f10_right8_f8",
+      "reason": "e3:persist(scurve_left_8_f10_right8_f8)",
+      "true_pose": [
+        0.23,
+        0.1089,
+        0.2485
+      ],
+      "dist_to_goal": 1.1252,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 53,
+      "selected_action": "forward",
+      "selected_plan": "fwd_24",
+      "reason": "e3:C_explicit_voi(fwd_24,J=-0.036)",
+      "true_pose": [
+        0.2407,
+        0.1116,
+        0.2487
+      ],
+      "dist_to_goal": 1.1149,
+      "contacts": 0,
+      "protection_reason": "plan_invalidated_occupied"
+    },
+    {
+      "t": 54,
+      "selected_action": "forward",
+      "selected_plan": "fwd_24",
+      "reason": "e3:persist(fwd_24)",
+      "true_pose": [
+        0.2552,
+        0.1153,
+        0.2486
+      ],
+      "dist_to_goal": 1.1008,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 55,
+      "selected_action": "forward",
+      "selected_plan": "fwd_24",
+      "reason": "e3:persist(fwd_24)",
+      "true_pose": [
+        0.2712,
+        0.1194,
+        0.2486
+      ],
+      "dist_to_goal": 1.0854,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 56,
+      "selected_action": "forward",
+      "selected_plan": "fwd_24",
+      "reason": "e3:persist(fwd_24)",
+      "true_pose": [
+        0.2877,
+        0.1236,
+        0.2486
+      ],
+      "dist_to_goal": 1.0695,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 57,
+      "selected_action": "slow",
+      "selected_plan": "g41_slow_64",
+      "reason": "e3:C_explicit_voi(g41_slow_64,J=-0.026)",
+      "true_pose": [
+        0.2974,
+        0.126,
+        0.2486
+      ],
+      "dist_to_goal": 1.0601,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 58,
+      "selected_action": "slow",
+      "selected_plan": "g41_slow_64",
+      "reason": "e3:persist(g41_slow_64)",
+      "true_pose": [
+        0.3046,
+        0.1278,
+        0.2486
+      ],
+      "dist_to_goal": 1.0532,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 59,
+      "selected_action": "slow",
+      "selected_plan": "g41_slow_64",
+      "reason": "e3:persist(g41_slow_64)",
+      "true_pose": [
+        0.3109,
+        0.1294,
+        0.2486
+      ],
+      "dist_to_goal": 1.0472,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 60,
+      "selected_action": "slow",
+      "selected_plan": "g41_slow_64",
+      "reason": "e3:persist(g41_slow_64)",
+      "true_pose": [
+        0.3161,
+        0.1303,
+        0.2522
+      ],
+      "dist_to_goal": 1.042,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 61,
+      "selected_action": "slow",
+      "selected_plan": "g41_slow_64",
+      "reason": "e3:C_explicit_voi(g41_slow_64,J=-0.092)",
+      "true_pose": [
+        0.3184,
+        0.1286,
+        0.2719
+      ],
+      "dist_to_goal": 1.0396,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 62,
+      "selected_action": "slow",
+      "selected_plan": "g41_slow_64",
+      "reason": "e3:persist(g41_slow_64)",
+      "true_pose": [
+        0.3201,
+        0.1271,
+        0.284
+      ],
+      "dist_to_goal": 1.0377,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 63,
+      "selected_action": "right",
+      "selected_plan": "turn_slow_right_8_f8",
+      "reason": "e3:C_explicit_voi(turn_slow_right_8_f8,J=-0.640)",
+      "true_pose": [
+        0.3202,
+        0.1258,
+        0.2481
+      ],
+      "dist_to_goal": 1.0375,
+      "contacts": 0,
+      "protection_reason": "dynamic_loom_interrupt"
+    },
+    {
+      "t": 64,
+      "selected_action": "right",
+      "selected_plan": "turn_slow_right_8_f8",
+      "reason": "e3:persist(turn_slow_right_8_f8)",
+      "true_pose": [
+        0.3201,
+        0.1252,
+        0.2046
+      ],
+      "dist_to_goal": 1.0375,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 65,
+      "selected_action": "right",
+      "selected_plan": "turn_slow_right_8_f8",
+      "reason": "e3:persist(turn_slow_right_8_f8)",
+      "true_pose": [
+        0.32,
+        0.125,
+        0.1578
+      ],
+      "dist_to_goal": 1.0375,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 66,
+      "selected_action": "right",
+      "selected_plan": "turn_slow_right_8_f8",
+      "reason": "e3:persist(turn_slow_right_8_f8)",
+      "true_pose": [
+        0.3201,
+        0.125,
+        0.1102
+      ],
+      "dist_to_goal": 1.0374,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 67,
+      "selected_action": "right",
+      "selected_plan": "turn_slow_right_8_f8",
+      "reason": "e3:persist(turn_slow_right_8_f8)",
+      "true_pose": [
+        0.3201,
+        0.1249,
+        0.0624
+      ],
+      "dist_to_goal": 1.0375,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 68,
+      "selected_action": "right",
+      "selected_plan": "turn_slow_right_8_f8",
+      "reason": "e3:persist(turn_slow_right_8_f8)",
+      "true_pose": [
+        0.3201,
+        0.1249,
+        0.0147
+      ],
+      "dist_to_goal": 1.0375,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 69,
+      "selected_action": "right",
+      "selected_plan": "turn_slow_right_8_f8",
+      "reason": "e3:persist(turn_slow_right_8_f8)",
+      "true_pose": [
+        0.3201,
+        0.1249,
+        -0.0334
+      ],
+      "dist_to_goal": 1.0375,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 70,
+      "selected_action": "right",
+      "selected_plan": "turn_slow_right_8_f8",
+      "reason": "e3:persist(turn_slow_right_8_f8)",
+      "true_pose": [
+        0.3201,
+        0.1248,
+        -0.0809
+      ],
+      "dist_to_goal": 1.0375,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 71,
+      "selected_action": "slow",
+      "selected_plan": "turn_slow_right_8_f8",
+      "reason": "e3:persist(turn_slow_right_8_f8)",
+      "true_pose": [
+        0.3234,
+        0.1243,
+        -0.0821
+      ],
+      "dist_to_goal": 1.0341,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 72,
+      "selected_action": "left",
+      "selected_plan": "curve_left_7_f12",
+      "reason": "e3:C_explicit_voi(curve_left_7_f12,J=-0.453)",
+      "true_pose": [
+        0.3237,
+        0.1231,
+        -0.0419
+      ],
+      "dist_to_goal": 1.0336,
+      "contacts": 0,
+      "protection_reason": "dynamic_loom_interrupt"
+    },
+    {
+      "t": 73,
+      "selected_action": "left",
+      "selected_plan": "curve_left_7_f12",
+      "reason": "e3:persist(curve_left_7_f12)",
+      "true_pose": [
+        0.3237,
+        0.1225,
+        0.0023
+      ],
+      "dist_to_goal": 1.0336,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 74,
+      "selected_action": "left",
+      "selected_plan": "curve_left_7_f12",
+      "reason": "e3:persist(curve_left_7_f12)",
+      "true_pose": [
+        0.3232,
+        0.1218,
+        0.0476
+      ],
+      "dist_to_goal": 1.034,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 75,
+      "selected_action": "left",
+      "selected_plan": "curve_left_7_f12",
+      "reason": "e3:persist(curve_left_7_f12)",
+      "true_pose": [
+        0.3232,
+        0.1217,
+        0.0956
+      ],
+      "dist_to_goal": 1.034,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 76,
+      "selected_action": "left",
+      "selected_plan": "curve_left_7_f12",
+      "reason": "e3:persist(curve_left_7_f12)",
+      "true_pose": [
+        0.323,
+        0.1215,
+        0.1439
+      ],
+      "dist_to_goal": 1.0341,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 77,
+      "selected_action": "slow",
+      "selected_plan": "g41_slow_26",
+      "reason": "e3:C_explicit_voi(g41_slow_26,J=-0.437)",
+      "true_pose": [
+        0.3246,
+        0.1202,
+        0.148
+      ],
+      "dist_to_goal": 1.0324,
+      "contacts": 0,
+      "protection_reason": "plan_invalidated_occupied"
+    },
+    {
+      "t": 78,
+      "selected_action": "left",
+      "selected_plan": "curve_left_4_f12",
+      "reason": "e3:C_explicit_voi(curve_left_4_f12,J=-0.467)",
+      "true_pose": [
+        0.3254,
+        0.1199,
+        0.1945
+      ],
+      "dist_to_goal": 1.0316,
+      "contacts": 0,
+      "protection_reason": "dynamic_loom_interrupt"
+    },
+    {
+      "t": 79,
+      "selected_action": "left",
+      "selected_plan": "curve_left_4_f12",
+      "reason": "e3:persist(curve_left_4_f12)",
+      "true_pose": [
+        0.3241,
+        0.1195,
+        0.2149
+      ],
+      "dist_to_goal": 1.0329,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 80,
+      "selected_action": "left",
+      "selected_plan": "curve_left_4_f12",
+      "reason": "e3:persist(curve_left_4_f12)",
+      "true_pose": [
+        0.3227,
+        0.1196,
+        0.2461
+      ],
+      "dist_to_goal": 1.0342,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 81,
+      "selected_action": "left",
+      "selected_plan": "curve_left_4_f12",
+      "reason": "e3:persist(curve_left_4_f12)",
+      "true_pose": [
+        0.3207,
+        0.1195,
+        0.2738
+      ],
+      "dist_to_goal": 1.0362,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 82,
+      "selected_action": "forward",
+      "selected_plan": "curve_left_4_f12",
+      "reason": "e3:persist(curve_left_4_f12)",
+      "true_pose": [
+        0.3268,
+        0.1205,
+        0.2661
+      ],
+      "dist_to_goal": 1.0303,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 83,
+      "selected_action": "right",
+      "selected_plan": "turn_slow_right_8_f8",
+      "reason": "e3:C_explicit_voi(turn_slow_right_8_f8,J=-0.595)",
+      "true_pose": [
+        0.3275,
+        0.1186,
+        0.2364
+      ],
+      "dist_to_goal": 1.0293,
+      "contacts": 0,
+      "protection_reason": "dynamic_loom_interrupt"
+    },
+    {
+      "t": 84,
+      "selected_action": "right",
+      "selected_plan": "turn_slow_right_8_f8",
+      "reason": "e3:persist(turn_slow_right_8_f8)",
+      "true_pose": [
+        0.3278,
+        0.1178,
+        0.194
+      ],
+      "dist_to_goal": 1.029,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 85,
+      "selected_action": "right",
+      "selected_plan": "turn_slow_right_8_f8",
+      "reason": "e3:persist(turn_slow_right_8_f8)",
+      "true_pose": [
+        0.3276,
+        0.1172,
+        0.1484
+      ],
+      "dist_to_goal": 1.0291,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 86,
+      "selected_action": "right",
+      "selected_plan": "turn_slow_right_8_f8",
+      "reason": "e3:persist(turn_slow_right_8_f8)",
+      "true_pose": [
+        0.3277,
+        0.1171,
+        0.1002
+      ],
+      "dist_to_goal": 1.029,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 87,
+      "selected_action": "right",
+      "selected_plan": "turn_slow_right_8_f8",
+      "reason": "e3:persist(turn_slow_right_8_f8)",
+      "true_pose": [
+        0.3275,
+        0.1168,
+        0.0521
+      ],
+      "dist_to_goal": 1.0291,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 88,
+      "selected_action": "right",
+      "selected_plan": "turn_slow_right_8_f8",
+      "reason": "e3:persist(turn_slow_right_8_f8)",
+      "true_pose": [
+        0.3276,
+        0.1168,
+        0.0035
+      ],
+      "dist_to_goal": 1.0291,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 89,
+      "selected_action": "right",
+      "selected_plan": "turn_slow_right_8_f8",
+      "reason": "e3:persist(turn_slow_right_8_f8)",
+      "true_pose": [
+        0.3275,
+        0.1168,
+        -0.0438
+      ],
+      "dist_to_goal": 1.0291,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 90,
+      "selected_action": "right",
+      "selected_plan": "turn_slow_right_8_f8",
+      "reason": "e3:persist(turn_slow_right_8_f8)",
+      "true_pose": [
+        0.3275,
+        0.1168,
+        -0.0912
+      ],
+      "dist_to_goal": 1.0291,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 91,
+      "selected_action": "slow",
+      "selected_plan": "turn_slow_right_8_f8",
+      "reason": "e3:persist(turn_slow_right_8_f8)",
+      "true_pose": [
+        0.3311,
+        0.1164,
+        -0.0913
+      ],
+      "dist_to_goal": 1.0255,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 92,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:C_explicit_voi(hold_brake,J=-0.736)",
+      "true_pose": [
+        0.3324,
+        0.1163,
+        -0.0914
+      ],
+      "dist_to_goal": 1.0242,
+      "contacts": 0,
+      "protection_reason": "dynamic_loom_interrupt"
+    },
+    {
+      "t": 93,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:persist(hold_brake)",
+      "true_pose": [
+        0.3328,
+        0.1163,
+        -0.0914
+      ],
+      "dist_to_goal": 1.0239,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 94,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:persist(hold_brake)",
+      "true_pose": [
+        0.3328,
+        0.1163,
+        -0.0915
+      ],
+      "dist_to_goal": 1.0238,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 95,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:persist(hold_brake)",
+      "true_pose": [
+        0.3328,
+        0.1163,
+        -0.0915
+      ],
+      "dist_to_goal": 1.0238,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 96,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:persist(hold_brake)",
+      "true_pose": [
+        0.3328,
+        0.1163,
+        -0.0915
+      ],
+      "dist_to_goal": 1.0238,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 97,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:persist(hold_brake)",
+      "true_pose": [
+        0.3328,
+        0.1163,
+        -0.0915
+      ],
+      "dist_to_goal": 1.0238,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 98,
+      "selected_action": "slow",
+      "selected_plan": "g41_slow_19",
+      "reason": "e3:C_explicit_voi(g41_slow_19,J=-0.478)",
+      "true_pose": [
+        0.3364,
+        0.116,
+        -0.0915
+      ],
+      "dist_to_goal": 1.0202,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 99,
+      "selected_action": "slow",
+      "selected_plan": "g41_slow_19",
+      "reason": "e3:persist(g41_slow_19)",
+      "true_pose": [
+        0.3415,
+        0.1156,
+        -0.0915
+      ],
+      "dist_to_goal": 1.0151,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 100,
+      "selected_action": "slow",
+      "selected_plan": "g41_slow_19",
+      "reason": "e3:persist(g41_slow_19)",
+      "true_pose": [
+        0.347,
+        0.1151,
+        -0.0916
+      ],
+      "dist_to_goal": 1.0096,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 101,
+      "selected_action": "slow",
+      "selected_plan": "g41_slow_19",
+      "reason": "e3:persist(g41_slow_19)",
+      "true_pose": [
+        0.3527,
+        0.1145,
+        -0.0916
+      ],
+      "dist_to_goal": 1.0038,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 102,
+      "selected_action": "slow",
+      "selected_plan": "g41_slow_16",
+      "reason": "e3:C_explicit_voi(g41_slow_16,J=-0.506)",
+      "true_pose": [
+        0.3585,
+        0.114,
+        -0.0916
+      ],
+      "dist_to_goal": 0.998,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 103,
+      "selected_action": "slow",
+      "selected_plan": "g41_slow_16",
+      "reason": "e3:persist(g41_slow_16)",
+      "true_pose": [
+        0.3644,
+        0.1135,
+        -0.0916
+      ],
+      "dist_to_goal": 0.9921,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 104,
+      "selected_action": "slow",
+      "selected_plan": "g41_slow_16",
+      "reason": "e3:persist(g41_slow_16)",
+      "true_pose": [
+        0.3702,
+        0.1129,
+        -0.0919
+      ],
+      "dist_to_goal": 0.9862,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 105,
+      "selected_action": "slow",
+      "selected_plan": "g41_slow_16",
+      "reason": "e3:persist(g41_slow_16)",
+      "true_pose": [
+        0.3761,
+        0.1123,
+        -0.092
+      ],
+      "dist_to_goal": 0.9803,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 106,
+      "selected_action": "slow",
+      "selected_plan": "slow_6",
+      "reason": "e3:C_explicit_voi(slow_6,J=-0.586)",
+      "true_pose": [
+        0.382,
+        0.1118,
+        -0.092
+      ],
+      "dist_to_goal": 0.9745,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 107,
+      "selected_action": "slow",
+      "selected_plan": "slow_6",
+      "reason": "e3:persist(slow_6)",
+      "true_pose": [
+        0.3878,
+        0.1112,
+        -0.0921
+      ],
+      "dist_to_goal": 0.9686,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 108,
+      "selected_action": "slow",
+      "selected_plan": "slow_6",
+      "reason": "e3:persist(slow_6)",
+      "true_pose": [
+        0.3937,
+        0.1107,
+        -0.0922
+      ],
+      "dist_to_goal": 0.9627,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 109,
+      "selected_action": "slow",
+      "selected_plan": "slow_6",
+      "reason": "e3:persist(slow_6)",
+      "true_pose": [
+        0.3995,
+        0.1101,
+        -0.0923
+      ],
+      "dist_to_goal": 0.9568,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 110,
+      "selected_action": "slow",
+      "selected_plan": "g41_slow_8",
+      "reason": "e3:C_explicit_voi(g41_slow_8,J=-0.589)",
+      "true_pose": [
+        0.4053,
+        0.1095,
+        -0.0923
+      ],
+      "dist_to_goal": 0.951,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 111,
+      "selected_action": "slow",
+      "selected_plan": "g41_slow_8",
+      "reason": "e3:persist(g41_slow_8)",
+      "true_pose": [
+        0.4112,
+        0.109,
+        -0.0923
+      ],
+      "dist_to_goal": 0.9451,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 112,
+      "selected_action": "slow",
+      "selected_plan": "g41_slow_8",
+      "reason": "e3:persist(g41_slow_8)",
+      "true_pose": [
+        0.4171,
+        0.1084,
+        -0.0924
+      ],
+      "dist_to_goal": 0.9392,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 113,
+      "selected_action": "slow",
+      "selected_plan": "g41_slow_8",
+      "reason": "e3:persist(g41_slow_8)",
+      "true_pose": [
+        0.4229,
+        0.1079,
+        -0.0924
+      ],
+      "dist_to_goal": 0.9333,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 114,
+      "selected_action": "slow",
+      "selected_plan": "g41_slow_8",
+      "reason": "e3:C_explicit_voi(g41_slow_8,J=-0.580)",
+      "true_pose": [
+        0.4287,
+        0.1073,
+        -0.0924
+      ],
+      "dist_to_goal": 0.9275,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 115,
+      "selected_action": "slow",
+      "selected_plan": "g41_slow_8",
+      "reason": "e3:persist(g41_slow_8)",
+      "true_pose": [
+        0.4346,
+        0.1068,
+        -0.0923
+      ],
+      "dist_to_goal": 0.9216,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 116,
+      "selected_action": "slow",
+      "selected_plan": "g41_slow_8",
+      "reason": "e3:persist(g41_slow_8)",
+      "true_pose": [
+        0.4404,
+        0.1062,
+        -0.0922
+      ],
+      "dist_to_goal": 0.9158,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 117,
+      "selected_action": "slow",
+      "selected_plan": "g41_slow_8",
+      "reason": "e3:persist(g41_slow_8)",
+      "true_pose": [
+        0.4463,
+        0.1057,
+        -0.0921
+      ],
+      "dist_to_goal": 0.9099,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 118,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:C_explicit_voi(hold_brake,J=-0.754)",
+      "true_pose": [
+        0.4484,
+        0.1054,
+        -0.092
+      ],
+      "dist_to_goal": 0.9078,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 119,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:persist(hold_brake)",
+      "true_pose": [
+        0.4491,
+        0.1054,
+        -0.0919
+      ],
+      "dist_to_goal": 0.9071,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 120,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:persist(hold_brake)",
+      "true_pose": [
+        0.4493,
+        0.1053,
+        -0.0918
+      ],
+      "dist_to_goal": 0.9068,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 121,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:persist(hold_brake)",
+      "true_pose": [
+        0.4493,
+        0.1053,
+        -0.0917
+      ],
+      "dist_to_goal": 0.9068,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 122,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:persist(hold_brake)",
+      "true_pose": [
+        0.4493,
+        0.1053,
+        -0.0917
+      ],
+      "dist_to_goal": 0.9068,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 123,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:persist(hold_brake)",
+      "true_pose": [
+        0.4493,
+        0.1053,
+        -0.0917
+      ],
+      "dist_to_goal": 0.9068,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 124,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:C_explicit_voi(hold_brake,J=-0.769)",
+      "true_pose": [
+        0.4494,
+        0.1052,
+        -0.0917
+      ],
+      "dist_to_goal": 0.9067,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 125,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:persist(hold_brake)",
+      "true_pose": [
+        0.4495,
+        0.1053,
+        -0.0917
+      ],
+      "dist_to_goal": 0.9067,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 126,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:persist(hold_brake)",
+      "true_pose": [
+        0.4495,
+        0.1053,
+        -0.0917
+      ],
+      "dist_to_goal": 0.9066,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 127,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:persist(hold_brake)",
+      "true_pose": [
+        0.4495,
+        0.1053,
+        -0.0917
+      ],
+      "dist_to_goal": 0.9066,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 128,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:persist(hold_brake)",
+      "true_pose": [
+        0.4496,
+        0.1053,
+        -0.0917
+      ],
+      "dist_to_goal": 0.9066,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 129,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:persist(hold_brake)",
+      "true_pose": [
+        0.4496,
+        0.1053,
+        -0.0917
+      ],
+      "dist_to_goal": 0.9065,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 130,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:C_explicit_voi(hold_brake,J=-0.769)",
+      "true_pose": [
+        0.4496,
+        0.1053,
+        -0.0917
+      ],
+      "dist_to_goal": 0.9065,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 131,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:persist(hold_brake)",
+      "true_pose": [
+        0.4496,
+        0.1053,
+        -0.0917
+      ],
+      "dist_to_goal": 0.9065,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 132,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:persist(hold_brake)",
+      "true_pose": [
+        0.4496,
+        0.1053,
+        -0.0917
+      ],
+      "dist_to_goal": 0.9065,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 133,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:persist(hold_brake)",
+      "true_pose": [
+        0.4496,
+        0.1053,
+        -0.0916
+      ],
+      "dist_to_goal": 0.9065,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 134,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:persist(hold_brake)",
+      "true_pose": [
+        0.4497,
+        0.1053,
+        -0.0916
+      ],
+      "dist_to_goal": 0.9064,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 135,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:persist(hold_brake)",
+      "true_pose": [
+        0.4498,
+        0.1053,
+        -0.0916
+      ],
+      "dist_to_goal": 0.9064,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 136,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:C_explicit_voi(hold_brake,J=-0.779)",
+      "true_pose": [
+        0.4498,
+        0.1053,
+        -0.0916
+      ],
+      "dist_to_goal": 0.9064,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 137,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:persist(hold_brake)",
+      "true_pose": [
+        0.4498,
+        0.1053,
+        -0.0916
+      ],
+      "dist_to_goal": 0.9063,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 138,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:persist(hold_brake)",
+      "true_pose": [
+        0.4498,
+        0.1053,
+        -0.0916
+      ],
+      "dist_to_goal": 0.9063,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 139,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:persist(hold_brake)",
+      "true_pose": [
+        0.4498,
+        0.1053,
+        -0.0917
+      ],
+      "dist_to_goal": 0.9063,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 140,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:persist(hold_brake)",
+      "true_pose": [
+        0.4498,
+        0.1053,
+        -0.0916
+      ],
+      "dist_to_goal": 0.9063,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 141,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:persist(hold_brake)",
+      "true_pose": [
+        0.4499,
+        0.1053,
+        -0.0916
+      ],
+      "dist_to_goal": 0.9063,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 142,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:C_explicit_voi(hold_brake,J=-0.799)",
+      "true_pose": [
+        0.4499,
+        0.1054,
+        -0.0916
+      ],
+      "dist_to_goal": 0.9062,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 143,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:persist(hold_brake)",
+      "true_pose": [
+        0.4499,
+        0.1054,
+        -0.0916
+      ],
+      "dist_to_goal": 0.9062,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 144,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:persist(hold_brake)",
+      "true_pose": [
+        0.4499,
+        0.1054,
+        -0.0916
+      ],
+      "dist_to_goal": 0.9062,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 145,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:persist(hold_brake)",
+      "true_pose": [
+        0.4499,
+        0.1054,
+        -0.0917
+      ],
+      "dist_to_goal": 0.9062,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 146,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:persist(hold_brake)",
+      "true_pose": [
+        0.45,
+        0.1054,
+        -0.0915
+      ],
+      "dist_to_goal": 0.9062,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 147,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:persist(hold_brake)",
+      "true_pose": [
+        0.45,
+        0.1054,
+        -0.0915
+      ],
+      "dist_to_goal": 0.9062,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 148,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:C_explicit_voi(hold_brake,J=-0.799)",
+      "true_pose": [
+        0.45,
+        0.1054,
+        -0.0915
+      ],
+      "dist_to_goal": 0.9061,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 149,
+      "selected_action": "right",
+      "selected_plan": "tactile_2d_escape_right",
+      "reason": "p7_1:tactile_2d_escape_right",
+      "true_pose": [
+        0.45,
+        0.1052,
+        -0.1384
+      ],
+      "dist_to_goal": 0.9061,
+      "contacts": 0,
+      "protection_reason": "whisker"
+    },
+    {
+      "t": 150,
+      "selected_action": "right",
+      "selected_plan": "tactile_2d_escape_right",
+      "reason": "e3:persist(tactile_2d_escape_right)",
+      "true_pose": [
+        0.4498,
+        0.1039,
+        -0.1795
+      ],
+      "dist_to_goal": 0.9062,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 151,
+      "selected_action": "right",
+      "selected_plan": "tactile_2d_escape_right",
+      "reason": "e3:persist(tactile_2d_escape_right)",
+      "true_pose": [
+        0.4493,
+        0.1029,
+        -0.2187
+      ],
+      "dist_to_goal": 0.9066,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 152,
+      "selected_action": "right",
+      "selected_plan": "tactile_2d_escape_right",
+      "reason": "e3:persist(tactile_2d_escape_right)",
+      "true_pose": [
+        0.449,
+        0.1018,
+        -0.259
+      ],
+      "dist_to_goal": 0.9068,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 153,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:C_explicit_voi(hold_brake,J=-0.823)",
+      "true_pose": [
+        0.449,
+        0.1016,
+        -0.2579
+      ],
+      "dist_to_goal": 0.9068,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 154,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:persist(hold_brake)",
+      "true_pose": [
+        0.449,
+        0.1017,
+        -0.2579
+      ],
+      "dist_to_goal": 0.9067,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 155,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:persist(hold_brake)",
+      "true_pose": [
+        0.449,
+        0.1017,
+        -0.2579
+      ],
+      "dist_to_goal": 0.9067,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 156,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:persist(hold_brake)",
+      "true_pose": [
+        0.449,
+        0.1017,
+        -0.2579
+      ],
+      "dist_to_goal": 0.9067,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 157,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:persist(hold_brake)",
+      "true_pose": [
+        0.4491,
+        0.1017,
+        -0.2579
+      ],
+      "dist_to_goal": 0.9067,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 158,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:persist(hold_brake)",
+      "true_pose": [
+        0.4491,
+        0.1017,
+        -0.2579
+      ],
+      "dist_to_goal": 0.9066,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 159,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:C_explicit_voi(hold_brake,J=-0.853)",
+      "true_pose": [
+        0.4491,
+        0.1017,
+        -0.2578
+      ],
+      "dist_to_goal": 0.9066,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 160,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:persist(hold_brake)",
+      "true_pose": [
+        0.4491,
+        0.1017,
+        -0.2578
+      ],
+      "dist_to_goal": 0.9066,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 161,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:persist(hold_brake)",
+      "true_pose": [
+        0.4491,
+        0.1018,
+        -0.2578
+      ],
+      "dist_to_goal": 0.9066,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 162,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:persist(hold_brake)",
+      "true_pose": [
+        0.4491,
+        0.1018,
+        -0.2578
+      ],
+      "dist_to_goal": 0.9066,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 163,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:persist(hold_brake)",
+      "true_pose": [
+        0.4491,
+        0.1018,
+        -0.2578
+      ],
+      "dist_to_goal": 0.9066,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 164,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:persist(hold_brake)",
+      "true_pose": [
+        0.4491,
+        0.1018,
+        -0.2578
+      ],
+      "dist_to_goal": 0.9066,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 165,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:C_explicit_voi(hold_brake,J=-0.842)",
+      "true_pose": [
+        0.4491,
+        0.1018,
+        -0.2578
+      ],
+      "dist_to_goal": 0.9066,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 166,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:persist(hold_brake)",
+      "true_pose": [
+        0.4491,
+        0.1018,
+        -0.2578
+      ],
+      "dist_to_goal": 0.9066,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 167,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:persist(hold_brake)",
+      "true_pose": [
+        0.4491,
+        0.1018,
+        -0.2578
+      ],
+      "dist_to_goal": 0.9066,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 168,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:persist(hold_brake)",
+      "true_pose": [
+        0.4491,
+        0.1018,
+        -0.2578
+      ],
+      "dist_to_goal": 0.9066,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 169,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:persist(hold_brake)",
+      "true_pose": [
+        0.4491,
+        0.1018,
+        -0.2577
+      ],
+      "dist_to_goal": 0.9066,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 170,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:persist(hold_brake)",
+      "true_pose": [
+        0.4491,
+        0.1018,
+        -0.2577
+      ],
+      "dist_to_goal": 0.9066,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 171,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:C_explicit_voi(hold_brake,J=-0.862)",
+      "true_pose": [
+        0.4491,
+        0.1018,
+        -0.2577
+      ],
+      "dist_to_goal": 0.9066,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 172,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:persist(hold_brake)",
+      "true_pose": [
+        0.4491,
+        0.1018,
+        -0.2577
+      ],
+      "dist_to_goal": 0.9066,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 173,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:persist(hold_brake)",
+      "true_pose": [
+        0.4491,
+        0.1018,
+        -0.2577
+      ],
+      "dist_to_goal": 0.9066,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 174,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:persist(hold_brake)",
+      "true_pose": [
+        0.4491,
+        0.1018,
+        -0.2577
+      ],
+      "dist_to_goal": 0.9066,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 175,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:persist(hold_brake)",
+      "true_pose": [
+        0.4491,
+        0.1018,
+        -0.2577
+      ],
+      "dist_to_goal": 0.9066,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 176,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:persist(hold_brake)",
+      "true_pose": [
+        0.4491,
+        0.1018,
+        -0.2577
+      ],
+      "dist_to_goal": 0.9066,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 177,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:C_explicit_voi(hold_brake,J=-0.863)",
+      "true_pose": [
+        0.4491,
+        0.1019,
+        -0.2577
+      ],
+      "dist_to_goal": 0.9066,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 178,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:persist(hold_brake)",
+      "true_pose": [
+        0.4491,
+        0.1019,
+        -0.2576
+      ],
+      "dist_to_goal": 0.9066,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 179,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:persist(hold_brake)",
+      "true_pose": [
+        0.4491,
+        0.1019,
+        -0.2576
+      ],
+      "dist_to_goal": 0.9066,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 180,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:persist(hold_brake)",
+      "true_pose": [
+        0.4491,
+        0.1019,
+        -0.2576
+      ],
+      "dist_to_goal": 0.9066,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 181,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:persist(hold_brake)",
+      "true_pose": [
+        0.4491,
+        0.1019,
+        -0.2576
+      ],
+      "dist_to_goal": 0.9066,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 182,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:persist(hold_brake)",
+      "true_pose": [
+        0.4491,
+        0.1019,
+        -0.2576
+      ],
+      "dist_to_goal": 0.9066,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 183,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:C_explicit_voi(hold_brake,J=-0.863)",
+      "true_pose": [
+        0.4491,
+        0.1019,
+        -0.2576
+      ],
+      "dist_to_goal": 0.9067,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 184,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:persist(hold_brake)",
+      "true_pose": [
+        0.4491,
+        0.1019,
+        -0.2576
+      ],
+      "dist_to_goal": 0.9066,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 185,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:persist(hold_brake)",
+      "true_pose": [
+        0.4491,
+        0.1019,
+        -0.2576
+      ],
+      "dist_to_goal": 0.9067,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 186,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:persist(hold_brake)",
+      "true_pose": [
+        0.4491,
+        0.1019,
+        -0.2576
+      ],
+      "dist_to_goal": 0.9066,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 187,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:persist(hold_brake)",
+      "true_pose": [
+        0.4491,
+        0.1019,
+        -0.2576
+      ],
+      "dist_to_goal": 0.9067,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 188,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:persist(hold_brake)",
+      "true_pose": [
+        0.4491,
+        0.1019,
+        -0.2575
+      ],
+      "dist_to_goal": 0.9067,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 189,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:C_explicit_voi(hold_brake,J=-0.863)",
+      "true_pose": [
+        0.4491,
+        0.1019,
+        -0.2575
+      ],
+      "dist_to_goal": 0.9067,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 190,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:persist(hold_brake)",
+      "true_pose": [
+        0.4491,
+        0.1019,
+        -0.2575
+      ],
+      "dist_to_goal": 0.9067,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 191,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:persist(hold_brake)",
+      "true_pose": [
+        0.4491,
+        0.1019,
+        -0.2575
+      ],
+      "dist_to_goal": 0.9067,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 192,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:persist(hold_brake)",
+      "true_pose": [
+        0.4491,
+        0.1019,
+        -0.2575
+      ],
+      "dist_to_goal": 0.9067,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 193,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:persist(hold_brake)",
+      "true_pose": [
+        0.4491,
+        0.1019,
+        -0.2575
+      ],
+      "dist_to_goal": 0.9067,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 194,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:persist(hold_brake)",
+      "true_pose": [
+        0.4491,
+        0.102,
+        -0.2575
+      ],
+      "dist_to_goal": 0.9067,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 195,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:C_explicit_voi(hold_brake,J=-0.863)",
+      "true_pose": [
+        0.4491,
+        0.1019,
+        -0.2575
+      ],
+      "dist_to_goal": 0.9067,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 196,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:persist(hold_brake)",
+      "true_pose": [
+        0.4491,
+        0.102,
+        -0.2575
+      ],
+      "dist_to_goal": 0.9067,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 197,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:persist(hold_brake)",
+      "true_pose": [
+        0.4491,
+        0.102,
+        -0.2575
+      ],
+      "dist_to_goal": 0.9067,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 198,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:persist(hold_brake)",
+      "true_pose": [
+        0.4491,
+        0.102,
+        -0.2574
+      ],
+      "dist_to_goal": 0.9067,
+      "contacts": 0,
+      "protection_reason": null
+    },
+    {
+      "t": 199,
+      "selected_action": "brake",
+      "selected_plan": "hold_brake",
+      "reason": "e3:persist(hold_brake)",
+      "true_pose": [
+        0.4491,
+        0.102,
+        -0.2574
+      ],
+      "dist_to_goal": 0.9067,
+      "contacts": 0,
+      "protection_reason": null
+    }
+  ]
+}

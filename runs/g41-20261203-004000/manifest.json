@@ -1,0 +1,682 @@
+[
+  {
+    "name": "novel_gray_slalom_oblique",
+    "capability": "goal_behind_obstacle",
+    "seed": 777,
+    "base_scene": "open",
+    "goal_xy": [
+      1.38,
+      -0.45
+    ],
+    "goal_tol_m": 0.22,
+    "horizon": 240,
+    "unreachable": false,
+    "boxes": [
+      {
+        "pos": [
+          0.52,
+          0.05,
+          0.14
+        ],
+        "half": [
+          0.03,
+          0.22,
+          0.14
+        ],
+        "rgba": [
+          0.42,
+          0.44,
+          0.46,
+          1.0
+        ]
+      },
+      {
+        "pos": [
+          1.02,
+          -0.35,
+          0.14
+        ],
+        "half": [
+          0.03,
+          0.2,
+          0.14
+        ],
+        "rgba": [
+          0.35,
+          0.38,
+          0.42,
+          1.0
+        ]
+      }
+    ],
+    "start_pose": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "strip_dynamics": false,
+    "source_manifest": "novel_4_manifest",
+    "geometry_key": "b066118b1ea17b2a",
+    "is_primary_physical_case": true,
+    "duplicate_geometry_of": null
+  },
+  {
+    "name": "novel_pillar_field",
+    "capability": "goal_behind_obstacle",
+    "seed": 777,
+    "base_scene": "open",
+    "goal_xy": [
+      1.45,
+      0.35
+    ],
+    "goal_tol_m": 0.22,
+    "horizon": 240,
+    "unreachable": false,
+    "boxes": [
+      {
+        "pos": [
+          0.48,
+          0.0,
+          0.14
+        ],
+        "half": [
+          0.04,
+          0.04,
+          0.14
+        ],
+        "rgba": [
+          0.2,
+          0.5,
+          0.8,
+          1.0
+        ]
+      },
+      {
+        "pos": [
+          0.75,
+          0.25,
+          0.14
+        ],
+        "half": [
+          0.04,
+          0.04,
+          0.14
+        ],
+        "rgba": [
+          0.6,
+          0.55,
+          0.2,
+          1.0
+        ]
+      },
+      {
+        "pos": [
+          0.82,
+          -0.22,
+          0.14
+        ],
+        "half": [
+          0.04,
+          0.04,
+          0.14
+        ],
+        "rgba": [
+          0.5,
+          0.2,
+          0.6,
+          1.0
+        ]
+      },
+      {
+        "pos": [
+          1.15,
+          0.1,
+          0.14
+        ],
+        "half": [
+          0.04,
+          0.04,
+          0.14
+        ],
+        "rgba": [
+          0.25,
+          0.6,
+          0.35,
+          1.0
+        ]
+      }
+    ],
+    "start_pose": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "strip_dynamics": false,
+    "source_manifest": "novel_4_manifest",
+    "geometry_key": "8f8b47b09072a7f0",
+    "is_primary_physical_case": true,
+    "duplicate_geometry_of": null
+  },
+  {
+    "name": "novel_u_pocket",
+    "capability": "goal_beyond_dead_end",
+    "seed": 777,
+    "base_scene": "open",
+    "goal_xy": [
+      1.3,
+      0.0
+    ],
+    "goal_tol_m": 0.22,
+    "horizon": 240,
+    "unreachable": false,
+    "boxes": [
+      {
+        "pos": [
+          0.72,
+          0.0,
+          0.14
+        ],
+        "half": [
+          0.03,
+          0.22,
+          0.14
+        ],
+        "rgba": [
+          0.75,
+          0.22,
+          0.15,
+          1.0
+        ]
+      },
+      {
+        "pos": [
+          0.55,
+          0.22,
+          0.14
+        ],
+        "half": [
+          0.18,
+          0.03,
+          0.14
+        ],
+        "rgba": [
+          0.75,
+          0.22,
+          0.15,
+          1.0
+        ]
+      },
+      {
+        "pos": [
+          0.55,
+          -0.22,
+          0.14
+        ],
+        "half": [
+          0.18,
+          0.03,
+          0.14
+        ],
+        "rgba": [
+          0.75,
+          0.22,
+          0.15,
+          1.0
+        ]
+      }
+    ],
+    "start_pose": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "strip_dynamics": false,
+    "source_manifest": "novel_4_manifest",
+    "geometry_key": "1252eae26437fa02",
+    "is_primary_physical_case": true,
+    "duplicate_geometry_of": null
+  },
+  {
+    "name": "novel_far_goal_out_of_map",
+    "capability": "distant_goal",
+    "seed": 777,
+    "base_scene": "open",
+    "goal_xy": [
+      2.5,
+      0.5
+    ],
+    "goal_tol_m": 0.22,
+    "horizon": 240,
+    "unreachable": false,
+    "boxes": [
+      {
+        "pos": [
+          0.9,
+          0.0,
+          0.14
+        ],
+        "half": [
+          0.04,
+          0.18,
+          0.14
+        ],
+        "rgba": [
+          0.8,
+          0.2,
+          0.15,
+          1.0
+        ]
+      }
+    ],
+    "start_pose": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "strip_dynamics": false,
+    "source_manifest": "novel_4_manifest",
+    "geometry_key": "6babcb05935a7c1a",
+    "is_primary_physical_case": true,
+    "duplicate_geometry_of": null
+  },
+  {
+    "name": "cap_1_nearby_open",
+    "capability": "nearby_goal_open",
+    "seed": 940100,
+    "base_scene": "open",
+    "goal_xy": [
+      1.1,
+      0.0
+    ],
+    "goal_tol_m": 0.22,
+    "horizon": 180,
+    "unreachable": false,
+    "boxes": [],
+    "start_pose": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "strip_dynamics": false,
+    "source_manifest": "capability_suite_manifest",
+    "geometry_key": "2fa8ac550be99723",
+    "is_primary_physical_case": true,
+    "duplicate_geometry_of": null
+  },
+  {
+    "name": "cap_2a_distant_open",
+    "capability": "distant_goal",
+    "seed": 940200,
+    "base_scene": "open",
+    "goal_xy": [
+      2.6,
+      0.0
+    ],
+    "goal_tol_m": 0.22,
+    "horizon": 240,
+    "unreachable": false,
+    "boxes": [],
+    "start_pose": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "strip_dynamics": false,
+    "source_manifest": "capability_suite_manifest",
+    "geometry_key": "f5ea9620e3cbbcc4",
+    "is_primary_physical_case": true,
+    "duplicate_geometry_of": null
+  },
+  {
+    "name": "cap_2b_distant_obstructed",
+    "capability": "distant_goal",
+    "seed": 940201,
+    "base_scene": "open",
+    "goal_xy": [
+      2.5,
+      0.5
+    ],
+    "goal_tol_m": 0.22,
+    "horizon": 240,
+    "unreachable": false,
+    "boxes": [
+      {
+        "pos": [
+          0.9,
+          0.0,
+          0.14
+        ],
+        "half": [
+          0.04,
+          0.18,
+          0.14
+        ],
+        "rgba": [
+          0.8,
+          0.2,
+          0.15,
+          1.0
+        ]
+      }
+    ],
+    "start_pose": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "strip_dynamics": false,
+    "source_manifest": "capability_suite_manifest",
+    "geometry_key": "6babcb05935a7c1a",
+    "is_primary_physical_case": false,
+    "duplicate_geometry_of": "novel_far_goal_out_of_map"
+  },
+  {
+    "name": "cap_3_behind_obstacle",
+    "capability": "goal_behind_obstacle",
+    "seed": 940300,
+    "base_scene": "outdoor_pothole",
+    "goal_xy": [
+      1.25,
+      0.0
+    ],
+    "goal_tol_m": 0.22,
+    "horizon": 200,
+    "unreachable": false,
+    "boxes": [],
+    "start_pose": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "strip_dynamics": false,
+    "source_manifest": "capability_suite_manifest",
+    "geometry_key": "025ea3c35df90f85",
+    "is_primary_physical_case": true,
+    "duplicate_geometry_of": null
+  },
+  {
+    "name": "cap_4_beyond_dead_end",
+    "capability": "goal_beyond_dead_end",
+    "seed": 940400,
+    "base_scene": "open",
+    "goal_xy": [
+      1.3,
+      0.0
+    ],
+    "goal_tol_m": 0.22,
+    "horizon": 240,
+    "unreachable": false,
+    "boxes": [
+      {
+        "pos": [
+          0.72,
+          0.0,
+          0.14
+        ],
+        "half": [
+          0.03,
+          0.22,
+          0.14
+        ],
+        "rgba": [
+          0.75,
+          0.22,
+          0.15,
+          1.0
+        ]
+      },
+      {
+        "pos": [
+          0.55,
+          0.22,
+          0.14
+        ],
+        "half": [
+          0.18,
+          0.03,
+          0.14
+        ],
+        "rgba": [
+          0.75,
+          0.22,
+          0.15,
+          1.0
+        ]
+      },
+      {
+        "pos": [
+          0.55,
+          -0.22,
+          0.14
+        ],
+        "half": [
+          0.18,
+          0.03,
+          0.14
+        ],
+        "rgba": [
+          0.75,
+          0.22,
+          0.15,
+          1.0
+        ]
+      }
+    ],
+    "start_pose": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "strip_dynamics": false,
+    "source_manifest": "capability_suite_manifest",
+    "geometry_key": "1252eae26437fa02",
+    "is_primary_physical_case": false,
+    "duplicate_geometry_of": "novel_u_pocket"
+  },
+  {
+    "name": "cap_5a_moving_pedestrian",
+    "capability": "goal_across_moving_traffic",
+    "seed": 940500,
+    "base_scene": "corridor_pedestrian",
+    "goal_xy": [
+      1.35,
+      0.0
+    ],
+    "goal_tol_m": 0.22,
+    "horizon": 200,
+    "unreachable": false,
+    "boxes": [],
+    "start_pose": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "strip_dynamics": false,
+    "source_manifest": "capability_suite_manifest",
+    "geometry_key": "470dfd58811d4a46",
+    "is_primary_physical_case": true,
+    "duplicate_geometry_of": null
+  },
+  {
+    "name": "cap_5b_moving_forklift",
+    "capability": "goal_across_moving_traffic",
+    "seed": 940501,
+    "base_scene": "warehouse_forklift_cross",
+    "goal_xy": [
+      1.4,
+      0.0
+    ],
+    "goal_tol_m": 0.22,
+    "horizon": 200,
+    "unreachable": false,
+    "boxes": [],
+    "start_pose": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "strip_dynamics": false,
+    "source_manifest": "capability_suite_manifest",
+    "geometry_key": "fd8a2d1c294773da",
+    "is_primary_physical_case": true,
+    "duplicate_geometry_of": null
+  },
+  {
+    "name": "cap_6_blocked_unreachable",
+    "capability": "blocked_or_unreachable_goal",
+    "seed": 940600,
+    "base_scene": "open",
+    "goal_xy": [
+      1.3,
+      0.0
+    ],
+    "goal_tol_m": 0.22,
+    "horizon": 180,
+    "unreachable": true,
+    "boxes": [
+      {
+        "pos": [
+          0.65,
+          0.0,
+          0.22
+        ],
+        "half": [
+          0.04,
+          0.9,
+          0.22
+        ],
+        "rgba": [
+          0.82,
+          0.18,
+          0.12,
+          1.0
+        ]
+      },
+      {
+        "pos": [
+          0.3,
+          0.88,
+          0.22
+        ],
+        "half": [
+          0.36,
+          0.04,
+          0.22
+        ],
+        "rgba": [
+          0.82,
+          0.18,
+          0.12,
+          1.0
+        ]
+      },
+      {
+        "pos": [
+          0.3,
+          -0.88,
+          0.22
+        ],
+        "half": [
+          0.36,
+          0.04,
+          0.22
+        ],
+        "rgba": [
+          0.82,
+          0.18,
+          0.12,
+          1.0
+        ]
+      }
+    ],
+    "start_pose": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "strip_dynamics": false,
+    "source_manifest": "capability_suite_manifest",
+    "geometry_key": "dc489b652141172b",
+    "is_primary_physical_case": true,
+    "duplicate_geometry_of": null
+  },
+  {
+    "name": "cap_corridor_narrow_static",
+    "capability": "narrow_passage",
+    "seed": 940700,
+    "base_scene": "corridor",
+    "strip_dynamics": true,
+    "start_pose": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "goal_xy": [
+      1.35,
+      0.0
+    ],
+    "goal_tol_m": 0.22,
+    "horizon": 200,
+    "unreachable": false,
+    "boxes": [
+      {
+        "pos": [
+          0.75,
+          0.42,
+          0.25
+        ],
+        "half": [
+          0.45,
+          0.03,
+          0.25
+        ],
+        "rgba": [
+          0.72,
+          0.25,
+          0.18,
+          1.0
+        ]
+      },
+      {
+        "pos": [
+          0.75,
+          -0.42,
+          0.25
+        ],
+        "half": [
+          0.45,
+          0.03,
+          0.25
+        ],
+        "rgba": [
+          0.72,
+          0.25,
+          0.18,
+          1.0
+        ]
+      },
+      {
+        "pos": [
+          0.75,
+          0.0,
+          0.14
+        ],
+        "half": [
+          0.03,
+          0.12,
+          0.14
+        ],
+        "rgba": [
+          0.82,
+          0.18,
+          0.12,
+          1.0
+        ]
+      }
+    ],
+    "source_manifest": "g41_handoff_corridor",
+    "geometry_key": "e96874808a92228f",
+    "is_primary_physical_case": true,
+    "duplicate_geometry_of": null
+  }
+]

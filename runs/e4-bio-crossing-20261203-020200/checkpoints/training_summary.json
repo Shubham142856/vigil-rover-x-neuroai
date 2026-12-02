@@ -1,0 +1,146 @@
+{
+  "replicate_seeds": [
+    71203,
+    71204,
+    71205
+  ],
+  "replicates": [
+    {
+      "mode": "Full_T4T5",
+      "replicate_idx": 0,
+      "seed": 71203,
+      "checkpoint": "weights_Full_T4T5_rep0.npz",
+      "elapsed_s": 3.887,
+      "best_val_loss": 0.32388,
+      "val_risk_ap": 0.6855,
+      "val_prog_pearson": 0.4238,
+      "val_util_pearson": 0.4653,
+      "mirror_abs_diff_risk": 0.06075,
+      "mirror_abs_diff_util": 0.1653
+    },
+    {
+      "mode": "Dir_Ablated",
+      "replicate_idx": 0,
+      "seed": 71203,
+      "checkpoint": "weights_Dir_Ablated_rep0.npz",
+      "elapsed_s": 3.804,
+      "best_val_loss": 0.29919,
+      "val_risk_ap": 0.6638,
+      "val_prog_pearson": 0.4962,
+      "val_util_pearson": 0.5481,
+      "mirror_abs_diff_risk": 0.04159,
+      "mirror_abs_diff_util": 0.11422
+    },
+    {
+      "mode": "Conv_Motion",
+      "replicate_idx": 0,
+      "seed": 71203,
+      "checkpoint": "weights_Conv_Motion_rep0.npz",
+      "elapsed_s": 3.718,
+      "best_val_loss": 0.32714,
+      "val_risk_ap": 0.6698,
+      "val_prog_pearson": 0.4355,
+      "val_util_pearson": 0.5287,
+      "mirror_abs_diff_risk": 0.06014,
+      "mirror_abs_diff_util": 0.16662
+    },
+    {
+      "mode": "Full_T4T5",
+      "replicate_idx": 1,
+      "seed": 71204,
+      "checkpoint": "weights_Full_T4T5_rep1.npz",
+      "elapsed_s": 3.923,
+      "best_val_loss": 0.31713,
+      "val_risk_ap": 0.6548,
+      "val_prog_pearson": 0.4582,
+      "val_util_pearson": 0.5586,
+      "mirror_abs_diff_risk": 0.06204,
+      "mirror_abs_diff_util": 0.14763
+    },
+    {
+      "mode": "Dir_Ablated",
+      "replicate_idx": 1,
+      "seed": 71204,
+      "checkpoint": "weights_Dir_Ablated_rep1.npz",
+      "elapsed_s": 3.886,
+      "best_val_loss": 0.31805,
+      "val_risk_ap": 0.6632,
+      "val_prog_pearson": 0.4377,
+      "val_util_pearson": 0.5682,
+      "mirror_abs_diff_risk": 0.04957,
+      "mirror_abs_diff_util": 0.10835
+    },
+    {
+      "mode": "Conv_Motion",
+      "replicate_idx": 1,
+      "seed": 71204,
+      "checkpoint": "weights_Conv_Motion_rep1.npz",
+      "elapsed_s": 3.756,
+      "best_val_loss": 0.32161,
+      "val_risk_ap": 0.6362,
+      "val_prog_pearson": 0.4042,
+      "val_util_pearson": 0.5627,
+      "mirror_abs_diff_risk": 0.06847,
+      "mirror_abs_diff_util": 0.14318
+    },
+    {
+      "mode": "Full_T4T5",
+      "replicate_idx": 2,
+      "seed": 71205,
+      "checkpoint": "weights_Full_T4T5_rep2.npz",
+      "elapsed_s": 3.878,
+      "best_val_loss": 0.33174,
+      "val_risk_ap": 0.6297,
+      "val_prog_pearson": 0.2374,
+      "val_util_pearson": 0.5008,
+      "mirror_abs_diff_risk": 0.05722,
+      "mirror_abs_diff_util": 0.17033
+    },
+    {
+      "mode": "Dir_Ablated",
+      "replicate_idx": 2,
+      "seed": 71205,
+      "checkpoint": "weights_Dir_Ablated_rep2.npz",
+      "elapsed_s": 4.006,
+      "best_val_loss": 0.30802,
+      "val_risk_ap": 0.6578,
+      "val_prog_pearson": 0.3689,
+      "val_util_pearson": 0.5118,
+      "mirror_abs_diff_risk": 0.04063,
+      "mirror_abs_diff_util": 0.13233
+    },
+    {
+      "mode": "Conv_Motion",
+      "replicate_idx": 2,
+      "seed": 71205,
+      "checkpoint": "weights_Conv_Motion_rep2.npz",
+      "elapsed_s": 3.838,
+      "best_val_loss": 0.30114,
+      "val_risk_ap": 0.6851,
+      "val_prog_pearson": 0.2983,
+      "val_util_pearson": 0.4913,
+      "mirror_abs_diff_risk": 0.05863,
+      "mirror_abs_diff_util": 0.17678
+    }
+  ],
+  "by_mode_mean": {
+    "Full_T4T5": {
+      "val_risk_ap_mean": 0.6567,
+      "val_util_pearson_mean": 0.5082,
+      "val_prog_pearson_mean": 0.3731,
+      "mirror_abs_diff_util_mean": 0.16109
+    },
+    "Dir_Ablated": {
+      "val_risk_ap_mean": 0.6616,
+      "val_util_pearson_mean": 0.5427,
+      "val_prog_pearson_mean": 0.4343,
+      "mirror_abs_diff_util_mean": 0.1183
+    },
+    "Conv_Motion": {
+      "val_risk_ap_mean": 0.6637,
+      "val_util_pearson_mean": 0.5276,
+      "val_prog_pearson_mean": 0.3793,
+      "mirror_abs_diff_util_mean": 0.16219
+    }
+  }
+}

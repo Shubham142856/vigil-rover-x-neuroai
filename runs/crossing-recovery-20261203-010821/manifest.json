@@ -1,0 +1,50 @@
+[
+  {
+    "name": "cap_5a_moving_pedestrian",
+    "capability": "goal_across_moving_traffic",
+    "seed": 940500,
+    "base_scene": "corridor_pedestrian",
+    "goal_xy": [
+      1.35,
+      0.0
+    ],
+    "goal_tol_m": 0.22,
+    "horizon": 200,
+    "unreachable": false,
+    "boxes": [],
+    "start_pose": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "strip_dynamics": false,
+    "source_manifest": "capability_suite_manifest",
+    "geometry_key": "470dfd58811d4a46",
+    "is_primary_physical_case": true,
+    "duplicate_geometry_of": null
+  },
+  {
+    "name": "cap_5b_moving_forklift",
+    "capability": "goal_across_moving_traffic",
+    "seed": 940501,
+    "base_scene": "warehouse_forklift_cross",
+    "goal_xy": [
+      1.4,
+      0.0
+    ],
+    "goal_tol_m": 0.22,
+    "horizon": 200,
+    "unreachable": false,
+    "boxes": [],
+    "start_pose": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "strip_dynamics": false,
+    "source_manifest": "capability_suite_manifest",
+    "geometry_key": "fd8a2d1c294773da",
+    "is_primary_physical_case": true,
+    "duplicate_geometry_of": null
+  }
+]

@@ -1,0 +1,102 @@
+[
+  {
+    "scene": "corridor_pedestrian",
+    "seed": 945000,
+    "left": -0.9576463152516022,
+    "still": 0.0,
+    "right": 0.962656100977855,
+    "ordered": true,
+    "correct_signs": true,
+    "identical_endpoints": true
+  },
+  {
+    "scene": "corridor_pedestrian",
+    "seed": 945001,
+    "left": -0.9515332344199153,
+    "still": 0.0,
+    "right": 0.9580246402747629,
+    "ordered": true,
+    "correct_signs": true,
+    "identical_endpoints": true
+  },
+  {
+    "scene": "corridor_pedestrian",
+    "seed": 945002,
+    "left": -0.9500841831670037,
+    "still": 0.0,
+    "right": 0.9608432127373091,
+    "ordered": true,
+    "correct_signs": true,
+    "identical_endpoints": true
+  },
+  {
+    "scene": "corridor_pedestrian",
+    "seed": 945003,
+    "left": -0.9514228808288027,
+    "still": 0.0,
+    "right": 0.9596876294836695,
+    "ordered": true,
+    "correct_signs": true,
+    "identical_endpoints": true
+  },
+  {
+    "scene": "corridor_pedestrian",
+    "seed": 945004,
+    "left": -0.9460027144421107,
+    "still": 0.0,
+    "right": 0.9499833013700624,
+    "ordered": true,
+    "correct_signs": true,
+    "identical_endpoints": true
+  },
+  {
+    "scene": "warehouse_forklift_cross",
+    "seed": 945000,
+    "left": -1.0707594765435318,
+    "still": 0.0,
+    "right": 0.9907132903918633,
+    "ordered": true,
+    "correct_signs": true,
+    "identical_endpoints": true
+  },
+  {
+    "scene": "warehouse_forklift_cross",
+    "seed": 945001,
+    "left": -1.0740581928052713,
+    "still": 0.0,
+    "right": 0.9925530187114279,
+    "ordered": true,
+    "correct_signs": true,
+    "identical_endpoints": true
+  },
+  {
+    "scene": "warehouse_forklift_cross",
+    "seed": 945002,
+    "left": -1.0634126073659942,
+    "still": 0.0,
+    "right": 0.9840132927223971,
+    "ordered": true,
+    "correct_signs": true,
+    "identical_endpoints": true
+  },
+  {
+    "scene": "warehouse_forklift_cross",
+    "seed": 945003,
+    "left": -1.066961145253983,
+    "still": 0.0,
+    "right": 0.9891569468435527,
+    "ordered": true,
+    "correct_signs": true,
+    "identical_endpoints": true
+  },
+  {
+    "scene": "warehouse_forklift_cross",
+    "seed": 945004,
+    "left": -1.078019874268315,
+    "still": 0.0,
+    "right": 0.9963099323873417,
+    "ordered": true,
+    "correct_signs": true,
+    "identical_endpoints": true
+  }
+]

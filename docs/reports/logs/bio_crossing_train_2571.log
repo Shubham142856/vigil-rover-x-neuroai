@@ -1,0 +1,47 @@
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+FINITE_DIFF_CHECK_PASS max_rel_err=2.63e-10
+DATASET: {"dataset_npz": "D:\\rover\\runs\\e4-bio-crossing-20261203-020200\\data\\bio_crossing_dataset.npz", "train_rows": 2006, "val_rows": 1038, "train_risk_rate": 0.1196, "val_risk_rate": 0.1416, "train_families": ["tr_aisle_bay", "tr_pillar_cross", "tr_rack_pass", "tr_static_ctrl", "tr_wide_dock"], "val_families": ["va_alcove_ped", "va_funnel_cross", "va_static_ctrl"]}
+TRAIN_BY_MODE: {
+  "Full_T4T5": {
+    "val_risk_ap_mean": 0.6567,
+    "val_util_pearson_mean": 0.5082,
+    "val_prog_pearson_mean": 0.3731,
+    "mirror_abs_diff_util_mean": 0.16109
+  },
+  "Dir_Ablated": {
+    "val_risk_ap_mean": 0.6616,
+    "val_util_pearson_mean": 0.5427,
+    "val_prog_pearson_mean": 0.4343,
+    "mirror_abs_diff_util_mean": 0.1183
+  },
+  "Conv_Motion": {
+    "val_risk_ap_mean": 0.6637,
+    "val_util_pearson_mean": 0.5276,
+    "val_prog_pearson_mean": 0.3793,
+    "mirror_abs_diff_util_mean": 0.16219
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "cap_2a_distant_open": {
+    "A": {
+      "frames_npz": "replays/cap_2a_distant_open_armA_frames.npz",
+      "trace_json": "replays/cap_2a_distant_open_armA_trace.json",
+      "goal_reached": false,
+      "contacts": 0,
+      "final_dist_to_goal_m": 1.4703,
+      "saved_frames": 120
+    },
+    "D": {
+      "frames_npz": "replays/cap_2a_distant_open_armD_frames.npz",
+      "trace_json": "replays/cap_2a_distant_open_armD_trace.json",
+      "goal_reached": false,
+      "contacts": 0,
+      "final_dist_to_goal_m": 0.4294,
+      "saved_frames": 120
+    }
+  },
+  "cap_3_behind_obstacle": {
+    "A": {
+      "frames_npz": "replays/cap_3_behind_obstacle_armA_frames.npz",
+      "trace_json": "replays/cap_3_behind_obstacle_armA_trace.json",
+      "goal_reached": true,
+      "contacts": 0,
+      "final_dist_to_goal_m": 0.2156,
+      "saved_frames": 65
+    },
+    "D": {
+      "frames_npz": "replays/cap_3_behind_obstacle_armD_frames.npz",
+      "trace_json": "replays/cap_3_behind_obstacle_armD_trace.json",
+      "goal_reached": true,
+      "contacts": 0,
+      "final_dist_to_goal_m": 0.2143,
+      "saved_frames": 57
+    }
+  },
+  "novel_gray_slalom_oblique": {
+    "A": {
+      "frames_npz": "replays/novel_gray_slalom_oblique_armA_frames.npz",
+      "trace_json": "replays/novel_gray_slalom_oblique_armA_trace.json",
+      "goal_reached": false,
+      "contacts": 0,
+      "final_dist_to_goal_m": 0.5948,
+      "saved_frames": 120
+    },
+    "D": {
+      "frames_npz": "replays/novel_gray_slalom_oblique_armD_frames.npz",
+      "trace_json": "replays/novel_gray_slalom_oblique_armD_trace.json",
+      "goal_reached": true,
+      "contacts": 0,
+      "final_dist_to_goal_m": 0.2162,
+      "saved_frames": 79
+    }
+  },
+  "cap_5a_moving_pedestrian": {
+    "A": {
+      "frames_npz": "replays/cap_5a_moving_pedestrian_armA_frames.npz",
+      "trace_json": "replays/cap_5a_moving_pedestrian_armA_trace.json",
+      "goal_reached": false,
+      "contacts": 2,
+      "final_dist_to_goal_m": 0.3115,
+      "saved_frames": 100
+    },
+    "D": {
+      "frames_npz": "replays/cap_5a_moving_pedestrian_armD_frames.npz",
+      "trace_json": "replays/cap_5a_moving_pedestrian_armD_trace.json",
+      "goal_reached": false,
+      "contacts": 1,
+      "final_dist_to_goal_m": 0.8553,
+      "saved_frames": 100
+    }
+  },
+  "cap_corridor_narrow_static": {
+    "A": {
+      "frames_npz": "replays/cap_corridor_narrow_static_armA_frames.npz",
+      "trace_json": "replays/cap_corridor_narrow_static_armA_trace.json",
+      "goal_reached": false,
+      "contacts": 0,
+      "final_dist_to_goal_m": 0.8826,
+      "saved_frames": 100
+    },
+    "D": {
+      "frames_npz": "replays/cap_corridor_narrow_static_armD_frames.npz",
+      "trace_json": "replays/cap_corridor_narrow_static_armD_trace.json",
+      "goal_reached": false,
+      "contacts": 0,
+      "final_dist_to_goal_m": 0.9067,
+      "saved_frames": 100
+    }
+  },
+  "cap_6_blocked_unreachable": {
+    "A": {
+      "frames_npz": "replays/cap_6_blocked_unreachable_armA_frames.npz",
+      "trace_json": "replays/cap_6_blocked_unreachable_armA_trace.json",
+      "goal_reached": false,
+      "contacts": 0,
+      "final_dist_to_goal_m": 0.915,
+      "saved_frames": 90
+    },
+    "D": {
+      "frames_npz": "replays/cap_6_blocked_unreachable_armD_frames.npz",
+      "trace_json": "replays/cap_6_blocked_unreachable_armD_trace.json",
+      "goal_reached": false,
+      "contacts": 0,
+      "final_dist_to_goal_m": 0.9012,
+      "saved_frames": 90
+    }
+  }
+}

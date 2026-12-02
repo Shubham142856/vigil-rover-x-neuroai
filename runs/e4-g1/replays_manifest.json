@@ -1,0 +1,56 @@
+[
+  {
+    "tag": "priority_912104_C_spin_vs_prefix_orig",
+    "seed": 912104,
+    "variant": "left_open_right_blocked",
+    "model": "C_explicit_voi",
+    "goal": false,
+    "collisions": 0,
+    "ticks": 200
+  },
+  {
+    "tag": "priority_912104_C_spin_vs_prefix_counterfactual_handoff",
+    "seed": 912104,
+    "variant": "left_open_right_blocked",
+    "model": "C_explicit_voi",
+    "goal": true,
+    "collisions": 0,
+    "ticks": 142
+  },
+  {
+    "tag": "cross_ctrl_912001_E_vs_F_conv_orig",
+    "seed": 912001,
+    "variant": "right_open_left_blocked",
+    "model": "E_learned_relational",
+    "goal": false,
+    "collisions": 0,
+    "ticks": 200
+  },
+  {
+    "tag": "cross_ctrl_912001_E_vs_F_conv_counterfactual_handoff",
+    "seed": 912001,
+    "variant": "right_open_left_blocked",
+    "model": "E_learned_relational",
+    "goal": true,
+    "collisions": 0,
+    "ticks": 191
+  },
+  {
+    "tag": "cross_ctrl_912104_C_vs_A_frozen_orig",
+    "seed": 912104,
+    "variant": "right_open_left_blocked",
+    "model": "C_explicit_voi",
+    "goal": false,
+    "collisions": 0,
+    "ticks": 200
+  },
+  {
+    "tag": "cross_ctrl_912104_C_vs_A_frozen_counterfactual_handoff",
+    "seed": 912104,
+    "variant": "right_open_left_blocked",
+    "model": "C_explicit_voi",
+    "goal": true,
+    "collisions": 0,
+    "ticks": 129
+  }
+]

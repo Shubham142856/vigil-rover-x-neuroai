@@ -1,0 +1,22 @@
+{
+  "turn_ticks": [
+    8,
+    14
+  ],
+  "forward_ticks": [
+    22,
+    38
+  ],
+  "grid_m": 0.04,
+  "grid_margin_m": [
+    0.11,
+    0.15
+  ],
+  "grid_bounds": [
+    -0.8,
+    2.8,
+    -1.5,
+    1.5
+  ],
+  "tracking_tolerance_rad": 0.105
+}

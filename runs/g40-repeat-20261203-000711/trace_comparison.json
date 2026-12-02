@@ -1,0 +1,106 @@
+{
+  "cap_1_nearby_open_A_orig_orig.json.gz": {
+    "ticks": 57,
+    "matches_all_logged_fields": true
+  },
+  "cap_1_nearby_open_C_ext_orig.json.gz": {
+    "ticks": 57,
+    "matches_all_logged_fields": true
+  },
+  "cap_2a_distant_open_A_orig_orig.json.gz": {
+    "ticks": 240,
+    "matches_all_logged_fields": true
+  },
+  "cap_2a_distant_open_C_ext_orig.json.gz": {
+    "ticks": 240,
+    "matches_all_logged_fields": true
+  },
+  "cap_2b_distant_obstructed_A_orig_orig.json.gz": {
+    "ticks": 240,
+    "matches_all_logged_fields": true
+  },
+  "cap_2b_distant_obstructed_C_ext_orig.json.gz": {
+    "ticks": 240,
+    "matches_all_logged_fields": true
+  },
+  "cap_3_behind_obstacle_A_orig_orig.json.gz": {
+    "ticks": 109,
+    "matches_all_logged_fields": true
+  },
+  "cap_3_behind_obstacle_C_ext_orig.json.gz": {
+    "ticks": 129,
+    "matches_all_logged_fields": true
+  },
+  "cap_4_beyond_dead_end_A_orig_orig.json.gz": {
+    "ticks": 240,
+    "matches_all_logged_fields": true
+  },
+  "cap_4_beyond_dead_end_C_ext_orig.json.gz": {
+    "ticks": 240,
+    "matches_all_logged_fields": true
+  },
+  "cap_5a_moving_pedestrian_A_orig_orig.json.gz": {
+    "ticks": 200,
+    "matches_all_logged_fields": true
+  },
+  "cap_5a_moving_pedestrian_C_ext_orig.json.gz": {
+    "ticks": 200,
+    "matches_all_logged_fields": true
+  },
+  "cap_5b_moving_forklift_A_orig_orig.json.gz": {
+    "ticks": 200,
+    "matches_all_logged_fields": true
+  },
+  "cap_5b_moving_forklift_C_ext_orig.json.gz": {
+    "ticks": 200,
+    "matches_all_logged_fields": true
+  },
+  "cap_6_blocked_unreachable_A_orig_orig.json.gz": {
+    "ticks": 180,
+    "matches_all_logged_fields": true
+  },
+  "cap_6_blocked_unreachable_C_ext_orig.json.gz": {
+    "ticks": 180,
+    "matches_all_logged_fields": true
+  },
+  "far_goal_baseline_map.json.gz": {
+    "ticks": 240,
+    "matches_all_logged_fields": true
+  },
+  "far_goal_extended_map.json.gz": {
+    "ticks": 240,
+    "matches_all_logged_fields": true
+  },
+  "novel_far_goal_out_of_map_A_orig_orig.json.gz": {
+    "ticks": 240,
+    "matches_all_logged_fields": true
+  },
+  "novel_far_goal_out_of_map_C_ext_orig.json.gz": {
+    "ticks": 240,
+    "matches_all_logged_fields": true
+  },
+  "novel_gray_slalom_oblique_A_orig_orig.json.gz": {
+    "ticks": 240,
+    "matches_all_logged_fields": true
+  },
+  "novel_gray_slalom_oblique_C_ext_orig.json.gz": {
+    "ticks": 240,
+    "matches_all_logged_fields": true
+  },
+  "novel_pillar_field_A_orig_orig.json.gz": {
+    "ticks": 230,
+    "matches_all_logged_fields": true
+  },
+  "novel_pillar_field_C_ext_orig.json.gz": {
+    "ticks": 230,
+    "matches_all_logged_fields": true
+  },
+  "novel_u_pocket_A_orig_orig.json.gz": {
+    "ticks": 240,
+    "matches_all_logged_fields": true
+  },
+  "novel_u_pocket_C_ext_orig.json.gz": {
+    "ticks": 240,
+    "matches_all_logged_fields": true
+  }
+}

@@ -1,3 +1,5 @@
+> **Corrected ordinary-camera leaderboard.** The historical ordinary-run scores below used stale RGB after first reveal. See the [E.4-G0 native-delivery reevaluation](../e4-g0-corrected/REPORT.md) for verified replacement scores on the same development episodes.
+
 # VIGIL Rover X — Phase E.3 Technical & Scientific Report
 
 ## 1. Executive Summary
@@ -116,3 +118,4 @@ Saved synchronized PyBullet RGB frames (`96x128x3` `.npz`), occupancy beliefs, `
 - `variable_baffle_gate_912000_actual` (`goal=True, coll=0, 82 frames`) vs `sustained_withheld` (`goal=False, coll=0, 100 frames`)
 - `alcove_junction_912100_actual` (`goal=False, coll=0, 100 frames`) vs `sustained_withheld` (`goal=False, coll=1, 100 frames`)
 - `moving_occluded_hazard_912200_actual` (`goal=False, coll=0, 100 frames`) vs `sustained_withheld` (`goal=False, coll=0, 100 frames`)
+

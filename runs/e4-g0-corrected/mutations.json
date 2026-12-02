@@ -1,0 +1,27 @@
+{
+  "original_cached_delivery": {
+    "detected": true,
+    "test": "ObservationDeliveryTests.test_new_captures_after_reveal_reach_monitor",
+    "output": "pybullet build time: Nov 21 2026 21:40:03\nF\n======================================================================\nFAIL: test_new_captures_after_reveal_reach_monitor (test_e4_delivery.ObservationDeliveryTests.test_new_captures_after_reveal_reach_monitor)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"D:\\rover\\VIGIL_NEURO_FINAL\\test_e4_delivery.py\", line 17, in test_new_captures_after_reveal_reach_monitor\n    self.assertEqual(ordinary[\"wrong_fresh\"], 0)\nAssertionError: 9 != 0\n\n----------------------------------------------------------------------\nRan 1 test in 1.432s\n\nFAILED (failures=1)\n"
+  },
+  "false_capture_identity": {
+    "detected": true,
+    "test": "ObservationDeliveryTests.test_new_captures_after_reveal_reach_monitor",
+    "output": "pybullet build time: Nov 21 2026 21:40:03\nF\n======================================================================\nFAIL: test_new_captures_after_reveal_reach_monitor (test_e4_delivery.ObservationDeliveryTests.test_new_captures_after_reveal_reach_monitor)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"D:\\rover\\VIGIL_NEURO_FINAL\\test_e4_delivery.py\", line 18, in test_new_captures_after_reveal_reach_monitor\n    self.assertTrue(all(r[\"capture\"] == r[\"native_capture\"] for r in ordinary[\"records\"]))\nAssertionError: False is not true\n\n----------------------------------------------------------------------\nRan 1 test in 1.611s\n\nFAILED (failures=1)\n"
+  },
+  "unbounded_mask": {
+    "detected": true,
+    "test": "InterventionTests.test_mask_sham_duplicate_and_restoration",
+    "output": "pybullet build time: Nov 21 2026 21:40:03\nF\n======================================================================\nFAIL: test_mask_sham_duplicate_and_restoration (test_e4_delivery.InterventionTests.test_mask_sham_duplicate_and_restoration)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"D:\\rover\\VIGIL_NEURO_FINAL\\test_e4_delivery.py\", line 43, in test_mask_sham_duplicate_and_restoration\n    self.assertEqual(bool(np.any(edit.deliver(next_obs)[\"rgb\"]!=rgb)),arm==\"sustained_withheld\")\nAssertionError: True != False\n\n----------------------------------------------------------------------\nRan 1 test in 0.002s\n\nFAILED (failures=1)\n"
+  },
+  "progress_as_reveal": {
+    "detected": true,
+    "test": "InterventionTests.test_progress_alone_cannot_credit_reveal",
+    "output": "pybullet build time: Nov 21 2026 21:40:03\nF\n======================================================================\nFAIL: test_progress_alone_cannot_credit_reveal (test_e4_delivery.InterventionTests.test_progress_alone_cannot_credit_reveal)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"D:\\rover\\VIGIL_NEURO_FINAL\\test_e4_delivery.py\", line 88, in test_progress_alone_cannot_credit_reveal\n    self.assertFalse(result[\"observed_reveal\"])\nAssertionError: True is not false\n\n----------------------------------------------------------------------\nRan 1 test in 1.628s\n\nFAILED (failures=1)\n"
+  },
+  "aliased_snapshot": {
+    "detected": true,
+    "test": "InterventionTests.test_mask_sham_duplicate_and_restoration",
+    "output": "pybullet build time: Nov 21 2026 21:40:03\nF\n======================================================================\nFAIL: test_mask_sham_duplicate_and_restoration (test_e4_delivery.InterventionTests.test_mask_sham_duplicate_and_restoration)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"D:\\rover\\VIGIL_NEURO_FINAL\\test_e4_delivery.py\", line 44, in test_mask_sham_duplicate_and_restoration\n    self.assertTrue(np.array_equal(snapshot.deliver(obs)[\"rgb\"],image))\nAssertionError: False is not true\n\n----------------------------------------------------------------------\nRan 1 test in 0.002s\n\nFAILED (failures=1)\n"
+  }
+}

@@ -1,0 +1,102 @@
+diff --git a/VIGIL_NEURO_FINAL/p712_phase_e3_eval.py b/VIGIL_NEURO_FINAL/p712_phase_e3_eval.py
+index 309f6c7..8275e33 100644
+--- a/VIGIL_NEURO_FINAL/p712_phase_e3_eval.py
++++ b/VIGIL_NEURO_FINAL/p712_phase_e3_eval.py
+@@ -96,6 +96,41 @@ def _load_models(out_dir: Path) -> dict:
+     }
+ 
+ 
++class CameraIntervention:
++    """State of an explicit visual manipulation; ordinary sensor delivery bypasses it."""
++    def __init__(self, arm):
++        self.arm = arm
++        self.capture = None
++        self.image = None
++        self.center = self.growth = 0.0
++
++    def capture_image(self, obs, mask, background, first_reveal):
++        image = obs["rgb"].copy()
++        if mask.any() and (first_reveal or self.arm == "sustained_withheld"):
++            if self.arm in ("withheld", "sustained_withheld"):
++                image[mask] = background[mask]
++            elif self.arm == "sham":
++                yy, xx = np.nonzero(mask)
++                for shift in range(image.shape[1]):
++                    dest = (xx + 56 + shift) % image.shape[1]
++                    if not mask[yy, dest].any():
++                        break
++                else:
++                    raise ValueError("No disjoint sham region")
++                delta = image[mask].astype(int) - background[mask].astype(int)
++                image[yy, dest] = np.clip(image[yy, dest].astype(int) + delta, 0, 255)
++        ctr = image[:, 44:84].astype(float)
++        center = float(np.mean(ctr[:, :, 0] > 1.7 * np.maximum(1.0, ctr[:, :, 1])))
++        self.growth, self.center = center - self.center, center
++        self.capture, self.image = obs["capture_s"], image
++
++    def deliver(self, obs):
++        if not obs["frame_valid"] or self.image is None or obs["capture_s"] != self.capture:
++            return obs
++        return dict(obs, rgb=self.image.copy(), brightness=float(self.image.mean()/255),
++                    contrast=float(self.image.std()/255), obstacle_center=self.center, looming_center=self.growth)
++
++
+ def _run_episode(
+     model_name: str,
+     spec: dict,
+@@ -173,9 +208,7 @@ def _run_episode(
+ 
+         goal_xy = tuple(sim.goal_xy)
+         last_obs_cap = None
+-        delivered_rgb = None
+-        prior_rgb = None
+-        prev_center = center = growth = 0.0
++        edit = CameraIntervention(cf_arm) if cf_arm in ("withheld", "sustained_withheld", "sham") else None
+ 
+         for t in range(horizon):
+             t0 = perf_counter()
+@@ -198,38 +231,15 @@ def _run_episode(
+                 if hidden_px > 0 and first_reveal_tick is None:
+                     first_reveal_tick = t
+ 
+-                rgb_use = obs["rgb"].copy()
+-                prior_rgb = delivered_rgb
+-                if first_reveal_tick is not None and cf_arm in ("withheld", "sustained_withheld", "sham"):
+-                    do_edit = (t == first_reveal_tick) or (cf_arm == "sustained_withheld" and hidden_px > 0)
+-                    if do_edit and hidden_px > 0:
+-                        if cf_arm in ("withheld", "sustained_withheld"):
+-                            rgb_use[mask] = bg_rgb[mask]
+-                        elif cf_arm == "sham":
+-                            # Sham control: leave real hidden pixels withheld AND transplant equal-count perturbation
+-                            # to an unrelated non-gate image location (strictly separated control!)
+-                            yy, xx = np.nonzero(mask)
+-                            delta = obs["rgb"][mask].astype(np.int32) - bg_rgb[mask].astype(np.int32)
+-                            rgb_use[mask] = bg_rgb[mask]
+-                            dest_x = (xx + 56) % 128
+-                            rgb_use[yy, dest_x] = np.clip(rgb_use[yy, dest_x].astype(np.int32) + delta, 0, 255).astype(np.uint8)
+-                delivered_rgb = rgb_use
+                 last_obs_cap = obs["capture_s"]
+-                ctr = delivered_rgb[:, 44:84].astype(float)
+-                prev_center = center
+-                center = float(np.mean(ctr[:, :, 0] > 1.7 * np.maximum(1.0, ctr[:, :, 1])))
+-                growth = center - prev_center
+-
+-            if delivered_rgb is not None:
+-                obs = dict(
+-                    obs, rgb=delivered_rgb.copy(),
+-                    brightness=float(delivered_rgb.mean() / 255.0),
+-                    contrast=float(delivered_rgb.std() / 255.0),
+-                    obstacle_center=center, looming_center=growth,
+-                )
++                if edit is not None:
++                    edit.capture_image(obs, mask, bg_rgb, t == first_reveal_tick)
++
++            if edit is not None:
++                obs = edit.deliver(obs)
+             if first_reveal_tick is not None and cf_arm not in ("withheld", "sustained_withheld", "sham"):
+                 revealed = True
+-            elif first_reveal_tick is not None and cf_arm in ("withheld",) and t > first_reveal_tick + 1 and hidden_px > 0:
++            elif first_reveal_tick is not None and cf_arm in ("withheld", "sham") and hidden_px > 0 and (cf_arm == "sham" or t > first_reveal_tick + 1):
+                 revealed = True
+ 
+             irep = mon.step(obs, imu_enabled=True)
