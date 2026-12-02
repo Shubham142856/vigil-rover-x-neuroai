@@ -103,6 +103,7 @@ def _run_episode(
     deadline_ms: Optional[float] = None,
     record_replay: bool = False,
     cf_arm: Optional[str] = None,
+    map_probe=None,
 ) -> dict:
     """Execute one Phase E.3 episode (or counterfactual replay from first-reveal state)."""
     horizon = int(spec.get("horizon", 200))
@@ -243,6 +244,8 @@ def _run_episode(
                 res_motion_cols=vo.get("col_flow"), action_cmd=prev,
             )
             occ.update(obs, prev, s2, irep, compute_metrics=False)
+            if map_probe is not None:
+                occ = map_probe(t, occ, acts, sim.pose())
             ipm = estimate_ground_contact_clearance(obs["rgb"], pitch_rad=occ.pitch_rad) if irep.camera_healthy else {
                 "obstacle_detected": False, "ipm_reliable": False, "estimated_clearance_m": 4.0,
             }
