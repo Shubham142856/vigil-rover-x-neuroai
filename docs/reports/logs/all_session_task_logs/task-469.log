@@ -1,0 +1,96 @@
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+{
+  "out": "D:\\rover\\runs\\p712-transfer-diagnosis\\dev_v2_audit.json",
+  "calibration_reconciliation": {
+    "cal_npz_ticks": [
+      8,
+      16,
+      24,
+      32,
+      40,
+      48,
+      56
+    ],
+    "cal_npz_contacts": 0,
+    "closed_loop_120t_sensor_only_collisions": 10,
+    "closed_loop_120t_episodes_with_collision": 10,
+    "seed_871068_p712_first_collision_tick": 108
+  },
+  "prior_split_overlap": {
+    "train": {
+      "shared_episodes": [],
+      "shared_histories": 0
+    },
+    "validation": {
+      "shared_episodes": [],
+      "shared_histories": 0
+    },
+    "calibration": {
+      "shared_episodes": [],
+      "shared_histories": 0
+    }
+  },
+  "by_scenario": {
+    "warehouse_forklift_cross": {
+      "episodes": 12,
+      "decisions": 84,
+      "rows": 420,
+      "full_states": {
+        "all_contact_free": 34,
+        "mixed": 15,
+        "all_contact": 35
+      },
+      "within_budget_states": {
+        "all_contact_free": 37,
+        "mixed": 14,
+        "all_contact": 33
+      },
+      "mixed_distinct_episodes_full": 8,
+      "mixed_episode_ids_full": [
+        872000,
+        872002,
+        872004,
+        872005,
+        872007,
+        872008,
+        872009,
+        872011
+      ],
+      "mixed_distinct_episodes_budget": 8,
+      "contacts_full": 210,
+      "contacts_within_budget": 199,
+      "contacts_at_start": 25,
+      "rows_exceeding_budget": 300
+    },
+    "looming_post": {
+      "episodes": 12,
+      "decisions": 72,
+      "rows": 360,
+      "full_states": {
+        "all_contact_free": 70,
+        "mixed": 2
+      },
+      "within_budget_states": {
+        "all_contact_free": 70,
+        "mixed": 2
+      },
+      "mixed_distinct_episodes_full": 1,
+      "mixed_episode_ids_full": [
+        872023
+      ],
+      "mixed_distinct_episodes_budget": 1,
+      "contacts_full": 2,
+      "contacts_within_budget": 2,
+      "contacts_at_start": 0,
+      "rows_exceeding_budget": 300
+    }
+  },
+  "elapsed_s": 51.875
+}
+DEV_V2_COLLECT_EXIT=0

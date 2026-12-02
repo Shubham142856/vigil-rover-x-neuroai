@@ -1,0 +1,152 @@
+{
+    "version":  "26.51120.50957",
+    "targetPlatform":  "alpine-arm64",
+    "allTargetPlatformCompatible":  null,
+    "dependencies":  [
+
+                     ],
+    "bundledExtensions":  [
+                              {
+                                  "extension":  "codex-audio",
+                                  "namespace":  "openai",
+                                  "url":  "https://open-vsx.org/api/openai/codex-audio"
+                              }
+                          ],
+    "files":  {
+                  "download":  "https://open-vsx.org/api/openai/chatgpt/alpine-arm64/26.51120.50957/file/openai.chatgpt-26.51120.50957@alpine-arm64.vsix",
+                  "signature":  "https://open-vsx.org/api/openai/chatgpt/alpine-arm64/26.51120.50957/file/openai.chatgpt-26.51120.50957@alpine-arm64.sigzip",
+                  "manifest":  "https://open-vsx.org/api/openai/chatgpt/alpine-arm64/26.51120.50957/file/package.json",
+                  "readme":  "https://open-vsx.org/api/openai/chatgpt/alpine-arm64/26.51120.50957/file/readme.md",
+                  "license":  "https://open-vsx.org/api/openai/chatgpt/alpine-arm64/26.51120.50957/file/LICENSE.md",
+                  "icon":  "https://open-vsx.org/api/openai/chatgpt/alpine-arm64/26.51120.50957/file/blossom.dark.png",
+                  "vsixmanifest":  "https://open-vsx.org/api/openai/chatgpt/alpine-arm64/26.51120.50957/file/extension.vsixmanifest",
+                  "sha256":  "https://open-vsx.org/api/openai/chatgpt/alpine-arm64/26.51120.50957/file/openai.chatgpt-26.51120.50957@alpine-arm64.sha256",
+                  "publicKey":  "https://open-vsx.org/api/-/public-key/14ccb407-4e79-41ed-be5a-6d608325c45a"
+              }
+}
+--- engines ---
+{
+    "vscode":  "^1.96.2"
+}
+--- recent sharedprocess.log (20261201T225210) ---
+    at of.installExtensions (file:///c:/Users/shiva/AppData/Local/Programs/Antigravity%20IDE/resources/app/out/vs/code/electron-utility/sharedProcess/sharedProcessMain.js:76:12770)
+    at async of.installGalleryExtensions (file:///c:/Users/shiva/AppData/Local/Programs/Antigravity%20IDE/resources/app/out/vs/code/electron-utility/sharedProcess/sharedProcessMain.js:76:3360)
+    at async of.installFromGallery (file:///c:/Users/shiva/AppData/Local/Programs/Antigravity%20IDE/resources/app/out/vs/code/electron-utility/sharedProcess/sharedProcessMain.js:76:2507)
+2026-12-01 22:56:53.444 [info] Getting Manifest... openai.chatgpt
+2026-12-01 22:56:53.852 [info] Installing extension: openai.chatgpt {"isMachineScoped":false,"installPreReleaseVersion":false,"pinned":false,"profileLocation":{"$mid":1,"external":"vscode-userdata:/c%3A/Users/shiva/.antigravity-ide/extensions/extensions.json","path":"/c:/Users/shiva/.antigravity-ide/extensions/extensions.json","scheme":"vscode-userdata"},"isApplicationScoped":false,"productVersion":{"version":"1.107.0","date":"2026-11-19T00:10:16.000Z"}}
+2026-12-01 22:56:54.200 [info] Getting Manifest... openai.codex-audio
+2026-12-01 22:57:41.274 [info] Extracted extension to file:///c%3A/Users/shiva/.antigravity-ide/extensions/vscodevim.vim-1.33.1-universal: vscodevim.vim
+2026-12-01 22:57:41.286 [info] Renamed to c:\Users\shiva\.antigravity-ide\extensions\vscodevim.vim-1.33.1-universal
+2026-12-01 22:57:41.323 [info] Marked extension as removed vscodevim.vim-1.33.0-universal
+2026-12-01 22:57:41.366 [info] Extension installed successfully: vscodevim.vim vscode-userdata:/c%3A/Users/shiva/.antigravity-ide/extensions/extensions.json
+2026-12-01 22:57:41.367 [error] [uncaught exception in sharedProcess]: Cannot read properties of undefined (reading 'fireEvent'): TypeError: Cannot read properties of undefined (reading 'fireEvent')
+    at ec.value (file:///c:/Users/shiva/AppData/Local/Programs/Antigravity%20IDE/resources/app/out/vs/code/electron-utility/sharedProcess/sharedProcessMain.js:76:75054)
+    at $._deliver (file:///c:/Users/shiva/AppData/Local/Programs/Antigravity%20IDE/resources/app/out/vs/code/electron-utility/sharedProcess/sharedProcessMain.js:28:2894)
+    at $._deliverQueue (file:///c:/Users/shiva/AppData/Local/Programs/Antigravity%20IDE/resources/app/out/vs/code/electron-utility/sharedProcess/sharedProcessMain.js:28:2985)
+    at $.fire (file:///c:/Users/shiva/AppData/Local/Programs/Antigravity%20IDE/resources/app/out/vs/code/electron-utility/sharedProcess/sharedProcessMain.js:28:3321)
+    at of.installExtensions (file:///c:/Users/shiva/AppData/Local/Programs/Antigravity%20IDE/resources/app/out/vs/code/electron-utility/sharedProcess/sharedProcessMain.js:76:12770)
+    at async of.installGalleryExtensions (file:///c:/Users/shiva/AppData/Local/Programs/Antigravity%20IDE/resources/app/out/vs/code/electron-utility/sharedProcess/sharedProcessMain.js:76:3360)
+    at async of.installFromGallery (file:///c:/Users/shiva/AppData/Local/Programs/Antigravity%20IDE/resources/app/out/vs/code/electron-utility/sharedProcess/sharedProcessMain.js:76:2507)
+2026-12-01 22:58:14.642 [warning] Failed downloading vsix. Unable to write file 'c:\Users\shiva\AppData\Roaming\Antigravity IDE\CachedExtensionVSIXs\.f462fad2-525d-4a42-9889-ca22aea40916' (Error: net::ERR_CONNECTION_RESET). Retry again... meta.pyrefly
+2026-12-01 22:58:14.643 [warning] Failed downloading vsix. Unable to write file 'c:\Users\shiva\AppData\Roaming\Antigravity IDE\CachedExtensionVSIXs\.83d416a9-b7b0-447f-8a4d-5342f1fb8275' (Error: net::ERR_CONNECTION_RESET). Retry again... anthropic.claude-code
+2026-12-01 22:58:14.644 [warning] Failed downloading vsix. Unable to write file 'c:\Users\shiva\AppData\Roaming\Antigravity IDE\CachedExtensionVSIXs\.513bf836-74c2-4758-9b1e-8e72eb4649aa' (Error: net::ERR_CONNECTION_RESET). Retry again... devsense.profiler-php-vscode
+2026-12-01 22:58:14.644 [warning] Failed downloading vsix. Unable to write file 'c:\Users\shiva\AppData\Roaming\Antigravity IDE\CachedExtensionVSIXs\.e5b8521a-cbf3-489a-a1f5-594c74cbfa97' (Error: net::ERR_CONNECTION_RESET). Retry again... devsense.phptools-vscode
+2026-12-01 22:58:18.241 [info] Extracted extension to file:///c%3A/Users/shiva/.antigravity-ide/extensions/devsense.profiler-php-vscode-1.76.19596-universal: devsense.profiler-php-vscode
+2026-12-01 22:58:18.250 [info] Renamed to c:\Users\shiva\.antigravity-ide\extensions\devsense.profiler-php-vscode-1.76.19596-universal
+2026-12-01 22:58:18.289 [info] Marked extension as removed devsense.profiler-php-vscode-1.76.19579-universal
+2026-12-01 22:58:18.316 [info] Extension installed successfully: devsense.profiler-php-vscode vscode-userdata:/c%3A/Users/shiva/.antigravity-ide/extensions/extensions.json
+2026-12-01 22:58:18.316 [error] [uncaught exception in sharedProcess]: Cannot read properties of undefined (reading 'fireEvent'): TypeError: Cannot read properties of undefined (reading 'fireEvent')
+    at ec.value (file:///c:/Users/shiva/AppData/Local/Programs/Antigravity%20IDE/resources/app/out/vs/code/electron-utility/sharedProcess/sharedProcessMain.js:76:75054)
+    at $._deliver (file:///c:/Users/shiva/AppData/Local/Programs/Antigravity%20IDE/resources/app/out/vs/code/electron-utility/sharedProcess/sharedProcessMain.js:28:2894)
+    at $._deliverQueue (file:///c:/Users/shiva/AppData/Local/Programs/Antigravity%20IDE/resources/app/out/vs/code/electron-utility/sharedProcess/sharedProcessMain.js:28:2985)
+    at $.fire (file:///c:/Users/shiva/AppData/Local/Programs/Antigravity%20IDE/resources/app/out/vs/code/electron-utility/sharedProcess/sharedProcessMain.js:28:3321)
+    at of.installExtensions (file:///c:/Users/shiva/AppData/Local/Programs/Antigravity%20IDE/resources/app/out/vs/code/electron-utility/sharedProcess/sharedProcessMain.js:76:12770)
+    at async of.installGalleryExtensions (file:///c:/Users/shiva/AppData/Local/Programs/Antigravity%20IDE/resources/app/out/vs/code/electron-utility/sharedProcess/sharedProcessMain.js:76:3360)
+    at async of.installFromGallery (file:///c:/Users/shiva/AppData/Local/Programs/Antigravity%20IDE/resources/app/out/vs/code/electron-utility/sharedProcess/sharedProcessMain.js:76:2507)
+2026-12-01 23:00:14.347 [info] Extracted extension to file:///c%3A/Users/shiva/.antigravity-ide/extensions/meta.pyrefly-1.5.1-win32-x64: meta.pyrefly
+2026-12-01 23:00:14.359 [info] Renamed to c:\Users\shiva\.antigravity-ide\extensions\meta.pyrefly-1.5.1-win32-x64
+2026-12-01 23:00:14.391 [info] Marked extension as removed meta.pyrefly-1.5.0-win32-x64
+2026-12-01 23:00:14.430 [info] Extension installed successfully: meta.pyrefly vscode-userdata:/c%3A/Users/shiva/.antigravity-ide/extensions/extensions.json
+2026-12-01 23:00:14.430 [error] [uncaught exception in sharedProcess]: Cannot read properties of undefined (reading 'fireEvent'): TypeError: Cannot read properties of undefined (reading 'fireEvent')
+    at ec.value (file:///c:/Users/shiva/AppData/Local/Programs/Antigravity%20IDE/resources/app/out/vs/code/electron-utility/sharedProcess/sharedProcessMain.js:76:75054)
+    at $._deliver (file:///c:/Users/shiva/AppData/Local/Programs/Antigravity%20IDE/resources/app/out/vs/code/electron-utility/sharedProcess/sharedProcessMain.js:28:2894)
+    at $._deliverQueue (file:///c:/Users/shiva/AppData/Local/Programs/Antigravity%20IDE/resources/app/out/vs/code/electron-utility/sharedProcess/sharedProcessMain.js:28:2985)
+    at $.fire (file:///c:/Users/shiva/AppData/Local/Programs/Antigravity%20IDE/resources/app/out/vs/code/electron-utility/sharedProcess/sharedProcessMain.js:28:3321)
+    at of.installExtensions (file:///c:/Users/shiva/AppData/Local/Programs/Antigravity%20IDE/resources/app/out/vs/code/electron-utility/sharedProcess/sharedProcessMain.js:76:12770)
+    at async of.installGalleryExtensions (file:///c:/Users/shiva/AppData/Local/Programs/Antigravity%20IDE/resources/app/out/vs/code/electron-utility/sharedProcess/sharedProcessMain.js:76:3360)
+    at async of.installFromGallery (file:///c:/Users/shiva/AppData/Local/Programs/Antigravity%20IDE/resources/app/out/vs/code/electron-utility/sharedProcess/sharedProcessMain.js:76:2507)
+2026-12-01 23:01:52.177 [info] Extracted extension to file:///c%3A/Users/shiva/.antigravity-ide/extensions/devsense.phptools-vscode-1.76.19596-win32-x64: devsense.phptools-vscode
+2026-12-01 23:01:52.189 [info] Renamed to c:\Users\shiva\.antigravity-ide\extensions\devsense.phptools-vscode-1.76.19596-win32-x64
+2026-12-01 23:01:52.230 [info] Marked extension as removed devsense.phptools-vscode-1.76.19579-win32-x64
+2026-12-01 23:01:52.261 [info] Extension installed successfully: devsense.phptools-vscode vscode-userdata:/c%3A/Users/shiva/.antigravity-ide/extensions/extensions.json
+2026-12-01 23:01:52.261 [error] [uncaught exception in sharedProcess]: Cannot read properties of undefined (reading 'fireEvent'): TypeError: Cannot read properties of undefined (reading 'fireEvent')
+    at ec.value (file:///c:/Users/shiva/AppData/Local/Programs/Antigravity%20IDE/resources/app/out/vs/code/electron-utility/sharedProcess/sharedProcessMain.js:76:75054)
+    at $._deliver (file:///c:/Users/shiva/AppData/Local/Programs/Antigravity%20IDE/resources/app/out/vs/code/electron-utility/sharedProcess/sharedProcessMain.js:28:2894)
+    at $._deliverQueue (file:///c:/Users/shiva/AppData/Local/Programs/Antigravity%20IDE/resources/app/out/vs/code/electron-utility/sharedProcess/sharedProcessMain.js:28:2985)
+    at $.fire (file:///c:/Users/shiva/AppData/Local/Programs/Antigravity%20IDE/resources/app/out/vs/code/electron-utility/sharedProcess/sharedProcessMain.js:28:3321)
+    at of.installExtensions (file:///c:/Users/shiva/AppData/Local/Programs/Antigravity%20IDE/resources/app/out/vs/code/electron-utility/sharedProcess/sharedProcessMain.js:76:12770)
+    at async of.installGalleryExtensions (file:///c:/Users/shiva/AppData/Local/Programs/Antigravity%20IDE/resources/app/out/vs/code/electron-utility/sharedProcess/sharedProcessMain.js:76:3360)
+    at async of.installFromGallery (file:///c:/Users/shiva/AppData/Local/Programs/Antigravity%20IDE/resources/app/out/vs/code/electron-utility/sharedProcess/sharedProcessMain.js:76:2507)
+2026-12-01 23:07:25.870 [warning] Failed downloading vsix. Unable to write file 'c:\Users\shiva\AppData\Roaming\Antigravity IDE\CachedExtensionVSIXs\.bfde441e-0ce0-4c1c-a8c7-394e262d2030' (Error: net::ERR_QUIC_PROTOCOL_ERROR). Retry again... openai.chatgpt
+2026-12-01 23:07:25.901 [warning] Failed downloading vsix. Unable to write file 'c:\Users\shiva\AppData\Roaming\Antigravity IDE\CachedExtensionVSIXs\.a62d2f94-e3c2-44c4-a71a-1e3142dd8bb9' (Error: net::ERR_QUIC_PROTOCOL_ERROR). Retry again... anthropic.claude-code
+--- recent renderer.log (20261201T225210) ---
+2026-12-01 22:52:14.269 [error] [vscode.git]: property `title` is mandatory and must be of type `string` or `object`
+2026-12-01 22:52:14.269 [error] [vscode.git]: property `title` is mandatory and must be of type `string` or `object`
+2026-12-01 22:52:14.342 [error] [google.google-antigravity]: A view with id `antigravity.panel` is already registered.
+2026-12-01 22:52:14.356 [error] [vscjava.vscode-java-debug]: Extension 'vscjava.vscode-java-debug' cannot register chatInstructions entry with invalid name 'undefined'.
+2026-12-01 22:52:14.356 [error] [vscjava.vscode-java-dependency]: Extension 'vscjava.vscode-java-dependency' cannot register chatInstructions entry with invalid name 'undefined'.
+2026-12-01 22:52:15.064 [error] Unable to create workbench contribution 'antigravity.rendererStartupPerf'. IWorkbenchContributionsRegistry#getContribution('antigravity.agentSidePanel'): contribution with that identifier is unknown.
+2026-12-01 22:52:18.772 [info] Extension host (LocalProcess pid: 28928) is unresponsive.
+2026-12-01 22:52:26.944 [info] Extension host (LocalProcess pid: 28928) is responsive.
+2026-12-01 22:52:27.326 [warning] Authentication provider mermaidchart was not declared in the Extension Manifest.
+2026-12-01 22:52:27.897 [error] command 'antigravity.handleAuthRefresh' not found: Error: command 'antigravity.handleAuthRefresh' not found
+    at mei._tryExecuteCommand (vscode-file://vscode-app/c:/Users/shiva/AppData/Local/Programs/Antigravity%20IDE/resources/app/out/vs/workbench/workbench.desktop.main.js:5472:7376)
+    at mei.executeCommand (vscode-file://vscode-app/c:/Users/shiva/AppData/Local/Programs/Antigravity%20IDE/resources/app/out/vs/workbench/workbench.desktop.main.js:5472:7274)
+2026-12-01 22:52:27.898 [error] command 'antigravity.isFileGitIgnored' not found: Error: command 'antigravity.isFileGitIgnored' not found
+    at mei._tryExecuteCommand (vscode-file://vscode-app/c:/Users/shiva/AppData/Local/Programs/Antigravity%20IDE/resources/app/out/vs/workbench/workbench.desktop.main.js:5472:7376)
+    at mei.executeCommand (vscode-file://vscode-app/c:/Users/shiva/AppData/Local/Programs/Antigravity%20IDE/resources/app/out/vs/workbench/workbench.desktop.main.js:5472:7274)
+    at async czt.shouldShowInUri (vscode-file://vscode-app/c:/Users/shiva/AppData/Local/Programs/Antigravity%20IDE/resources/app/out/vs/workbench/workbench.desktop.main.js:4668:13690)
+    at async vscode-file://vscode-app/c:/Users/shiva/AppData/Local/Programs/Antigravity%20IDE/resources/app/out/vs/workbench/workbench.desktop.main.js:4668:12661
+2026-12-01 22:52:30.945 [info] Extension host (LocalProcess pid: 28928) is unresponsive.
+2026-12-01 22:52:31.131 [info] Extension host (LocalProcess pid: 28928) is responsive.
+2026-12-01 22:52:31.131 [info] UNRESPONSIVE extension host: received responsive event and cancelling profiling session
+2026-12-01 22:52:31.794 [info] UNRESPONSIVE extension host: starting to profile NOW
+2026-12-01 22:52:37.601 [error] [Extension Host] [Jetski] PostMessageTransport error:  {"type":"postmessage-rpc","channel":"agy-ext-antigravity-api","requestId":3,"rpcPath":"/gemini_coder.agent_ui_toolkit.iframe.AntigravityApi/ListCommands","error":true,"errorVal":{"message":"Endpoint /gemini_coder.agent_ui_toolkit.iframe.AntigravityApi/ListCommands not implemented","code":5},"source":"antigravity-iframe"}
+2026-12-01 22:52:37.602 [error] [Extension Host] [Jetski] Failed to list and register commands ConnectError: [not_found] Endpoint /gemini_coder.agent_ui_toolkit.iframe.AntigravityApi/ListCommands not implemented
+	at c:\Users\shiva\AppData\Local\Programs\Antigravity IDE\resources\app\extensions\agy\vscode\extension.js:24762:349
+	at nf.value (c:\Users\shiva\AppData\Local\Programs\Antigravity IDE\resources\app\extensions\agy\vscode\extension.js:27229:583)
+	at D._deliver (file:///c:/Users/shiva/AppData/Local/Programs/Antigravity%20IDE/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:27:2904)
+	at D._deliverQueue (file:///c:/Users/shiva/AppData/Local/Programs/Antigravity%20IDE/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:27:2995)
+	at D.fire (file:///c:/Users/shiva/AppData/Local/Programs/Antigravity%20IDE/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:27:3331)
+	at ISe.$onMessage (file:///c:/Users/shiva/AppData/Local/Programs/Antigravity%20IDE/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:149:116199)
+	at Qp._doInvokeHandler (file:///c:/Users/shiva/AppData/Local/Programs/Antigravity%20IDE/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:32:135605)
+	at Qp._invokeHandler (file:///c:/Users/shiva/AppData/Local/Programs/Antigravity%20IDE/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:32:135349)
+	at Qp._receiveRequest (file:///c:/Users/shiva/AppData/Local/Programs/Antigravity%20IDE/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:32:134114)
+	at Qp._receiveOneMessage (file:///c:/Users/shiva/AppData/Local/Programs/Antigravity%20IDE/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:32:133115)
+	at nf.value (file:///c:/Users/shiva/AppData/Local/Programs/Antigravity%20IDE/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:32:131038)
+	at D._deliver (file:///c:/Users/shiva/AppData/Local/Programs/Antigravity%20IDE/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:27:2904)
+	at D.fire (file:///c:/Users/shiva/AppData/Local/Programs/Antigravity%20IDE/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:27:3224)
+	at Pl.fire (file:///c:/Users/shiva/AppData/Local/Programs/Antigravity%20IDE/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:32:10941)
+	at nf.value (file:///c:/Users/shiva/AppData/Local/Programs/Antigravity%20IDE/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:411:10017)
+	at D._deliver (file:///c:/Users/shiva/AppData/Local/Programs/Antigravity%20IDE/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:27:2904)
+	at D.fire (file:///c:/Users/shiva/AppData/Local/Programs/Antigravity%20IDE/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:27:3224)
+	at Pl.fire (file:///c:/Users/shiva/AppData/Local/Programs/Antigravity%20IDE/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:32:10941)
+	at MessagePortMain.<anonymous> (file:///c:/Users/shiva/AppData/Local/Programs/Antigravity%20IDE/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:411:8165)
+	at MessagePortMain.emit (node:events:519:28)
+	at MessagePortMain._internalPort.emit (node:electron/js2c/utility_init:2:2949)
+2026-12-01 22:56:33.350 [info] Auto updating outdated extensions. anthropic.claude-code
+2026-12-01 22:56:33.727 [info] Auto updating outdated extensions. anthropic.claude-code, devsense.composer-php-vscode, devsense.phptools-vscode, devsense.profiler-php-vscode, meta.pyrefly, vscodevim.vim
+2026-12-01 22:56:33.846 [info] Auto updating outdated extensions. anthropic.claude-code, devsense.composer-php-vscode, devsense.phptools-vscode, devsense.profiler-php-vscode, meta.pyrefly, vscodevim.vim
+2026-12-01 22:57:13.096 [error] command 'antigravity.handleAuthRefresh' not found: Error: command 'antigravity.handleAuthRefresh' not found
+    at mei._tryExecuteCommand (vscode-file://vscode-app/c:/Users/shiva/AppData/Local/Programs/Antigravity%20IDE/resources/app/out/vs/workbench/workbench.desktop.main.js:5472:7376)
+    at mei.executeCommand (vscode-file://vscode-app/c:/Users/shiva/AppData/Local/Programs/Antigravity%20IDE/resources/app/out/vs/workbench/workbench.desktop.main.js:5472:7274)
+2026-12-01 22:57:17.540 [error] command 'antigravity.handleAuthRefresh' not found: Error: command 'antigravity.handleAuthRefresh' not found
+    at mei._tryExecuteCommand (vscode-file://vscode-app/c:/Users/shiva/AppData/Local/Programs/Antigravity%20IDE/resources/app/out/vs/workbench/workbench.desktop.main.js:5472:7376)
+    at mei.executeCommand (vscode-file://vscode-app/c:/Users/shiva/AppData/Local/Programs/Antigravity%20IDE/resources/app/out/vs/workbench/workbench.desktop.main.js:5472:7274)
+2026-12-01 22:58:48.584 [error] command 'antigravity.isFileGitIgnored' not found: Error: command 'antigravity.isFileGitIgnored' not found
+    at mei._tryExecuteCommand (vscode-file://vscode-app/c:/Users/shiva/AppData/Local/Programs/Antigravity%20IDE/resources/app/out/vs/workbench/workbench.desktop.main.js:5472:7376)
+    at mei.executeCommand (vscode-file://vscode-app/c:/Users/shiva/AppData/Local/Programs/Antigravity%20IDE/resources/app/out/vs/workbench/workbench.desktop.main.js:5472:7274)
+    at async czt.shouldShowInUri (vscode-file://vscode-app/c:/Users/shiva/AppData/Local/Programs/Antigravity%20IDE/resources/app/out/vs/workbench/workbench.desktop.main.js:4668:13690)
+    at async Fkt.value (vscode-file://vscode-app/c:/Users/shiva/AppData/Local/Programs/Antigravity%20IDE/resources/app/out/vs/workbench/workbench.desktop.main.js:4625:166207)
+2026-12-01 23:05:10.617 [error] [Extension Host] Metadata not appended as it was not recognized.
+2026-12-01 23:05:10.617 [error] [Extension Host] Metadata not appended as it was not recognized.

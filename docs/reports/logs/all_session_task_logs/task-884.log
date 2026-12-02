@@ -1,0 +1,56 @@
+pybullet build time: Nov 21 2026 21:40:03
+{
+  "hashes_ok": true,
+  "stub_parity": {
+    "checked_branches": 16,
+    "mismatches": 0,
+    "exact_parity": true
+  },
+  "p711_bio_1760": {
+    "episodes": 20,
+    "total_ticks": 1760,
+    "missed_50ms_deadlines": 0,
+    "worst_episode_p95_ms": 21.326,
+    "worst_episode_seed": 74007,
+    "max_latency_ms": 29.0
+  },
+  "forklift_non_goals_count": 4,
+  "excl_882000": {
+    "P710_sensor_only": {
+      "overall_55_excl_882000": "33/55",
+      "collisions_55": 6,
+      "forklift_11_excl_882000": "5/11",
+      "forklift_col_11": 6
+    },
+    "P711_motion_confirmed": {
+      "overall_55_excl_882000": "34/55",
+      "collisions_55": 5,
+      "forklift_11_excl_882000": "6/11",
+      "forklift_col_11": 5
+    },
+    "ProtActionControl_R1": {
+      "overall_55_excl_882000": "31/55",
+      "collisions_55": 8,
+      "forklift_11_excl_882000": "3/11",
+      "forklift_col_11": 8
+    },
+    "ConvManeuverMLP": {
+      "overall_55_excl_882000": "35/55",
+      "collisions_55": 4,
+      "forklift_11_excl_882000": "7/11",
+      "forklift_col_11": 4
+    },
+    "BioManeuverC": {
+      "overall_55_excl_882000": "34/55",
+      "collisions_55": 5,
+      "forklift_11_excl_882000": "6/11",
+      "forklift_col_11": 5
+    },
+    "P711_plus_BioManeuverC": {
+      "overall_55_excl_882000": "36/55",
+      "collisions_55": 3,
+      "forklift_11_excl_882000": "8/11",
+      "forklift_col_11": 3
+    }
+  }
+}

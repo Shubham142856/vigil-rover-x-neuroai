@@ -1,0 +1,99 @@
+pybullet build time: Nov 21 2026 21:40:03
+{
+  "out": "D:\\rover\\runs\\p712-transfer-diagnosis\\repro_871068.json",
+  "result": {
+    "scenario": "warehouse_forklift_cross",
+    "seed": 871068,
+    "max_steps": 120,
+    "controllers": {
+      "p710_sensor_only": {
+        "goal": true,
+        "body_collisions": 0,
+        "x_m": 1.5206,
+        "permanent_stall": false,
+        "first_collision_tick": null,
+        "first_ground_visible_tick": 0,
+        "first_track_confirmed_tick": null,
+        "first_t4t5_tick": 6
+      },
+      "p711_motion_confirmed": {
+        "goal": true,
+        "body_collisions": 0,
+        "x_m": 0.8925,
+        "permanent_stall": false,
+        "first_collision_tick": null,
+        "first_ground_visible_tick": 0,
+        "first_track_confirmed_tick": 6,
+        "first_t4t5_tick": 6
+      },
+      "p712_bio_terminal": {
+        "goal": false,
+        "body_collisions": 1,
+        "x_m": 1.1802,
+        "permanent_stall": false,
+        "first_collision_tick": 107,
+        "first_ground_visible_tick": 0,
+        "first_track_confirmed_tick": null,
+        "first_t4t5_tick": 6
+      }
+    },
+    "first_disagreement_intervention": {
+      "disagree_tick": 26,
+      "restoration_verified": true,
+      "sensor_action": "forward",
+      "p712_action": "right",
+      "p712_r_prot_at_t": {
+        "forward": 0.3411,
+        "slow": 0.0239,
+        "brake": 0.0015,
+        "left": 0.0078,
+        "right": 0.0127
+      },
+      "protected_6_plus_42": {
+        "forward": {
+          "protected_body_contact": false,
+          "ttc_s": null,
+          "progress_m": 0.1058
+        },
+        "right": {
+          "protected_body_contact": false,
+          "ttc_s": null,
+          "progress_m": 0.0116
+        }
+      },
+      "common_continuation_sensor_policy": {
+        "sensor_action": {
+          "action": "forward",
+          "body_collisions": 1,
+          "first_collision_tick": 119,
+          "x_m": 1.0378,
+          "goal_completed": false,
+          "queue_reset": false
+        },
+        "p712_action": {
+          "action": "right",
+          "body_collisions": 1,
+          "first_collision_tick": 110,
+          "x_m": 1.3091,
+          "goal_completed": false,
+          "queue_reset": false
+        }
+      },
+      "native_continuation": {
+        "sensor_only": {
+          "body_collisions": 0,
+          "first_col": null,
+          "x_m": 1.5206,
+          "goal": true
+        },
+        "bio_p712": {
+          "body_collisions": 1,
+          "first_col": 107,
+          "x_m": 1.1802,
+          "goal": false
+        }
+      }
+    }
+  }
+}
+REPRO_871068_EXIT=0

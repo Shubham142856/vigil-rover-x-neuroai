@@ -1,0 +1,30 @@
+Finalized 201 ledger rows, E4_G1_PLANNING_DIAGNOSIS_REPORT.md, and 34 SHA256 hashes.
+pybullet build time: Nov 21 2026 21:40:03
+{
+  "seed": 912001,
+  "variant": "right_open_left_blocked",
+  "model": "E_learned_relational",
+  "t_star": 102,
+  "force_seq_kind": "ctrl:F_control_conventional",
+  "force_k": 1,
+  "repeat_exact_parity": true,
+  "orig": {
+    "goal": false,
+    "collisions": 0,
+    "along_goal_m": 0.9712,
+    "ticks": 200
+  },
+  "repeat": {
+    "goal": false,
+    "collisions": 0,
+    "along_goal_m": 0.9712,
+    "ticks": 200
+  },
+  "counterfactual": {
+    "goal": true,
+    "collisions": 0,
+    "along_goal_m": 1.3906,
+    "ticks": 191,
+    "first_div": 102
+  }
+}

@@ -1,0 +1,54 @@
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+concurrent.futures.process._RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "D:\rover\.tools\rover-env\Lib\concurrent\futures\process.py", line 261, in _process_worker
+    r = call_item.fn(*call_item.args, **call_item.kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\rover\.tools\rover-env\Lib\concurrent\futures\process.py", line 210, in _process_chunk
+    return [fn(*args) for args in chunk]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\rover\.tools\rover-env\Lib\concurrent\futures\process.py", line 210, in <listcomp>
+    return [fn(*args) for args in chunk]
+            ^^^^^^^^^
+  File "D:\rover\VIGIL_NEURO_FINAL\p712_diagnosis_causal.py", line 309, in run_paired_diagnosis_episode
+    nat_sensor = _run_native("sensor_only")
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\rover\VIGIL_NEURO_FINAL\p712_diagnosis_causal.py", line 288, in _run_native
+    obs_ticks.append((step, deepcopy(pipe.bel2), pb.saveState(physicsClientId=sim.client), sim.snapshot_state()))
+                                                                                           ^^^^^^^^^^^^^^^^^^
+AttributeError: 'RoverSim' object has no attribute 'snapshot_state'
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\rover\VIGIL_NEURO_FINAL\p712_diagnosis_causal.py", line 691, in <module>
+    main()
+  File "D:\rover\VIGIL_NEURO_FINAL\p712_diagnosis_causal.py", line 675, in main
+    rep = run_diagnosis(args.out_dir, workers=args.workers, single_seed=args.seed)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\rover\VIGIL_NEURO_FINAL\p712_diagnosis_causal.py", line 592, in run_diagnosis
+    ep_rows = list(pool.map(run_paired_diagnosis_episode, tasks))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\rover\.tools\rover-env\Lib\concurrent\futures\process.py", line 620, in _chain_from_iterable_of_lists
+    for element in iterable:
+  File "D:\rover\.tools\rover-env\Lib\concurrent\futures\_base.py", line 619, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\rover\.tools\rover-env\Lib\concurrent\futures\_base.py", line 317, in _result_or_cancel
+    return fut.result(timeout)
+           ^^^^^^^^^^^^^^^^^^^
+  File "D:\rover\.tools\rover-env\Lib\concurrent\futures\_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "D:\rover\.tools\rover-env\Lib\concurrent\futures\_base.py", line 401, in __get_result
+    raise self._exception
+AttributeError: 'RoverSim' object has no attribute 'snapshot_state'
+DIAG_CAUSAL_EXIT=1

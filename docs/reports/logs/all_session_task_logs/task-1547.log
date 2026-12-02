@@ -1,0 +1,11 @@
+pybullet build time: Nov 21 2026 21:40:03
+Traceback (most recent call last):
+  File "D:\rover\VIGIL_NEURO_FINAL\p712_phase_e3_causal_probe.py", line 460, in <module>
+    main()
+  File "D:\rover\VIGIL_NEURO_FINAL\p712_phase_e3_causal_probe.py", line 441, in main
+    res = run_trace_and_interventions(seed=897102, variant="left_open_right_blocked", gate_x=1.16)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\rover\VIGIL_NEURO_FINAL\p712_phase_e3_causal_probe.py", line 346, in run_trace_and_interventions
+    "heading_unc_aw": [round(ta["s2"]["heading_unc_rad"], 5), round(tw["s2"]["heading_unc_rad"], 5)],
+                             ~~~~~~~~^^^^^^^^^^^^^^^^^^^
+KeyError: 'heading_unc_rad'

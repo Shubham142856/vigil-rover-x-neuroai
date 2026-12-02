@@ -1,0 +1,1 @@
+torch: 2.5.1+cu121 cuda: True NVIDIA GeForce RTX 4050 Laptop GPU

@@ -1,0 +1,757 @@
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+{
+  "out": "runs\\p712-learning-gate\\closed_loop_comparison.json",
+  "summary": {
+    "lattice_sensor_only": {
+      "weights_sha256": null,
+      "validation": {
+        "episodes": 12,
+        "goals": 10,
+        "body_collisions": 0,
+        "permanent_stalls": 0,
+        "mean_brake_ticks": 31.58,
+        "mean_progress_m": 0.4453,
+        "episodes_with_rank_change": 0,
+        "episodes_with_action_change": 0,
+        "causal_action_changes": []
+      },
+      "calibration": {
+        "episodes": 12,
+        "goals": 2,
+        "body_collisions": 10,
+        "permanent_stalls": 0,
+        "mean_brake_ticks": 2.33,
+        "mean_progress_m": 1.1046,
+        "episodes_with_rank_change": 0,
+        "episodes_with_action_change": 0,
+        "causal_action_changes": []
+      },
+      "train_diagnostic": {
+        "episodes": 2,
+        "goals": 0,
+        "body_collisions": 2,
+        "permanent_stalls": 0,
+        "mean_brake_ticks": 2.5,
+        "mean_progress_m": 0.8311,
+        "episodes_with_rank_change": 0,
+        "episodes_with_action_change": 0,
+        "causal_action_changes": []
+      }
+    },
+    "lattice_bio_untrained": {
+      "weights_sha256": "a9d9390451701a9d0b9a2cc19e96b09b8de81401ebdf2b6d6e3d16216f474546",
+      "validation": {
+        "episodes": 12,
+        "goals": 8,
+        "body_collisions": 0,
+        "permanent_stalls": 0,
+        "mean_brake_ticks": 8.0,
+        "mean_progress_m": 0.4369,
+        "episodes_with_rank_change": 12,
+        "episodes_with_action_change": 12,
+        "causal_action_changes": [
+          {
+            "tick": 8,
+            "sensor_action": "forward",
+            "candidate_action": "right",
+            "sensor_protected_contact": false,
+            "candidate_protected_contact": false,
+            "sensor_protected_progress_m": 0.1125,
+            "candidate_protected_progress_m": 0.0105,
+            "outcome_delta": "same_contact_status"
+          },
+          {
+            "tick": 8,
+            "sensor_action": "forward",
+            "candidate_action": "right",
+            "sensor_protected_contact": false,
+            "candidate_protected_contact": false,
+            "sensor_protected_progress_m": 0.1125,
+            "candidate_protected_progress_m": 0.0104,
+            "outcome_delta": "same_contact_status"
+          },
+          {
+            "tick": 8,
+            "sensor_action": "forward",
+            "candidate_action": "right",
+            "sensor_protected_contact": false,
+            "candidate_protected_contact": false,
+            "sensor_protected_progress_m": 0.1133,
+            "candidate_protected_progress_m": 0.0105,
+            "outcome_delta": "same_contact_status"
+          },
+          {
+            "tick": 8,
+            "sensor_action": "forward",
+            "candidate_action": "right",
+            "sensor_protected_contact": false,
+            "candidate_protected_contact": false,
+            "sensor_protected_progress_m": 0.0257,
+            "candidate_protected_progress_m": -0.0065,
+            "outcome_delta": "same_contact_status"
+          },
+          {
+            "tick": 8,
+            "sensor_action": "forward",
+            "candidate_action": "right",
+            "sensor_protected_contact": false,
+            "candidate_protected_contact": false,
+            "sensor_protected_progress_m": 0.1124,
+            "candidate_protected_progress_m": 0.0101,
+            "outcome_delta": "same_contact_status"
+          },
+          {
+            "tick": 8,
+            "sensor_action": "forward",
+            "candidate_action": "right",
+            "sensor_protected_contact": false,
+            "candidate_protected_contact": false,
+            "sensor_protected_progress_m": 0.1106,
+            "candidate_protected_progress_m": 0.0103,
+            "outcome_delta": "same_contact_status"
+          },
+          {
+            "tick": 8,
+            "sensor_action": "forward",
+            "candidate_action": "right",
+            "sensor_protected_contact": false,
+            "candidate_protected_contact": false,
+            "sensor_protected_progress_m": 0.1125,
+            "candidate_protected_progress_m": 0.0103,
+            "outcome_delta": "same_contact_status"
+          },
+          {
+            "tick": 8,
+            "sensor_action": "forward",
+            "candidate_action": "right",
+            "sensor_protected_contact": false,
+            "candidate_protected_contact": false,
+            "sensor_protected_progress_m": 0.0907,
+            "candidate_protected_progress_m": 0.0105,
+            "outcome_delta": "same_contact_status"
+          },
+          {
+            "tick": 8,
+            "sensor_action": "forward",
+            "candidate_action": "right",
+            "sensor_protected_contact": false,
+            "candidate_protected_contact": false,
+            "sensor_protected_progress_m": 0.1127,
+            "candidate_protected_progress_m": 0.0105,
+            "outcome_delta": "same_contact_status"
+          },
+          {
+            "tick": 8,
+            "sensor_action": "forward",
+            "candidate_action": "right",
+            "sensor_protected_contact": false,
+            "candidate_protected_contact": false,
+            "sensor_protected_progress_m": 0.0274,
+            "candidate_protected_progress_m": -0.0073,
+            "outcome_delta": "same_contact_status"
+          },
+          {
+            "tick": 8,
+            "sensor_action": "forward",
+            "candidate_action": "right",
+            "sensor_protected_contact": false,
+            "candidate_protected_contact": false,
+            "sensor_protected_progress_m": 0.1127,
+            "candidate_protected_progress_m": 0.0104,
+            "outcome_delta": "same_contact_status"
+          },
+          {
+            "tick": 8,
+            "sensor_action": "forward",
+            "candidate_action": "right",
+            "sensor_protected_contact": false,
+            "candidate_protected_contact": false,
+            "sensor_protected_progress_m": 0.113,
+            "candidate_protected_progress_m": 0.0101,
+            "outcome_delta": "same_contact_status"
+          }
+        ]
+      },
+      "calibration": {
+        "episodes": 12,
+        "goals": 1,
+        "body_collisions": 10,
+        "permanent_stalls": 0,
+        "mean_brake_ticks": 0.0,
+        "mean_progress_m": 0.8082,
+        "episodes_with_rank_change": 12,
+        "episodes_with_action_change": 12,
+        "causal_action_changes": [
+          {
+            "tick": 9,
+            "sensor_action": "forward",
+            "candidate_action": "right",
+            "sensor_protected_contact": false,
+            "candidate_protected_contact": false,
+            "sensor_protected_progress_m": 0.025,
+            "candidate_protected_progress_m": -0.0074,
+            "outcome_delta": "same_contact_status"
+          },
+          {
+            "tick": 9,
+            "sensor_action": "forward",
+            "candidate_action": "left",
+            "sensor_protected_contact": false,
+            "candidate_protected_contact": false,
+            "sensor_protected_progress_m": 0.0846,
+            "candidate_protected_progress_m": 0.0131,
+            "outcome_delta": "same_contact_status"
+          },
+          {
+            "tick": 9,
+            "sensor_action": "forward",
+            "candidate_action": "left",
+            "sensor_protected_contact": false,
+            "candidate_protected_contact": false,
+            "sensor_protected_progress_m": 0.1161,
+            "candidate_protected_progress_m": 0.0133,
+            "outcome_delta": "same_contact_status"
+          },
+          {
+            "tick": 42,
+            "sensor_action": "forward",
+            "candidate_action": "left",
+            "sensor_protected_contact": false,
+            "candidate_protected_contact": false,
+            "sensor_protected_progress_m": 0.0848,
+            "candidate_protected_progress_m": 0.0091,
+            "outcome_delta": "same_contact_status"
+          },
+          {
+            "tick": 24,
+            "sensor_action": "forward",
+            "candidate_action": "right",
+            "sensor_protected_contact": false,
+            "candidate_protected_contact": false,
+            "sensor_protected_progress_m": 0.0435,
+            "candidate_protected_progress_m": 0.0116,
+            "outcome_delta": "same_contact_status"
+          },
+          {
+            "tick": 9,
+            "sensor_action": "forward",
+            "candidate_action": "left",
+            "sensor_protected_contact": false,
+            "candidate_protected_contact": false,
+            "sensor_protected_progress_m": 0.1152,
+            "candidate_protected_progress_m": 0.0129,
+            "outcome_delta": "same_contact_status"
+          },
+          {
+            "tick": 9,
+            "sensor_action": "forward",
+            "candidate_action": "left",
+            "sensor_protected_contact": false,
+            "candidate_protected_contact": false,
+            "sensor_protected_progress_m": 0.1151,
+            "candidate_protected_progress_m": 0.0131,
+            "outcome_delta": "same_contact_status"
+          },
+          {
+            "tick": 30,
+            "sensor_action": "forward",
+            "candidate_action": "left",
+            "sensor_protected_contact": false,
+            "candidate_protected_contact": false,
+            "sensor_protected_progress_m": 0.1043,
+            "candidate_protected_progress_m": 0.011,
+            "outcome_delta": "same_contact_status"
+          },
+          {
+            "tick": 9,
+            "sensor_action": "forward",
+            "candidate_action": "left",
+            "sensor_protected_contact": false,
+            "candidate_protected_contact": false,
+            "sensor_protected_progress_m": 0.1156,
+            "candidate_protected_progress_m": 0.0129,
+            "outcome_delta": "same_contact_status"
+          },
+          {
+            "tick": 9,
+            "sensor_action": "forward",
+            "candidate_action": "left",
+            "sensor_protected_contact": false,
+            "candidate_protected_contact": false,
+            "sensor_protected_progress_m": 0.115,
+            "candidate_protected_progress_m": 0.013,
+            "outcome_delta": "same_contact_status"
+          },
+          {
+            "tick": 9,
+            "sensor_action": "forward",
+            "candidate_action": "left",
+            "sensor_protected_contact": false,
+            "candidate_protected_contact": false,
+            "sensor_protected_progress_m": 0.1159,
+            "candidate_protected_progress_m": 0.0128,
+            "outcome_delta": "same_contact_status"
+          },
+          {
+            "tick": 9,
+            "sensor_action": "forward",
+            "candidate_action": "left",
+            "sensor_protected_contact": false,
+            "candidate_protected_contact": false,
+            "sensor_protected_progress_m": 0.1161,
+            "candidate_protected_progress_m": 0.0128,
+            "outcome_delta": "same_contact_status"
+          }
+        ]
+      },
+      "train_diagnostic": {
+        "episodes": 2,
+        "goals": 0,
+        "body_collisions": 3,
+        "permanent_stalls": 0,
+        "mean_brake_ticks": 0.0,
+        "mean_progress_m": 0.5246,
+        "episodes_with_rank_change": 2,
+        "episodes_with_action_change": 2,
+        "causal_action_changes": [
+          {
+            "tick": 10,
+            "sensor_action": "forward",
+            "candidate_action": "left",
+            "sensor_protected_contact": false,
+            "candidate_protected_contact": false,
+            "sensor_protected_progress_m": 0.113,
+            "candidate_protected_progress_m": 0.0104,
+            "outcome_delta": "same_contact_status"
+          },
+          {
+            "tick": 10,
+            "sensor_action": "forward",
+            "candidate_action": "right",
+            "sensor_protected_contact": false,
+            "candidate_protected_contact": false,
+            "sensor_protected_progress_m": 0.1135,
+            "candidate_protected_progress_m": 0.0106,
+            "outcome_delta": "same_contact_status"
+          }
+        ]
+      }
+    },
+    "lattice_bio_historical": {
+      "weights_sha256": "615e13970a95036ff38569f34d1a85d6797fc9d01f170c12d09c28118f0a9305",
+      "validation": {
+        "episodes": 12,
+        "goals": 10,
+        "body_collisions": 0,
+        "permanent_stalls": 0,
+        "mean_brake_ticks": 28.08,
+        "mean_progress_m": 0.4447,
+        "episodes_with_rank_change": 6,
+        "episodes_with_action_change": 2,
+        "causal_action_changes": [
+          {
+            "tick": 59,
+            "sensor_action": "brake",
+            "candidate_action": "left",
+            "sensor_protected_contact": false,
+            "candidate_protected_contact": false,
+            "sensor_protected_progress_m": -0.0009,
+            "candidate_protected_progress_m": -0.0074,
+            "outcome_delta": "same_contact_status"
+          },
+          {
+            "tick": 16,
+            "sensor_action": "forward",
+            "candidate_action": "right",
+            "sensor_protected_contact": false,
+            "candidate_protected_contact": false,
+            "sensor_protected_progress_m": 0.087,
+            "candidate_protected_progress_m": 0.0081,
+            "outcome_delta": "same_contact_status"
+          }
+        ]
+      },
+      "calibration": {
+        "episodes": 12,
+        "goals": 3,
+        "body_collisions": 9,
+        "permanent_stalls": 0,
+        "mean_brake_ticks": 0.5,
+        "mean_progress_m": 1.0787,
+        "episodes_with_rank_change": 12,
+        "episodes_with_action_change": 12,
+        "causal_action_changes": [
+          {
+            "tick": 15,
+            "sensor_action": "forward",
+            "candidate_action": "right",
+            "sensor_protected_contact": false,
+            "candidate_protected_contact": false,
+            "sensor_protected_progress_m": 0.0735,
+            "candidate_protected_progress_m": 0.0021,
+            "outcome_delta": "same_contact_status"
+          },
+          {
+            "tick": 12,
+            "sensor_action": "forward",
+            "candidate_action": "left",
+            "sensor_protected_contact": false,
+            "candidate_protected_contact": false,
+            "sensor_protected_progress_m": 0.0437,
+            "candidate_protected_progress_m": 0.0077,
+            "outcome_delta": "same_contact_status"
+          },
+          {
+            "tick": 12,
+            "sensor_action": "forward",
+            "candidate_action": "left",
+            "sensor_protected_contact": false,
+            "candidate_protected_contact": false,
+            "sensor_protected_progress_m": 0.1155,
+            "candidate_protected_progress_m": 0.0035,
+            "outcome_delta": "same_contact_status"
+          },
+          {
+            "tick": 50,
+            "sensor_action": "forward",
+            "candidate_action": "right",
+            "sensor_protected_contact": false,
+            "candidate_protected_contact": false,
+            "sensor_protected_progress_m": 0.0849,
+            "candidate_protected_progress_m": 0.0098,
+            "outcome_delta": "same_contact_status"
+          },
+          {
+            "tick": 45,
+            "sensor_action": "forward",
+            "candidate_action": "right",
+            "sensor_protected_contact": false,
+            "candidate_protected_contact": false,
+            "sensor_protected_progress_m": 0.0942,
+            "candidate_protected_progress_m": 0.0104,
+            "outcome_delta": "same_contact_status"
+          },
+          {
+            "tick": 12,
+            "sensor_action": "forward",
+            "candidate_action": "left",
+            "sensor_protected_contact": false,
+            "candidate_protected_contact": false,
+            "sensor_protected_progress_m": 0.1148,
+            "candidate_protected_progress_m": 0.0065,
+            "outcome_delta": "same_contact_status"
+          },
+          {
+            "tick": 12,
+            "sensor_action": "forward",
+            "candidate_action": "left",
+            "sensor_protected_contact": false,
+            "candidate_protected_contact": false,
+            "sensor_protected_progress_m": 0.1134,
+            "candidate_protected_progress_m": 0.0122,
+            "outcome_delta": "same_contact_status"
+          },
+          {
+            "tick": 40,
+            "sensor_action": "right",
+            "candidate_action": "forward",
+            "sensor_protected_contact": false,
+            "candidate_protected_contact": false,
+            "sensor_protected_progress_m": 0.0089,
+            "candidate_protected_progress_m": 0.1045,
+            "outcome_delta": "same_contact_status"
+          },
+          {
+            "tick": 12,
+            "sensor_action": "forward",
+            "candidate_action": "left",
+            "sensor_protected_contact": false,
+            "candidate_protected_contact": false,
+            "sensor_protected_progress_m": 0.1161,
+            "candidate_protected_progress_m": 0.0081,
+            "outcome_delta": "same_contact_status"
+          },
+          {
+            "tick": 12,
+            "sensor_action": "forward",
+            "candidate_action": "left",
+            "sensor_protected_contact": false,
+            "candidate_protected_contact": false,
+            "sensor_protected_progress_m": 0.1153,
+            "candidate_protected_progress_m": 0.0114,
+            "outcome_delta": "same_contact_status"
+          },
+          {
+            "tick": 12,
+            "sensor_action": "forward",
+            "candidate_action": "left",
+            "sensor_protected_contact": false,
+            "candidate_protected_contact": false,
+            "sensor_protected_progress_m": 0.1158,
+            "candidate_protected_progress_m": 0.0123,
+            "outcome_delta": "same_contact_status"
+          },
+          {
+            "tick": 12,
+            "sensor_action": "forward",
+            "candidate_action": "left",
+            "sensor_protected_contact": false,
+            "candidate_protected_contact": false,
+            "sensor_protected_progress_m": 0.116,
+            "candidate_protected_progress_m": 0.012,
+            "outcome_delta": "same_contact_status"
+          }
+        ]
+      },
+      "train_diagnostic": {
+        "episodes": 2,
+        "goals": 0,
+        "body_collisions": 2,
+        "permanent_stalls": 0,
+        "mean_brake_ticks": 2.0,
+        "mean_progress_m": 0.6725,
+        "episodes_with_rank_change": 2,
+        "episodes_with_action_change": 2,
+        "causal_action_changes": [
+          {
+            "tick": 25,
+            "sensor_action": "forward",
+            "candidate_action": "left",
+            "sensor_protected_contact": true,
+            "candidate_protected_contact": false,
+            "sensor_protected_progress_m": 0.0853,
+            "candidate_protected_progress_m": 0.011,
+            "outcome_delta": "improved_avoided_contact"
+          },
+          {
+            "tick": 24,
+            "sensor_action": "forward",
+            "candidate_action": "left",
+            "sensor_protected_contact": true,
+            "candidate_protected_contact": false,
+            "sensor_protected_progress_m": 0.0883,
+            "candidate_protected_progress_m": 0.0103,
+            "outcome_delta": "improved_avoided_contact"
+          }
+        ]
+      }
+    },
+    "lattice_bio_p712": {
+      "weights_sha256": "3af451989c6e7bfc7e517d7fe3d9e471cd040d62cda15af4783128a2e6bfdb50",
+      "validation": {
+        "episodes": 12,
+        "goals": 10,
+        "body_collisions": 0,
+        "permanent_stalls": 0,
+        "mean_brake_ticks": 29.33,
+        "mean_progress_m": 0.4445,
+        "episodes_with_rank_change": 5,
+        "episodes_with_action_change": 3,
+        "causal_action_changes": [
+          {
+            "tick": 16,
+            "sensor_action": "forward",
+            "candidate_action": "right",
+            "sensor_protected_contact": false,
+            "candidate_protected_contact": false,
+            "sensor_protected_progress_m": 0.087,
+            "candidate_protected_progress_m": 0.0081,
+            "outcome_delta": "same_contact_status"
+          },
+          {
+            "tick": 24,
+            "sensor_action": "forward",
+            "candidate_action": "left",
+            "sensor_protected_contact": false,
+            "candidate_protected_contact": false,
+            "sensor_protected_progress_m": 0.0237,
+            "candidate_protected_progress_m": 0.0051,
+            "outcome_delta": "same_contact_status"
+          },
+          {
+            "tick": 32,
+            "sensor_action": "right",
+            "candidate_action": "forward",
+            "sensor_protected_contact": false,
+            "candidate_protected_contact": false,
+            "sensor_protected_progress_m": 0.0066,
+            "candidate_protected_progress_m": 0.1079,
+            "outcome_delta": "same_contact_status"
+          }
+        ]
+      },
+      "calibration": {
+        "episodes": 12,
+        "goals": 1,
+        "body_collisions": 11,
+        "permanent_stalls": 0,
+        "mean_brake_ticks": 1.33,
+        "mean_progress_m": 1.04,
+        "episodes_with_rank_change": 12,
+        "episodes_with_action_change": 12,
+        "causal_action_changes": [
+          {
+            "tick": 15,
+            "sensor_action": "forward",
+            "candidate_action": "right",
+            "sensor_protected_contact": false,
+            "candidate_protected_contact": false,
+            "sensor_protected_progress_m": 0.0735,
+            "candidate_protected_progress_m": 0.0021,
+            "outcome_delta": "same_contact_status"
+          },
+          {
+            "tick": 23,
+            "sensor_action": "forward",
+            "candidate_action": "right",
+            "sensor_protected_contact": false,
+            "candidate_protected_contact": false,
+            "sensor_protected_progress_m": 0.0535,
+            "candidate_protected_progress_m": -0.0062,
+            "outcome_delta": "same_contact_status"
+          },
+          {
+            "tick": 37,
+            "sensor_action": "forward",
+            "candidate_action": "slow",
+            "sensor_protected_contact": false,
+            "candidate_protected_contact": false,
+            "sensor_protected_progress_m": 0.1156,
+            "candidate_protected_progress_m": 0.0471,
+            "outcome_delta": "same_contact_status"
+          },
+          {
+            "tick": 50,
+            "sensor_action": "forward",
+            "candidate_action": "right",
+            "sensor_protected_contact": false,
+            "candidate_protected_contact": false,
+            "sensor_protected_progress_m": 0.0849,
+            "candidate_protected_progress_m": 0.0098,
+            "outcome_delta": "same_contact_status"
+          },
+          {
+            "tick": 22,
+            "sensor_action": "forward",
+            "candidate_action": "left",
+            "sensor_protected_contact": false,
+            "candidate_protected_contact": false,
+            "sensor_protected_progress_m": 0.0197,
+            "candidate_protected_progress_m": 0.0072,
+            "outcome_delta": "same_contact_status"
+          },
+          {
+            "tick": 38,
+            "sensor_action": "right",
+            "candidate_action": "left",
+            "sensor_protected_contact": false,
+            "candidate_protected_contact": false,
+            "sensor_protected_progress_m": 0.0123,
+            "candidate_protected_progress_m": 0.0125,
+            "outcome_delta": "same_contact_status"
+          },
+          {
+            "tick": 37,
+            "sensor_action": "forward",
+            "candidate_action": "slow",
+            "sensor_protected_contact": false,
+            "candidate_protected_contact": false,
+            "sensor_protected_progress_m": 0.1156,
+            "candidate_protected_progress_m": 0.0471,
+            "outcome_delta": "same_contact_status"
+          },
+          {
+            "tick": 18,
+            "sensor_action": "right",
+            "candidate_action": "forward",
+            "sensor_protected_contact": false,
+            "candidate_protected_contact": false,
+            "sensor_protected_progress_m": 0.0091,
+            "candidate_protected_progress_m": 0.0797,
+            "outcome_delta": "same_contact_status"
+          },
+          {
+            "tick": 26,
+            "sensor_action": "forward",
+            "candidate_action": "right",
+            "sensor_protected_contact": false,
+            "candidate_protected_contact": false,
+            "sensor_protected_progress_m": 0.1058,
+            "candidate_protected_progress_m": 0.0116,
+            "outcome_delta": "same_contact_status"
+          },
+          {
+            "tick": 37,
+            "sensor_action": "forward",
+            "candidate_action": "slow",
+            "sensor_protected_contact": false,
+            "candidate_protected_contact": false,
+            "sensor_protected_progress_m": 0.1019,
+            "candidate_protected_progress_m": 0.0467,
+            "outcome_delta": "same_contact_status"
+          },
+          {
+            "tick": 40,
+            "sensor_action": "slow",
+            "candidate_action": "left",
+            "sensor_protected_contact": false,
+            "candidate_protected_contact": false,
+            "sensor_protected_progress_m": 0.0456,
+            "candidate_protected_progress_m": 0.0126,
+            "outcome_delta": "same_contact_status"
+          },
+          {
+            "tick": 59,
+            "sensor_action": "forward",
+            "candidate_action": "left",
+            "sensor_protected_contact": false,
+            "candidate_protected_contact": false,
+            "sensor_protected_progress_m": 0.1012,
+            "candidate_protected_progress_m": 0.0109,
+            "outcome_delta": "same_contact_status"
+          }
+        ]
+      },
+      "train_diagnostic": {
+        "episodes": 2,
+        "goals": 0,
+        "body_collisions": 2,
+        "permanent_stalls": 0,
+        "mean_brake_ticks": 3.0,
+        "mean_progress_m": 0.7327,
+        "episodes_with_rank_change": 2,
+        "episodes_with_action_change": 2,
+        "causal_action_changes": [
+          {
+            "tick": 25,
+            "sensor_action": "forward",
+            "candidate_action": "left",
+            "sensor_protected_contact": true,
+            "candidate_protected_contact": false,
+            "sensor_protected_progress_m": 0.0853,
+            "candidate_protected_progress_m": 0.011,
+            "outcome_delta": "improved_avoided_contact"
+          },
+          {
+            "tick": 24,
+            "sensor_action": "forward",
+            "candidate_action": "left",
+            "sensor_protected_contact": true,
+            "candidate_protected_contact": false,
+            "sensor_protected_progress_m": 0.0883,
+            "candidate_protected_progress_m": 0.0103,
+            "outcome_delta": "improved_avoided_contact"
+          }
+        ]
+      }
+    }
+  },
+  "elapsed_s": 48.264
+}
+HOUR4_EXIT=0

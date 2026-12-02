@@ -1,0 +1,6 @@
+pybullet build time: Nov 21 2026 21:40:03
+T=64: kin_reach>=0.78=77, pybullet_goal+colfree=0, best=[]
+T=72: kin_reach>=0.78=209, pybullet_goal+colfree=0, best=[]
+T=80: kin_reach>=0.78=311, pybullet_goal+colfree=0, best=[]
+T=88: kin_reach>=0.78=336, pybullet_goal+colfree=0, best=[]
+T=96: kin_reach>=0.78=336, pybullet_goal+colfree=0, best=[]

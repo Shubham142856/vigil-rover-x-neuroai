@@ -1,0 +1,52 @@
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+concurrent.futures.process._RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "D:\rover\.tools\rover-env\Lib\concurrent\futures\process.py", line 261, in _process_worker
+    r = call_item.fn(*call_item.args, **call_item.kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\rover\.tools\rover-env\Lib\concurrent\futures\process.py", line 210, in _process_chunk
+    return [fn(*args) for args in chunk]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\rover\.tools\rover-env\Lib\concurrent\futures\process.py", line 210, in <listcomp>
+    return [fn(*args) for args in chunk]
+            ^^^^^^^^^
+  File "D:\rover\VIGIL_NEURO_FINAL\p712_phase_e_eval.py", line 373, in _worker_task
+    return ctrl_name, run_single_episode(ctrl_name, spec)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\rover\VIGIL_NEURO_FINAL\p712_phase_e_eval.py", line 356, in run_single_episode
+    cls = _classify_phase_e(sc, x_m, y_m, body_col, w_events, abstained, outage_steps, actions_seq, u_roi_start or 0.0, u_roi_end)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\rover\VIGIL_NEURO_FINAL\p712_phase_e_eval.py", line 136, in _classify_phase_e
+    sp = PHASE_E_SPECS[sc]
+         ~~~~~~~~~~~~~^^^^
+KeyError: 'forklift'
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\rover\VIGIL_NEURO_FINAL\p712_phase_e_eval.py", line 534, in <module>
+    main()
+  File "D:\rover\VIGIL_NEURO_FINAL\p712_phase_e_eval.py", line 508, in main
+    for c, row in pool.map(_worker_task, tasks, chunksize=4):
+  File "D:\rover\.tools\rover-env\Lib\concurrent\futures\process.py", line 620, in _chain_from_iterable_of_lists
+    for element in iterable:
+  File "D:\rover\.tools\rover-env\Lib\concurrent\futures\_base.py", line 619, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\rover\.tools\rover-env\Lib\concurrent\futures\_base.py", line 317, in _result_or_cancel
+    return fut.result(timeout)
+           ^^^^^^^^^^^^^^^^^^^
+  File "D:\rover\.tools\rover-env\Lib\concurrent\futures\_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "D:\rover\.tools\rover-env\Lib\concurrent\futures\_base.py", line 401, in __get_result
+    raise self._exception
+KeyError: 'forklift'

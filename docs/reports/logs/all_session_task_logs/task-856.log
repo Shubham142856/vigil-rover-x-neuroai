@@ -1,0 +1,166 @@
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+{
+  "out": "D:\\rover\\runs\\p712-phase-c\\phase_c_confirm_eval.json",
+  "overall": {
+    "P710_sensor_only": {
+      "episodes": 56,
+      "goals": 34,
+      "collisions": 6,
+      "stalls": 0,
+      "paired_vs_p710": {
+        "gains": 0,
+        "losses": 0,
+        "ties": 56
+      },
+      "paired_vs_p711": {
+        "gains": 4,
+        "losses": 4,
+        "ties": 48
+      },
+      "paired_vs_prot_control": {
+        "gains": 3,
+        "losses": 0,
+        "ties": 53
+      }
+    },
+    "P711_motion_confirmed": {
+      "episodes": 56,
+      "goals": 34,
+      "collisions": 5,
+      "stalls": 1,
+      "paired_vs_p710": {
+        "gains": 4,
+        "losses": 4,
+        "ties": 48
+      },
+      "paired_vs_p711": {
+        "gains": 0,
+        "losses": 0,
+        "ties": 56
+      },
+      "paired_vs_prot_control": {
+        "gains": 5,
+        "losses": 2,
+        "ties": 49
+      }
+    },
+    "ProtActionControl_R1": {
+      "episodes": 56,
+      "goals": 31,
+      "collisions": 9,
+      "stalls": 0,
+      "paired_vs_p710": {
+        "gains": 0,
+        "losses": 3,
+        "ties": 53
+      },
+      "paired_vs_p711": {
+        "gains": 2,
+        "losses": 5,
+        "ties": 49
+      },
+      "paired_vs_prot_control": {
+        "gains": 0,
+        "losses": 0,
+        "ties": 56
+      }
+    },
+    "ConvManeuverMLP": {
+      "episodes": 56,
+      "goals": 35,
+      "collisions": 5,
+      "stalls": 0,
+      "paired_vs_p710": {
+        "gains": 3,
+        "losses": 2,
+        "ties": 51
+      },
+      "paired_vs_p711": {
+        "gains": 3,
+        "losses": 2,
+        "ties": 51
+      },
+      "paired_vs_prot_control": {
+        "gains": 5,
+        "losses": 1,
+        "ties": 50
+      }
+    },
+    "BioManeuverC": {
+      "episodes": 56,
+      "goals": 35,
+      "collisions": 5,
+      "stalls": 0,
+      "paired_vs_p710": {
+        "gains": 2,
+        "losses": 1,
+        "ties": 53
+      },
+      "paired_vs_p711": {
+        "gains": 5,
+        "losses": 4,
+        "ties": 47
+      },
+      "paired_vs_prot_control": {
+        "gains": 5,
+        "losses": 1,
+        "ties": 50
+      }
+    },
+    "P711_plus_BioManeuverC": {
+      "episodes": 56,
+      "goals": 36,
+      "collisions": 3,
+      "stalls": 1,
+      "paired_vs_p710": {
+        "gains": 4,
+        "losses": 2,
+        "ties": 50
+      },
+      "paired_vs_p711": {
+        "gains": 2,
+        "losses": 0,
+        "ties": 54
+      },
+      "paired_vs_prot_control": {
+        "gains": 6,
+        "losses": 1,
+        "ties": 49
+      }
+    }
+  },
+  "elapsed_s": 49.752
+}
+pybullet build time: Nov 21 2026 21:40:03
+{
+  "P710_sensor_only": {
+    "episodes": 20,
+    "total_ticks": 1760,
+    "missed_50ms_deadlines": 0,
+    "worst_episode_p95_ms": 11.626,
+    "worst_episode_seed": 78008,
+    "max_latency_ms": 13.74
+  },
+  "P711_motion_confirmed": {
+    "episodes": 20,
+    "total_ticks": 1760,
+    "missed_50ms_deadlines": 0,
+    "worst_episode_p95_ms": 10.634,
+    "worst_episode_seed": 74007,
+    "max_latency_ms": 13.075
+  },
+  "BioManeuverC": {
+    "episodes": 20,
+    "total_ticks": 1760,
+    "missed_50ms_deadlines": 0,
+    "worst_episode_p95_ms": 15.984,
+    "worst_episode_seed": 78008,
+    "max_latency_ms": 17.602
+  }
+}

@@ -1,0 +1,87 @@
+pybullet build time: Nov 21 2026 21:40:03
+{
+  "seed": 912102,
+  "variant": "right_open_left_blocked",
+  "model": "C_explicit_voi",
+  "t_star": 0,
+  "force_seq_kind": "expanded",
+  "force_k": 46,
+  "repeat_exact_parity": true,
+  "orig": {
+    "goal": false,
+    "collisions": 0,
+    "along_goal_m": 0.2888,
+    "ticks": 200
+  },
+  "repeat": {
+    "goal": false,
+    "collisions": 0,
+    "along_goal_m": 0.2888,
+    "ticks": 200
+  },
+  "counterfactual": {
+    "goal": true,
+    "collisions": 0,
+    "along_goal_m": 1.2107,
+    "ticks": 105,
+    "first_div": 0
+  }
+}
+pybullet build time: Nov 21 2026 21:40:03
+{
+  "seed": 912104,
+  "variant": "left_open_right_blocked",
+  "model": "C_explicit_voi",
+  "t_star": 0,
+  "force_seq_kind": "grid_astar",
+  "force_k": 44,
+  "repeat_exact_parity": true,
+  "orig": {
+    "goal": false,
+    "collisions": 0,
+    "along_goal_m": 0.3628,
+    "ticks": 200
+  },
+  "repeat": {
+    "goal": false,
+    "collisions": 0,
+    "along_goal_m": 0.3628,
+    "ticks": 200
+  },
+  "counterfactual": {
+    "goal": true,
+    "collisions": 0,
+    "along_goal_m": 1.2894,
+    "ticks": 116,
+    "first_div": 0
+  }
+}
+pybullet build time: Nov 21 2026 21:40:03
+{
+  "seed": 912203,
+  "variant": "left_open_right_blocked",
+  "model": "C_explicit_voi",
+  "t_star": 0,
+  "force_seq_kind": "expanded",
+  "force_k": null,
+  "repeat_exact_parity": true,
+  "orig": {
+    "goal": false,
+    "collisions": 0,
+    "along_goal_m": 0.2626,
+    "ticks": 200
+  },
+  "repeat": {
+    "goal": false,
+    "collisions": 0,
+    "along_goal_m": 0.2626,
+    "ticks": 200
+  },
+  "counterfactual": {
+    "goal": true,
+    "collisions": 0,
+    "along_goal_m": 1.1707,
+    "ticks": 104,
+    "first_div": 6
+  }
+}

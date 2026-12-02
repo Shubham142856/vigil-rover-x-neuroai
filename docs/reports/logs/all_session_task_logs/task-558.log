@@ -1,0 +1,130 @@
+pybullet build time: Nov 21 2026 21:40:03
+{
+  "out": "D:\\rover\\runs\\p712-transfer-diagnosis\\repro_871068.json",
+  "result": {
+    "scenario": "warehouse_forklift_cross",
+    "seed": 871068,
+    "max_steps": 120,
+    "controllers": {
+      "p710_sensor_only": {
+        "goal": true,
+        "body_collisions": 0,
+        "x_m": 1.5206,
+        "permanent_stall": false,
+        "first_collision_tick": null,
+        "first_ground_visible_tick": 0,
+        "first_track_confirmed_tick": null,
+        "first_t4t5_tick": 6
+      },
+      "p711_motion_confirmed": {
+        "goal": true,
+        "body_collisions": 0,
+        "x_m": 0.8925,
+        "permanent_stall": false,
+        "first_collision_tick": null,
+        "first_ground_visible_tick": 0,
+        "first_track_confirmed_tick": 6,
+        "first_t4t5_tick": 6
+      },
+      "p712_bio_terminal": {
+        "goal": false,
+        "body_collisions": 1,
+        "x_m": 1.1802,
+        "permanent_stall": false,
+        "first_collision_tick": 107,
+        "first_ground_visible_tick": 0,
+        "first_track_confirmed_tick": null,
+        "first_t4t5_tick": 6
+      }
+    },
+    "first_disagreement_intervention": {
+      "disagree_tick": 26,
+      "restoration_verified": true,
+      "sensor_action": "forward",
+      "p712_action": "right",
+      "sensor_reason": "p7_1:lattice(fwd_6,J=0.209,sensor_ok)",
+      "p712_reason": "p7_1:lattice(cautious_right_6_slow8,J=0.213,bio_term_ok)",
+      "protective_override_p712": false,
+      "p712_risk_ranked_first": "brake",
+      "state_type_6_plus_42": "all_contact_free",
+      "p712_r_prot_at_t": {
+        "forward": 0.3411,
+        "slow": 0.0239,
+        "brake": 0.0015,
+        "left": 0.0078,
+        "right": 0.0127
+      },
+      "protected_6_plus_42": {
+        "forward": {
+          "protected_body_contact": false,
+          "ttc_s": null,
+          "progress_m": 0.1058
+        },
+        "slow": {
+          "protected_body_contact": false,
+          "ttc_s": null,
+          "progress_m": 0.0433
+        },
+        "brake": {
+          "protected_body_contact": false,
+          "ttc_s": null,
+          "progress_m": 0.011
+        },
+        "left": {
+          "protected_body_contact": false,
+          "ttc_s": null,
+          "progress_m": 0.0106
+        },
+        "right": {
+          "protected_body_contact": false,
+          "ttc_s": null,
+          "progress_m": 0.0116
+        }
+      },
+      "common_continuation_sensor_policy": {
+        "sensor_action": {
+          "action": "forward",
+          "body_collisions": 1,
+          "first_collision_tick": 119,
+          "x_m": 1.0378,
+          "goal_completed": false,
+          "queue_reset": false
+        },
+        "p712_action": {
+          "action": "right",
+          "body_collisions": 1,
+          "first_collision_tick": 110,
+          "x_m": 1.3091,
+          "goal_completed": false,
+          "queue_reset": false
+        }
+      },
+      "native_continuation": {
+        "sensor_only": {
+          "body_collisions": 0,
+          "first_col": null,
+          "x_m": 1.5206,
+          "goal": true
+        },
+        "bio_p712": {
+          "body_collisions": 1,
+          "first_col": 107,
+          "x_m": 1.1802,
+          "goal": false
+        }
+      }
+    }
+  }
+}
+pybullet build time: Nov 21 2026 21:40:03
+{
+  "VIGIL_NEURO_FINAL/p712_diagnosis_collect.py": "50bf3265c68ffa05750c6a6021446920f4ccf6f4b091a3972a6fa893c80499d4",
+  "VIGIL_NEURO_FINAL/p712_diagnosis_causal.py": "7e4d883f22f9365b009fe50ce33f73b59795b26c3d92d94d3efbea3cac4bd7a1",
+  "VIGIL_NEURO_FINAL/p712_repair.py": "acf2c2ce789ff119dcb054b4f50b556d5f3f9b162fbc84b92fa39a40266058d9",
+  "VIGIL_NEURO_FINAL/test_p712_diagnosis.py": "6b16ed1ab9386eb294d922d038ed73588906973063867e1c8b3c1690d46a62d3",
+  "runs/p712-transfer-diagnosis/dev_v2.npz": "8d2676e78f10176a595735b84222472dab8f2497c5e7d0d24009e3b0e40f89ef",
+  "runs/p712-transfer-diagnosis/train_repair_v2.npz": "58a18b887ed16270a8107d93d85d9ae96fe5bc0ae6a4008da8b1e4a94c528b2b",
+  "runs/p712-transfer-diagnosis/dev_confirm.npz": "7410ddd2d5d83926032f5b9b1de7fe1c8a6bf1603f94aa1b60918e54d6cfc1d6",
+  "runs/p712-transfer-diagnosis/repair_train/p712_weights.npz": "edb99e8fe841335bb7bdb5c66cc7d84baf43d8e6dce729c682356e55eafdeabb"
+}
+forklift paired outcomes (seed, sc, rep_goal, rep_col, p710_goal, p710_col): [(873000, 'warehouse_forklift_cross', False, 1, False, 1), (873001, 'warehouse_forklift_cross', False, 1, False, 1), (873002, 'warehouse_forklift_cross', False, 1, False, 1), (873003, 'warehouse_forklift_cross', False, 1, False, 1), (873004, 'warehouse_forklift_cross', False, 1, True, 0), (873005, 'warehouse_forklift_cross', False, 1, True, 0), (873006, 'warehouse_forklift_cross', False, 1, True, 0), (873007, 'warehouse_forklift_cross', True, 0, True, 0), (873008, 'warehouse_forklift_cross', False, 1, False, 1), (873009, 'warehouse_forklift_cross', False, 1, True, 0), (873010, 'warehouse_forklift_cross', False, 1, True, 0), (873011, 'warehouse_forklift_cross', False, 1, True, 0)]

@@ -1,0 +1,14 @@
+pybullet build time: Nov 21 2026 21:40:03
+test_protective_interruption_during_extended_maneuver (test_e4_g41.TestE4G41Contracts.test_protective_interruption_during_extended_maneuver) ... ok
+test_queued_execution_uses_original_commands_and_scores_sum_to_total (test_e4_g41.TestE4G41Contracts.test_queued_execution_uses_original_commands_and_scores_sum_to_total) ... ok
+test_rollout_backend_does_not_truncate_80_ticks (test_e4_g41.TestE4G41Contracts.test_rollout_backend_does_not_truncate_80_ticks) ... ok
+test_independent_factors (test_e4_g41_protocol.TestG41Protocol.test_independent_factors) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.192s
+
+OK
+pybullet build time: Nov 21 2026 21:40:03
+Run directory: runs\g41-20261203-004000
+Step 1 recorded freeze: HEAD=3ec8e0dd, G2 verified=37 hashes.
+Step 3 Arm A vs G4 C_ext_orig parity: 12/12 exact (True).

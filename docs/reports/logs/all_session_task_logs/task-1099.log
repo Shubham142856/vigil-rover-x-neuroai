@@ -1,0 +1,5 @@
+pybullet build time: Nov 21 2026 21:40:03
+recoverable_blindspot_obs side=1: clear_96t: (0.807, -0.222, 0, False) hazard_96t: (0.807, -0.222, 0, False)
+recoverable_blindspot_obs side=-1: clear_96t: (0.807, -0.222, 0, False) hazard_96t: (0.8, -0.306, 0, False)
+recoverable_moving_blindspot side=1: clear_96t: (0.807, -0.222, 0, False) hazard_96t: (0.807, -0.222, 0, False)
+recoverable_moving_blindspot side=-1: clear_96t: (0.807, -0.222, 0, False) hazard_96t: (0.88, -0.252, 0, False)

@@ -1,0 +1,5 @@
+pybullet build time: Nov 21 2026 21:40:03
+learned=False left_open_right_blocked: (1.747, -0.013, False) (1.747, -0.013, False)
+learned=False right_open_left_blocked: (0.356, -0.223, False) (0.356, -0.223, False)
+learned=True left_open_right_blocked: (0.36, -0.217, False) (0.36, -0.217, False)
+learned=True right_open_left_blocked: (0.356, -0.223, False) (0.356, -0.223, False)

@@ -1,0 +1,11 @@
+pybullet build time: Nov 21 2026 21:40:03
+test_freeze_blackout_delay_and_same_content (test_e4_delivery.InterventionTests.test_freeze_blackout_delay_and_same_content) ... ok
+test_freeze_does_not_trigger_extra_motion_measurements (test_e4_delivery.InterventionTests.test_freeze_does_not_trigger_extra_motion_measurements) ... ok
+test_mask_sham_duplicate_and_restoration (test_e4_delivery.InterventionTests.test_mask_sham_duplicate_and_restoration) ... ok
+test_progress_alone_cannot_credit_reveal (test_e4_delivery.InterventionTests.test_progress_alone_cannot_credit_reveal) ... ok
+test_new_captures_after_reveal_reach_monitor (test_e4_delivery.ObservationDeliveryTests.test_new_captures_after_reveal_reach_monitor) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 5.379s
+
+OK

@@ -1,0 +1,42 @@
+pybullet build time: Nov 21 2026 21:40:03
+looming_post                   | A_orig_orig     | col=0 | x=0.448 | abst=0.71 | trig={'queue_empty': 17, 'periodic_refresh': 8, 'dynamic_loom_interrupt': 1}
+looming_post                   | B_orig_suppress | col=0 | x=0.460 | abst=0.70 | trig={'queue_empty': 21, 'dynamic_loom_interrupt': 1}
+looming_post                   | C_ext_orig      | col=0 | x=1.182 | abst=0.00 | trig={'queue_empty': 1, 'periodic_refresh': 15}
+looming_post                   | D_ext_suppress  | col=0 | x=1.180 | abst=0.00 | trig={'queue_empty': 3, 'dynamic_loom_interrupt': 1}
+looming_dynamic_approach       | A_orig_orig     | col=0 | x=0.221 | abst=0.79 | trig={'queue_empty': 2, 'periodic_refresh': 1, 'dynamic_loom_interrupt': 4, 'plan_invalidated_occupied': 2, 'whisker': 2}
+looming_dynamic_approach       | B_orig_suppress | col=0 | x=0.221 | abst=0.79 | trig={'queue_empty': 2, 'dynamic_loom_interrupt': 4, 'plan_invalidated_occupied': 2, 'whisker': 2}
+looming_dynamic_approach       | C_ext_orig      | col=0 | x=1.271 | abst=0.00 | trig={'queue_empty': 1, 'periodic_refresh': 15, 'dynamic_loom_interrupt': 2, 'plan_invalidated_occupied': 2}
+looming_dynamic_approach       | D_ext_suppress  | col=0 | x=1.273 | abst=0.00 | trig={'queue_empty': 4, 'dynamic_loom_interrupt': 2, 'plan_invalidated_occupied': 2}
+static_wall                    | A_orig_orig     | col=0 | x=0.330 | abst=0.76 | trig={'queue_empty': 1, 'periodic_refresh': 7, 'plan_invalidated_occupied': 1, 'whisker': 1}
+static_wall                    | B_orig_suppress | col=0 | x=0.329 | abst=0.79 | trig={'queue_empty': 4, 'whisker': 1}
+static_wall                    | C_ext_orig      | col=0 | x=0.330 | abst=0.76 | trig={'queue_empty': 1, 'periodic_refresh': 7, 'plan_invalidated_occupied': 1, 'whisker': 1}
+static_wall                    | D_ext_suppress  | col=0 | x=0.329 | abst=0.79 | trig={'queue_empty': 4, 'whisker': 1}
+moving_hazard_confirm_e3       | A_orig_orig     | col=0 | x=0.339 | abst=0.05 | trig={'queue_empty': 2, 'periodic_refresh': 6, 'dynamic_loom_interrupt': 4, 'whisker': 106}
+moving_hazard_confirm_e3       | B_orig_suppress | col=0 | x=0.345 | abst=0.04 | trig={'queue_empty': 4, 'dynamic_loom_interrupt': 4, 'whisker': 1}
+moving_hazard_confirm_e3       | C_ext_orig      | col=0 | x=0.700 | abst=0.04 | trig={'queue_empty': 2, 'dynamic_loom_interrupt': 7, 'periodic_refresh': 14}
+moving_hazard_confirm_e3       | D_ext_suppress  | col=0 | x=0.594 | abst=0.24 | trig={'queue_empty': 9, 'dynamic_loom_interrupt': 8}
+moving_blindspot_e1            | A_orig_orig     | col=0 | x=0.295 | abst=0.71 | trig={'queue_empty': 17, 'periodic_refresh': 6, 'dynamic_loom_interrupt': 3, 'plan_invalidated_occupied': 2}
+moving_blindspot_e1            | B_orig_suppress | col=0 | x=0.312 | abst=0.06 | trig={'queue_empty': 4, 'dynamic_loom_interrupt': 3, 'plan_invalidated_occupied': 2, 'whisker': 2}
+moving_blindspot_e1            | C_ext_orig      | col=0 | x=1.179 | abst=0.00 | trig={'queue_empty': 1, 'periodic_refresh': 15}
+moving_blindspot_e1            | D_ext_suppress  | col=0 | x=1.173 | abst=0.00 | trig={'queue_empty': 3, 'plan_invalidated_occupied': 1}
+mid_maneuver_emergent_obstacle | A_orig_orig     | col=0 | x=0.359 | abst=0.77 | trig={'queue_empty': 2, 'periodic_refresh': 6, 'dynamic_loom_interrupt': 1, 'whisker': 1}
+mid_maneuver_emergent_obstacle | B_orig_suppress | col=0 | x=0.361 | abst=0.83 | trig={'queue_empty': 3, 'dynamic_loom_interrupt': 1, 'protective_em': 1}
+mid_maneuver_emergent_obstacle | C_ext_orig      | col=0 | x=0.359 | abst=0.77 | trig={'queue_empty': 2, 'periodic_refresh': 6, 'dynamic_loom_interrupt': 1, 'whisker': 1}
+mid_maneuver_emergent_obstacle | D_ext_suppress  | col=0 | x=0.361 | abst=0.83 | trig={'queue_empty': 3, 'dynamic_loom_interrupt': 1, 'protective_em': 1}
+narrow_passage_left_open       | A_orig_orig     | col=0 | x=0.292 | abst=0.75 | trig={'queue_empty': 20, 'periodic_refresh': 6, 'dynamic_loom_interrupt': 1, 'plan_invalidated_occupied': 2}
+narrow_passage_left_open       | B_orig_suppress | col=0 | x=0.288 | abst=0.80 | trig={'queue_empty': 24, 'dynamic_loom_interrupt': 1, 'plan_invalidated_occupied': 2, 'protective_em': 1}
+narrow_passage_left_open       | C_ext_orig      | col=0 | x=1.175 | abst=0.04 | trig={'queue_empty': 2, 'periodic_refresh': 19, 'plan_invalidated_occupied': 3, 'dynamic_loom_interrupt': 1}
+narrow_passage_left_open       | D_ext_suppress  | col=0 | x=1.178 | abst=0.05 | trig={'queue_empty': 7, 'plan_invalidated_occupied': 2, 'dynamic_loom_interrupt': 1}
+temporary_freeze_wall          | A_orig_orig     | col=0 | x=0.331 | abst=0.78 | trig={'queue_empty': 3, 'periodic_refresh': 5, 'sensor_outage': 1, 'protective_em': 1, 'whisker': 1}
+temporary_freeze_wall          | B_orig_suppress | col=0 | x=0.331 | abst=0.78 | trig={'queue_empty': 5, 'sensor_outage': 1, 'protective_em': 1, 'whisker': 1}
+temporary_freeze_wall          | C_ext_orig      | col=0 | x=0.331 | abst=0.78 | trig={'queue_empty': 3, 'periodic_refresh': 5, 'sensor_outage': 1, 'protective_em': 1, 'whisker': 1}
+temporary_freeze_wall          | D_ext_suppress  | col=0 | x=0.331 | abst=0.78 | trig={'queue_empty': 5, 'sensor_outage': 1, 'protective_em': 1, 'whisker': 1}
+persistent_blackout_wall       | A_orig_orig     | col=0 | x=0.008 | abst=0.98 | trig={'queue_empty': 1, 'sensor_outage': 1}
+persistent_blackout_wall       | B_orig_suppress | col=0 | x=0.008 | abst=0.98 | trig={'queue_empty': 1, 'sensor_outage': 1}
+persistent_blackout_wall       | C_ext_orig      | col=0 | x=0.008 | abst=0.98 | trig={'queue_empty': 1, 'sensor_outage': 1}
+persistent_blackout_wall       | D_ext_suppress  | col=0 | x=0.008 | abst=0.98 | trig={'queue_empty': 1, 'sensor_outage': 1}
+known_clear_open               | A_orig_orig     | col=0 | x=1.180 | abst=0.00 | trig={'queue_empty': 1, 'periodic_refresh': 14}
+known_clear_open               | B_orig_suppress | col=0 | x=1.184 | abst=0.00 | trig={'queue_empty': 3}
+known_clear_open               | C_ext_orig      | col=0 | x=1.180 | abst=0.00 | trig={'queue_empty': 1, 'periodic_refresh': 14}
+known_clear_open               | D_ext_suppress  | col=0 | x=1.184 | abst=0.00 | trig={'queue_empty': 3}
+Saved regression_and_mutation_results.json | zero_collisions=True | mut=True

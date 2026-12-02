@@ -1,0 +1,5 @@
+numpy True 2.4.6
+scipy True 1.17.1
+torch True 2.5.1+cu121
+sklearn True 1.9.0
+cuda: True cpu threads: 8

@@ -1,0 +1,203 @@
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+{
+  "elapsed_s": 216.15,
+  "episodes_per_ctrl": 68,
+  "overall": {
+    "Frozen_Cond_D_Bio": {
+      "episodes": 68,
+      "collision_free_goals": 26,
+      "collision_episodes": 5,
+      "total_body_collision_events": 6,
+      "appropriate_abstentions": 8,
+      "unnecessary_abstentions": 1,
+      "stalls": 0,
+      "mean_x_m": 0.5314,
+      "recoverable_episodes": 20,
+      "recoverable_goals": 0,
+      "recoverable_collision_episodes": 0,
+      "recoverable_reveal_count": 0,
+      "recoverable_mean_delta_u_roi": 0.0471,
+      "paired_vs_frozen_cond_d": null
+    },
+    "PhaseE_Recovery_Disabled": {
+      "episodes": 68,
+      "collision_free_goals": 43,
+      "collision_episodes": 4,
+      "total_body_collision_events": 4,
+      "appropriate_abstentions": 8,
+      "unnecessary_abstentions": 2,
+      "stalls": 0,
+      "mean_x_m": 0.695,
+      "recoverable_episodes": 20,
+      "recoverable_goals": 20,
+      "recoverable_collision_episodes": 0,
+      "recoverable_reveal_count": 20,
+      "recoverable_mean_delta_u_roi": 1.0277,
+      "paired_vs_frozen_cond_d": {
+        "gains": 24,
+        "losses": 7,
+        "ties": 37
+      }
+    },
+    "PhaseE_Brake_Hold": {
+      "episodes": 68,
+      "collision_free_goals": 19,
+      "collision_episodes": 0,
+      "total_body_collision_events": 0,
+      "appropriate_abstentions": 8,
+      "unnecessary_abstentions": 0,
+      "stalls": 39,
+      "mean_x_m": 0.2473,
+      "recoverable_episodes": 20,
+      "recoverable_goals": 0,
+      "recoverable_collision_episodes": 0,
+      "recoverable_reveal_count": 0,
+      "recoverable_mean_delta_u_roi": 0.3683,
+      "paired_vs_frozen_cond_d": {
+        "gains": 0,
+        "losses": 7,
+        "ties": 61
+      }
+    },
+    "PhaseE_Random_Scan": {
+      "episodes": 68,
+      "collision_free_goals": 23,
+      "collision_episodes": 3,
+      "total_body_collision_events": 4,
+      "appropriate_abstentions": 8,
+      "unnecessary_abstentions": 3,
+      "stalls": 1,
+      "mean_x_m": 0.5796,
+      "recoverable_episodes": 20,
+      "recoverable_goals": 3,
+      "recoverable_collision_episodes": 1,
+      "recoverable_reveal_count": 3,
+      "recoverable_mean_delta_u_roi": 0.492,
+      "paired_vs_frozen_cond_d": {
+        "gains": 4,
+        "losses": 7,
+        "ties": 57
+      }
+    },
+    "PhaseE_Naive_IG": {
+      "episodes": 68,
+      "collision_free_goals": 23,
+      "collision_episodes": 4,
+      "total_body_collision_events": 5,
+      "appropriate_abstentions": 8,
+      "unnecessary_abstentions": 1,
+      "stalls": 0,
+      "mean_x_m": 0.6443,
+      "recoverable_episodes": 20,
+      "recoverable_goals": 4,
+      "recoverable_collision_episodes": 0,
+      "recoverable_reveal_count": 20,
+      "recoverable_mean_delta_u_roi": 1.0876,
+      "paired_vs_frozen_cond_d": {
+        "gains": 4,
+        "losses": 7,
+        "ties": 57
+      }
+    },
+    "PhaseE_Causal_VOI": {
+      "episodes": 68,
+      "collision_free_goals": 46,
+      "collision_episodes": 3,
+      "total_body_collision_events": 3,
+      "appropriate_abstentions": 8,
+      "unnecessary_abstentions": 3,
+      "stalls": 0,
+      "mean_x_m": 0.6919,
+      "recoverable_episodes": 20,
+      "recoverable_goals": 20,
+      "recoverable_collision_episodes": 0,
+      "recoverable_reveal_count": 20,
+      "recoverable_mean_delta_u_roi": 1.0199,
+      "paired_vs_frozen_cond_d": {
+        "gains": 24,
+        "losses": 4,
+        "ties": 40
+      }
+    },
+    "PhaseE_Learned_Causal": {
+      "episodes": 68,
+      "collision_free_goals": 45,
+      "collision_episodes": 3,
+      "total_body_collision_events": 3,
+      "appropriate_abstentions": 8,
+      "unnecessary_abstentions": 3,
+      "stalls": 0,
+      "mean_x_m": 0.6891,
+      "recoverable_episodes": 20,
+      "recoverable_goals": 20,
+      "recoverable_collision_episodes": 0,
+      "recoverable_reveal_count": 20,
+      "recoverable_mean_delta_u_roi": 1.0199,
+      "paired_vs_frozen_cond_d": {
+        "gains": 24,
+        "losses": 5,
+        "ties": 39
+      }
+    },
+    "PhaseE_Protected_Causal": {
+      "episodes": 68,
+      "collision_free_goals": 45,
+      "collision_episodes": 4,
+      "total_body_collision_events": 4,
+      "appropriate_abstentions": 8,
+      "unnecessary_abstentions": 3,
+      "stalls": 0,
+      "mean_x_m": 0.6914,
+      "recoverable_episodes": 20,
+      "recoverable_goals": 20,
+      "recoverable_collision_episodes": 0,
+      "recoverable_reveal_count": 20,
+      "recoverable_mean_delta_u_roi": 1.0199,
+      "paired_vs_frozen_cond_d": {
+        "gains": 24,
+        "losses": 5,
+        "ties": 39
+      }
+    }
+  },
+  "serial_timing_1760": {
+    "PhaseE_Causal_VOI": {
+      "episodes": 20,
+      "total_ticks": 1760,
+      "missed_50ms_deadlines": 117,
+      "worst_episode_p95_ms": 96.102,
+      "worst_episode_seed": 893041,
+      "max_latency_ms": 172.269
+    },
+    "PhaseE_Learned_Causal": {
+      "episodes": 20,
+      "total_ticks": 1760,
+      "missed_50ms_deadlines": 117,
+      "worst_episode_p95_ms": 101.911,
+      "worst_episode_seed": 893041,
+      "max_latency_ms": 138.781
+    },
+    "PhaseE_Protected_Causal": {
+      "episodes": 20,
+      "total_ticks": 1760,
+      "missed_50ms_deadlines": 121,
+      "worst_episode_p95_ms": 99.592,
+      "worst_episode_seed": 893010,
+      "max_latency_ms": 138.051
+    },
+    "deadline_0ms_fallback_check": {
+      "seed": 893000,
+      "scenario": "recoverable_blindspot_obs",
+      "body_collisions": 0,
+      "x_m": 0.3091,
+      "p95_latency_ms": 12.552,
+      "completed_cleanly": true
+    }
+  }
+}

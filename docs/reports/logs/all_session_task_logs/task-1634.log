@@ -1,0 +1,486 @@
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+{
+  "A_frozen_e2": {
+    "episodes": 30,
+    "goals": 10,
+    "goal_rate": 0.3333,
+    "pair_cluster_ci95": [
+      0.1667,
+      0.5
+    ],
+    "collisions": 0,
+    "revealed": 17,
+    "mean_view_shift_frac": 0.3109,
+    "mean_unnecessary_sensing": 0.0,
+    "mean_abstain_frac": 0.2142,
+    "mean_stall_frac": 0.4644,
+    "mean_delta_u_roi": 0.4304,
+    "p95_ms": 47.67,
+    "vs_B_geom": {
+      "wins": 8,
+      "losses": 0,
+      "ties": 22,
+      "net": 8
+    },
+    "vs_C_explicit_voi": {
+      "wins": 6,
+      "losses": 7,
+      "ties": 17,
+      "net": -1
+    },
+    "vs_D_existing_bio": {
+      "wins": 6,
+      "losses": 7,
+      "ties": 17,
+      "net": -1
+    },
+    "by_family": {
+      "variable_baffle_gate": {
+        "goals": 2,
+        "episodes": 10,
+        "collisions": 0,
+        "revealed": 4
+      },
+      "alcove_junction": {
+        "goals": 5,
+        "episodes": 10,
+        "collisions": 0,
+        "revealed": 5
+      },
+      "moving_occluded_hazard": {
+        "goals": 3,
+        "episodes": 10,
+        "collisions": 0,
+        "revealed": 8
+      }
+    }
+  },
+  "B_geom_no_info": {
+    "episodes": 30,
+    "goals": 2,
+    "goal_rate": 0.0667,
+    "pair_cluster_ci95": [
+      0.0,
+      0.2
+    ],
+    "collisions": 0,
+    "revealed": 3,
+    "mean_view_shift_frac": 0.0,
+    "mean_unnecessary_sensing": 0.0,
+    "mean_abstain_frac": 0.2657,
+    "mean_stall_frac": 0.7389,
+    "mean_delta_u_roi": 0.2779,
+    "p95_ms": 27.623,
+    "vs_B_geom": {
+      "wins": 0,
+      "losses": 0,
+      "ties": 30,
+      "net": 0
+    },
+    "vs_C_explicit_voi": {
+      "wins": 1,
+      "losses": 10,
+      "ties": 19,
+      "net": -9
+    },
+    "vs_D_existing_bio": {
+      "wins": 0,
+      "losses": 9,
+      "ties": 21,
+      "net": -9
+    },
+    "by_family": {
+      "variable_baffle_gate": {
+        "goals": 0,
+        "episodes": 10,
+        "collisions": 0,
+        "revealed": 1
+      },
+      "alcove_junction": {
+        "goals": 2,
+        "episodes": 10,
+        "collisions": 0,
+        "revealed": 1
+      },
+      "moving_occluded_hazard": {
+        "goals": 0,
+        "episodes": 10,
+        "collisions": 0,
+        "revealed": 1
+      }
+    }
+  },
+  "C_explicit_voi": {
+    "episodes": 30,
+    "goals": 11,
+    "goal_rate": 0.3667,
+    "pair_cluster_ci95": [
+      0.1992,
+      0.5667
+    ],
+    "collisions": 0,
+    "revealed": 14,
+    "mean_view_shift_frac": 0.3256,
+    "mean_unnecessary_sensing": 0.0155,
+    "mean_abstain_frac": 0.3303,
+    "mean_stall_frac": 0.4911,
+    "mean_delta_u_roi": 0.5013,
+    "p95_ms": 30.828,
+    "vs_B_geom": {
+      "wins": 10,
+      "losses": 1,
+      "ties": 19,
+      "net": 9
+    },
+    "vs_C_explicit_voi": {
+      "wins": 0,
+      "losses": 0,
+      "ties": 30,
+      "net": 0
+    },
+    "vs_D_existing_bio": {
+      "wins": 2,
+      "losses": 2,
+      "ties": 26,
+      "net": 0
+    },
+    "by_family": {
+      "variable_baffle_gate": {
+        "goals": 6,
+        "episodes": 10,
+        "collisions": 0,
+        "revealed": 8
+      },
+      "alcove_junction": {
+        "goals": 3,
+        "episodes": 10,
+        "collisions": 0,
+        "revealed": 2
+      },
+      "moving_occluded_hazard": {
+        "goals": 2,
+        "episodes": 10,
+        "collisions": 0,
+        "revealed": 4
+      }
+    }
+  },
+  "D_learned_existing": {
+    "episodes": 30,
+    "goals": 11,
+    "goal_rate": 0.3667,
+    "pair_cluster_ci95": [
+      0.1333,
+      0.6
+    ],
+    "collisions": 0,
+    "revealed": 11,
+    "mean_view_shift_frac": 0.3003,
+    "mean_unnecessary_sensing": 0.0061,
+    "mean_abstain_frac": 0.372,
+    "mean_stall_frac": 0.5216,
+    "mean_delta_u_roi": 0.4435,
+    "p95_ms": 34.92,
+    "vs_B_geom": {
+      "wins": 9,
+      "losses": 0,
+      "ties": 21,
+      "net": 9
+    },
+    "vs_C_explicit_voi": {
+      "wins": 2,
+      "losses": 2,
+      "ties": 26,
+      "net": 0
+    },
+    "vs_D_existing_bio": {
+      "wins": 0,
+      "losses": 0,
+      "ties": 30,
+      "net": 0
+    },
+    "by_family": {
+      "variable_baffle_gate": {
+        "goals": 6,
+        "episodes": 10,
+        "collisions": 0,
+        "revealed": 7
+      },
+      "alcove_junction": {
+        "goals": 4,
+        "episodes": 10,
+        "collisions": 0,
+        "revealed": 2
+      },
+      "moving_occluded_hazard": {
+        "goals": 1,
+        "episodes": 10,
+        "collisions": 0,
+        "revealed": 2
+      }
+    }
+  },
+  "E_learned_relational": {
+    "episodes": 30,
+    "goals": 8,
+    "goal_rate": 0.2667,
+    "pair_cluster_ci95": [
+      0.0667,
+      0.4667
+    ],
+    "collisions": 0,
+    "revealed": 11,
+    "mean_view_shift_frac": 0.2463,
+    "mean_unnecessary_sensing": 0.0019,
+    "mean_abstain_frac": 0.4256,
+    "mean_stall_frac": 0.5737,
+    "mean_delta_u_roi": 0.3431,
+    "p95_ms": 30.448,
+    "vs_B_geom": {
+      "wins": 8,
+      "losses": 2,
+      "ties": 20,
+      "net": 6
+    },
+    "vs_C_explicit_voi": {
+      "wins": 2,
+      "losses": 5,
+      "ties": 23,
+      "net": -3
+    },
+    "vs_D_existing_bio": {
+      "wins": 1,
+      "losses": 4,
+      "ties": 25,
+      "net": -3
+    },
+    "by_family": {
+      "variable_baffle_gate": {
+        "goals": 5,
+        "episodes": 10,
+        "collisions": 0,
+        "revealed": 7
+      },
+      "alcove_junction": {
+        "goals": 2,
+        "episodes": 10,
+        "collisions": 0,
+        "revealed": 3
+      },
+      "moving_occluded_hazard": {
+        "goals": 1,
+        "episodes": 10,
+        "collisions": 0,
+        "revealed": 1
+      }
+    }
+  },
+  "F_control_conventional": {
+    "episodes": 30,
+    "goals": 11,
+    "goal_rate": 0.3667,
+    "pair_cluster_ci95": [
+      0.1333,
+      0.6
+    ],
+    "collisions": 0,
+    "revealed": 12,
+    "mean_view_shift_frac": 0.3136,
+    "mean_unnecessary_sensing": 0.0064,
+    "mean_abstain_frac": 0.358,
+    "mean_stall_frac": 0.52,
+    "mean_delta_u_roi": 0.4472,
+    "p95_ms": 30.38,
+    "vs_B_geom": {
+      "wins": 9,
+      "losses": 0,
+      "ties": 21,
+      "net": 9
+    },
+    "vs_C_explicit_voi": {
+      "wins": 2,
+      "losses": 2,
+      "ties": 26,
+      "net": 0
+    },
+    "vs_D_existing_bio": {
+      "wins": 0,
+      "losses": 0,
+      "ties": 30,
+      "net": 0
+    },
+    "by_family": {
+      "variable_baffle_gate": {
+        "goals": 6,
+        "episodes": 10,
+        "collisions": 0,
+        "revealed": 7
+      },
+      "alcove_junction": {
+        "goals": 4,
+        "episodes": 10,
+        "collisions": 0,
+        "revealed": 4
+      },
+      "moving_occluded_hazard": {
+        "goals": 1,
+        "episodes": 10,
+        "collisions": 0,
+        "revealed": 1
+      }
+    }
+  },
+  "F_control_random_enc": {
+    "episodes": 30,
+    "goals": 10,
+    "goal_rate": 0.3333,
+    "pair_cluster_ci95": [
+      0.1333,
+      0.5333
+    ],
+    "collisions": 0,
+    "revealed": 14,
+    "mean_view_shift_frac": 0.3473,
+    "mean_unnecessary_sensing": 0.0059,
+    "mean_abstain_frac": 0.3333,
+    "mean_stall_frac": 0.4972,
+    "mean_delta_u_roi": 0.4906,
+    "p95_ms": 29.244,
+    "vs_B_geom": {
+      "wins": 9,
+      "losses": 1,
+      "ties": 20,
+      "net": 8
+    },
+    "vs_C_explicit_voi": {
+      "wins": 1,
+      "losses": 2,
+      "ties": 27,
+      "net": -1
+    },
+    "vs_D_existing_bio": {
+      "wins": 1,
+      "losses": 2,
+      "ties": 27,
+      "net": -1
+    },
+    "by_family": {
+      "variable_baffle_gate": {
+        "goals": 6,
+        "episodes": 10,
+        "collisions": 0,
+        "revealed": 7
+      },
+      "alcove_junction": {
+        "goals": 2,
+        "episodes": 10,
+        "collisions": 0,
+        "revealed": 3
+      },
+      "moving_occluded_hazard": {
+        "goals": 2,
+        "episodes": 10,
+        "collisions": 0,
+        "revealed": 4
+      }
+    }
+  },
+  "Blind_Fixed_Right": {
+    "episodes": 30,
+    "goals": 0,
+    "goal_rate": 0.0,
+    "pair_cluster_ci95": [
+      0.0,
+      0.0
+    ],
+    "collisions": 14,
+    "revealed": 18,
+    "mean_view_shift_frac": 0.0,
+    "mean_unnecessary_sensing": 0.0,
+    "mean_abstain_frac": 0.0,
+    "mean_stall_frac": 0.6137,
+    "mean_delta_u_roi": 0.1336,
+    "p95_ms": 25.73,
+    "vs_B_geom": {
+      "wins": 0,
+      "losses": 2,
+      "ties": 28,
+      "net": -2
+    },
+    "vs_C_explicit_voi": {
+      "wins": 0,
+      "losses": 11,
+      "ties": 19,
+      "net": -11
+    },
+    "vs_D_existing_bio": {
+      "wins": 0,
+      "losses": 11,
+      "ties": 19,
+      "net": -11
+    },
+    "by_family": {
+      "variable_baffle_gate": {
+        "goals": 0,
+        "episodes": 10,
+        "collisions": 6,
+        "revealed": 9
+      },
+      "alcove_junction": {
+        "goals": 0,
+        "episodes": 10,
+        "collisions": 2,
+        "revealed": 4
+      },
+      "moving_occluded_hazard": {
+        "goals": 0,
+        "episodes": 10,
+        "collisions": 6,
+        "revealed": 5
+      }
+    }
+  }
+}
+Seeking vs Use: {
+  "actual": {
+    "episodes": 6,
+    "goals": 3,
+    "collisions": 0,
+    "revealed": 3,
+    "action_diverged_vs_actual": 0
+  },
+  "withheld": {
+    "episodes": 6,
+    "goals": 3,
+    "collisions": 0,
+    "revealed": 3,
+    "action_diverged_vs_actual": 0
+  },
+  "sustained_withheld": {
+    "episodes": 6,
+    "goals": 2,
+    "collisions": 0,
+    "revealed": 0,
+    "action_diverged_vs_actual": 2
+  },
+  "sham": {
+    "episodes": 6,
+    "goals": 3,
+    "collisions": 0,
+    "revealed": 0,
+    "action_diverged_vs_actual": 0
+  }
+}
+Timing: {
+  "serial_episodes": 10,
+  "total_serial_ticks": 1748,
+  "model_e_worst_p95_ms": 25.669,
+  "model_e_max_ms": 32.314,
+  "model_e_missed_50ms": 0,
+  "deadline_0ms_collisions": 0,
+  "deadline_0ms_goals": 0
+}

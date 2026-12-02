@@ -1,0 +1,136 @@
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+{
+  "out": "D:\\rover\\runs\\p712-transfer-diagnosis\\confirmation_results.json",
+  "closed_loop_summary": {
+    "warehouse_forklift_cross": {
+      "p710_sensor_only": {
+        "episodes": 12,
+        "goals": 7,
+        "collisions": 5,
+        "stalls": 0,
+        "mean_x_m": 1.0924
+      },
+      "p711_motion_confirmed": {
+        "episodes": 12,
+        "goals": 6,
+        "collisions": 6,
+        "stalls": 0,
+        "mean_x_m": 0.9757
+      },
+      "p712_pre_repair": {
+        "episodes": 12,
+        "goals": 3,
+        "collisions": 9,
+        "stalls": 0,
+        "mean_x_m": 0.9982
+      },
+      "p712_path_a_repair": {
+        "episodes": 12,
+        "goals": 1,
+        "collisions": 11,
+        "stalls": 0,
+        "mean_x_m": 0.9122
+      }
+    },
+    "looming_post": {
+      "p710_sensor_only": {
+        "episodes": 12,
+        "goals": 0,
+        "collisions": 0,
+        "stalls": 0,
+        "mean_x_m": 0.7448
+      },
+      "p711_motion_confirmed": {
+        "episodes": 12,
+        "goals": 0,
+        "collisions": 0,
+        "stalls": 0,
+        "mean_x_m": 0.7448
+      },
+      "p712_pre_repair": {
+        "episodes": 12,
+        "goals": 2,
+        "collisions": 0,
+        "stalls": 0,
+        "mean_x_m": 0.7702
+      },
+      "p712_path_a_repair": {
+        "episodes": 12,
+        "goals": 0,
+        "collisions": 0,
+        "stalls": 0,
+        "mean_x_m": 0.7825
+      }
+    },
+    "lab_glass_wall": {
+      "p710_sensor_only": {
+        "episodes": 12,
+        "goals": 12,
+        "collisions": 0,
+        "stalls": 0,
+        "mean_x_m": 0.4475
+      },
+      "p711_motion_confirmed": {
+        "episodes": 12,
+        "goals": 12,
+        "collisions": 0,
+        "stalls": 0,
+        "mean_x_m": 0.4475
+      },
+      "p712_pre_repair": {
+        "episodes": 12,
+        "goals": 12,
+        "collisions": 0,
+        "stalls": 0,
+        "mean_x_m": 0.4475
+      },
+      "p712_path_a_repair": {
+        "episodes": 12,
+        "goals": 12,
+        "collisions": 0,
+        "stalls": 0,
+        "mean_x_m": 0.4475
+      }
+    }
+  },
+  "paired_seed_comparison": {
+    "repair_vs_p710_sensor_only": {
+      "gains": 0,
+      "losses": 6,
+      "ties": 30
+    },
+    "repair_vs_p712_pre_repair": {
+      "gains": 0,
+      "losses": 4,
+      "ties": 32
+    }
+  },
+  "forklift_offline_pre_vs_repair": {
+    "p712_pre_repair": {
+      "ap": 0.306241,
+      "rec50": 0.029239766081871343,
+      "brier": 0.364573,
+      "mixed": "6/11"
+    },
+    "p712_path_a_repair": {
+      "ap": 0.680455,
+      "rec50": 0.4502923976608187,
+      "brier": 0.204498,
+      "mixed": "7/11"
+    }
+  },
+  "elapsed_s": 89.187
+}
+CONFIRM_EXIT=0

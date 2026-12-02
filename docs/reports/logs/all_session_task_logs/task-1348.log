@@ -1,0 +1,61 @@
+pybullet build time: Nov 21 2026 21:40:03
+{
+  "checked_pairs": 3,
+  "max_pixel_diff": 0,
+  "max_scalar_diff": 0.0,
+  "strict_indistinguishable": true,
+  "blind_bypass_results": {
+    "blind_right_pass": 3,
+    "blind_left_pass": 3,
+    "total": 6
+  },
+  "blind_max_pass_rate": 0.5
+}
+pybullet build time: Nov 21 2026 21:40:03
+  t=0 (0.00,0.00,0.00) mode=active_sensing plan=pe_peek_right_11_f22
+  t=15 (0.01,-0.01,-0.55) mode=active_sensing plan=fwd_18
+  t=19 (0.06,-0.03,-0.55) mode=active_sensing plan=s_right_5_f9_left9_f8
+  t=28 (0.13,-0.10,-0.80) mode=active_sensing plan=fwd10_left14_fwd8
+  t=29 (0.14,-0.11,-0.80) mode=active_sensing plan=pe_shift_left_8_f16
+  t=34 (0.18,-0.14,-0.55) mode=goal_directed plan=fwd_6
+  t=38 (0.21,-0.16,-0.55) mode=active_sensing plan=fwd10_left11_fwd8
+  t=42 (0.27,-0.20,-0.55) mode=active_sensing plan=fwd6_left11_fwd8
+  t=46 (0.33,-0.23,-0.55) mode=active_sensing plan=align_left_11_fwd10
+  t=64 (0.45,-0.26,-0.00) mode=goal_directed plan=fwd_6
+  t=66 (0.48,-0.26,-0.00) mode=goal_directed plan=scan_right_3
+  t=71 (0.54,-0.27,-0.15) mode=goal_directed plan=detour_left_4_fwd12
+  t=78 (0.57,-0.27,0.05) mode=goal_directed plan=detour_left_4_fwd12
+  t=86 (0.59,-0.27,0.25) mode=goal_directed plan=hold_brake
+  t=90 (0.61,-0.26,0.25) mode=goal_directed plan=align_right_5_fwd10
+  t=99 (0.62,-0.26,-0.00) mode=active_sensing plan=fwd_6
+  t=104 (0.69,-0.26,-0.00) mode=goal_directed plan=scan_left_3
+  t=105 (0.70,-0.26,0.05) mode=goal_directed plan=hold_brake
+  t=109 (0.75,-0.26,0.05) mode=active_sensing plan=hold_brake
+  t=113 (0.76,-0.26,0.05) mode=active_sensing plan=hold_brake
+  t=117 (0.76,-0.26,0.05) mode=active_sensing plan=hold_brake
+  t=121 (0.76,-0.26,0.05) mode=active_sensing plan=hold_brake
+  t=125 (0.76,-0.26,0.05) mode=active_sensing plan=hold_brake
+  t=129 (0.76,-0.26,0.05) mode=active_sensing plan=hold_brake
+  t=133 (0.76,-0.26,0.05) mode=active_sensing plan=hold_brake
+  t=137 (0.76,-0.26,0.05) mode=active_sensing plan=hold_brake
+left_open_right_blocked FINAL: 0.762 -0.259 False
+  t=0 (0.00,0.00,0.00) mode=active_sensing plan=pe_peek_right_11_f22
+  t=15 (0.01,-0.01,-0.55) mode=active_sensing plan=s_right_5_f13_left9_f8
+  t=26 (0.05,-0.04,-0.80) mode=active_sensing plan=app3_left_7_f10
+  t=37 (0.14,-0.12,-0.45) mode=active_sensing plan=s_right_5_f9_left9_f8
+  t=46 (0.16,-0.14,-0.70) mode=active_sensing plan=fwd10_left14_fwd8
+  t=47 (0.17,-0.14,-0.70) mode=active_sensing plan=app3_left_7_f10
+  t=58 (0.26,-0.20,-0.35) mode=active_sensing plan=pe_cont_f10_left7_f10
+  t=62 (0.29,-0.21,-0.35) mode=active_sensing plan=fwd10_left11_fwd8
+  t=64 (0.31,-0.22,-0.35) mode=goal_directed plan=align_left_3_fwd10
+  t=71 (0.41,-0.25,-0.20) mode=active_sensing plan=fwd6_left8_fwd8
+  t=75 (0.47,-0.26,-0.20) mode=active_sensing plan=detour_left_7_fwd12
+  t=88 (0.60,-0.26,0.15) mode=goal_directed plan=fwd_30
+  t=92 (0.67,-0.25,0.15) mode=goal_directed plan=fwd_30
+  t=96 (0.74,-0.24,0.15) mode=goal_directed plan=fwd_30
+  t=100 (0.81,-0.22,0.15) mode=goal_directed plan=fwd_30
+  t=108 (0.95,-0.20,0.15) mode=goal_directed plan=fwd_30
+  t=116 (1.09,-0.18,0.15) mode=goal_directed plan=fwd_30
+  t=124 (1.22,-0.16,0.15) mode=goal_directed plan=fwd_30
+  t=132 (1.36,-0.14,0.15) mode=goal_directed plan=fwd_30
+right_open_left_blocked FINAL: 2.193 -0.016 False

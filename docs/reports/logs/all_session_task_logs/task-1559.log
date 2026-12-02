@@ -1,0 +1,74 @@
+pybullet build time: Nov 21 2026 21:40:03
+Wrote D:\rover\runs\p712-phase-e3\seed897102_causal_probe.json
+Branches: {
+  "actual": {
+    "x_m": 1.9256,
+    "y_m": 0.0717,
+    "body_collisions": 0,
+    "goal": true,
+    "act_t15": "forward",
+    "reason_t15": "p7_1:lattice(fwd_18,J=0.634,active_sensing,bio_maneuver_ok)",
+    "act_t19": "right",
+    "reason_t19": "p7_1:lattice(s_right_5_f9_left9_f8,J=0.788,active_sensing,bio_maneuver_ok)",
+    "first_diff_vs_actual": null
+  },
+  "withheld": {
+    "x_m": 0.7682,
+    "y_m": -0.1279,
+    "body_collisions": 0,
+    "goal": false,
+    "act_t15": "forward",
+    "reason_t15": "p7_1:lattice(fwd_18,J=0.658,active_sensing,bio_maneuver_ok)",
+    "act_t19": "forward",
+    "reason_t19": "p7_1:lattice(fwd_24,J=0.810,active_sensing,bio_maneuver_ok)",
+    "first_diff_vs_actual": null
+  },
+  "sham": {
+    "x_m": 1.9256,
+    "y_m": 0.0717,
+    "body_collisions": 0,
+    "goal": true,
+    "act_t15": "forward",
+    "reason_t15": "p7_1:lattice(fwd_18,J=0.634,active_sensing,bio_maneuver_ok)",
+    "act_t19": "right",
+    "reason_t19": "p7_1:lattice(s_right_5_f9_left9_f8,J=0.788,active_sensing,bio_maneuver_ok)",
+    "first_diff_vs_actual": null
+  },
+  "delayed": {
+    "x_m": 0.7682,
+    "y_m": -0.1279,
+    "body_collisions": 0,
+    "goal": false,
+    "act_t15": "forward",
+    "reason_t15": "p7_1:lattice(fwd_18,J=0.661,active_sensing,bio_maneuver_ok)",
+    "act_t19": "forward",
+    "reason_t19": "p7_1:lattice(fwd_24,J=0.810,active_sensing,bio_maneuver_ok)",
+    "first_diff_vs_actual": null
+  }
+}
+Sham geometry: {"mask_pixel_count": 17, "mask_y_range": [38, 54], "mask_x_range": [38, 38], "sham_changed_pixels": 17, "sham_y_range": [38, 54], "sham_x_range": [102, 102], "sham_y_below_ground_horizon": false}
+
+Earliest diffs (ticks 12..20):
+t=12 | rgb_aw=214.0 bio_aw=0.0052 f24_aw=0.0010 emb_aw=[0.0097, 0.01042, 0.00951] occ_aw=2.3361 (17 cells) | sham_occ=0.00000 sham_bio=0.00727 | act_a=forward act_w=forward
+t=13 | rgb_aw=214.0 bio_aw=0.0052 f24_aw=0.0010 emb_aw=[0.01591, 0.01577, 0.01692] occ_aw=2.3129 (17 cells) | sham_occ=0.00000 sham_bio=0.00727 | act_a=forward act_w=forward
+t=14 | rgb_aw=  0.0 bio_aw=1.5783 f24_aw=0.0240 emb_aw=[0.47264, 0.51499, 0.45237] occ_aw=2.2899 (17 cells) | sham_occ=0.00000 sham_bio=0.04232 | act_a=forward act_w=forward
+t=15 | rgb_aw=  0.0 bio_aw=1.5783 f24_aw=0.0240 emb_aw=[0.81181, 0.86851, 0.80553] occ_aw=2.2671 (17 cells) | sham_occ=0.00000 sham_bio=0.04232 | act_a=forward act_w=forward
+t=16 | rgb_aw=  0.0 bio_aw=0.3882 f24_aw=0.0000 emb_aw=[0.72386, 0.79136, 0.75641] occ_aw=2.2445 (17 cells) | sham_occ=0.00000 sham_bio=0.01353 | act_a=forward act_w=forward
+t=17 | rgb_aw=  0.0 bio_aw=0.3882 f24_aw=0.0000 emb_aw=[0.66897, 0.74592, 0.72912] occ_aw=2.2222 (17 cells) | sham_occ=0.00000 sham_bio=0.01353 | act_a=forward act_w=forward
+t=18 | rgb_aw=  0.0 bio_aw=0.4998 f24_aw=0.0000 emb_aw=[0.66498, 0.73741, 0.70074] occ_aw=2.1802 (17 cells) | sham_occ=0.00000 sham_bio=0.00532 | act_a=forward act_w=forward
+t=19 | rgb_aw=  0.0 bio_aw=0.4998 f24_aw=0.0000 emb_aw=[0.66772, 0.73774, 0.69061] occ_aw=2.1585 (17 cells) | sham_occ=0.00000 sham_bio=0.00532 | act_a=right   act_w=forward
+t=20 | rgb_aw=215.0 bio_aw=1.9049 f24_aw=0.0400 emb_aw=[0.65276, 0.86675, 0.82523] occ_aw=9.9480 (81 cells) | sham_occ=0.00000 sham_bio=0.00200 | act_a=right   act_w=forward
+
+Controlled Interventions:
+  [withheld] swap_occ                 -> t19=p7_1:lattice(s_right_5_f9_left9_f8,J=0.787,active_sensing,bio_maneuver_ok) | match=False | goal=True x=1.9256
+  [withheld] swap_occ_replan15_only   -> t19=p7_1:lattice(s_right_5_f9_left9_f8,J=0.787,active_sensing,bio_maneuver_ok) | match=False | goal=True x=1.9256
+  [withheld] swap_bio13_f24_buf       -> t19=p7_1:lattice(fwd_24,J=0.810,active_sensing,bio_maneuver_ok)          | match=False | goal=False x=0.7682
+  [withheld] swap_emb340_only         -> t19=p7_1:lattice(fwd_24,J=0.810,active_sensing,bio_maneuver_ok)          | match=False | goal=False x=0.7682
+  [withheld] swap_man_preds_only      -> t19=p7_1:lattice(fwd_24,J=0.810,active_sensing,bio_maneuver_ok)          | match=False | goal=False x=0.7682
+  [withheld] swap_rec_head_only       -> t19=p7_1:lattice(fwd_24,J=0.810,active_sensing,bio_maneuver_ok)          | match=False | goal=False x=0.7682
+  [withheld] swap_occ_and_emb         -> t19=p7_1:lattice(s_right_5_f9_left9_f8,J=0.788,active_sensing,bio_maneuver_ok) | match=True | goal=True x=1.9256
+  [actual  ] swap_occ                 -> t19=p7_1:lattice(fwd_24,J=0.810,active_sensing,bio_maneuver_ok)          | match=False | goal=False x=0.7682
+  [actual  ] swap_bio13_f24_buf       -> t19=p7_1:lattice(s_right_5_f9_left9_f8,J=0.787,active_sensing,bio_maneuver_ok) | match=False | goal=True x=1.9256
+  [actual  ] swap_emb340_only         -> t19=p7_1:lattice(s_right_5_f9_left9_f8,J=0.787,active_sensing,bio_maneuver_ok) | match=False | goal=True x=1.9256
+  [actual  ] swap_man_preds_only      -> t19=p7_1:lattice(s_right_5_f9_left9_f8,J=0.787,active_sensing,bio_maneuver_ok) | match=False | goal=True x=1.9256
+  [actual  ] swap_rec_head_only       -> t19=p7_1:lattice(s_right_5_f9_left9_f8,J=0.788,active_sensing,bio_maneuver_ok) | match=True | goal=True x=1.9256

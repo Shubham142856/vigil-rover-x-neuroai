@@ -1,0 +1,31 @@
+## main...origin/main
+ M VIGIL_NEURO_FINAL/p712_phase_e3_eval.py
+ M runs/p712-phase-e3/PHASE_E3_REPORT.md
+?? VIGIL_NEURO_FINAL/e4_delivery_mutations.py
+?? VIGIL_NEURO_FINAL/e4_delivery_report.py
+?? VIGIL_NEURO_FINAL/e4_delivery_witness.py
+?? VIGIL_NEURO_FINAL/e4_frozen_panel.py
+?? VIGIL_NEURO_FINAL/e4_g1_counterfactuals.py
+?? VIGIL_NEURO_FINAL/e4_g1_finalize_ledger.py
+?? VIGIL_NEURO_FINAL/e4_g1_lattice_attribution.py
+?? VIGIL_NEURO_FINAL/e4_g1_search.py
+?? VIGIL_NEURO_FINAL/e4_g1_timing_and_replays.py
+?? VIGIL_NEURO_FINAL/e4_g1_verify_evidence.py
+?? VIGIL_NEURO_FINAL/test_e4_delivery.py
+?? VIGIL_NEURO_FINAL/test_e4_g1.py
+?? runs/e4-g0-corrected/
+?? runs/e4-g0-independent/
+?? runs/e4-g1/
+ VIGIL_NEURO_FINAL/p712_phase_e3_eval.py | 74 +++++++++++++++++++--------------
+ runs/p712-phase-e3/PHASE_E3_REPORT.md   |  3 ++
+ 2 files changed, 45 insertions(+), 32 deletions(-)
+
+pybullet build time: Nov 21 2026 21:40:03
+rover-env: 3.11.18 pybullet: D:\rover\.tools\rover-env\Lib\site-packages\pybullet.cp311-win_amd64.pyd numpy: 2.4.6 scipy: 1.17.1
+cuda: True NVIDIA GeForce RTX 4050 Laptop GPU
+Name         Used         Free
+----         ----         ----
+D      4589465600 161084489728
+C    498047422464 201299288064
+
+

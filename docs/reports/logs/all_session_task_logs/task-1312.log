@@ -1,0 +1,5 @@
+pybullet build time: Nov 21 2026 21:40:03
+looming_post: [(1.0, False, 0, 80), (0.995, False, 0, 80), (1.005, False, 0, 80), (1.1, False, 0, 80), (1.005, False, 0, 80), (1.005, False, 19, 61)]
+recoverable: (1.204, False, 15, 81)
+gate left_open: (0.308, False, 62, 118)
+gate right_open: (0.326, False, 40, 54)

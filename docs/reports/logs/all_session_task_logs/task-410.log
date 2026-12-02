@@ -1,0 +1,90 @@
+pybullet build time: Nov 21 2026 21:40:03
+{
+  "out": "runs\\p712-learning-gate\\failure_trace.json",
+  "sensor_only_first_col": null,
+  "p712_first_col": 108,
+  "p712_pre_col_tail": [
+    {
+      "tick": 106,
+      "x_m": 0.9362,
+      "y_m": 0.0332,
+      "body_contact_events": 0,
+      "action": "forward",
+      "reason": "p7_1:persist(s_left_5_f13_right6_f8)",
+      "r_prot": {
+        "forward": 0.1878,
+        "slow": 0.2651,
+        "brake": 0.038,
+        "left": 0.197,
+        "right": 0.1138
+      },
+      "cf_protected_contacts": null
+    },
+    {
+      "tick": 107,
+      "x_m": 0.9521,
+      "y_m": 0.0313,
+      "body_contact_events": 0,
+      "action": "forward",
+      "reason": "p7_1:persist(s_left_5_f13_right6_f8)",
+      "r_prot": {
+        "forward": 0.2378,
+        "slow": 0.2862,
+        "brake": 0.0535,
+        "left": 0.1999,
+        "right": 0.1603
+      },
+      "cf_protected_contacts": null
+    },
+    {
+      "tick": 108,
+      "x_m": 0.9685,
+      "y_m": 0.0326,
+      "body_contact_events": 1,
+      "action": "forward",
+      "reason": "p7_1:persist(s_left_5_f13_right6_f8)",
+      "r_prot": {
+        "forward": 0.2082,
+        "slow": 0.2481,
+        "brake": 0.0244,
+        "left": 0.1268,
+        "right": 0.0945
+      },
+      "cf_protected_contacts": null
+    },
+    {
+      "tick": 109,
+      "x_m": 0.9854,
+      "y_m": 0.0418,
+      "body_contact_events": 1,
+      "action": "forward",
+      "reason": "p7_1:persist(s_left_5_f13_right6_f8)",
+      "r_prot": {
+        "forward": 0.2612,
+        "slow": 0.2924,
+        "brake": 0.0425,
+        "left": 0.1405,
+        "right": 0.1361
+      },
+      "cf_protected_contacts": null
+    },
+    {
+      "tick": 110,
+      "x_m": 1.0023,
+      "y_m": 0.0557,
+      "body_contact_events": 1,
+      "action": "forward",
+      "reason": "p7_1:persist(s_left_5_f13_right6_f8)",
+      "r_prot": {
+        "forward": 0.2341,
+        "slow": 0.2744,
+        "brake": 0.0396,
+        "left": 0.1388,
+        "right": 0.1296
+      },
+      "cf_protected_contacts": null
+    }
+  ],
+  "trace_70036_ticks": 9
+}
+TRACE_EXIT=0

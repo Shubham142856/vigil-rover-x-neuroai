@@ -1,0 +1,10 @@
+Initialized empty Git repository in C:/Users/shiva/Downloads/rover/rover/.git/
+From https://github.com/Shubham142856/vigil-rover-x-neuroai
+ * branch            main       -> FETCH_HEAD
+ * [new branch]      main       -> origin/main
+branch 'main' set up to track 'origin/main'.
+Already up to date.
+-50c7c8f3f74052b2562ccba967c9f1032f37405b references/EMD-LPLC2-GF-model
+1467738 P7.11 (14/14): Trajectory archives (ShadowPlanner-78008.npz, ShadowPlanner-78009.npz)
+4666147 P7.11 (13/14): Trajectory archives (ShadowPlanner-74007.npz, ShadowPlanner-75000.npz)
+87e731b P7.11 (12/14): Trajectory archives (RetinalPlanner-78008.npz, RetinalPlanner-78009.npz)

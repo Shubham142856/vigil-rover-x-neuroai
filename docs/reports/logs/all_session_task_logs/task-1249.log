@@ -1,0 +1,217 @@
+pybullet build time: Nov 21 2026 21:40:03
+{
+  "task3_learned_head_audit": {
+    "train_pos_rate": 0.0507,
+    "val_pos_rate": 0.0445,
+    "unfamiliar_rows": 544,
+    "unfamiliar_pos": 70,
+    "scalar_corr_with_y_rec": {
+      "safe": 0.1174,
+      "progress_x_m": 0.0363,
+      "terminal_y_m": -0.1843,
+      "min_clearance_m": -0.1496,
+      "cam_ok": 0.0974,
+      "forward_blocked": 0.0933
+    },
+    "model_ablation_ap": {
+      "logreg_scalars6_only": {
+        "val_e_ap": 0.5934,
+        "unfamiliar_occ_ap": 0.5433
+      },
+      "logreg_maneuver27_plus_sc6": {
+        "val_e_ap": 0.6606,
+        "unfamiliar_occ_ap": 0.5328
+      },
+      "logreg_full_bio340_m27_sc6": {
+        "val_e_ap": 0.4726,
+        "unfamiliar_occ_ap": 0.6006
+      },
+      "mlp_scalars6_only": {
+        "val_e_ap": 0.6157,
+        "unfamiliar_occ_ap": 0.6813
+      },
+      "mlp_maneuver27_plus_sc6": {
+        "val_e_ap": 0.7639,
+        "unfamiliar_occ_ap": 0.5733
+      },
+      "mlp_bio340_only_no_sc6": {
+        "val_e_ap": 0.8036,
+        "unfamiliar_occ_ap": 0.3473
+      },
+      "mlp_random_enc340_m27_sc6": {
+        "val_e_ap": 0.9186,
+        "unfamiliar_occ_ap": 0.7027
+      },
+      "mlp_shuffled_emb_m27_sc6": {
+        "val_e_ap": 0.5029,
+        "unfamiliar_occ_ap": 0.4431
+      },
+      "mlp_full_bio340_m27_sc6": {
+        "val_e_ap": 0.9203,
+        "unfamiliar_occ_ap": 0.6614
+      }
+    }
+  },
+  "task6_looming_confirm_e_breakdown": {
+    "Frozen_Cond_D_Bio": {
+      "goals": 6,
+      "episodes": 6,
+      "xs": [
+        1.0001,
+        0.995,
+        1.0053,
+        1.1003,
+        1.0053,
+        0.9365
+      ],
+      "cols": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "PhaseE_Recovery_Disabled": {
+      "goals": 0,
+      "episodes": 6,
+      "xs": [
+        0.8236,
+        0.8236,
+        0.8108,
+        0.8108,
+        0.8108,
+        0.7975
+      ],
+      "cols": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "PhaseE_Brake_Hold": {
+      "goals": 0,
+      "episodes": 6,
+      "xs": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "cols": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "PhaseE_Random_Scan": {
+      "goals": 0,
+      "episodes": 6,
+      "xs": [
+        0.8236,
+        0.8236,
+        0.8108,
+        0.8108,
+        0.8108,
+        0.6213
+      ],
+      "cols": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "PhaseE_Naive_IG": {
+      "goals": 0,
+      "episodes": 6,
+      "xs": [
+        0.8108,
+        0.8108,
+        0.8108,
+        0.8108,
+        0.8108,
+        0.8108
+      ],
+      "cols": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "PhaseE_Causal_VOI": {
+      "goals": 0,
+      "episodes": 6,
+      "xs": [
+        0.8236,
+        0.8236,
+        0.8236,
+        0.8236,
+        0.8236,
+        0.6745
+      ],
+      "cols": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "PhaseE_Learned_Causal": {
+      "goals": 1,
+      "episodes": 6,
+      "xs": [
+        0.8236,
+        0.8236,
+        0.7444,
+        0.8236,
+        0.8236,
+        0.9712
+      ],
+      "cols": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "PhaseE_Protected_Causal": {
+      "goals": 1,
+      "episodes": 6,
+      "xs": [
+        0.8236,
+        0.8236,
+        0.7444,
+        0.8236,
+        0.8236,
+        0.9712
+      ],
+      "cols": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  }
+}

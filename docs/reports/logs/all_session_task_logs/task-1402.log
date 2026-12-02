@@ -1,0 +1,10 @@
+{
+  "cuda_matched_35ep": {
+    "scalars6_only": 0.6958,
+    "maneuver27_plus_sc6": 0.9619,
+    "bio340_only_no_sc6": 0.9837,
+    "shuffled_emb_m27_sc6": 0.6415,
+    "random_proj340_m27_sc6": 0.9944,
+    "full_bio340_m27_sc6": 0.9968
+  }
+}

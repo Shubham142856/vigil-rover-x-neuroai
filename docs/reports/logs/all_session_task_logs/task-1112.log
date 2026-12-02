@@ -1,0 +1,10 @@
+pybullet build time: Nov 21 2026 21:40:03
+{
+  "train_rows": 7260,
+  "train_pos_rec": 368,
+  "val_rows": 4316,
+  "val_pos_rec": 192,
+  "pair_ids": 32,
+  "pair_split_leakage": 0,
+  "npz_sha256": "743d4c63de74f17f1a1d8ca228d7d27c0845f1f989bbcb962aebb0ec76777e6d"
+}

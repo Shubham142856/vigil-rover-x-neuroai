@@ -1,0 +1,27 @@
+
+Python 3.11.18
+Remove-Item : Cannot remove item D:\_rover_tools_bak\rover-env\DLLs\_ctypes.pyd: Access to the path '_ctypes.pyd' is 
+denied.
+At line:1 char:283
++ ... STEXITCODE -eq 0) { Remove-Item -Recurse -Force D:\_rover_tools_bak }
++                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (_ctypes.pyd:FileInfo) [Remove-Item], UnauthorizedAccessException
+    + FullyQualifiedErrorId : RemoveFileSystemItemUnAuthorizedAccess,Microsoft.PowerShell.Commands.RemoveItemCommand
+Remove-Item : Cannot remove item D:\_rover_tools_bak\rover-env\DLLs: The directory is not empty.
+At line:1 char:283
++ ... STEXITCODE -eq 0) { Remove-Item -Recurse -Force D:\_rover_tools_bak }
++                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (DLLs:DirectoryInfo) [Remove-Item], IOException
+    + FullyQualifiedErrorId : RemoveFileSystemItemIOError,Microsoft.PowerShell.Commands.RemoveItemCommand
+Remove-Item : Cannot remove item D:\_rover_tools_bak\rover-env: The directory is not empty.
+At line:1 char:283
++ ... STEXITCODE -eq 0) { Remove-Item -Recurse -Force D:\_rover_tools_bak }
++                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (rover-env:DirectoryInfo) [Remove-Item], IOException
+    + FullyQualifiedErrorId : RemoveFileSystemItemIOError,Microsoft.PowerShell.Commands.RemoveItemCommand
+Remove-Item : Cannot remove item D:\_rover_tools_bak: The directory is not empty.
+At line:1 char:283
++ ... STEXITCODE -eq 0) { Remove-Item -Recurse -Force D:\_rover_tools_bak }
++                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (D:\_rover_tools_bak:DirectoryInfo) [Remove-Item], IOException
+    + FullyQualifiedErrorId : RemoveFileSystemItemIOError,Microsoft.PowerShell.Commands.RemoveItemCommand

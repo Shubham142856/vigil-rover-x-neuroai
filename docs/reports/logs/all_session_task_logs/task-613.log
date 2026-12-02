@@ -1,0 +1,10 @@
+pybullet build time: Nov 21 2026 21:40:03
+872004 t= 33 pre-snap rgb eq: True rng eq: True
+  with _rollout_remaining extra observe() -> hash match: False
+  WITHOUT extra observe() -> hash match: True
+872009 t= 26 pre-snap rgb eq: True rng eq: True
+  with _rollout_remaining extra observe() -> hash match: False
+  WITHOUT extra observe() -> hash match: True
+872000 t= 11 pre-snap rgb eq: True rng eq: True
+  with _rollout_remaining extra observe() -> hash match: False
+  WITHOUT extra observe() -> hash match: True

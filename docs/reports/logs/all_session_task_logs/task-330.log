@@ -1,0 +1,18 @@
+{
+  "mode": "smoke",
+  "device": "cuda",
+  "cuda_device_name": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "checkpoint_path": "runs\\p712-learning-gate\\train_run\\smoke_weights.npz",
+  "checkpoint_sha256": "0f9fe025fd255b7d784084af6d5820a9f82462d7873c633d754bc4a419c07301",
+  "total_trainable_params": 142816,
+  "masked_nonedge_theta_grad_max": 0.0,
+  "final_seed_metrics": {
+    "s7": {
+      "best_internal_dev_loss": 0.63842,
+      "best_epoch": 3,
+      "epochs": 3
+    }
+  },
+  "elapsed_s": 7.84
+}
+SMOKE_TRAIN_EXIT=0

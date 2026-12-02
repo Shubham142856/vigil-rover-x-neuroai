@@ -1,0 +1,11 @@
+pybullet build time: Nov 21 2026 21:40:03
+Task 7a: Running uncontended 1-worker 50.0 ms serial timing across Conditions A..D...
+  A_orig_orig     | worst_p95=12.674ms | max_tick=47.934ms | planner_max=42.622ms | missed_50ms=0 | fb=0 | goals=6/30
+  B_orig_suppress | worst_p95= 9.503ms | max_tick=34.032ms | planner_max=22.150ms | missed_50ms=0 | fb=0 | goals=5/30
+  C_ext_orig      | worst_p95=17.196ms | max_tick=29.384ms | planner_max=24.338ms | missed_50ms=0 | fb=0 | goals=13/30
+  D_ext_suppress  | worst_p95=13.815ms | max_tick=26.407ms | planner_max=22.974ms | missed_50ms=0 | fb=0 | goals=10/30
+Task 7b: Running 52.857 ms / 0 fallback overrun investigation on frozen E_learned_relational...
+  Top tick on 912100_left: {'tick': 0, 'action': 'forward', 'reason': 'e3:E_learned_relational(fwd_24,J=0.797)', 'total_loop_ms': 23.874, 'observe_ms': 0.219, 'perception_ms': 7.409, 'planner_step_ms': 16.244, 'deadline_fallback_fired': False}
+  Isolated replan stages: {'compute_goal_corridor_roi_ms': 0.352, 'lattice_and_occ_evaluate_batch_ms': 2.966, 'compute_candidate_voi_stats_raycast_ms': 0.752, 'relational_model_eval_ms': 0.977}
+Exporting synchronized visual replays (.npz + .json)...
+Exported 5 comparative visual replay pairs cleanly.

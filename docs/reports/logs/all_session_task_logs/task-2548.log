@@ -1,0 +1,29 @@
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+arm=A te_blind_bay_cross__approach_conflict__gray__mL reg=approaching_conflict    goal=False col=0 fc=None t=180 x=0.63
+arm=A te_blind_bay_cross__approach_conflict__gray__mR reg=approaching_conflict    goal=False col=5 fc=99   t=180 x=1.22
+arm=A te_blind_bay_cross__approach_mid__gray__mL   reg=approaching_conflict    goal=False col=0 fc=None t=180 x=0.61
+arm=A te_blind_bay_cross__approach_mid__gray__mR   reg=approaching_conflict    goal=False col=0 fc=None t=180 x=0.65
+arm=A ctrl_ego_rot_0__mL                           reg=ctrl_ego_rotation_static goal=False col=0 fc=None t=160 x=0.36
+arm=A ctrl_ego_rot_0__mR                           reg=ctrl_ego_rotation_static goal=True  col=0 fc=None t=111 x=1.10
+arm=A ctrl_static_detour_0__mL                     reg=ctrl_stationary_detour  goal=False col=0 fc=None t=180 x=0.48
+arm=A ctrl_static_detour_0__mR                     reg=ctrl_stationary_detour  goal=False col=4 fc=122  t=180 x=1.10
+arm=A ctrl_ego_rot_1__mL                           reg=ctrl_ego_rotation_static goal=False col=3 fc=70   t=160 x=1.23
+arm=A ctrl_ego_rot_1__mR                           reg=ctrl_ego_rotation_static goal=True  col=0 fc=None t=94 x=1.10
+arm=D te_blind_bay_cross__approach_conflict__gray__mL reg=approaching_conflict    goal=False col=0 fc=None t=180 x=0.61
+arm=D te_blind_bay_cross__approach_conflict__gray__mR reg=approaching_conflict    goal=False col=0 fc=None t=180 x=0.67
+arm=D te_blind_bay_cross__approach_mid__gray__mL   reg=approaching_conflict    goal=False col=0 fc=None t=180 x=0.69
+arm=D te_blind_bay_cross__approach_mid__gray__mR   reg=approaching_conflict    goal=False col=1 fc=97   t=180 x=0.69
+arm=D ctrl_ego_rot_0__mL                           reg=ctrl_ego_rotation_static goal=False col=0 fc=None t=160 x=0.37
+arm=D ctrl_ego_rot_0__mR                           reg=ctrl_ego_rotation_static goal=True  col=0 fc=None t=127 x=1.10
+arm=D ctrl_static_detour_0__mL                     reg=ctrl_stationary_detour  goal=False col=1 fc=97   t=180 x=0.65
+arm=D ctrl_static_detour_0__mR                     reg=ctrl_stationary_detour  goal=False col=0 fc=None t=180 x=0.59
+arm=D ctrl_ego_rot_1__mL                           reg=ctrl_ego_rotation_static goal=True  col=0 fc=None t=109 x=1.11
+arm=D ctrl_ego_rot_1__mR                           reg=ctrl_ego_rotation_static goal=True  col=0 fc=None t=100 x=1.12

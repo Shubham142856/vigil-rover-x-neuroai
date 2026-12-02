@@ -1,0 +1,28 @@
+pybullet build time: Nov 21 2026 21:40:03
+test_deadline_0ms_and_outage_safe_fallback (VIGIL_NEURO_FINAL.test_p712_phase_e3.TestPhaseE3.test_deadline_0ms_and_outage_safe_fallback) ... ok
+test_e3_manifests_disjoint_and_keep_final_sealed (VIGIL_NEURO_FINAL.test_p712_phase_e3.TestPhaseE3.test_e3_manifests_disjoint_and_keep_final_sealed) ... ok
+test_goal_roi_rotation_invariance_and_oracle_disjoint (VIGIL_NEURO_FINAL.test_p712_phase_e3.TestPhaseE3.test_goal_roi_rotation_invariance_and_oracle_disjoint) ... ok
+test_relational_mirror_involution_and_ego_polar_symmetry (VIGIL_NEURO_FINAL.test_p712_phase_e3.TestPhaseE3.test_relational_mirror_involution_and_ego_polar_symmetry) ... ok
+test_rotated_and_noisy_pairs_exact_pre_reveal_indistinguishable (VIGIL_NEURO_FINAL.test_p712_phase_e3.TestPhaseE3.test_rotated_and_noisy_pairs_exact_pre_reveal_indistinguishable) ... ok
+test_seed897102_causal_probe_verified_when_present (VIGIL_NEURO_FINAL.test_p712_phase_e3.TestPhaseE3.test_seed897102_causal_probe_verified_when_present) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.254s
+
+OK
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+{
+  "train_rows": 2557,
+  "val_rows": 833,
+  "train_pos_risk": 20,
+  "val_pos_risk": 5,
+  "train_mean_gain": 0.0612,
+  "val_mean_gain": 0.0662,
+  "unique_train_pairs": 18,
+  "unique_val_pairs": 6,
+  "pair_leakage_overlap": 0
+}

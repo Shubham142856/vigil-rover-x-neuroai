@@ -1,0 +1,34 @@
+Planned 16 batches covering 3489 files (409.42 MB)
+  Batch 01/16:    1 files,  38.42 MB (first=.tools/rover-env/Library/bin/mkl_def.3.dll)
+  Batch 02/16:    1 files,  34.98 MB (first=.tools/rover-env/Library/lib/BulletRobotics.lib)
+  Batch 03/16:    1 files,  32.01 MB (first=.tools/rover-env/Library/bin/icudt79.dll)
+  Batch 04/16:    1 files,  29.47 MB (first=.tools/rover-env/Library/bin/mkl_tbb_thread.3.dll)
+  Batch 05/16:    1 files,  26.62 MB (first=.tools/rover-env/Library/bin/mkl_rt.3.dll)
+  Batch 06/16:    2 files,  40.12 MB (first=.tools/rover-env/Library/bin/mkl_sequential.3.dll)
+  Batch 07/16:    3 files,  44.95 MB (first=.tools/rover-env/Library/bin/mkl_vml_avx512.3.dll)
+  Batch 08/16:    5 files,  44.30 MB (first=.tools/rover-env/Library/bin/mkl_vml_mc3.3.dll)
+  Batch 09/16:   12 files,  44.97 MB (first=.tools/rover-env/Library/lib/gwen.lib)
+  Batch 10/16:   66 files,  44.90 MB (first=.tools/rover-env/Library/lib/BulletExampleBrowserLib.lib)
+  Batch 11/16:  600 files,  23.61 MB (first=.tools/rover-env/conda-meta/libhwloc-2.15.0-default_hae90fe0_1001.json)
+  Batch 12/16:  600 files,   3.61 MB (first=.tools/rover-env/Library/share/doc/tiff/manual/html/_sources/releases/v4.0.0.rst.txt)
+  Batch 13/16:  600 files,   1.00 MB (first=.tools/rover-env/Library/share/man/man3/hwlocality_linux.3)
+  Batch 14/16:  600 files,   0.35 MB (first=.tools/rover-env/Library/lib/tcl8.6/tzdata/Africa/Tunis)
+  Batch 15/16:  600 files,   0.09 MB (first=.tools/rover-env/share/zoneinfo/America/Creston)
+  Batch 16/16:  396 files,   0.01 MB (first=.tools/rover-env/Library/share/man/man3/hwloc_topology_get_complete_cpuset.3)
+Committed and pushed batch 1/16 cleanly.
+Committed and pushed batch 2/16 cleanly.
+Committed and pushed batch 3/16 cleanly.
+Committed and pushed batch 4/16 cleanly.
+Committed and pushed batch 5/16 cleanly.
+Committed and pushed batch 6/16 cleanly.
+Committed and pushed batch 7/16 cleanly.
+Committed and pushed batch 8/16 cleanly.
+Committed and pushed batch 9/16 cleanly.
+Committed and pushed batch 10/16 cleanly.
+Committed and pushed batch 11/16 cleanly.
+Committed and pushed batch 12/16 cleanly.
+Committed and pushed batch 13/16 cleanly.
+Committed and pushed batch 14/16 cleanly.
+Committed and pushed batch 15/16 cleanly.
+Committed and pushed batch 16/16 cleanly.
+ALL BATCHES COMMITTED AND PUSHED TO origin/main.

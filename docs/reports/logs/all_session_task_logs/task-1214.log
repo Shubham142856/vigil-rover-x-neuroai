@@ -1,0 +1,35 @@
+pybullet build time: Nov 21 2026 21:40:03
+{
+  "PhaseE_Causal_VOI": {
+    "episodes": 20,
+    "total_ticks": 1760,
+    "missed_50ms_deadlines": 0,
+    "worst_episode_p95_ms": 23.631,
+    "worst_episode_seed": 893010,
+    "max_latency_ms": 28.607
+  },
+  "PhaseE_Learned_Causal": {
+    "episodes": 20,
+    "total_ticks": 1760,
+    "missed_50ms_deadlines": 0,
+    "worst_episode_p95_ms": 23.025,
+    "worst_episode_seed": 893010,
+    "max_latency_ms": 29.06
+  },
+  "PhaseE_Protected_Causal": {
+    "episodes": 20,
+    "total_ticks": 1760,
+    "missed_50ms_deadlines": 0,
+    "worst_episode_p95_ms": 25.42,
+    "worst_episode_seed": 893015,
+    "max_latency_ms": 33.334
+  },
+  "deadline_0ms_fallback_check": {
+    "seed": 893000,
+    "scenario": "recoverable_blindspot_obs",
+    "body_collisions": 0,
+    "x_m": 0.3091,
+    "p95_latency_ms": 13.229,
+    "completed_cleanly": true
+  }
+}

@@ -1,0 +1,69 @@
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+concurrent.futures.process._RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "D:\rover\.tools\rover-env\Lib\concurrent\futures\process.py", line 261, in _process_worker
+    r = call_item.fn(*call_item.args, **call_item.kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\rover\.tools\rover-env\Lib\concurrent\futures\process.py", line 210, in _process_chunk
+    return [fn(*args) for args in chunk]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\rover\.tools\rover-env\Lib\concurrent\futures\process.py", line 210, in <listcomp>
+    return [fn(*args) for args in chunk]
+            ^^^^^^^^^
+  File "D:\rover\VIGIL_NEURO_FINAL\p712_phase_c_eval.py", line 103, in _run_phase_c_episode
+    act, rsn = pl.step(
+               ^^^^^^^^
+  File "D:\rover\VIGIL_NEURO_FINAL\p711_crossing.py", line 111, in step
+    return super().step(obs, occ_map, belief_snap, integrity, vis_out, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: EmergencyBrakePlanner.step() got an unexpected keyword argument 'maneuver_scorer'
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\rover\VIGIL_NEURO_FINAL\p712_phase_c_eval.py", line 300, in <module>
+    main()
+  File "D:\rover\VIGIL_NEURO_FINAL\p712_phase_c_eval.py", line 290, in main
+    rep = run_dev_confirm_c(args.out_dir, workers=args.workers)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\rover\VIGIL_NEURO_FINAL\p712_phase_c_eval.py", line 187, in run_dev_confirm_c
+    results = list(pool.map(_run_phase_c_episode, tasks))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\rover\.tools\rover-env\Lib\concurrent\futures\process.py", line 620, in _chain_from_iterable_of_lists
+    for element in iterable:
+  File "D:\rover\.tools\rover-env\Lib\concurrent\futures\_base.py", line 619, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\rover\.tools\rover-env\Lib\concurrent\futures\_base.py", line 317, in _result_or_cancel
+    return fut.result(timeout)
+           ^^^^^^^^^^^^^^^^^^^
+  File "D:\rover\.tools\rover-env\Lib\concurrent\futures\_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "D:\rover\.tools\rover-env\Lib\concurrent\futures\_base.py", line 401, in __get_result
+    raise self._exception
+TypeError: EmergencyBrakePlanner.step() got an unexpected keyword argument 'maneuver_scorer'
+pybullet build time: Nov 21 2026 21:40:03
+Traceback (most recent call last):
+  File "D:\rover\VIGIL_NEURO_FINAL\p712_phase_c_eval.py", line 300, in <module>
+    main()
+  File "D:\rover\VIGIL_NEURO_FINAL\p712_phase_c_eval.py", line 295, in main
+    print(json.dumps(run_1760_serial_timing(args.out_dir), indent=2))
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\rover\VIGIL_NEURO_FINAL\p712_phase_c_eval.py", line 257, in run_1760_serial_timing
+    row = _run_phase_c_episode((cn, pc, cd, env_m, sc, sc, int(seed), int(max_steps), ws, ap))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\rover\VIGIL_NEURO_FINAL\p712_phase_c_eval.py", line 72, in _run_phase_c_episode
+    ctx = build_p69_world(scenario, seed) if backend == "p69" else build_scenario(scenario, seed, env_mode=backend)
+                                                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\rover\VIGIL_NEURO_FINAL\closed_loop_benchmark.py", line 133, in build_scenario
+    raise ValueError(f"Unknown scenario: {name}")
+ValueError: Unknown scenario: chicane_slalom

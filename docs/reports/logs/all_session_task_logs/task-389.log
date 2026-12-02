@@ -1,0 +1,18 @@
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+Traceback (most recent call last):
+  File "D:\rover\VIGIL_NEURO_FINAL\p712_closed_loop.py", line 301, in <module>
+    main()
+  File "D:\rover\VIGIL_NEURO_FINAL\p712_closed_loop.py", line 281, in main
+    "mean_progress_m": round(float(np.mean([r["final_x_m"] for r in sub])), 4),
+                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\rover\VIGIL_NEURO_FINAL\p712_closed_loop.py", line 281, in <listcomp>
+    "mean_progress_m": round(float(np.mean([r["final_x_m"] for r in sub])), 4),
+                                            ~^^^^^^^^^^^^^
+KeyError: 'final_x_m'
+HOUR4_EXIT=1

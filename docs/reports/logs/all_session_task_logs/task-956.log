@@ -1,0 +1,54 @@
+pybullet build time: Nov 21 2026 21:40:03
+{
+  "VIGIL_NEURO_FINAL/t4_t5_vision.py": "9ae4495ee591dbad6caf84efcf1c78075ecdc20da61d54c1d372194cda8988e0",
+  "VIGIL_NEURO_FINAL/p712_phase_d_task0_task1.py": "1eebf908d1d6a6eff9f53a641c117febb838a608ff60a325a7199e989f48f4c4",
+  "VIGIL_NEURO_FINAL/p712_phase_d_belief.py": "10e37bf53c412490e8dbe5e38c613aa4eeb760c0df57fc0ef54b8f92dc51f6a3",
+  "VIGIL_NEURO_FINAL/p712_phase_d_train.py": "7e61f26f5452e198f74475c4332bc0e159815333668bf6d48a488777154d2f59",
+  "VIGIL_NEURO_FINAL/p712_phase_d_eval.py": "c501bff8772e16409d81bdbe8e99e22282cec3d51ea9d065542f1a7dbba3c76a",
+  "VIGIL_NEURO_FINAL/test_p712_phase_d.py": "cc47a8a38d96bf9c10bb0019502c03d85e40860f83318ac553c1f3e23997ab1f",
+  "runs/p712-phase-d/train_d.npz": "e5c047a92675e29e6eb83f4b284dc57d4bf5243cc3efd6abaedd7f1c3d5c7d42",
+  "runs/p712-phase-d/val_d.npz": "2dd9affba66599daad9514b288dfa939cf4887df15c21a878b7d3a5e6f654e77",
+  "runs/p712-phase-d/weights_cond_B.npz": "96316fdea5a9b10b770690a8e89c34f7a54827d5bccbf62748620b170dc0da79",
+  "runs/p712-phase-d/weights_cond_C.npz": "29c6a51ee79ee12999b9fc18b14b5315cfa134b40a528d9c859ff1e116416c9c",
+  "runs/p712-phase-d/weights_cond_D.npz": "c06c0aaf496ced77035fb9a02c8a78734f0fc44f0ab68334facecc069c5e9672"
+}
+pybullet build time: Nov 21 2026 21:40:03
+test_heldout_chicane_and_dark_gray_chicane_collision_free_completion (test_p710_navigation.TestTask10ClosedLoopAndLatency.test_heldout_chicane_and_dark_gray_chicane_collision_free_completion) ... ok
+test_planner_step_compute_budget (test_p710_navigation.TestTask10ClosedLoopAndLatency.test_planner_step_compute_budget) ... ok
+test_bottom_row_red_obstacle_prevents_false_free_clearing (test_p710_navigation.TestTask2Observability.test_bottom_row_red_obstacle_prevents_false_free_clearing) ... ok
+test_red_and_dark_gray_front_edge_accuracy (test_p710_navigation.TestTask2Observability.test_red_and_dark_gray_front_edge_accuracy) ... ok
+test_batch_vs_scalar_parity_and_hold_brake_zero_infogain (test_p710_navigation.TestTask3SensorOccupancyMap.test_batch_vs_scalar_parity_and_hold_brake_zero_infogain) ... ok
+test_odd_5x7_footprint_catches_single_centerline_post (test_p710_navigation.TestTask3SensorOccupancyMap.test_odd_5x7_footprint_catches_single_centerline_post) ... ok
+test_stationary_occupied_persistence_past_3s_and_tactile_injection (test_p710_navigation.TestTask3SensorOccupancyMap.test_stationary_occupied_persistence_past_3s_and_tactile_injection) ... ok
+test_bio_raw_veto_vs_bio_terminal_scoring (test_p710_navigation.TestTask4To6PlannerPersistenceAndSafety.test_bio_raw_veto_vs_bio_terminal_scoring) ... ok
+test_tactile_bilateral_outage_and_dynamic_occupied_interruption (test_p710_navigation.TestTask4To6PlannerPersistenceAndSafety.test_tactile_bilateral_outage_and_dynamic_occupied_interruption) ... ok
+test_ground_projection_is_shared_and_reset_per_episode (test_p711_crossing.TrackingTests.test_ground_projection_is_shared_and_reset_per_episode) ... ok
+test_recognizes_lateral_intersection (test_p711_crossing.TrackingTests.test_recognizes_lateral_intersection) ... ok
+test_retinal_activity_requires_recent_motion_support (test_p711_crossing.TrackingTests.test_retinal_activity_requires_recent_motion_support) ... ok
+test_rotation_around_stationary_landmark (test_p711_crossing.TrackingTests.test_rotation_around_stationary_landmark) ... ok
+test_close_obstacle_displaces_queue_and_brakes_until_rest (test_p711_safety.EmergencyBrakeTests.test_close_obstacle_displaces_queue_and_brakes_until_rest) ... ok
+test_episode_assignments_are_repeatable (test_p712_dataset.InterventionTests.test_episode_assignments_are_repeatable) ... ok
+test_protected_contact_and_rollback_are_independent_of_action_order (test_p712_dataset.InterventionTests.test_protected_contact_and_rollback_are_independent_of_action_order) ... ok
+test_dev_v2_manifest_is_disjoint_and_preregistered (test_p712_diagnosis.P712DiagnosisTests.test_dev_v2_manifest_is_disjoint_and_preregistered) ... ok
+test_phase_a_collect_separates_contact_categories (test_p712_diagnosis.P712DiagnosisTests.test_phase_a_collect_separates_contact_categories) ... ok
+test_real_world_env_observe_idempotent_at_fixed_tick (test_p712_diagnosis.P712DiagnosisTests.test_real_world_env_observe_idempotent_at_fixed_tick) ... ok
+test_repair_train_and_confirmation_panels_are_strictly_disjoint (test_p712_diagnosis.P712DiagnosisTests.test_repair_train_and_confirmation_panels_are_strictly_disjoint) ... ok
+test_skipped_decision_tick_raises_error (test_p712_diagnosis.P712DiagnosisTests.test_skipped_decision_tick_raises_error) ... ok
+test_symmetric_excess_risk_removes_subthreshold_penalty (test_p712_diagnosis.P712DiagnosisTests.test_symmetric_excess_risk_removes_subthreshold_penalty) ... ok
+test_closed_loop_dev_episodes_never_touch_final (test_p712_learning_gate.P712LearningGateTests.test_closed_loop_dev_episodes_never_touch_final) ... ok
+test_episode_folds_never_split_an_episode (test_p712_learning_gate.P712LearningGateTests.test_episode_folds_never_split_an_episode) ... ok
+test_final_split_is_sealed_by_default (test_p712_learning_gate.P712LearningGateTests.test_final_split_is_sealed_by_default) ... ok
+test_train_panel_integrity_and_disjoint_manifest (test_p712_learning_gate.P712LearningGateTests.test_train_panel_integrity_and_disjoint_manifest) ... ok
+test_zero_positive_metrics_marked_undefined (test_p712_learning_gate.P712LearningGateTests.test_zero_positive_metrics_marked_undefined) ... ok
+test_deadline_fallback_reverts_cleanly_to_sensor_only (test_p712_phase_c.P712PhaseCTests.test_deadline_fallback_reverts_cleanly_to_sensor_only) ... ok
+test_maneuver_encoding_bounds_and_interval_alignment (test_p712_phase_c.P712PhaseCTests.test_maneuver_encoding_bounds_and_interval_alignment) ... ok
+test_phase_c_manifests_are_strictly_disjoint_and_keep_final_sealed (test_p712_phase_c.P712PhaseCTests.test_phase_c_manifests_are_strictly_disjoint_and_keep_final_sealed) ... ok
+test_rollout_maneuver_labels_camera_stub_invariant (test_p712_phase_c.P712PhaseCTests.test_rollout_maneuver_labels_camera_stub_invariant) ... ok
+test_dev_confirm_d_manifest_strictly_disjoint_and_sealed_final (test_p712_phase_d.P712PhaseDTests.test_dev_confirm_d_manifest_strictly_disjoint_and_sealed_final) ... ok
+test_dynamic_tracker_grows_uncertainty_during_outage_and_rejects_oracle (test_p712_phase_d.P712PhaseDTests.test_dynamic_tracker_grows_uncertainty_during_outage_and_rejects_oracle) ... ok
+test_spatial_t4t5_emits_left_right_polarity_without_oracle (test_p712_phase_d.P712PhaseDTests.test_spatial_t4t5_emits_left_right_polarity_without_oracle) ... ok
+
+----------------------------------------------------------------------
+Ran 34 tests in 9.428s
+
+OK

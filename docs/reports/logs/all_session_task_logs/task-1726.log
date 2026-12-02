@@ -1,0 +1,10 @@
+Unstaged changes after reset:
+M	VIGIL_NEURO_FINAL/p712_phase_e3_collect.py
+M	VIGIL_NEURO_FINAL/p712_phase_e3_eval.py
+M	VIGIL_NEURO_FINAL/p712_phase_e3_geometry.py
+M	VIGIL_NEURO_FINAL/p712_phase_e3_relational.py
+M	VIGIL_NEURO_FINAL/p712_phase_e3_train.py
+M	VIGIL_NEURO_FINAL/test_p712_phase_e3.py
+M	runs/p712-phase-e3/phase_e3_rollout_dataset.npz
+M	runs/p712-phase-e3/rollout_dataset_summary.json
+Tests passed cleanly (0)

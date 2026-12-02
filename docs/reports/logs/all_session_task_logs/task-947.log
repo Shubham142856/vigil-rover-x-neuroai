@@ -1,0 +1,246 @@
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+{
+  "out": "D:\\rover\\runs\\p712-phase-d\\phase_d_confirm_eval.json",
+  "overall": {
+    "P710_sensor_only": {
+      "episodes": 64,
+      "goals": 33,
+      "collisions": 13,
+      "stalls": 0,
+      "paired_vs_p710": {
+        "gains": 0,
+        "losses": 0,
+        "ties": 64
+      },
+      "paired_vs_p711": {
+        "gains": 5,
+        "losses": 1,
+        "ties": 58
+      },
+      "paired_vs_cond_a_24": {
+        "gains": 1,
+        "losses": 3,
+        "ties": 60
+      },
+      "mean_action_changes_vs_p710": 0.0
+    },
+    "P711_motion_confirmed": {
+      "episodes": 64,
+      "goals": 29,
+      "collisions": 11,
+      "stalls": 0,
+      "paired_vs_p710": {
+        "gains": 1,
+        "losses": 5,
+        "ties": 58
+      },
+      "paired_vs_p711": {
+        "gains": 0,
+        "losses": 0,
+        "ties": 64
+      },
+      "paired_vs_cond_a_24": {
+        "gains": 1,
+        "losses": 7,
+        "ties": 56
+      },
+      "mean_action_changes_vs_p710": 22.55
+    },
+    "Cond_A_Bio_24": {
+      "episodes": 64,
+      "goals": 35,
+      "collisions": 12,
+      "stalls": 0,
+      "paired_vs_p710": {
+        "gains": 3,
+        "losses": 1,
+        "ties": 60
+      },
+      "paired_vs_p711": {
+        "gains": 7,
+        "losses": 1,
+        "ties": 56
+      },
+      "paired_vs_cond_a_24": {
+        "gains": 0,
+        "losses": 0,
+        "ties": 64
+      },
+      "mean_action_changes_vs_p710": 12.97
+    },
+    "Cond_B_Bio_37": {
+      "episodes": 64,
+      "goals": 40,
+      "collisions": 12,
+      "stalls": 0,
+      "paired_vs_p710": {
+        "gains": 7,
+        "losses": 0,
+        "ties": 57
+      },
+      "paired_vs_p711": {
+        "gains": 12,
+        "losses": 1,
+        "ties": 51
+      },
+      "paired_vs_cond_a_24": {
+        "gains": 7,
+        "losses": 2,
+        "ties": 55
+      },
+      "mean_action_changes_vs_p710": 20.44
+    },
+    "Cond_C_Bio_40": {
+      "episodes": 64,
+      "goals": 35,
+      "collisions": 11,
+      "stalls": 0,
+      "paired_vs_p710": {
+        "gains": 2,
+        "losses": 0,
+        "ties": 62
+      },
+      "paired_vs_p711": {
+        "gains": 7,
+        "losses": 1,
+        "ties": 56
+      },
+      "paired_vs_cond_a_24": {
+        "gains": 2,
+        "losses": 2,
+        "ties": 60
+      },
+      "mean_action_changes_vs_p710": 15.3
+    },
+    "Cond_D_Bio_53": {
+      "episodes": 64,
+      "goals": 40,
+      "collisions": 11,
+      "stalls": 0,
+      "paired_vs_p710": {
+        "gains": 8,
+        "losses": 1,
+        "ties": 55
+      },
+      "paired_vs_p711": {
+        "gains": 11,
+        "losses": 0,
+        "ties": 53
+      },
+      "paired_vs_cond_a_24": {
+        "gains": 6,
+        "losses": 1,
+        "ties": 57
+      },
+      "mean_action_changes_vs_p710": 18.19
+    },
+    "Cond_D_Conv_53": {
+      "episodes": 64,
+      "goals": 36,
+      "collisions": 10,
+      "stalls": 0,
+      "paired_vs_p710": {
+        "gains": 5,
+        "losses": 2,
+        "ties": 57
+      },
+      "paired_vs_p711": {
+        "gains": 8,
+        "losses": 1,
+        "ties": 55
+      },
+      "paired_vs_cond_a_24": {
+        "gains": 5,
+        "losses": 4,
+        "ties": 55
+      },
+      "mean_action_changes_vs_p710": 15.72
+    },
+    "P711_plus_Cond_C_Bio": {
+      "episodes": 64,
+      "goals": 33,
+      "collisions": 6,
+      "stalls": 0,
+      "paired_vs_p710": {
+        "gains": 3,
+        "losses": 3,
+        "ties": 58
+      },
+      "paired_vs_p711": {
+        "gains": 4,
+        "losses": 0,
+        "ties": 60
+      },
+      "paired_vs_cond_a_24": {
+        "gains": 2,
+        "losses": 4,
+        "ties": 58
+      },
+      "mean_action_changes_vs_p710": 28.22
+    },
+    "P711_plus_Cond_D_Bio": {
+      "episodes": 64,
+      "goals": 38,
+      "collisions": 4,
+      "stalls": 0,
+      "paired_vs_p710": {
+        "gains": 7,
+        "losses": 2,
+        "ties": 55
+      },
+      "paired_vs_p711": {
+        "gains": 10,
+        "losses": 1,
+        "ties": 53
+      },
+      "paired_vs_cond_a_24": {
+        "gains": 6,
+        "losses": 3,
+        "ties": 55
+      },
+      "mean_action_changes_vs_p710": 28.81
+    }
+  },
+  "elapsed_s": 136.478
+}
+pybullet build time: Nov 21 2026 21:40:03
+{
+  "Cond_C_Bio_40": {
+    "episodes": 20,
+    "total_ticks": 1760,
+    "missed_50ms_deadlines": 0,
+    "worst_episode_p95_ms": 26.94,
+    "worst_episode_seed": 78009,
+    "max_latency_ms": 29.048
+  },
+  "P711_plus_Cond_C_Bio": {
+    "episodes": 20,
+    "total_ticks": 1760,
+    "missed_50ms_deadlines": 0,
+    "worst_episode_p95_ms": 23.932,
+    "worst_episode_seed": 78008,
+    "max_latency_ms": 30.363
+  },
+  "Cond_D_Bio_53": {
+    "episodes": 20,
+    "total_ticks": 1760,
+    "missed_50ms_deadlines": 0,
+    "worst_episode_p95_ms": 25.948,
+    "worst_episode_seed": 75000,
+    "max_latency_ms": 28.793
+  },
+  "P711_plus_Cond_D_Bio": {
+    "episodes": 20,
+    "total_ticks": 1760,
+    "missed_50ms_deadlines": 0,
+    "worst_episode_p95_ms": 26.787,
+    "worst_episode_seed": 75000,
+    "max_latency_ms": 30.392
+  }
+}

@@ -1,0 +1,93 @@
+pybullet build time: Nov 21 2026 21:40:03
+[RealWorldEnv] scene=outdoor_pothole | cond=C_ext_orig | goal=True | x=1.175m y=-0.1152m | col=0 | ticks=159
+[RealWorldEnv] scene=outdoor_path | cond=C_ext_orig | goal=True | x=1.1753m y=-0.0504m | col=0 | ticks=133
+[RealWorldEnv] scene=corridor | cond=C_ext_orig | goal=True | x=1.1755m y=-0.045m | col=0 | ticks=81
+[RealWorldEnv] scene=night_mode | cond=C_ext_orig | goal=True | x=1.17m y=-0.0491m | col=0 | ticks=124
+starting thread 0
+started testThreads thread 0 with threadHandle 0000000000000358
+argc=2
+argv[0] = --unused
+argv[1] = --start_demo_name=Physics Server
+ExampleBrowserThreadFunc started
+Version = 4.6.0 Compatibility Profile Context 24.10.20.01.240627
+Vendor = ATI Technologies Inc.
+Renderer = AMD Radeon(TM) Graphics
+b3Printf: Selected demo: Physics Server
+starting thread 0
+started MotionThreads thread 0 with threadHandle 0000000000000978
+MotionThreadFunc thread started
+numActiveThreads = 0
+stopping threads
+Thread with taskId 0 with handle 0000000000000978 exiting
+Thread TERMINATED
+finished
+numActiveThreads = 0
+btShutDownExampleBrowser stopping threads
+Thread with taskId 0 with handle 0000000000000358 exiting
+Thread TERMINATED
+starting thread 0
+started testThreads thread 0 with threadHandle 0000000000000358
+argc=2
+argv[0] = --unused
+argv[1] = --start_demo_name=Physics Server
+ExampleBrowserThreadFunc started
+Version = 4.6.0 Compatibility Profile Context 24.10.20.01.240627
+Vendor = ATI Technologies Inc.
+Renderer = AMD Radeon(TM) Graphics
+b3Printf: Selected demo: Physics Server
+starting thread 0
+started MotionThreads thread 0 with threadHandle 00000000000009D8
+MotionThreadFunc thread started
+numActiveThreads = 0
+stopping threads
+Thread with taskId 0 with handle 00000000000009D8 exiting
+Thread TERMINATED
+finished
+numActiveThreads = 0
+btShutDownExampleBrowser stopping threads
+Thread with taskId 0 with handle 0000000000000358 exiting
+Thread TERMINATED
+starting thread 0
+started testThreads thread 0 with threadHandle 00000000000006DC
+argc=2
+argv[0] = --unused
+argv[1] = --start_demo_name=Physics Server
+ExampleBrowserThreadFunc started
+Version = 4.6.0 Compatibility Profile Context 24.10.20.01.240627
+Vendor = ATI Technologies Inc.
+Renderer = AMD Radeon(TM) Graphics
+b3Printf: Selected demo: Physics Server
+starting thread 0
+started MotionThreads thread 0 with threadHandle 00000000000006E0
+MotionThreadFunc thread started
+numActiveThreads = 0
+stopping threads
+Thread with taskId 0 with handle 00000000000006E0 exiting
+Thread TERMINATED
+finished
+numActiveThreads = 0
+btShutDownExampleBrowser stopping threads
+Thread with taskId 0 with handle 00000000000006DC exiting
+Thread TERMINATED
+starting thread 0
+started testThreads thread 0 with threadHandle 00000000000006DC
+argc=2
+argv[0] = --unused
+argv[1] = --start_demo_name=Physics Server
+ExampleBrowserThreadFunc started
+Version = 4.6.0 Compatibility Profile Context 24.10.20.01.240627
+Vendor = ATI Technologies Inc.
+Renderer = AMD Radeon(TM) Graphics
+b3Printf: Selected demo: Physics Server
+starting thread 0
+started MotionThreads thread 0 with threadHandle 0000000000000ABC
+MotionThreadFunc thread started
+numActiveThreads = 0
+stopping threads
+Thread with taskId 0 with handle 0000000000000ABC exiting
+Thread TERMINATED
+finished
+numActiveThreads = 0
+btShutDownExampleBrowser stopping threads
+Thread with taskId 0 with handle 00000000000006DC exiting
+Thread TERMINATED

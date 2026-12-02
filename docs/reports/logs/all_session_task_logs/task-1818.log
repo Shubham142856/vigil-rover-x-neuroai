@@ -1,0 +1,28 @@
+Planned 22 batches covering 3495 files (748.92 MB)
+  Batch 01/22:    1 files,  72.64 MB (first=.tools/rover-env/Library/bin/mkl_avx512.3.dll)
+  Batch 02/22:    1 files,  69.26 MB (first=.tools/rover-env/Library/bin/mkl_core.3.dll)
+  Batch 03/22:    1 files,  63.38 MB (first=.tools/rover-env/Library/bin/mkl_avx10.3.dll)
+  Batch 04/22:    1 files,  47.94 MB (first=.tools/rover-env/Library/bin/mkl_mc3.3.dll)
+  Batch 05/22:    1 files,  47.32 MB (first=.tools/rover-env/Library/bin/mkl_avx2.3.dll)
+  Batch 06/22:    1 files,  38.95 MB (first=.tools/rover-env/Library/bin/mkl_intel_thread.3.dll)
+  Batch 07/22:    1 files,  38.42 MB (first=.tools/rover-env/Library/bin/mkl_def.3.dll)
+  Batch 08/22:    1 files,  34.98 MB (first=.tools/rover-env/Library/lib/BulletRobotics.lib)
+  Batch 09/22:    1 files,  32.01 MB (first=.tools/rover-env/Library/bin/icudt79.dll)
+  Batch 10/22:    1 files,  29.47 MB (first=.tools/rover-env/Library/bin/mkl_tbb_thread.3.dll)
+  Batch 11/22:    1 files,  26.62 MB (first=.tools/rover-env/Library/bin/mkl_rt.3.dll)
+  Batch 12/22:    2 files,  40.12 MB (first=.tools/rover-env/Library/bin/mkl_sequential.3.dll)
+  Batch 13/22:    3 files,  44.95 MB (first=.tools/rover-env/Library/bin/mkl_vml_avx512.3.dll)
+  Batch 14/22:    5 files,  44.30 MB (first=.tools/rover-env/Library/bin/mkl_vml_mc3.3.dll)
+  Batch 15/22:   12 files,  44.97 MB (first=.tools/rover-env/Library/lib/gwen.lib)
+  Batch 16/22:   66 files,  44.90 MB (first=.tools/rover-env/Library/lib/BulletExampleBrowserLib.lib)
+  Batch 17/22:  600 files,  23.61 MB (first=.tools/rover-env/conda-meta/libhwloc-2.15.0-default_hae90fe0_1001.json)
+  Batch 18/22:  600 files,   3.61 MB (first=.tools/rover-env/Library/share/doc/tiff/manual/html/_sources/releases/v4.0.0.rst.txt)
+  Batch 19/22:  600 files,   1.00 MB (first=.tools/rover-env/Library/share/man/man3/hwlocality_linux.3)
+  Batch 20/22:  600 files,   0.35 MB (first=.tools/rover-env/Library/lib/tcl8.6/tzdata/Africa/Tunis)
+  Batch 21/22:  600 files,   0.09 MB (first=.tools/rover-env/share/zoneinfo/America/Creston)
+  Batch 22/22:  396 files,   0.01 MB (first=.tools/rover-env/Library/share/man/man3/hwloc_topology_get_complete_cpuset.3)
+Committed and pushed batch 1/22 cleanly.
+Committed and pushed batch 2/22 cleanly.
+Committed and pushed batch 3/22 cleanly.
+Committed and pushed batch 4/22 cleanly.
+Committed and pushed batch 5/22 cleanly.

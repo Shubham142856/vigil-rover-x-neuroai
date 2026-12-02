@@ -1,0 +1,253 @@
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+{
+  "elapsed_s": 154.42,
+  "episodes_per_ctrl": 68,
+  "overall": {
+    "Frozen_Cond_D_Bio": {
+      "episodes": 68,
+      "collision_free_goals": 26,
+      "collision_episodes": 5,
+      "total_body_collision_events": 6,
+      "appropriate_abstentions": 8,
+      "unnecessary_abstentions": 1,
+      "stalls": 0,
+      "mean_x_m": 0.5314,
+      "recoverable_episodes": 20,
+      "recoverable_goals": 0,
+      "recoverable_collision_episodes": 0,
+      "recoverable_reveal_count": 0,
+      "recoverable_mean_delta_u_roi": 0.0471,
+      "paired_vs_frozen_cond_d": null
+    },
+    "PhaseE_Recovery_Disabled": {
+      "episodes": 68,
+      "collision_free_goals": 43,
+      "collision_episodes": 4,
+      "total_body_collision_events": 4,
+      "appropriate_abstentions": 8,
+      "unnecessary_abstentions": 2,
+      "stalls": 0,
+      "mean_x_m": 0.695,
+      "recoverable_episodes": 20,
+      "recoverable_goals": 20,
+      "recoverable_collision_episodes": 0,
+      "recoverable_reveal_count": 20,
+      "recoverable_mean_delta_u_roi": 1.0277,
+      "paired_vs_frozen_cond_d": {
+        "gains": 24,
+        "losses": 7,
+        "ties": 37
+      }
+    },
+    "PhaseE_Brake_Hold": {
+      "episodes": 68,
+      "collision_free_goals": 19,
+      "collision_episodes": 0,
+      "total_body_collision_events": 0,
+      "appropriate_abstentions": 8,
+      "unnecessary_abstentions": 0,
+      "stalls": 39,
+      "mean_x_m": 0.2473,
+      "recoverable_episodes": 20,
+      "recoverable_goals": 0,
+      "recoverable_collision_episodes": 0,
+      "recoverable_reveal_count": 0,
+      "recoverable_mean_delta_u_roi": 0.3683,
+      "paired_vs_frozen_cond_d": {
+        "gains": 0,
+        "losses": 7,
+        "ties": 61
+      }
+    },
+    "PhaseE_Random_Scan": {
+      "episodes": 68,
+      "collision_free_goals": 23,
+      "collision_episodes": 3,
+      "total_body_collision_events": 4,
+      "appropriate_abstentions": 8,
+      "unnecessary_abstentions": 3,
+      "stalls": 1,
+      "mean_x_m": 0.5796,
+      "recoverable_episodes": 20,
+      "recoverable_goals": 3,
+      "recoverable_collision_episodes": 1,
+      "recoverable_reveal_count": 3,
+      "recoverable_mean_delta_u_roi": 0.492,
+      "paired_vs_frozen_cond_d": {
+        "gains": 4,
+        "losses": 7,
+        "ties": 57
+      }
+    },
+    "PhaseE_Naive_IG": {
+      "episodes": 68,
+      "collision_free_goals": 23,
+      "collision_episodes": 4,
+      "total_body_collision_events": 5,
+      "appropriate_abstentions": 8,
+      "unnecessary_abstentions": 1,
+      "stalls": 0,
+      "mean_x_m": 0.6443,
+      "recoverable_episodes": 20,
+      "recoverable_goals": 4,
+      "recoverable_collision_episodes": 0,
+      "recoverable_reveal_count": 20,
+      "recoverable_mean_delta_u_roi": 1.0876,
+      "paired_vs_frozen_cond_d": {
+        "gains": 4,
+        "losses": 7,
+        "ties": 57
+      }
+    },
+    "PhaseE_Causal_VOI": {
+      "episodes": 68,
+      "collision_free_goals": 24,
+      "collision_episodes": 4,
+      "total_body_collision_events": 4,
+      "appropriate_abstentions": 8,
+      "unnecessary_abstentions": 2,
+      "stalls": 0,
+      "mean_x_m": 0.6537,
+      "recoverable_episodes": 20,
+      "recoverable_goals": 4,
+      "recoverable_collision_episodes": 0,
+      "recoverable_reveal_count": 20,
+      "recoverable_mean_delta_u_roi": 0.8108,
+      "paired_vs_frozen_cond_d": {
+        "gains": 5,
+        "losses": 7,
+        "ties": 56
+      }
+    },
+    "PhaseE_Learned_Causal": {
+      "episodes": 68,
+      "collision_free_goals": 24,
+      "collision_episodes": 4,
+      "total_body_collision_events": 4,
+      "appropriate_abstentions": 8,
+      "unnecessary_abstentions": 2,
+      "stalls": 0,
+      "mean_x_m": 0.6328,
+      "recoverable_episodes": 20,
+      "recoverable_goals": 2,
+      "recoverable_collision_episodes": 0,
+      "recoverable_reveal_count": 12,
+      "recoverable_mean_delta_u_roi": 0.9589,
+      "paired_vs_frozen_cond_d": {
+        "gains": 4,
+        "losses": 6,
+        "ties": 58
+      }
+    },
+    "PhaseE_Protected_Causal": {
+      "episodes": 68,
+      "collision_free_goals": 24,
+      "collision_episodes": 5,
+      "total_body_collision_events": 5,
+      "appropriate_abstentions": 8,
+      "unnecessary_abstentions": 2,
+      "stalls": 0,
+      "mean_x_m": 0.6332,
+      "recoverable_episodes": 20,
+      "recoverable_goals": 2,
+      "recoverable_collision_episodes": 0,
+      "recoverable_reveal_count": 12,
+      "recoverable_mean_delta_u_roi": 0.9589,
+      "paired_vs_frozen_cond_d": {
+        "gains": 4,
+        "losses": 6,
+        "ties": 58
+      }
+    }
+  },
+  "serial_timing_1760": {
+    "PhaseE_Causal_VOI": {
+      "episodes": 20,
+      "total_ticks": 1760,
+      "missed_50ms_deadlines": 0,
+      "worst_episode_p95_ms": 19.137,
+      "worst_episode_seed": 893010,
+      "max_latency_ms": 23.69
+    },
+    "PhaseE_Learned_Causal": {
+      "episodes": 20,
+      "total_ticks": 1760,
+      "missed_50ms_deadlines": 0,
+      "worst_episode_p95_ms": 19.863,
+      "worst_episode_seed": 893010,
+      "max_latency_ms": 24.238
+    },
+    "PhaseE_Protected_Causal": {
+      "episodes": 20,
+      "total_ticks": 1760,
+      "missed_50ms_deadlines": 0,
+      "worst_episode_p95_ms": 24.728,
+      "worst_episode_seed": 893011,
+      "max_latency_ms": 49.14
+    },
+    "deadline_0ms_fallback_check": {
+      "seed": 893000,
+      "scenario": "recoverable_blindspot_obs",
+      "body_collisions": 0,
+      "x_m": 0.3091,
+      "p95_latency_ms": 12.105,
+      "completed_cleanly": true
+    }
+  }
+}
+Generated phase_e_ledger.json and PHASE_E_REPORT.md
+pybullet build time: Nov 21 2026 21:40:03
+test_heldout_chicane_and_dark_gray_chicane_collision_free_completion (test_p710_navigation.TestTask10ClosedLoopAndLatency.test_heldout_chicane_and_dark_gray_chicane_collision_free_completion) ... ok
+test_planner_step_compute_budget (test_p710_navigation.TestTask10ClosedLoopAndLatency.test_planner_step_compute_budget) ... ok
+test_bottom_row_red_obstacle_prevents_false_free_clearing (test_p710_navigation.TestTask2Observability.test_bottom_row_red_obstacle_prevents_false_free_clearing) ... ok
+test_red_and_dark_gray_front_edge_accuracy (test_p710_navigation.TestTask2Observability.test_red_and_dark_gray_front_edge_accuracy) ... ok
+test_batch_vs_scalar_parity_and_hold_brake_zero_infogain (test_p710_navigation.TestTask3SensorOccupancyMap.test_batch_vs_scalar_parity_and_hold_brake_zero_infogain) ... ok
+test_odd_5x7_footprint_catches_single_centerline_post (test_p710_navigation.TestTask3SensorOccupancyMap.test_odd_5x7_footprint_catches_single_centerline_post) ... ok
+test_stationary_occupied_persistence_past_3s_and_tactile_injection (test_p710_navigation.TestTask3SensorOccupancyMap.test_stationary_occupied_persistence_past_3s_and_tactile_injection) ... ok
+test_bio_raw_veto_vs_bio_terminal_scoring (test_p710_navigation.TestTask4To6PlannerPersistenceAndSafety.test_bio_raw_veto_vs_bio_terminal_scoring) ... ok
+test_tactile_bilateral_outage_and_dynamic_occupied_interruption (test_p710_navigation.TestTask4To6PlannerPersistenceAndSafety.test_tactile_bilateral_outage_and_dynamic_occupied_interruption) ... ok
+test_ground_projection_is_shared_and_reset_per_episode (test_p711_crossing.TrackingTests.test_ground_projection_is_shared_and_reset_per_episode) ... ok
+test_recognizes_lateral_intersection (test_p711_crossing.TrackingTests.test_recognizes_lateral_intersection) ... ok
+test_retinal_activity_requires_recent_motion_support (test_p711_crossing.TrackingTests.test_retinal_activity_requires_recent_motion_support) ... ok
+test_rotation_around_stationary_landmark (test_p711_crossing.TrackingTests.test_rotation_around_stationary_landmark) ... ok
+test_close_obstacle_displaces_queue_and_brakes_until_rest (test_p711_safety.EmergencyBrakeTests.test_close_obstacle_displaces_queue_and_brakes_until_rest) ... ok
+test_episode_assignments_are_repeatable (test_p712_dataset.InterventionTests.test_episode_assignments_are_repeatable) ... ok
+test_protected_contact_and_rollback_are_independent_of_action_order (test_p712_dataset.InterventionTests.test_protected_contact_and_rollback_are_independent_of_action_order) ... ok
+test_dev_v2_manifest_is_disjoint_and_preregistered (test_p712_diagnosis.P712DiagnosisTests.test_dev_v2_manifest_is_disjoint_and_preregistered) ... ok
+test_phase_a_collect_separates_contact_categories (test_p712_diagnosis.P712DiagnosisTests.test_phase_a_collect_separates_contact_categories) ... ok
+test_real_world_env_observe_idempotent_at_fixed_tick (test_p712_diagnosis.P712DiagnosisTests.test_real_world_env_observe_idempotent_at_fixed_tick) ... ok
+test_repair_train_and_confirmation_panels_are_strictly_disjoint (test_p712_diagnosis.P712DiagnosisTests.test_repair_train_and_confirmation_panels_are_strictly_disjoint) ... ok
+test_skipped_decision_tick_raises_error (test_p712_diagnosis.P712DiagnosisTests.test_skipped_decision_tick_raises_error) ... ok
+test_symmetric_excess_risk_removes_subthreshold_penalty (test_p712_diagnosis.P712DiagnosisTests.test_symmetric_excess_risk_removes_subthreshold_penalty) ... ok
+test_closed_loop_dev_episodes_never_touch_final (test_p712_learning_gate.P712LearningGateTests.test_closed_loop_dev_episodes_never_touch_final) ... ok
+test_episode_folds_never_split_an_episode (test_p712_learning_gate.P712LearningGateTests.test_episode_folds_never_split_an_episode) ... ok
+test_final_split_is_sealed_by_default (test_p712_learning_gate.P712LearningGateTests.test_final_split_is_sealed_by_default) ... ok
+test_train_panel_integrity_and_disjoint_manifest (test_p712_learning_gate.P712LearningGateTests.test_train_panel_integrity_and_disjoint_manifest) ... ok
+test_zero_positive_metrics_marked_undefined (test_p712_learning_gate.P712LearningGateTests.test_zero_positive_metrics_marked_undefined) ... ok
+test_deadline_fallback_reverts_cleanly_to_sensor_only (test_p712_phase_c.P712PhaseCTests.test_deadline_fallback_reverts_cleanly_to_sensor_only) ... ok
+test_maneuver_encoding_bounds_and_interval_alignment (test_p712_phase_c.P712PhaseCTests.test_maneuver_encoding_bounds_and_interval_alignment) ... ok
+test_phase_c_manifests_are_strictly_disjoint_and_keep_final_sealed (test_p712_phase_c.P712PhaseCTests.test_phase_c_manifests_are_strictly_disjoint_and_keep_final_sealed) ... ok
+test_rollout_maneuver_labels_camera_stub_invariant (test_p712_phase_c.P712PhaseCTests.test_rollout_maneuver_labels_camera_stub_invariant) ... ok
+test_dev_confirm_d_manifest_strictly_disjoint_and_sealed_final (test_p712_phase_d.P712PhaseDTests.test_dev_confirm_d_manifest_strictly_disjoint_and_sealed_final) ... ok
+test_dynamic_tracker_grows_uncertainty_during_outage_and_rejects_oracle (test_p712_phase_d.P712PhaseDTests.test_dynamic_tracker_grows_uncertainty_during_outage_and_rejects_oracle) ... ok
+test_spatial_t4t5_emits_left_right_polarity_without_oracle (test_p712_phase_d.P712PhaseDTests.test_spatial_t4t5_emits_left_right_polarity_without_oracle) ... ok
+test_camera_outage_zero_gain (test_p712_phase_e.TestPhaseECausalActivePerception.test_camera_outage_zero_gain) ... ok
+test_confirm_e_manifest_strictly_disjoint (test_p712_phase_e.TestPhaseECausalActivePerception.test_confirm_e_manifest_strictly_disjoint) ... ok
+test_high_entropy_vs_low_voi_distinction (test_p712_phase_e.TestPhaseECausalActivePerception.test_high_entropy_vs_low_voi_distinction) ... ok
+test_irrecoverable_occlusion_near_zero_gain (test_p712_phase_e.TestPhaseECausalActivePerception.test_irrecoverable_occlusion_near_zero_gain) ... ok
+test_known_free_open_zero_gain (test_p712_phase_e.TestPhaseECausalActivePerception.test_known_free_open_zero_gain) ... ok
+test_oracle_free_runtime_inputs (test_p712_phase_e.TestPhaseECausalActivePerception.test_oracle_free_runtime_inputs) ... ok
+test_paired_world_exact_indistinguishability (test_p712_phase_e.TestPhaseECausalActivePerception.test_paired_world_exact_indistinguishability) ... ok
+test_tactile_protection_and_deadline_fallback_non_weakening (test_p712_phase_e.TestPhaseECausalActivePerception.test_tactile_protection_and_deadline_fallback_non_weakening) ... ok
+test_unknown_never_treated_as_free (test_p712_phase_e.TestPhaseECausalActivePerception.test_unknown_never_treated_as_free) ... ok
+
+----------------------------------------------------------------------
+Ran 43 tests in 9.197s
+
+OK

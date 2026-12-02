@@ -1,0 +1,28 @@
+{
+  "mode": "formal_local_cuda",
+  "device": "cuda",
+  "cuda_device_name": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "checkpoint_path": "runs\\p712-learning-gate\\train_run\\p712_weights.npz",
+  "checkpoint_sha256": "3af451989c6e7bfc7e517d7fe3d9e471cd040d62cda15af4783128a2e6bfdb50",
+  "total_trainable_params": 142816,
+  "masked_nonedge_theta_grad_max": 0.0,
+  "final_seed_metrics": {
+    "s7": {
+      "best_internal_dev_loss": 0.60099,
+      "best_epoch": 5,
+      "epochs": 45
+    },
+    "s17": {
+      "best_internal_dev_loss": 0.36328,
+      "best_epoch": 9,
+      "epochs": 45
+    },
+    "s27": {
+      "best_internal_dev_loss": 0.41047,
+      "best_epoch": 8,
+      "epochs": 45
+    }
+  },
+  "elapsed_s": 281.514
+}
+FORMAL_TRAIN_EXIT=0

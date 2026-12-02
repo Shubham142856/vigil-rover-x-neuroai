@@ -1,0 +1,10 @@
+branch 'main' set up to track 'origin/main'.
+git : To https://github.com/Shubham142856/vigil-rover-x-neuroai.git
+At line:1 char:145
++ ... catch {}; Set-Location D:\rover; git push -u origin main 2>&1; Write- ...
++                                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (To https://gith...r-x-neuroai.git:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+   3ec8e0d..55b7406  main -> main
+PUSH_EXIT=0

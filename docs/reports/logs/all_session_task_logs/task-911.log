@@ -1,0 +1,31 @@
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+{
+  "train_d": {
+    "split": "train_d",
+    "npz": "runs\\p712-phase-d\\train_d.npz",
+    "sha256": "e5c047a92675e29e6eb83f4b284dc57d4bf5243cc3efd6abaedd7f1c3d5c7d42",
+    "rows": 10104,
+    "x24_parity_verified": true,
+    "elapsed_s": 13.966
+  },
+  "val_d": {
+    "split": "val_d",
+    "npz": "runs\\p712-phase-d\\val_d.npz",
+    "sha256": "2dd9affba66599daad9514b288dfa939cf4887df15c21a878b7d3a5e6f654e77",
+    "rows": 3177,
+    "x24_parity_verified": true,
+    "elapsed_s": 5.329
+  }
+}

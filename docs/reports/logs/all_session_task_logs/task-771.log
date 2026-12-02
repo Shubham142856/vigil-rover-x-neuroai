@@ -1,0 +1,60 @@
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+{
+  "train_c": {
+    "split": "train_c",
+    "npz": "runs\\p712-phase-c\\train_c.npz",
+    "sha256": "cea9e0caebba8e265136ff180c690d11f99a7ce2a2c57350fede38a9eade264c",
+    "episodes": 38,
+    "rows": 3476,
+    "unique_histories": 158,
+    "contacts_at_start_rows": 0,
+    "valid_no_start_contact_rows": 3476,
+    "new_body_contact_rows": 1054,
+    "new_contact_prevalence": 0.3032,
+    "tactile_contact_rows": 1147,
+    "protected_6t_rows": 790,
+    "scenario_counts": {
+      "warehouse_forklift_cross": 1760,
+      "looming_post": 528,
+      "corridor_pedestrian": 528,
+      "occluded_hazard": 396,
+      "lab_glass_wall": 264
+    },
+    "elapsed_s": 225.795
+  },
+  "val_c": {
+    "split": "val_c",
+    "npz": "runs\\p712-phase-c\\val_c.npz",
+    "sha256": "85dca35e04289b5dcc64ffbd474427089b1383b8569e988a93859615ae8336c6",
+    "episodes": 12,
+    "rows": 1122,
+    "unique_histories": 51,
+    "contacts_at_start_rows": 0,
+    "valid_no_start_contact_rows": 1122,
+    "new_body_contact_rows": 230,
+    "new_contact_prevalence": 0.205,
+    "tactile_contact_rows": 336,
+    "protected_6t_rows": 255,
+    "scenario_counts": {
+      "warehouse_forklift_cross": 550,
+      "looming_post": 264,
+      "corridor_pedestrian": 176,
+      "occluded_hazard": 132
+    },
+    "elapsed_s": 89.201
+  },
+  "cross_split_episode_overlap": [],
+  "cross_split_history_overlap": 3
+}

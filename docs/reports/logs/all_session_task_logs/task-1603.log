@@ -1,0 +1,16 @@
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+{
+  "train_rows": 1425,
+  "val_rows": 486,
+  "train_pos_risk": 13,
+  "val_pos_risk": 5,
+  "train_mean_gain": 0.08,
+  "val_mean_gain": 0.0642,
+  "unique_train_pairs": 18,
+  "unique_val_pairs": 6,
+  "pair_leakage_overlap": 0
+}

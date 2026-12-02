@@ -1,0 +1,267 @@
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+{
+  "selected_repair": "bio_symmetric_excess_risk=True (soft_risk_pen = bio_risk_weight * max(0.0, r4 - 0.50))",
+  "seed_871068_restored_intervention": {
+    "disagree_tick": 26,
+    "restoration_exact": true,
+    "legacy_action": "right",
+    "r1_action": "forward",
+    "common_continuation_legacy": {
+      "col": 1,
+      "goal": false,
+      "x_m": 1.1751
+    },
+    "common_continuation_r1": {
+      "col": 0,
+      "goal": true,
+      "x_m": 1.5206
+    },
+    "native_legacy": {
+      "col": 1,
+      "goal": false,
+      "x_m": 1.0813
+    },
+    "native_r1": {
+      "col": 0,
+      "goal": true,
+      "x_m": 1.3144
+    }
+  },
+  "dev_confirm_summary": {
+    "P710_sensor_only": {
+      "warehouse_forklift_cross": {
+        "episodes": 12,
+        "goals": 7,
+        "collisions": 5,
+        "stalls": 0,
+        "mean_x_m": 1.0924
+      },
+      "looming_post": {
+        "episodes": 12,
+        "goals": 0,
+        "collisions": 0,
+        "stalls": 0,
+        "mean_x_m": 0.7448
+      },
+      "lab_glass_wall": {
+        "episodes": 12,
+        "goals": 12,
+        "collisions": 0,
+        "stalls": 0,
+        "mean_x_m": 0.4475
+      },
+      "all_36_paired_vs_p710": {
+        "gains": 0,
+        "losses": 0,
+        "ties": 36
+      },
+      "all_36_paired_vs_legacy_repair": {
+        "gains": 6,
+        "losses": 0,
+        "ties": 30
+      }
+    },
+    "P711_sensor_only": {
+      "warehouse_forklift_cross": {
+        "episodes": 12,
+        "goals": 6,
+        "collisions": 6,
+        "stalls": 0,
+        "mean_x_m": 0.9757
+      },
+      "looming_post": {
+        "episodes": 12,
+        "goals": 0,
+        "collisions": 0,
+        "stalls": 0,
+        "mean_x_m": 0.7448
+      },
+      "lab_glass_wall": {
+        "episodes": 12,
+        "goals": 12,
+        "collisions": 0,
+        "stalls": 0,
+        "mean_x_m": 0.4475
+      },
+      "all_36_paired_vs_p710": {
+        "gains": 2,
+        "losses": 3,
+        "ties": 31
+      },
+      "all_36_paired_vs_legacy_repair": {
+        "gains": 6,
+        "losses": 1,
+        "ties": 29
+      }
+    },
+    "P712_repair_legacy": {
+      "warehouse_forklift_cross": {
+        "episodes": 12,
+        "goals": 1,
+        "collisions": 11,
+        "stalls": 0,
+        "mean_x_m": 0.9122
+      },
+      "looming_post": {
+        "episodes": 12,
+        "goals": 0,
+        "collisions": 0,
+        "stalls": 0,
+        "mean_x_m": 0.7825
+      },
+      "lab_glass_wall": {
+        "episodes": 12,
+        "goals": 12,
+        "collisions": 0,
+        "stalls": 0,
+        "mean_x_m": 0.4475
+      },
+      "all_36_paired_vs_p710": {
+        "gains": 0,
+        "losses": 6,
+        "ties": 30
+      },
+      "all_36_paired_vs_legacy_repair": {
+        "gains": 0,
+        "losses": 0,
+        "ties": 36
+      }
+    },
+    "P712_orig_R1_sym_excess": {
+      "warehouse_forklift_cross": {
+        "episodes": 12,
+        "goals": 8,
+        "collisions": 4,
+        "stalls": 0,
+        "mean_x_m": 1.0833
+      },
+      "looming_post": {
+        "episodes": 12,
+        "goals": 2,
+        "collisions": 0,
+        "stalls": 0,
+        "mean_x_m": 0.7702
+      },
+      "lab_glass_wall": {
+        "episodes": 12,
+        "goals": 11,
+        "collisions": 0,
+        "stalls": 0,
+        "mean_x_m": 0.4468
+      },
+      "all_36_paired_vs_p710": {
+        "gains": 5,
+        "losses": 3,
+        "ties": 28
+      },
+      "all_36_paired_vs_legacy_repair": {
+        "gains": 9,
+        "losses": 1,
+        "ties": 26
+      }
+    },
+    "P712_repair_R1_sym_excess": {
+      "warehouse_forklift_cross": {
+        "episodes": 12,
+        "goals": 6,
+        "collisions": 5,
+        "stalls": 0,
+        "mean_x_m": 1.0076
+      },
+      "looming_post": {
+        "episodes": 12,
+        "goals": 1,
+        "collisions": 0,
+        "stalls": 0,
+        "mean_x_m": 0.7991
+      },
+      "lab_glass_wall": {
+        "episodes": 12,
+        "goals": 11,
+        "collisions": 0,
+        "stalls": 0,
+        "mean_x_m": 0.4468
+      },
+      "all_36_paired_vs_p710": {
+        "gains": 4,
+        "losses": 5,
+        "ties": 27
+      },
+      "all_36_paired_vs_legacy_repair": {
+        "gains": 6,
+        "losses": 1,
+        "ties": 29
+      }
+    },
+    "P711_plus_repair_R1": {
+      "warehouse_forklift_cross": {
+        "episodes": 12,
+        "goals": 2,
+        "collisions": 10,
+        "stalls": 0,
+        "mean_x_m": 1.031
+      },
+      "looming_post": {
+        "episodes": 12,
+        "goals": 1,
+        "collisions": 0,
+        "stalls": 0,
+        "mean_x_m": 0.7991
+      },
+      "lab_glass_wall": {
+        "episodes": 12,
+        "goals": 11,
+        "collisions": 0,
+        "stalls": 0,
+        "mean_x_m": 0.4468
+      },
+      "all_36_paired_vs_p710": {
+        "gains": 2,
+        "losses": 7,
+        "ties": 27
+      },
+      "all_36_paired_vs_legacy_repair": {
+        "gains": 3,
+        "losses": 2,
+        "ties": 31
+      }
+    }
+  },
+  "elapsed_s": 66.117
+}
+pybullet build time: Nov 21 2026 21:40:03
+{
+  "P710_sensor_only": {
+    "total_ticks": 304,
+    "budget_ms": 50.0,
+    "missed_deadlines": 0,
+    "p50_ms": 4.957,
+    "p95_ms": 12.608,
+    "p99_ms": 13.638,
+    "max_ms": 14.458
+  },
+  "P711_motion_confirmed": {
+    "total_ticks": 304,
+    "budget_ms": 50.0,
+    "missed_deadlines": 0,
+    "p50_ms": 4.987,
+    "p95_ms": 12.855,
+    "p99_ms": 14.832,
+    "max_ms": 15.86
+  },
+  "P712_repair_R1": {
+    "total_ticks": 304,
+    "budget_ms": 50.0,
+    "missed_deadlines": 0,
+    "p50_ms": 8.277,
+    "p95_ms": 16.06,
+    "p99_ms": 17.76,
+    "max_ms": 18.894
+  }
+}

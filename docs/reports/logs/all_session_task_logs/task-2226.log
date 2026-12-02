@@ -1,0 +1,30 @@
+pybullet build time: Nov 21 2026 21:40:03
+Replay NPZ count: 10
+  moving_hazard_912204_left_A_orig_orig_frames.npz         shape=(100, 96, 128, 3) dtype=uint8 std=78.47
+  moving_hazard_912204_left_D_ext_suppress_frames.npz      shape=(100, 96, 128, 3) dtype=uint8 std=83.25
+  priority_912102_right_A_orig_orig_frames.npz             shape=(100, 96, 128, 3) dtype=uint8 std=63.03
+  priority_912102_right_C_ext_orig_frames.npz              shape=(70, 96, 128, 3) dtype=uint8 std=73.35
+  priority_912104_left_A_orig_orig_frames.npz              shape=(100, 96, 128, 3) dtype=uint8 std=71.16
+  priority_912104_left_D_ext_suppress_frames.npz           shape=(98, 96, 128, 3) dtype=uint8 std=76.31
+  suppression_loss_912000_right_A_orig_orig_frames.npz     shape=(71, 96, 128, 3) dtype=uint8 std=79.60
+  suppression_loss_912000_right_B_orig_suppress_frames.npz shape=(100, 96, 128, 3) dtype=uint8 std=83.58
+  suppression_win_912001_right_A_orig_orig_frames.npz      shape=(100, 96, 128, 3) dtype=uint8 std=82.06
+  suppression_win_912001_right_B_orig_suppress_frames.npz  shape=(72, 96, 128, 3) dtype=uint8 std=79.35
+
+RealWorldEnv (sensor_noise=True, goal_x=1.4m):
+  open                      | A: goal=False x= 1.28 y=-0.05 col=0 t=180 | C: goal=False x= 1.28 y=-0.05 col=0 t=180
+  corridor                  | A: goal=True  x= 1.32 y=-0.06 col=0 t=114 | C: goal=True  x= 1.32 y=-0.06 col=0 t=114
+Traceback (most recent call last):
+  File "C:\Users\shiva\.gemini\antigravity\brain\1a997838-3d20-454d-a3b8-e762bb924724\scratch\audit_real_env.py", line 82, in <module>
+    rA, tA, gA = run_rw(sc, "A_orig_orig")
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\shiva\.gemini\antigravity\brain\1a997838-3d20-454d-a3b8-e762bb924724\scratch\audit_real_env.py", line 51, in run_rw
+    with RealWorldEnv(scene=sc, seed=seed, sensor_noise=True) as sim:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\rover\VIGIL_NEURO_FINAL\real_world_env.py", line 491, in __init__
+    obj = _parse_dynamic(spec, self.client, self._rng)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\rover\VIGIL_NEURO_FINAL\real_world_env.py", line 330, in _parse_dynamic
+    parts = dict(p.split("=") for p in args.split(","))
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: dictionary update sequence element #0 has length 1; 2 is required

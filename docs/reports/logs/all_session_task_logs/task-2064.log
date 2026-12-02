@@ -1,0 +1,21 @@
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+Task 0: verifying frozen G0/G1 hashes & sealed manifests...
+Task 0 verified: 7 G0 inputs, 34 G1 artifacts, 30 confirm_e3 dev episodes.
+Tasks 2-5: running 120 untimed episodes across 8 workers...
+Verifying strict bit-exact Condition A vs frozen G0 C_explicit_voi parity...
+Parity verified: {'episodes_checked': 30, 'exact_action_sequences': 30, 'exact_goals': 30, 'exact_contacts': 30, 'exact_first_reveal_ticks': 30, 'strict_bit_exact_parity': True}
+
+=== E.4-G2 2x2 Factorial Summary ===
+A_orig_orig     | goals= 6/30 | contact_eps= 0 | along=0.6265m | stalls=23 | dur=7.88t | replaced= 721 | suppressed=   0 | reveals=10/30
+B_orig_suppress | goals= 5/30 | contact_eps= 0 | along=0.5364m | stalls=25 | dur=16.17t | replaced= 352 | suppressed= 572 | reveals= 6/30
+C_ext_orig      | goals=13/30 | contact_eps= 0 | along=0.9675m | stalls=12 | dur=6.19t | replaced= 837 | suppressed=   0 | reveals=22/30
+D_ext_suppress  | goals=10/30 | contact_eps= 0 | along=0.8390m | stalls=19 | dur=10.23t | replaced= 529 | suppressed=1071 | reveals=19/30
+Paired vs A: {'B_vs_A': (2, 3, 25), 'C_vs_A': (9, 2, 19), 'D_vs_A': (6, 2, 22)}

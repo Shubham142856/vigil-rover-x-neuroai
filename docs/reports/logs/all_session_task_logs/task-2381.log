@@ -1,0 +1,59 @@
+pybullet build time: Nov 21 2026 21:40:03
+Run directory: runs\g41-20261203-004000
+Step 1 recorded freeze: HEAD=3ec8e0dd, G2 verified=37 hashes.
+Step 3 Arm A vs G4 C_ext_orig parity: 12/12 exact (True).
+Step 4 frozen manifest: 13 cases (11 unique physical layouts).
+  novel_gray_slalom_oblique    | arm=A | prim=True  | goal=False | blk=False | col=0 | dist=0.595m | t=240
+  novel_gray_slalom_oblique    | arm=B | prim=True  | goal=False | blk=False | col=0 | dist=0.578m | t=240
+  novel_gray_slalom_oblique    | arm=C | prim=True  | goal=True  | blk=False | col=0 | dist=0.207m | t=150
+  novel_gray_slalom_oblique    | arm=D | prim=True  | goal=True  | blk=False | col=0 | dist=0.216m | t=157
+  novel_pillar_field           | arm=A | prim=True  | goal=True  | blk=False | col=0 | dist=0.214m | t=230
+  novel_pillar_field           | arm=B | prim=True  | goal=True  | blk=False | col=0 | dist=0.214m | t=230
+  novel_pillar_field           | arm=C | prim=True  | goal=False | blk=False | col=0 | dist=0.555m | t=240
+  novel_pillar_field           | arm=D | prim=True  | goal=True  | blk=False | col=0 | dist=0.219m | t=217
+  novel_u_pocket               | arm=A | prim=True  | goal=False | blk=False | col=0 | dist=0.809m | t=240
+  novel_u_pocket               | arm=B | prim=True  | goal=False | blk=False | col=0 | dist=0.809m | t=240
+  novel_u_pocket               | arm=C | prim=True  | goal=False | blk=False | col=0 | dist=0.809m | t=240
+  novel_u_pocket               | arm=D | prim=True  | goal=False | blk=False | col=0 | dist=0.807m | t=240
+  novel_far_goal_out_of_map    | arm=A | prim=True  | goal=False | blk=False | col=0 | dist=1.055m | t=240
+  novel_far_goal_out_of_map    | arm=B | prim=True  | goal=False | blk=False | col=0 | dist=1.184m | t=240
+  novel_far_goal_out_of_map    | arm=C | prim=True  | goal=False | blk=False | col=0 | dist=1.311m | t=240
+  novel_far_goal_out_of_map    | arm=D | prim=True  | goal=False | blk=False | col=0 | dist=1.159m | t=240
+  cap_1_nearby_open            | arm=A | prim=True  | goal=True  | blk=False | col=0 | dist=0.216m | t=57
+  cap_1_nearby_open            | arm=B | prim=True  | goal=True  | blk=False | col=0 | dist=0.212m | t=55
+  cap_1_nearby_open            | arm=C | prim=True  | goal=True  | blk=False | col=0 | dist=0.216m | t=120
+  cap_1_nearby_open            | arm=D | prim=True  | goal=True  | blk=False | col=0 | dist=0.215m | t=64
+  cap_2a_distant_open          | arm=A | prim=True  | goal=False | blk=False | col=0 | dist=1.470m | t=240
+  cap_2a_distant_open          | arm=B | prim=True  | goal=False | blk=False | col=0 | dist=0.541m | t=240
+  cap_2a_distant_open          | arm=C | prim=True  | goal=False | blk=False | col=0 | dist=1.343m | t=240
+  cap_2a_distant_open          | arm=D | prim=True  | goal=False | blk=False | col=0 | dist=0.429m | t=240
+  cap_2b_distant_obstructed    | arm=A | prim=False | goal=False | blk=False | col=0 | dist=1.302m | t=240
+  cap_2b_distant_obstructed    | arm=B | prim=False | goal=False | blk=False | col=0 | dist=1.302m | t=240
+  cap_2b_distant_obstructed    | arm=C | prim=False | goal=False | blk=False | col=0 | dist=1.377m | t=240
+  cap_2b_distant_obstructed    | arm=D | prim=False | goal=False | blk=False | col=0 | dist=1.502m | t=240
+  cap_3_behind_obstacle        | arm=A | prim=True  | goal=True  | blk=False | col=0 | dist=0.216m | t=129
+  cap_3_behind_obstacle        | arm=B | prim=True  | goal=True  | blk=False | col=0 | dist=0.216m | t=129
+  cap_3_behind_obstacle        | arm=C | prim=True  | goal=True  | blk=False | col=0 | dist=0.219m | t=107
+  cap_3_behind_obstacle        | arm=D | prim=True  | goal=True  | blk=False | col=0 | dist=0.214m | t=112
+  cap_4_beyond_dead_end        | arm=A | prim=False | goal=False | blk=False | col=0 | dist=0.826m | t=240
+  cap_4_beyond_dead_end        | arm=B | prim=False | goal=False | blk=False | col=0 | dist=0.826m | t=240
+  cap_4_beyond_dead_end        | arm=C | prim=False | goal=False | blk=False | col=0 | dist=0.826m | t=240
+  cap_4_beyond_dead_end        | arm=D | prim=False | goal=False | blk=False | col=0 | dist=0.826m | t=240
+  cap_5a_moving_pedestrian     | arm=A | prim=True  | goal=False | blk=False | col=2 | dist=0.311m | t=200
+  cap_5a_moving_pedestrian     | arm=B | prim=True  | goal=False | blk=False | col=2 | dist=0.440m | t=200
+  cap_5a_moving_pedestrian     | arm=C | prim=True  | goal=False | blk=False | col=1 | dist=0.854m | t=200
+  cap_5a_moving_pedestrian     | arm=D | prim=True  | goal=False | blk=False | col=1 | dist=0.855m | t=200
+  cap_5b_moving_forklift       | arm=A | prim=True  | goal=False | blk=False | col=1 | dist=0.357m | t=200
+  cap_5b_moving_forklift       | arm=B | prim=True  | goal=False | blk=False | col=1 | dist=0.266m | t=200
+  cap_5b_moving_forklift       | arm=C | prim=True  | goal=False | blk=False | col=1 | dist=0.157m | t=200
+  cap_5b_moving_forklift       | arm=D | prim=True  | goal=False | blk=False | col=1 | dist=0.040m | t=200
+  cap_6_blocked_unreachable    | arm=A | prim=True  | goal=False | blk=True  | col=0 | dist=0.915m | t=180
+  cap_6_blocked_unreachable    | arm=B | prim=True  | goal=False | blk=True  | col=0 | dist=0.915m | t=180
+  cap_6_blocked_unreachable    | arm=C | prim=True  | goal=False | blk=True  | col=0 | dist=0.915m | t=180
+  cap_6_blocked_unreachable    | arm=D | prim=True  | goal=False | blk=True  | col=0 | dist=0.901m | t=180
+  cap_corridor_narrow_static   | arm=A | prim=True  | goal=False | blk=False | col=0 | dist=0.883m | t=200
+  cap_corridor_narrow_static   | arm=B | prim=True  | goal=False | blk=False | col=0 | dist=0.883m | t=200
+  cap_corridor_narrow_static   | arm=C | prim=True  | goal=False | blk=False | col=0 | dist=0.887m | t=200
+  cap_corridor_narrow_static   | arm=D | prim=True  | goal=False | blk=False | col=0 | dist=0.907m | t=200
+Running separate 1-worker 50.0 ms timing (diagnostic tracing OFF)...
+Finished G4.1 data collection into runs\g41-20261203-004000

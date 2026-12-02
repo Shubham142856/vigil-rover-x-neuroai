@@ -1,0 +1,221 @@
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+{
+  "out": "D:\\rover\\runs\\p712-transfer-diagnosis\\phase_b_planner_audit.json",
+  "summary": {
+    "P710_sensor_only": {
+      "warehouse_forklift_cross": {
+        "episodes": 12,
+        "goals": 3,
+        "collisions": 9,
+        "stalls": 0,
+        "mean_x_m": 1.0108,
+        "mean_replans": 17.5,
+        "mean_persist": 101.83,
+        "mean_invalidations": 1.67,
+        "paired_vs_p710_gains": 0,
+        "paired_vs_p710_losses": 0
+      },
+      "looming_post": {
+        "episodes": 12,
+        "goals": 0,
+        "collisions": 0,
+        "stalls": 0,
+        "mean_x_m": 0.7489,
+        "mean_replans": 9.08,
+        "mean_persist": 54.92,
+        "mean_invalidations": 0.67,
+        "paired_vs_p710_gains": 0,
+        "paired_vs_p710_losses": 0
+      }
+    },
+    "P711_sensor_only": {
+      "warehouse_forklift_cross": {
+        "episodes": 12,
+        "goals": 6,
+        "collisions": 6,
+        "stalls": 0,
+        "mean_x_m": 1.1105,
+        "mean_replans": 18.42,
+        "mean_persist": 77.75,
+        "mean_invalidations": 2.0,
+        "paired_vs_p710_gains": 5,
+        "paired_vs_p710_losses": 2
+      },
+      "looming_post": {
+        "episodes": 12,
+        "goals": 0,
+        "collisions": 0,
+        "stalls": 0,
+        "mean_x_m": 0.7209,
+        "mean_replans": 8.92,
+        "mean_persist": 53.33,
+        "mean_invalidations": 0.67,
+        "paired_vs_p710_gains": 0,
+        "paired_vs_p710_losses": 0
+      }
+    },
+    "P712_orig_full_bio_term": {
+      "warehouse_forklift_cross": {
+        "episodes": 12,
+        "goals": 2,
+        "collisions": 10,
+        "stalls": 0,
+        "mean_x_m": 1.0853,
+        "mean_replans": 16.83,
+        "mean_persist": 102.83,
+        "mean_invalidations": 1.08,
+        "paired_vs_p710_gains": 1,
+        "paired_vs_p710_losses": 2
+      },
+      "looming_post": {
+        "episodes": 12,
+        "goals": 2,
+        "collisions": 0,
+        "stalls": 0,
+        "mean_x_m": 0.7815,
+        "mean_replans": 7.5,
+        "mean_persist": 56.5,
+        "mean_invalidations": 0.08,
+        "paired_vs_p710_gains": 2,
+        "paired_vs_p710_losses": 0
+      }
+    },
+    "P712_repair_full_bio_term": {
+      "warehouse_forklift_cross": {
+        "episodes": 12,
+        "goals": 0,
+        "collisions": 12,
+        "stalls": 0,
+        "mean_x_m": 0.9452,
+        "mean_replans": 14.67,
+        "mean_persist": 104.67,
+        "mean_invalidations": 1.33,
+        "paired_vs_p710_gains": 0,
+        "paired_vs_p710_losses": 3
+      },
+      "looming_post": {
+        "episodes": 12,
+        "goals": 0,
+        "collisions": 0,
+        "stalls": 0,
+        "mean_x_m": 0.7922,
+        "mean_replans": 7.83,
+        "mean_persist": 56.17,
+        "mean_invalidations": 0.08,
+        "paired_vs_p710_gains": 0,
+        "paired_vs_p710_losses": 0
+      }
+    },
+    "P711_plus_repair_bio_term": {
+      "warehouse_forklift_cross": {
+        "episodes": 12,
+        "goals": 2,
+        "collisions": 10,
+        "stalls": 0,
+        "mean_x_m": 0.8432,
+        "mean_replans": 14.58,
+        "mean_persist": 83.83,
+        "mean_invalidations": 2.17,
+        "paired_vs_p710_gains": 1,
+        "paired_vs_p710_losses": 2
+      },
+      "looming_post": {
+        "episodes": 12,
+        "goals": 0,
+        "collisions": 0,
+        "stalls": 0,
+        "mean_x_m": 0.7718,
+        "mean_replans": 7.92,
+        "mean_persist": 54.33,
+        "mean_invalidations": 0.08,
+        "paired_vs_p710_gains": 0,
+        "paired_vs_p710_losses": 0
+      }
+    },
+    "P712_repair_risk_only_no_prog_info": {
+      "warehouse_forklift_cross": {
+        "episodes": 12,
+        "goals": 0,
+        "collisions": 12,
+        "stalls": 0,
+        "mean_x_m": 0.9632,
+        "mean_replans": 14.42,
+        "mean_persist": 104.25,
+        "mean_invalidations": 1.25,
+        "paired_vs_p710_gains": 0,
+        "paired_vs_p710_losses": 3
+      },
+      "looming_post": {
+        "episodes": 12,
+        "goals": 4,
+        "collisions": 0,
+        "stalls": 0,
+        "mean_x_m": 0.7977,
+        "mean_replans": 9.17,
+        "mean_persist": 54.83,
+        "mean_invalidations": 0.0,
+        "paired_vs_p710_gains": 4,
+        "paired_vs_p710_losses": 0
+      }
+    },
+    "P712_repair_info_only_no_risk_prog": {
+      "warehouse_forklift_cross": {
+        "episodes": 12,
+        "goals": 5,
+        "collisions": 7,
+        "stalls": 0,
+        "mean_x_m": 1.1091,
+        "mean_replans": 17.17,
+        "mean_persist": 97.42,
+        "mean_invalidations": 1.33,
+        "paired_vs_p710_gains": 2,
+        "paired_vs_p710_losses": 0
+      },
+      "looming_post": {
+        "episodes": 12,
+        "goals": 0,
+        "collisions": 0,
+        "stalls": 0,
+        "mean_x_m": 0.7594,
+        "mean_replans": 8.25,
+        "mean_persist": 55.75,
+        "mean_invalidations": 0.58,
+        "paired_vs_p710_gains": 0,
+        "paired_vs_p710_losses": 0
+      }
+    },
+    "P712_repair_prog_only_no_risk_info": {
+      "warehouse_forklift_cross": {
+        "episodes": 12,
+        "goals": 7,
+        "collisions": 5,
+        "stalls": 0,
+        "mean_x_m": 1.1089,
+        "mean_replans": 19.58,
+        "mean_persist": 96.92,
+        "mean_invalidations": 1.5,
+        "paired_vs_p710_gains": 4,
+        "paired_vs_p710_losses": 0
+      },
+      "looming_post": {
+        "episodes": 12,
+        "goals": 1,
+        "collisions": 0,
+        "stalls": 0,
+        "mean_x_m": 0.694,
+        "mean_replans": 8.75,
+        "mean_persist": 55.25,
+        "mean_invalidations": 0.5,
+        "paired_vs_p710_gains": 1,
+        "paired_vs_p710_losses": 0
+      }
+    }
+  },
+  "elapsed_s": 70.364
+}

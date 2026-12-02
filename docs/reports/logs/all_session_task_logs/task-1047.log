@@ -1,0 +1,6 @@
+pybullet build time: Nov 21 2026 21:40:03
+T=64: pybullet_goal+colfree=0, sample=[]
+T=68: pybullet_goal+colfree=0, sample=[]
+T=72: pybullet_goal+colfree=2, sample=[(0.8196, -0.2514, 9, 28, 9, 26), (0.8211, -0.224, 9, 30, 9, 24)]
+T=76: pybullet_goal+colfree=6, sample=[(0.8892, -0.2586, 9, 28, 9, 30), (0.891, -0.2249, 9, 30, 9, 28), (0.8486, -0.225, 10, 28, 10, 28)]
+T=80: pybullet_goal+colfree=11, sample=[(0.9588, -0.2658, 9, 28, 9, 34), (0.961, -0.2258, 9, 30, 9, 32), (0.9186, -0.225, 10, 28, 10, 32)]

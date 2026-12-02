@@ -1,0 +1,9 @@
+Yuyutsu01
+git : To https://github.com/Shubham142856/vigil-rover-x-neuroai.git
+At line:1 char:236
++ ... rigin; git log HEAD..origin/main --oneline; git push origin main 2>&1
++                                                 ~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (To https://gith...r-x-neuroai.git:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+   33cc77c..8e64a14  main -> main

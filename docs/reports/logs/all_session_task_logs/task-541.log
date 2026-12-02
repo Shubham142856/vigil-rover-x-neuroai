@@ -1,0 +1,28 @@
+{
+  "mode": "formal_local_cuda",
+  "device": "cuda",
+  "cuda_device_name": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "checkpoint_path": "runs\\p712-transfer-diagnosis\\repair_train\\p712_weights.npz",
+  "checkpoint_sha256": "edb99e8fe841335bb7bdb5c66cc7d84baf43d8e6dce729c682356e55eafdeabb",
+  "total_trainable_params": 142816,
+  "masked_nonedge_theta_grad_max": 0.0,
+  "final_seed_metrics": {
+    "s7": {
+      "best_internal_dev_loss": 0.652,
+      "best_epoch": 20,
+      "epochs": 45
+    },
+    "s17": {
+      "best_internal_dev_loss": 0.738,
+      "best_epoch": 13,
+      "epochs": 45
+    },
+    "s27": {
+      "best_internal_dev_loss": 0.73301,
+      "best_epoch": 12,
+      "epochs": 45
+    }
+  },
+  "elapsed_s": 83.824
+}
+REPAIR_TRAIN_EXIT=0

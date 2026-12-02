@@ -1,0 +1,61 @@
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+arm=A te_blind_bay_cross__approach_conflict__gray__mL reg=approaching_conflict    goal=False col=0 fc=None t=180 x=0.63
+arm=A te_blind_bay_cross__approach_conflict__gray__mR reg=approaching_conflict    goal=False col=5 fc=99   t=180 x=1.22
+arm=A te_blind_bay_cross__approach_mid__gray__mL   reg=approaching_conflict    goal=False col=0 fc=None t=180 x=0.61
+arm=A te_blind_bay_cross__approach_mid__gray__mR   reg=approaching_conflict    goal=False col=0 fc=None t=180 x=0.65
+arm=A ctrl_ego_rot_0__mL                           reg=ctrl_ego_rotation_static goal=False col=0 fc=None t=160 x=0.36
+arm=A ctrl_ego_rot_0__mR                           reg=ctrl_ego_rotation_static goal=True  col=0 fc=None t=111 x=1.10
+concurrent.futures.process._RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "D:\rover\.tools\rover-env\Lib\concurrent\futures\process.py", line 261, in _process_worker
+    r = call_item.fn(*call_item.args, **call_item.kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\rover\.tools\rover-env\Lib\concurrent\futures\process.py", line 210, in _process_chunk
+    return [fn(*args) for args in chunk]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\rover\.tools\rover-env\Lib\concurrent\futures\process.py", line 210, in <listcomp>
+    return [fn(*args) for args in chunk]
+            ^^^^^^^^^
+  File "C:\Users\shiva\.gemini\antigravity\brain\1a997838-3d20-454d-a3b8-e762bb924724\scratch\probe_baseline.py", line 30, in run_one
+    with build_crossing_env(s) as sim:
+         ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\rover\VIGIL_NEURO_FINAL\e4_bio_crossing_worlds.py", line 81, in build_crossing_env
+    sim = RealWorldEnv(scene=base_scene, seed=seed, sensor_noise=bool(spec.get("sensor_noise", True)))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\rover\VIGIL_NEURO_FINAL\real_world_env.py", line 491, in __init__
+    obj = _parse_dynamic(spec, self.client, self._rng)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\rover\VIGIL_NEURO_FINAL\real_world_env.py", line 330, in _parse_dynamic
+    parts = dict(p.split("=") for p in args.split(","))
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: dictionary update sequence element #0 has length 1; 2 is required
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\shiva\.gemini\antigravity\brain\1a997838-3d20-454d-a3b8-e762bb924724\scratch\probe_baseline.py", line 61, in <module>
+    for line in pool.map(run_one, jobs):
+  File "D:\rover\.tools\rover-env\Lib\concurrent\futures\process.py", line 620, in _chain_from_iterable_of_lists
+    for element in iterable:
+  File "D:\rover\.tools\rover-env\Lib\concurrent\futures\_base.py", line 619, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\rover\.tools\rover-env\Lib\concurrent\futures\_base.py", line 317, in _result_or_cancel
+    return fut.result(timeout)
+           ^^^^^^^^^^^^^^^^^^^
+  File "D:\rover\.tools\rover-env\Lib\concurrent\futures\_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "D:\rover\.tools\rover-env\Lib\concurrent\futures\_base.py", line 401, in __get_result
+    raise self._exception
+ValueError: dictionary update sequence element #0 has length 1; 2 is required

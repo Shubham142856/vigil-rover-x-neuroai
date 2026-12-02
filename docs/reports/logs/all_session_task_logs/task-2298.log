@@ -1,0 +1,33 @@
+pybullet build time: Nov 21 2026 21:40:03
+1. Reproducing & saving 4 novel-world runs with full per-tick traces...
+  novel_gray_slalom_oblique    | A_orig_orig | goal=False | dist=1.141m | col=0 | stall=True
+  novel_gray_slalom_oblique    | C_ext_orig  | goal=False | dist=0.595m | col=0 | stall=True
+  novel_pillar_field           | A_orig_orig | goal=True  | dist=0.214m | col=0 | stall=False
+  novel_pillar_field           | C_ext_orig  | goal=True  | dist=0.214m | col=0 | stall=False
+  novel_u_pocket               | A_orig_orig | goal=False | dist=0.809m | col=0 | stall=True
+  novel_u_pocket               | C_ext_orig  | goal=False | dist=0.809m | col=0 | stall=True
+  novel_far_goal_out_of_map    | A_orig_orig | goal=False | dist=1.184m | col=0 | stall=False
+  novel_far_goal_out_of_map    | C_ext_orig  | goal=False | dist=1.055m | col=0 | stall=False
+
+2. Running controlled far-goal map-extent ablation...
+  baseline_map : goal=False | pose=[1.469, 0.2772, 0.0125] | dist=1.0548m | first_oob_sensor=28 | first_oob_hit=None | ticks=240
+  extended_map : goal=False | pose=[1.469, 0.2772, 0.0125] | dist=1.0548m | div_tick=None | ticks=240
+
+3. Evaluating 6-situation capability suite (untimed) + 1-worker 50 ms serial timing...
+  cap_1_nearby_open          | A_orig_orig | goal=True  | blk_stop=False | col=0 | stall=False | t_goal=57
+  cap_1_nearby_open          | C_ext_orig  | goal=True  | blk_stop=False | col=0 | stall=False | t_goal=57
+  cap_2a_distant_open        | A_orig_orig | goal=False | blk_stop=False | col=0 | stall=False | t_goal=None
+  cap_2a_distant_open        | C_ext_orig  | goal=False | blk_stop=False | col=0 | stall=False | t_goal=None
+  cap_2b_distant_obstructed  | A_orig_orig | goal=False | blk_stop=False | col=0 | stall=False | t_goal=None
+  cap_2b_distant_obstructed  | C_ext_orig  | goal=False | blk_stop=False | col=0 | stall=False | t_goal=None
+  cap_3_behind_obstacle      | A_orig_orig | goal=True  | blk_stop=False | col=0 | stall=False | t_goal=109
+  cap_3_behind_obstacle      | C_ext_orig  | goal=True  | blk_stop=False | col=0 | stall=False | t_goal=129
+  cap_4_beyond_dead_end      | A_orig_orig | goal=False | blk_stop=False | col=0 | stall=True | t_goal=None
+  cap_4_beyond_dead_end      | C_ext_orig  | goal=False | blk_stop=False | col=0 | stall=True | t_goal=None
+  cap_5a_moving_pedestrian   | A_orig_orig | goal=False | blk_stop=False | col=2 | stall=True | t_goal=None
+  cap_5a_moving_pedestrian   | C_ext_orig  | goal=False | blk_stop=False | col=2 | stall=True | t_goal=None
+  cap_5b_moving_forklift     | A_orig_orig | goal=False | blk_stop=False | col=1 | stall=False | t_goal=None
+  cap_5b_moving_forklift     | C_ext_orig  | goal=False | blk_stop=False | col=1 | stall=False | t_goal=None
+  cap_6_blocked_unreachable  | A_orig_orig | goal=False | blk_stop=True  | col=0 | stall=True | t_goal=None
+  cap_6_blocked_unreachable  | C_ext_orig  | goal=False | blk_stop=True  | col=0 | stall=True | t_goal=None
+  1-worker 50ms max_total_ms: 40.206ms | missed_50ms_total=0

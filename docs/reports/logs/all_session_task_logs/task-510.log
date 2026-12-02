@@ -1,0 +1,130 @@
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+{
+  "out": "D:\\rover\\runs\\p712-transfer-diagnosis\\causal_and_stage3_audit.json",
+  "dev_v2_controller_summary": {
+    "warehouse_forklift_cross": {
+      "p710_sensor_only": {
+        "episodes": 12,
+        "goals": 3,
+        "collisions": 9,
+        "stalls": 0,
+        "mean_x_m": 1.0108
+      },
+      "p711_motion_confirmed": {
+        "episodes": 12,
+        "goals": 6,
+        "collisions": 6,
+        "stalls": 0,
+        "mean_x_m": 1.1105
+      },
+      "p712_bio_terminal": {
+        "episodes": 12,
+        "goals": 2,
+        "collisions": 10,
+        "stalls": 0,
+        "mean_x_m": 1.0853
+      }
+    },
+    "looming_post": {
+      "p710_sensor_only": {
+        "episodes": 12,
+        "goals": 0,
+        "collisions": 0,
+        "stalls": 0,
+        "mean_x_m": 0.7489
+      },
+      "p711_motion_confirmed": {
+        "episodes": 12,
+        "goals": 0,
+        "collisions": 0,
+        "stalls": 0,
+        "mean_x_m": 0.7209
+      },
+      "p712_bio_terminal": {
+        "episodes": 12,
+        "goals": 2,
+        "collisions": 0,
+        "stalls": 0,
+        "mean_x_m": 0.7815
+      }
+    }
+  },
+  "disagreement_count": 25,
+  "restoration_verified_count": 19,
+  "mixed_state_ranking_comparison": {
+    "looming_post": {
+      "mixed_decisions": 2,
+      "distinct_episodes": 1,
+      "expected_random_choice": 0.8,
+      "fixed_tie_forward_first": "0/2",
+      "always_brake": "2/2",
+      "p712_rank_first": "2/2",
+      "p712_ci95": "insufficient_episodes",
+      "p710_rank_first": "2/2",
+      "logistic_rank_first": "2/2"
+    },
+    "warehouse_forklift_cross": {
+      "mixed_decisions": 15,
+      "distinct_episodes": 8,
+      "expected_random_choice": 0.5333,
+      "fixed_tie_forward_first": "5/15",
+      "always_brake": "12/15",
+      "p712_rank_first": "12/15",
+      "p712_ci95": {
+        "ci95_low": 0.5,
+        "ci95_high": 1.0,
+        "distinct_episodes": 8
+      },
+      "p710_rank_first": "12/15",
+      "logistic_rank_first": "8/15"
+    }
+  },
+  "representation_sufficiency_5fold_dev_v2_cv": {
+    "X_24x24_only": {
+      "forklift_ap": 0.553866,
+      "forklift_brier": 0.309763,
+      "forklift_rec50": 0.4238095238095238,
+      "forklift_mixed": {
+        "denominator": 15,
+        "distinct_episodes": 8,
+        "primary_contact_free_numerator": 12,
+        "primary_contact_free_rate": 0.8,
+        "primary_episode_ci95": {
+          "ci95_low": 0.5,
+          "ci95_high": 1.0,
+          "distinct_episodes": 8
+        },
+        "brake_tiebreak_numerator": 12,
+        "brake_tiebreak_rate": 0.8,
+        "decisions_with_min_prob_ties": 6
+      }
+    },
+    "X_24x24_plus_ground_and_lateral": {
+      "forklift_ap": 0.573097,
+      "forklift_brier": 0.297108,
+      "forklift_rec50": 0.4380952380952381,
+      "forklift_mixed": {
+        "denominator": 15,
+        "distinct_episodes": 8,
+        "primary_contact_free_numerator": 12,
+        "primary_contact_free_rate": 0.8,
+        "primary_episode_ci95": {
+          "ci95_low": 0.5,
+          "ci95_high": 1.0,
+          "distinct_episodes": 8
+        },
+        "brake_tiebreak_numerator": 12,
+        "brake_tiebreak_rate": 0.8,
+        "decisions_with_min_prob_ties": 6
+      }
+    }
+  },
+  "elapsed_s": 42.742
+}
+DIAG_CAUSAL_EXIT=0

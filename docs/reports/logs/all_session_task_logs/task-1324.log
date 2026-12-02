@@ -1,0 +1,51 @@
+pybullet build time: Nov 21 2026 21:40:03
+{
+  "checked_pairs": 3,
+  "max_pixel_diff": 0,
+  "max_scalar_diff": 0.0,
+  "strict_indistinguishable": true,
+  "blind_bypass_results": {
+    "blind_right_pass": 3,
+    "blind_left_pass": 3,
+    "total": 6
+  },
+  "blind_max_pass_rate": 0.5
+}
+pybullet build time: Nov 21 2026 21:40:03
+  t=0 (0.00,0.00) mode=active_sensing plan=pe_s_left_12_f30_right12_f10
+  t=16 (0.01,0.01) mode=active_sensing plan=s_left_5_f13_right9_f8
+  t=29 (0.07,0.07) mode=active_sensing plan=detour_right_7_fwd12
+  t=44 (0.19,0.15) mode=active_sensing plan=cautious_right_6_slow8
+  t=54 (0.27,0.18) mode=goal_directed plan=cautious_right_6_slow8
+  t=64 (0.30,0.18) mode=goal_directed plan=hold_brake
+  t=68 (0.30,0.18) mode=goal_directed plan=hold_brake
+  t=72 (0.30,0.18) mode=goal_directed plan=hold_brake
+  t=76 (0.30,0.18) mode=goal_directed plan=hold_brake
+  t=80 (0.30,0.18) mode=goal_directed plan=hold_brake
+  t=84 (0.30,0.18) mode=goal_directed plan=hold_brake
+  t=88 (0.30,0.18) mode=goal_directed plan=scan_right_3
+  t=93 (0.30,0.18) mode=goal_directed plan=scan_left_5
+  t=100 (0.30,0.18) mode=goal_directed plan=scan_right_3
+  t=105 (0.30,0.18) mode=active_sensing plan=scan_left_3
+  t=110 (0.30,0.18) mode=goal_directed plan=scan_right_3
+  t=115 (0.30,0.18) mode=active_sensing plan=scan_left_3
+left_open_right_blocked FINAL: 0.305 0.176 False
+  t=0 (0.00,0.00) mode=active_sensing plan=pe_s_left_12_f30_right12_f10
+  t=16 (0.01,0.01) mode=active_sensing plan=s_left_5_f13_right9_f8
+  t=29 (0.07,0.07) mode=active_sensing plan=detour_right_7_fwd12
+  t=40 (0.14,0.12) mode=goal_directed plan=fwd_6
+  t=44 (0.19,0.15) mode=goal_directed plan=cautious_right_6_slow8
+  t=54 (0.27,0.18) mode=goal_directed plan=cautious_right_6_slow8
+  t=64 (0.30,0.18) mode=goal_directed plan=scan_right_3
+  t=69 (0.30,0.18) mode=goal_directed plan=scan_left_3
+  t=74 (0.30,0.18) mode=goal_directed plan=hold_brake
+  t=78 (0.30,0.18) mode=goal_directed plan=hold_brake
+  t=82 (0.30,0.18) mode=goal_directed plan=hold_brake
+  t=86 (0.30,0.18) mode=goal_directed plan=scan_right_3
+  t=91 (0.30,0.18) mode=goal_directed plan=scan_left_5
+  t=98 (0.30,0.18) mode=goal_directed plan=scan_right_3
+  t=103 (0.30,0.18) mode=goal_directed plan=scan_left_3
+  t=108 (0.30,0.18) mode=goal_directed plan=scan_right_3
+  t=113 (0.30,0.18) mode=goal_directed plan=scan_left_3
+  t=118 (0.30,0.18) mode=goal_directed plan=scan_right_3
+right_open_left_blocked FINAL: 0.305 0.176 False

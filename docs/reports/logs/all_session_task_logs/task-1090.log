@@ -1,0 +1,4 @@
+pybullet build time: Nov 21 2026 21:40:03
+off clear_80t: (0.334, -0.002, 0, False) hazard_80t: (0.334, -0.002, 0, False) hazard_96t: (0.334, -0.002, 0, False) irrec_64t: (0.329, 0.0, 0, False) open_64t: (1.044, 0.0, 0, False)
+naive_ig clear_80t: (0.334, -0.002, 0, False) hazard_80t: (0.334, -0.002, 0, False) hazard_96t: (0.334, -0.002, 0, False) irrec_64t: (0.297, 0.001, 0, False) open_64t: (1.044, 0.0, 0, False)
+causal_voi clear_80t: (0.727, 0.324, 0, False) hazard_80t: (0.727, 0.324, 0, False) hazard_96t: (1.006, 0.352, 0, False) irrec_64t: (0.33, 0.016, 0, False) open_64t: (1.044, 0.0, 0, False)

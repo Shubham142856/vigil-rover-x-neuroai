@@ -1,0 +1,11 @@
+To https://github.com/Shubham142856/vigil-rover-x-neuroai.git
+   7479b1d..77db652  main -> main
+Traceback (most recent call last):
+  File "C:\Users\shiva\.gemini\antigravity\brain\1a997838-3d20-454d-a3b8-e762bb924724\scratch\push_tools_batches.py", line 100, in <module>
+    main()
+  File "C:\Users\shiva\.gemini\antigravity\brain\1a997838-3d20-454d-a3b8-e762bb924724\scratch\push_tools_batches.py", line 63, in main
+    batches = build_batches()
+              ^^^^^^^^^^^^^^^
+  File "C:\Users\shiva\.gemini\antigravity\brain\1a997838-3d20-454d-a3b8-e762bb924724\scratch\push_tools_batches.py", line 35, in build_batches
+    raise RuntimeError(f"Unexpected untracked file outside .tools/rover-env/: {rel}")
+RuntimeError: Unexpected untracked file outside .tools/rover-env/: VIGIL_NEURO_FINAL/e4_delivery_witness.py

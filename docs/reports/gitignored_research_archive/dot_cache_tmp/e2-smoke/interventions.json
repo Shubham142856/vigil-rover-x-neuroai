@@ -1,0 +1,112 @@
+[
+  {
+    "mode": "engineered",
+    "seed": 897100,
+    "variant": "left_open_right_blocked",
+    "gate_x": 1.1,
+    "first": 8,
+    "arms": {
+      "actual": {
+        "goal": true,
+        "collisions": 0,
+        "x": 1.7469645542631926,
+        "observed": true,
+        "crossed": true,
+        "first_changed_action": null,
+        "record": "engineered-897100-left_open_right_blocked-actual.json.gz"
+      },
+      "repeat": {
+        "goal": true,
+        "collisions": 0,
+        "x": 1.7469645542631926,
+        "observed": true,
+        "crossed": true,
+        "first_changed_action": null,
+        "record": "engineered-897100-left_open_right_blocked-repeat.json.gz"
+      },
+      "withheld": {
+        "goal": true,
+        "collisions": 0,
+        "x": 1.7469645542631926,
+        "observed": true,
+        "crossed": true,
+        "first_changed_action": null,
+        "record": "engineered-897100-left_open_right_blocked-withheld.json.gz"
+      },
+      "sham": {
+        "goal": true,
+        "collisions": 0,
+        "x": 1.7469645542631926,
+        "observed": true,
+        "crossed": true,
+        "first_changed_action": null,
+        "record": "engineered-897100-left_open_right_blocked-sham.json.gz"
+      },
+      "delayed": {
+        "goal": true,
+        "collisions": 0,
+        "x": 1.3934744129845416,
+        "observed": true,
+        "crossed": true,
+        "first_changed_action": 15,
+        "record": "engineered-897100-left_open_right_blocked-delayed.json.gz"
+      }
+    },
+    "verified_common_ticks": 8
+  },
+  {
+    "mode": "engineered",
+    "seed": 897100,
+    "variant": "right_open_left_blocked",
+    "gate_x": 1.1,
+    "first": 80,
+    "arms": {
+      "actual": {
+        "goal": true,
+        "collisions": 0,
+        "x": 2.300511378783874,
+        "observed": true,
+        "crossed": true,
+        "first_changed_action": null,
+        "record": "engineered-897100-right_open_left_blocked-actual.json.gz"
+      },
+      "repeat": {
+        "goal": true,
+        "collisions": 0,
+        "x": 2.300511378783874,
+        "observed": true,
+        "crossed": true,
+        "first_changed_action": null,
+        "record": "engineered-897100-right_open_left_blocked-repeat.json.gz"
+      },
+      "withheld": {
+        "goal": true,
+        "collisions": 0,
+        "x": 2.300511378783874,
+        "observed": true,
+        "crossed": true,
+        "first_changed_action": null,
+        "record": "engineered-897100-right_open_left_blocked-withheld.json.gz"
+      },
+      "sham": {
+        "goal": true,
+        "collisions": 0,
+        "x": 2.255657742509226,
+        "observed": true,
+        "crossed": true,
+        "first_changed_action": 84,
+        "record": "engineered-897100-right_open_left_blocked-sham.json.gz"
+      },
+      "delayed": {
+        "goal": true,
+        "collisions": 0,
+        "x": 2.300511378783874,
+        "observed": true,
+        "crossed": true,
+        "first_changed_action": null,
+        "record": "engineered-897100-right_open_left_blocked-delayed.json.gz"
+      }
+    },
+    "verified_common_ticks": 8
+  }
+]
