@@ -1,0 +1,244 @@
+{
+    "arch": null,
+    "build": "pyhd8ed1ab_1",
+    "build_number": 1,
+    "build_string": "pyhd8ed1ab_1",
+    "channel": "conda-forge",
+    "constrains": [],
+    "depends": [
+        "numpy >=1.18.0",
+        "python >=3.9"
+    ],
+    "extracted_package_dir": "D:\\rover\\.cache\\conda-pkgs\\https\\conda.anaconda.org\\conda-forge\\noarch\\jax-jumpy-1.0.0-pyhd8ed1ab_1",
+    "files": [
+        "Lib/site-packages/jax_jumpy-1.0.0.dist-info/INSTALLER",
+        "Lib/site-packages/jax_jumpy-1.0.0.dist-info/LICENSE",
+        "Lib/site-packages/jax_jumpy-1.0.0.dist-info/METADATA",
+        "Lib/site-packages/jax_jumpy-1.0.0.dist-info/RECORD",
+        "Lib/site-packages/jax_jumpy-1.0.0.dist-info/REQUESTED",
+        "Lib/site-packages/jax_jumpy-1.0.0.dist-info/WHEEL",
+        "Lib/site-packages/jax_jumpy-1.0.0.dist-info/direct_url.json",
+        "Lib/site-packages/jax_jumpy-1.0.0.dist-info/top_level.txt",
+        "Lib/site-packages/jumpy/__init__.py",
+        "Lib/site-packages/jumpy/_base_fns.py",
+        "Lib/site-packages/jumpy/core.py",
+        "Lib/site-packages/jumpy/lax.py",
+        "Lib/site-packages/jumpy/numpy/__init__.py",
+        "Lib/site-packages/jumpy/numpy/_factory_fns.py",
+        "Lib/site-packages/jumpy/numpy/_transform_data.py",
+        "Lib/site-packages/jumpy/numpy/_types.py",
+        "Lib/site-packages/jumpy/numpy/linalg.py",
+        "Lib/site-packages/jumpy/ops.py",
+        "Lib/site-packages/jumpy/random.py",
+        "Lib/site-packages/jumpy/__pycache__/__init__.cpython-311.pyc",
+        "Lib/site-packages/jumpy/__pycache__/_base_fns.cpython-311.pyc",
+        "Lib/site-packages/jumpy/__pycache__/core.cpython-311.pyc",
+        "Lib/site-packages/jumpy/__pycache__/lax.cpython-311.pyc",
+        "Lib/site-packages/jumpy/numpy/__pycache__/__init__.cpython-311.pyc",
+        "Lib/site-packages/jumpy/numpy/__pycache__/_factory_fns.cpython-311.pyc",
+        "Lib/site-packages/jumpy/numpy/__pycache__/_transform_data.cpython-311.pyc",
+        "Lib/site-packages/jumpy/numpy/__pycache__/_types.cpython-311.pyc",
+        "Lib/site-packages/jumpy/numpy/__pycache__/linalg.cpython-311.pyc",
+        "Lib/site-packages/jumpy/__pycache__/ops.cpython-311.pyc",
+        "Lib/site-packages/jumpy/__pycache__/random.cpython-311.pyc"
+    ],
+    "fn": "jax-jumpy-1.0.0-pyhd8ed1ab_1.conda",
+    "license": "Apache-2.0",
+    "link": {
+        "source": "D:\\rover\\.cache\\conda-pkgs\\https\\conda.anaconda.org\\conda-forge\\noarch\\jax-jumpy-1.0.0-pyhd8ed1ab_1",
+        "type": 1
+    },
+    "md5": "d15bad1eca61880b5e465c4038d7c3f4",
+    "name": "jax-jumpy",
+    "noarch": "python",
+    "package_tarball_full_path": "D:\\rover\\.cache\\conda-pkgs\\https\\conda.anaconda.org\\conda-forge\\noarch\\jax-jumpy-1.0.0-pyhd8ed1ab_1.tar.bz2",
+    "paths_data": {
+        "paths": [
+            {
+                "_path": "Lib/site-packages/jax_jumpy-1.0.0.dist-info/INSTALLER",
+                "path_type": "hardlink",
+                "sha256": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8",
+                "sha256_in_prefix": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8",
+                "size_in_bytes": 5
+            },
+            {
+                "_path": "Lib/site-packages/jax_jumpy-1.0.0.dist-info/LICENSE",
+                "path_type": "hardlink",
+                "sha256": "d8ee82eb93b84e528966172a17b66e7f3f9d5b80a0ad8f5e7416295259bb7a53",
+                "sha256_in_prefix": "d8ee82eb93b84e528966172a17b66e7f3f9d5b80a0ad8f5e7416295259bb7a53",
+                "size_in_bytes": 11372
+            },
+            {
+                "_path": "Lib/site-packages/jax_jumpy-1.0.0.dist-info/METADATA",
+                "path_type": "hardlink",
+                "sha256": "feee81fbaa21adc22cb138121668dea0dd1fd27e816a22519695b096654cec4c",
+                "sha256_in_prefix": "feee81fbaa21adc22cb138121668dea0dd1fd27e816a22519695b096654cec4c",
+                "size_in_bytes": 15702
+            },
+            {
+                "_path": "Lib/site-packages/jax_jumpy-1.0.0.dist-info/RECORD",
+                "path_type": "hardlink",
+                "sha256": "3bcb2e74523caba37833c511e14053a8894ec1d4098e81b03336d6a1c69ad026",
+                "sha256_in_prefix": "3bcb2e74523caba37833c511e14053a8894ec1d4098e81b03336d6a1c69ad026",
+                "size_in_bytes": 2041
+            },
+            {
+                "_path": "Lib/site-packages/jax_jumpy-1.0.0.dist-info/REQUESTED",
+                "path_type": "hardlink",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+                "_path": "Lib/site-packages/jax_jumpy-1.0.0.dist-info/WHEEL",
+                "path_type": "hardlink",
+                "sha256": "3d9504c5d7fbd548bfb28ebb417a724ae1ed0a2dfe277c2f1783912ba93f4bc5",
+                "sha256_in_prefix": "3d9504c5d7fbd548bfb28ebb417a724ae1ed0a2dfe277c2f1783912ba93f4bc5",
+                "size_in_bytes": 91
+            },
+            {
+                "_path": "Lib/site-packages/jax_jumpy-1.0.0.dist-info/direct_url.json",
+                "path_type": "hardlink",
+                "sha256": "a3b6598182320e314567acc2244f30c411c98b288eb5d06a6238b2794ac41d4e",
+                "sha256_in_prefix": "a3b6598182320e314567acc2244f30c411c98b288eb5d06a6238b2794ac41d4e",
+                "size_in_bytes": 105
+            },
+            {
+                "_path": "Lib/site-packages/jax_jumpy-1.0.0.dist-info/top_level.txt",
+                "path_type": "hardlink",
+                "sha256": "108d909172f621dff0ee0a36fb92f87f677a91c9812cc6ad54464212e5a7b97d",
+                "sha256_in_prefix": "108d909172f621dff0ee0a36fb92f87f677a91c9812cc6ad54464212e5a7b97d",
+                "size_in_bytes": 6
+            },
+            {
+                "_path": "Lib/site-packages/jumpy/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "18df51c341569a05e42043dc44ba20cdca5a293cf5d288b804c776ef3f3c3330",
+                "sha256_in_prefix": "18df51c341569a05e42043dc44ba20cdca5a293cf5d288b804c776ef3f3c3330",
+                "size_in_bytes": 423
+            },
+            {
+                "_path": "Lib/site-packages/jumpy/_base_fns.py",
+                "path_type": "hardlink",
+                "sha256": "358dcd4647132e695d82f3fd17768fe9937194e19fa89ec169f1c9d0fbd71e0b",
+                "sha256_in_prefix": "358dcd4647132e695d82f3fd17768fe9937194e19fa89ec169f1c9d0fbd71e0b",
+                "size_in_bytes": 2115
+            },
+            {
+                "_path": "Lib/site-packages/jumpy/core.py",
+                "path_type": "hardlink",
+                "sha256": "79e7c35fe926f025a9136134e9b5e3515dab36a483b906f1e805e2a2494efb52",
+                "sha256_in_prefix": "79e7c35fe926f025a9136134e9b5e3515dab36a483b906f1e805e2a2494efb52",
+                "size_in_bytes": 1828
+            },
+            {
+                "_path": "Lib/site-packages/jumpy/lax.py",
+                "path_type": "hardlink",
+                "sha256": "11363c59006501603345a7e5c50b508f6ef08f1a13e95dbe38e845b1662cc29b",
+                "sha256_in_prefix": "11363c59006501603345a7e5c50b508f6ef08f1a13e95dbe38e845b1662cc29b",
+                "size_in_bytes": 3861
+            },
+            {
+                "_path": "Lib/site-packages/jumpy/numpy/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "1f079b67f88ab3c3023abe8b19172aa86a2825eb6bdaa31dbe850eccd6b4795c",
+                "sha256_in_prefix": "1f079b67f88ab3c3023abe8b19172aa86a2825eb6bdaa31dbe850eccd6b4795c",
+                "size_in_bytes": 1954
+            },
+            {
+                "_path": "Lib/site-packages/jumpy/numpy/_factory_fns.py",
+                "path_type": "hardlink",
+                "sha256": "fa00ad57d3a1d194213984e9051b71076bd174a52df2787bfff41a39c33f9627",
+                "sha256_in_prefix": "fa00ad57d3a1d194213984e9051b71076bd174a52df2787bfff41a39c33f9627",
+                "size_in_bytes": 2895
+            },
+            {
+                "_path": "Lib/site-packages/jumpy/numpy/_transform_data.py",
+                "path_type": "hardlink",
+                "sha256": "e362fa99f6a00484862d6719bd7248d5573a69bd7be8fb3ce7a770731156ecea",
+                "sha256_in_prefix": "e362fa99f6a00484862d6719bd7248d5573a69bd7be8fb3ce7a770731156ecea",
+                "size_in_bytes": 7602
+            },
+            {
+                "_path": "Lib/site-packages/jumpy/numpy/_types.py",
+                "path_type": "hardlink",
+                "sha256": "70d12a12959db3b6f8dd1950ad3f0eb4731bff490b640928e910294d2f1fd1b2",
+                "sha256_in_prefix": "70d12a12959db3b6f8dd1950ad3f0eb4731bff490b640928e910294d2f1fd1b2",
+                "size_in_bytes": 382
+            },
+            {
+                "_path": "Lib/site-packages/jumpy/numpy/linalg.py",
+                "path_type": "hardlink",
+                "sha256": "e341c756a4f134af7dae6fb14b81768160f21f1eabf4cc2dd0914a4c202ef9cb",
+                "sha256_in_prefix": "e341c756a4f134af7dae6fb14b81768160f21f1eabf4cc2dd0914a4c202ef9cb",
+                "size_in_bytes": 1332
+            },
+            {
+                "_path": "Lib/site-packages/jumpy/ops.py",
+                "path_type": "hardlink",
+                "sha256": "7176f680f8beb2586aab3b1382b980e196e70c0ef004174d74779ef3fa0c7ac8",
+                "sha256_in_prefix": "7176f680f8beb2586aab3b1382b980e196e70c0ef004174d74779ef3fa0c7ac8",
+                "size_in_bytes": 821
+            },
+            {
+                "_path": "Lib/site-packages/jumpy/random.py",
+                "path_type": "hardlink",
+                "sha256": "926b957683a47da5a44b349661206342408e7e442b438283da36c4d7af107e5a",
+                "sha256_in_prefix": "926b957683a47da5a44b349661206342408e7e442b438283da36c4d7af107e5a",
+                "size_in_bytes": 2332
+            },
+            {
+                "_path": "Lib/site-packages/jumpy/__pycache__/__init__.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "Lib/site-packages/jumpy/__pycache__/_base_fns.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "Lib/site-packages/jumpy/__pycache__/core.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "Lib/site-packages/jumpy/__pycache__/lax.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "Lib/site-packages/jumpy/numpy/__pycache__/__init__.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "Lib/site-packages/jumpy/numpy/__pycache__/_factory_fns.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "Lib/site-packages/jumpy/numpy/__pycache__/_transform_data.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "Lib/site-packages/jumpy/numpy/__pycache__/_types.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "Lib/site-packages/jumpy/numpy/__pycache__/linalg.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "Lib/site-packages/jumpy/__pycache__/ops.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "Lib/site-packages/jumpy/__pycache__/random.cpython-311.pyc",
+                "path_type": "pyc_file"
+            }
+        ],
+        "paths_version": 1
+    },
+    "platform": null,
+    "requested_spec": "",
+    "sha256": "c414b2be28e7d963e55c962caad1a25833d2e415a3d7a16e4f9da9e187dd37b3",
+    "size": 20757,
+    "subdir": "noarch",
+    "timestamp": 1734210042,
+    "url": "https://conda.anaconda.org/conda-forge/noarch/jax-jumpy-1.0.0-pyhd8ed1ab_1.conda",
+    "version": "1.0.0"
+}
