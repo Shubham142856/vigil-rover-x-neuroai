@@ -1,0 +1,55 @@
+{
+    "arch": "x86_64",
+    "build": "h54d7a3b_45",
+    "build_number": 45,
+    "build_string": "h54d7a3b_45",
+    "channel": "conda-forge",
+    "constrains": [
+        "vs2015_runtime 14.52.37029.* *_45"
+    ],
+    "depends": [
+        "ucrt >=10.0.20348.0"
+    ],
+    "extracted_package_dir": "D:\\rover\\.cache\\conda-pkgs\\https\\conda.anaconda.org\\conda-forge\\win-64\\vcomp14-14.52.37029-h54d7a3b_45",
+    "files": [
+        "Library/bin/vcomp140.dll",
+        "vcomp140.dll"
+    ],
+    "fn": "vcomp14-14.52.37029-h54d7a3b_45.conda",
+    "license": "LicenseRef-MicrosoftVisualCpp2015-2022Runtime",
+    "link": {
+        "source": "D:\\rover\\.cache\\conda-pkgs\\https\\conda.anaconda.org\\conda-forge\\win-64\\vcomp14-14.52.37029-h54d7a3b_45",
+        "type": 1
+    },
+    "md5": "5ceb5f8cf8403a5dfd3788cbda700d5f",
+    "name": "vcomp14",
+    "package_tarball_full_path": "D:\\rover\\.cache\\conda-pkgs\\https\\conda.anaconda.org\\conda-forge\\win-64\\vcomp14-14.52.37029-h54d7a3b_45.tar.bz2",
+    "paths_data": {
+        "paths": [
+            {
+                "_path": "Library/bin/vcomp140.dll",
+                "no_link": true,
+                "path_type": "hardlink",
+                "sha256": "294397f642d824a97de354aa625f993a97f34d729eca1bde56d5a897ae574888",
+                "sha256_in_prefix": "294397f642d824a97de354aa625f993a97f34d729eca1bde56d5a897ae574888",
+                "size_in_bytes": 213864
+            },
+            {
+                "_path": "vcomp140.dll",
+                "path_type": "hardlink",
+                "sha256": "294397f642d824a97de354aa625f993a97f34d729eca1bde56d5a897ae574888",
+                "sha256_in_prefix": "294397f642d824a97de354aa625f993a97f34d729eca1bde56d5a897ae574888",
+                "size_in_bytes": 213864
+            }
+        ],
+        "paths_version": 1
+    },
+    "platform": "win",
+    "requested_spec": "",
+    "sha256": "8307d1893da5f6b56bac3c8068e775c08875f3569a97ab9219d33eb3c4015d36",
+    "size": 166858,
+    "subdir": "win-64",
+    "timestamp": 1795588154,
+    "url": "https://conda.anaconda.org/conda-forge/win-64/vcomp14-14.52.37029-h54d7a3b_45.conda",
+    "version": "14.52.37029"
+}

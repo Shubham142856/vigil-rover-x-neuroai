@@ -1,0 +1,48 @@
+{
+    "arch": "x86_64",
+    "build": "12_hf9ab0e9_mkl",
+    "build_number": 12,
+    "build_string": "12_hf9ab0e9_mkl",
+    "channel": "conda-forge",
+    "constrains": [
+        "blas 2.312 mkl",
+        "libcblas 3.11.0 12*_mkl",
+        "liblapacke 3.11.0 12*_mkl"
+    ],
+    "depends": [
+        "libblas 3.11.0 12_h8455456_mkl"
+    ],
+    "extracted_package_dir": "D:\\rover\\.cache\\conda-pkgs\\https\\conda.anaconda.org\\conda-forge\\win-64\\liblapack-3.11.0-12_hf9ab0e9_mkl",
+    "files": [
+        "Library/bin/liblapack.dll"
+    ],
+    "fn": "liblapack-3.11.0-12_hf9ab0e9_mkl.conda",
+    "license": "BSD-3-Clause",
+    "link": {
+        "source": "D:\\rover\\.cache\\conda-pkgs\\https\\conda.anaconda.org\\conda-forge\\win-64\\liblapack-3.11.0-12_hf9ab0e9_mkl",
+        "type": 1
+    },
+    "md5": "925341f86ad64c94f5dcefefae52e4a8",
+    "name": "liblapack",
+    "package_tarball_full_path": "D:\\rover\\.cache\\conda-pkgs\\https\\conda.anaconda.org\\conda-forge\\win-64\\liblapack-3.11.0-12_hf9ab0e9_mkl.tar.bz2",
+    "paths_data": {
+        "paths": [
+            {
+                "_path": "Library/bin/liblapack.dll",
+                "path_type": "hardlink",
+                "sha256": "16562465c6cecacf36140d3d5bb81b7206088117b6f55a890383749cc50ae7d8",
+                "sha256_in_prefix": "16562465c6cecacf36140d3d5bb81b7206088117b6f55a890383749cc50ae7d8",
+                "size_in_bytes": 180736
+            }
+        ],
+        "paths_version": 1
+    },
+    "platform": "win",
+    "requested_spec": "",
+    "sha256": "0f349662d7641df1031978baae58fa2a24eadd6b219f5cca03e293baf1e12b3b",
+    "size": 79667,
+    "subdir": "win-64",
+    "timestamp": 1793822332,
+    "url": "https://conda.anaconda.org/conda-forge/win-64/liblapack-3.11.0-12_hf9ab0e9_mkl.conda",
+    "version": "3.11.0"
+}

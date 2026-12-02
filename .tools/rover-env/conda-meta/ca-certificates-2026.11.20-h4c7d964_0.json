@@ -1,0 +1,53 @@
+{
+    "arch": null,
+    "build": "h4c7d964_0",
+    "build_number": 0,
+    "build_string": "h4c7d964_0",
+    "channel": "conda-forge",
+    "constrains": [],
+    "depends": [
+        "__win"
+    ],
+    "extracted_package_dir": "D:\\rover\\.cache\\conda-pkgs\\https\\conda.anaconda.org\\conda-forge\\noarch\\ca-certificates-2026.11.20-h4c7d964_0",
+    "files": [
+        "Library/ssl/cacert.pem",
+        "Library/ssl/cert.pem"
+    ],
+    "fn": "ca-certificates-2026.11.20-h4c7d964_0.conda",
+    "license": "ISC",
+    "link": {
+        "source": "D:\\rover\\.cache\\conda-pkgs\\https\\conda.anaconda.org\\conda-forge\\noarch\\ca-certificates-2026.11.20-h4c7d964_0",
+        "type": 1
+    },
+    "md5": "b2198f236b3c75a75814abbac27f687c",
+    "name": "ca-certificates",
+    "noarch": "generic",
+    "package_tarball_full_path": "D:\\rover\\.cache\\conda-pkgs\\https\\conda.anaconda.org\\conda-forge\\noarch\\ca-certificates-2026.11.20-h4c7d964_0.tar.bz2",
+    "paths_data": {
+        "paths": [
+            {
+                "_path": "Library/ssl/cacert.pem",
+                "path_type": "hardlink",
+                "sha256": "bb92c6ac31c92f4f553bffd6bf093db02c858c23e111b0b4df9bafa3fdbe00d1",
+                "sha256_in_prefix": "bb92c6ac31c92f4f553bffd6bf093db02c858c23e111b0b4df9bafa3fdbe00d1",
+                "size_in_bytes": 223646
+            },
+            {
+                "_path": "Library/ssl/cert.pem",
+                "path_type": "hardlink",
+                "sha256": "bb92c6ac31c92f4f553bffd6bf093db02c858c23e111b0b4df9bafa3fdbe00d1",
+                "sha256_in_prefix": "bb92c6ac31c92f4f553bffd6bf093db02c858c23e111b0b4df9bafa3fdbe00d1",
+                "size_in_bytes": 223646
+            }
+        ],
+        "paths_version": 1
+    },
+    "platform": null,
+    "requested_spec": "",
+    "sha256": "9e92b9ee484d3042c22db7d6b731f57e821c96f793c05531b37fd714c6041d48",
+    "size": 123558,
+    "subdir": "noarch",
+    "timestamp": 1795239322,
+    "url": "https://conda.anaconda.org/conda-forge/noarch/ca-certificates-2026.11.20-h4c7d964_0.conda",
+    "version": "2026.11.20"
+}

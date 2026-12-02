@@ -1,0 +1,45 @@
+{
+    "arch": "x86_64",
+    "build": "h57928b3_0",
+    "build_number": 0,
+    "build_string": "h57928b3_0",
+    "channel": "conda-forge",
+    "constrains": [
+        "msys2-conda-epoch <0.0a0",
+        "pthreads-win32 <0.0a0"
+    ],
+    "depends": [],
+    "extracted_package_dir": "D:\\rover\\.cache\\conda-pkgs\\https\\conda.anaconda.org\\conda-forge\\win-64\\libwinpthread-12.0.0.r688.g6b2176247.1-h57928b3_0",
+    "files": [
+        "Library/bin/libwinpthread-1.dll"
+    ],
+    "fn": "libwinpthread-12.0.0.r688.g6b2176247.1-h57928b3_0.conda",
+    "license": "MIT",
+    "link": {
+        "source": "D:\\rover\\.cache\\conda-pkgs\\https\\conda.anaconda.org\\conda-forge\\win-64\\libwinpthread-12.0.0.r688.g6b2176247.1-h57928b3_0",
+        "type": 1
+    },
+    "md5": "a1b8ebbb78e979c42b2bdd97ad7756e0",
+    "name": "libwinpthread",
+    "package_tarball_full_path": "D:\\rover\\.cache\\conda-pkgs\\https\\conda.anaconda.org\\conda-forge\\win-64\\libwinpthread-12.0.0.r688.g6b2176247.1-h57928b3_0.tar.bz2",
+    "paths_data": {
+        "paths": [
+            {
+                "_path": "Library/bin/libwinpthread-1.dll",
+                "path_type": "hardlink",
+                "sha256": "aeb871fdcbacfe6486b68f80c0df9a5dd2ce9b46056795a7c09d62000078bab9",
+                "sha256_in_prefix": "aeb871fdcbacfe6486b68f80c0df9a5dd2ce9b46056795a7c09d62000078bab9",
+                "size_in_bytes": 62100
+            }
+        ],
+        "paths_version": 1
+    },
+    "platform": "win",
+    "requested_spec": "",
+    "sha256": "bab5558663cb0e964988b859abd69d0f2380b6ea9f140495ab543e51af13635d",
+    "size": 34475,
+    "subdir": "win-64",
+    "timestamp": 1793054490,
+    "url": "https://conda.anaconda.org/conda-forge/win-64/libwinpthread-12.0.0.r688.g6b2176247.1-h57928b3_0.conda",
+    "version": "12.0.0.r688.g6b2176247.1"
+}

@@ -1,0 +1,36 @@
+{
+    "arch": "x86_64",
+    "build": "hfb4101e_0_cpython",
+    "build_number": 0,
+    "build_string": "hfb4101e_0_cpython",
+    "channel": "conda-forge",
+    "constrains": [],
+    "depends": [
+        "ucrt >=10.0.20348.0",
+        "vc >=14.3,<15",
+        "vc14_runtime >=14.44.35208"
+    ],
+    "extracted_package_dir": "D:\\rover\\.cache\\conda-pkgs\\https\\conda.anaconda.org\\conda-forge\\win-64\\libpython-3.11.18-hfb4101e_0_cpython",
+    "files": [],
+    "fn": "libpython-3.11.18-hfb4101e_0_cpython.conda",
+    "license": "Python-2.0",
+    "link": {
+        "source": "D:\\rover\\.cache\\conda-pkgs\\https\\conda.anaconda.org\\conda-forge\\win-64\\libpython-3.11.18-hfb4101e_0_cpython",
+        "type": 1
+    },
+    "md5": "76c0a473ef605b1a84a23dfec9413568",
+    "name": "libpython",
+    "package_tarball_full_path": "D:\\rover\\.cache\\conda-pkgs\\https\\conda.anaconda.org\\conda-forge\\win-64\\libpython-3.11.18-hfb4101e_0_cpython.tar.bz2",
+    "paths_data": {
+        "paths": [],
+        "paths_version": 1
+    },
+    "platform": "win",
+    "requested_spec": "",
+    "sha256": "fff7c3fabec2d58a50ad9692d86fbc3c13bb27c006cc1e34884a195c3fb2fe4d",
+    "size": 49160,
+    "subdir": "win-64",
+    "timestamp": 1793014253,
+    "url": "https://conda.anaconda.org/conda-forge/win-64/libpython-3.11.18-hfb4101e_0_cpython.conda",
+    "version": "3.11.18"
+}

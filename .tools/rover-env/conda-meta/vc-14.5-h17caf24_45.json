@@ -1,0 +1,34 @@
+{
+    "arch": "x86_64",
+    "build": "h17caf24_45",
+    "build_number": 45,
+    "build_string": "h17caf24_45",
+    "channel": "conda-forge",
+    "constrains": [],
+    "depends": [
+        "vc14_runtime >=14.52.37029"
+    ],
+    "extracted_package_dir": "D:\\rover\\.cache\\conda-pkgs\\https\\conda.anaconda.org\\conda-forge\\win-64\\vc-14.5-h17caf24_45",
+    "files": [],
+    "fn": "vc-14.5-h17caf24_45.conda",
+    "license": "BSD-3-Clause",
+    "link": {
+        "source": "D:\\rover\\.cache\\conda-pkgs\\https\\conda.anaconda.org\\conda-forge\\win-64\\vc-14.5-h17caf24_45",
+        "type": 1
+    },
+    "md5": "f3789be3cf3d9001ab367af9796e3536",
+    "name": "vc",
+    "package_tarball_full_path": "D:\\rover\\.cache\\conda-pkgs\\https\\conda.anaconda.org\\conda-forge\\win-64\\vc-14.5-h17caf24_45.tar.bz2",
+    "paths_data": {
+        "paths": [],
+        "paths_version": 1
+    },
+    "platform": "win",
+    "requested_spec": "",
+    "sha256": "e83597d881e95543a990396fb619a622c722f05e1e3c3371d248c74950659233",
+    "size": 18381,
+    "subdir": "win-64",
+    "timestamp": 1795588154,
+    "url": "https://conda.anaconda.org/conda-forge/win-64/vc-14.5-h17caf24_45.conda",
+    "version": "14.5"
+}

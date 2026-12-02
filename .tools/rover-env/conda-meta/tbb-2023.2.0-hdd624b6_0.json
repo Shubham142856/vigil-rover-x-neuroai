@@ -1,0 +1,72 @@
+{
+    "arch": "x86_64",
+    "build": "hdd624b6_0",
+    "build_number": 0,
+    "build_string": "hdd624b6_0",
+    "channel": "conda-forge",
+    "constrains": [],
+    "depends": [
+        "libhwloc >=2.15.0,<2.15.1.0a0",
+        "tcm 1.6.0 hdd624b6_0",
+        "ucrt >=10.0.20348.0",
+        "vc >=14.3,<15",
+        "vc14_runtime >=14.44.35208"
+    ],
+    "extracted_package_dir": "D:\\rover\\.cache\\conda-pkgs\\https\\conda.anaconda.org\\conda-forge\\win-64\\tbb-2023.2.0-hdd624b6_0",
+    "files": [
+        "Library/bin/tbb12.dll",
+        "Library/bin/tbbbind_2_5.dll",
+        "Library/bin/tbbmalloc.dll",
+        "Library/bin/tbbmalloc_proxy.dll"
+    ],
+    "fn": "tbb-2023.2.0-hdd624b6_0.conda",
+    "license": "Apache-2.0",
+    "link": {
+        "source": "D:\\rover\\.cache\\conda-pkgs\\https\\conda.anaconda.org\\conda-forge\\win-64\\tbb-2023.2.0-hdd624b6_0",
+        "type": 1
+    },
+    "md5": "5cfb003378f08df9cb7fe5b6372af11e",
+    "name": "tbb",
+    "package_tarball_full_path": "D:\\rover\\.cache\\conda-pkgs\\https\\conda.anaconda.org\\conda-forge\\win-64\\tbb-2023.2.0-hdd624b6_0.tar.bz2",
+    "paths_data": {
+        "paths": [
+            {
+                "_path": "Library/bin/tbb12.dll",
+                "path_type": "hardlink",
+                "sha256": "da27fdf1557c0360f46b1b285fc1b9677b989178bc413cfb028b6c1a1e8ee7d8",
+                "sha256_in_prefix": "da27fdf1557c0360f46b1b285fc1b9677b989178bc413cfb028b6c1a1e8ee7d8",
+                "size_in_bytes": 350208
+            },
+            {
+                "_path": "Library/bin/tbbbind_2_5.dll",
+                "path_type": "hardlink",
+                "sha256": "7ecf7b6f46ded71b314dedbeb1b78addd65057a6a0f614b9d97aacd56b3bdc01",
+                "sha256_in_prefix": "7ecf7b6f46ded71b314dedbeb1b78addd65057a6a0f614b9d97aacd56b3bdc01",
+                "size_in_bytes": 25088
+            },
+            {
+                "_path": "Library/bin/tbbmalloc.dll",
+                "path_type": "hardlink",
+                "sha256": "33ff50619810be7a4e9e43d12cfc3b1cefea391f00b77c130ae8ee2b85f4555e",
+                "sha256_in_prefix": "33ff50619810be7a4e9e43d12cfc3b1cefea391f00b77c130ae8ee2b85f4555e",
+                "size_in_bytes": 114176
+            },
+            {
+                "_path": "Library/bin/tbbmalloc_proxy.dll",
+                "path_type": "hardlink",
+                "sha256": "22285323b7d0c1484255e66b6c86225ea818fd0de8e3af38758e0e5ae59f67e0",
+                "sha256_in_prefix": "22285323b7d0c1484255e66b6c86225ea818fd0de8e3af38758e0e5ae59f67e0",
+                "size_in_bytes": 30720
+            }
+        ],
+        "paths_version": 1
+    },
+    "platform": "win",
+    "requested_spec": "",
+    "sha256": "9942aa1c88b823753e50d24ef3c860ef13a90ac67e66f6fa5b5eb07c702d9bc6",
+    "size": 163081,
+    "subdir": "win-64",
+    "timestamp": 1795194830,
+    "url": "https://conda.anaconda.org/conda-forge/win-64/tbb-2023.2.0-hdd624b6_0.conda",
+    "version": "2023.2.0"
+}

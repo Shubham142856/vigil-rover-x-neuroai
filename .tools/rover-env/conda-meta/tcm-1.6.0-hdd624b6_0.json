@@ -1,0 +1,47 @@
+{
+    "arch": "x86_64",
+    "build": "hdd624b6_0",
+    "build_number": 0,
+    "build_string": "hdd624b6_0",
+    "channel": "conda-forge",
+    "constrains": [],
+    "depends": [
+        "libhwloc >=2.15.0,<2.15.1.0a0",
+        "ucrt >=10.0.20348.0",
+        "vc >=14.3,<15",
+        "vc14_runtime >=14.44.35208"
+    ],
+    "extracted_package_dir": "D:\\rover\\.cache\\conda-pkgs\\https\\conda.anaconda.org\\conda-forge\\win-64\\tcm-1.6.0-hdd624b6_0",
+    "files": [
+        "Library/bin/tcm.dll"
+    ],
+    "fn": "tcm-1.6.0-hdd624b6_0.conda",
+    "license": "Apache-2.0 WITH LLVM-exception",
+    "link": {
+        "source": "D:\\rover\\.cache\\conda-pkgs\\https\\conda.anaconda.org\\conda-forge\\win-64\\tcm-1.6.0-hdd624b6_0",
+        "type": 1
+    },
+    "md5": "ca64cdb067b5845d0768b2fbc82e9561",
+    "name": "tcm",
+    "package_tarball_full_path": "D:\\rover\\.cache\\conda-pkgs\\https\\conda.anaconda.org\\conda-forge\\win-64\\tcm-1.6.0-hdd624b6_0.tar.bz2",
+    "paths_data": {
+        "paths": [
+            {
+                "_path": "Library/bin/tcm.dll",
+                "path_type": "hardlink",
+                "sha256": "92213ff05c7df99226d02fd1462301853cf8dfc0799ef8603403dc7bf0038562",
+                "sha256_in_prefix": "92213ff05c7df99226d02fd1462301853cf8dfc0799ef8603403dc7bf0038562",
+                "size_in_bytes": 84480
+            }
+        ],
+        "paths_version": 1
+    },
+    "platform": "win",
+    "requested_spec": "",
+    "sha256": "ffda49aa5fd28059ada2eb12699098186ba105c6b590fd89052b8fe271c47fef",
+    "size": 58727,
+    "subdir": "win-64",
+    "timestamp": 1795194790,
+    "url": "https://conda.anaconda.org/conda-forge/win-64/tcm-1.6.0-hdd624b6_0.conda",
+    "version": "1.6.0"
+}
