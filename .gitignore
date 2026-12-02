@@ -1,7 +1,6 @@
-# Local environments, toolchains, IDE profiles, and caches (recreate via .\setup-env.ps1)
-.venv/
-.tools/*
-!.tools/kaggle-pilot.ps1
+# Local IDE profiles, personal tool profiles, and caches (keep credentials & session state out of Git)
+.tools/antigravity/
+.tools/profile/
 .cache/
 .claude/*
 !.claude/settings.local.json
