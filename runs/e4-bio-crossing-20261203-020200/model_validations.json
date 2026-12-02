@@ -1,0 +1,62 @@
+[
+  {
+    "case": "te_blind_bay_cross__approach_conflict__gray__mL",
+    "regime": "approaching_conflict",
+    "normal_calls": 64,
+    "normal_goal": false,
+    "normal_contacts": 0,
+    "reversed_first_divergent_tick": 16,
+    "reversed_goal": false,
+    "reversed_contacts": 1,
+    "forced_failure_count": 72,
+    "forced_failure_matches_planner_only": true,
+    "forced_failure_diverged_from_learned_tick": 16,
+    "forced_failure_goal": false,
+    "recorded_sample": []
+  },
+  {
+    "case": "te_blind_bay_cross__depart_clear__gray__mL",
+    "regime": "departing_clear",
+    "normal_calls": 32,
+    "normal_goal": false,
+    "normal_contacts": 2,
+    "reversed_first_divergent_tick": 12,
+    "reversed_goal": false,
+    "reversed_contacts": 1,
+    "forced_failure_count": 47,
+    "forced_failure_matches_planner_only": true,
+    "forced_failure_diverged_from_learned_tick": 17,
+    "forced_failure_goal": false,
+    "recorded_sample": []
+  },
+  {
+    "case": "ctrl_ego_rot_0__mL",
+    "regime": "ctrl_ego_rotation_static",
+    "normal_calls": 31,
+    "normal_goal": false,
+    "normal_contacts": 0,
+    "reversed_first_divergent_tick": 21,
+    "reversed_goal": false,
+    "reversed_contacts": 0,
+    "forced_failure_count": 32,
+    "forced_failure_matches_planner_only": true,
+    "forced_failure_diverged_from_learned_tick": 21,
+    "forced_failure_goal": false,
+    "recorded_sample": []
+  },
+  {
+    "case": "ctrl_static_detour_0__mL",
+    "regime": "ctrl_stationary_detour",
+    "normal_calls": 25,
+    "normal_goal": true,
+    "normal_contacts": 0,
+    "reversed_first_divergent_tick": 0,
+    "reversed_goal": false,
+    "reversed_contacts": 4,
+    "forced_failure_count": 22,
+    "forced_failure_matches_planner_only": true,
+    "forced_failure_diverged_from_learned_tick": 0,
+    "forced_failure_goal": true,
+    "recorded_sample": []
+  }
+]

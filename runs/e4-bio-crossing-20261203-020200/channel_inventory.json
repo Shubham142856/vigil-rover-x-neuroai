@@ -1,0 +1,35 @@
+{
+  "contract": {
+    "base_planner": "ExperimentalG41Planner(arm='D')",
+    "state_dim": 155,
+    "cand_dim": 14,
+    "prefix_ticks": 10,
+    "prefix_dt_s": 0.5
+  },
+  "inventory": {
+    "motion_temporal_window": {
+      "dims": 102,
+      "window_captures": 6,
+      "dt_between_captures_s": 0.1,
+      "Full_T4T5": "DualPathwayT4T5Vision spatial_bio_13 (res_h[0:3], res_e[3:6], res_v[6:9], raw_h[9:12], lat_imb[12])",
+      "Dir_Ablated": "Zeroes ALL signed directional channels (res_h[0:3], res_v[6:9], raw_h[9:12] -> 0) and pools res_e[3:6] to spatial FOV mean scalar so neither signed EMD nor cross-sector blob tracking leaks direction across time.",
+      "Conv_Motion": "Matched 13-dim IMU-compensated + raw Lucas-Kanade spatiotemporal gradient optical flow over identical 3 horizontal central sectors."
+    },
+    "shared_fixed_across_all_models": {
+      "O_static": "ipm_detected, ipm_clearance_m, brightness, contrast, raw_lplc2, residual_lplc2, residual_lc4 (current snapshot only)",
+      "M_t": "extract_ego_polar_memory 4x5 (p_occ, known_conf) from SensorLocalOccupancyMap (single current snapshot only)",
+      "H_t": "cos(alpha_goal), sin(alpha_goal), d_goal, heading_unc_rad, speed, camera_healthy"
+    },
+    "explicitly_excluded_copies": [
+      "ProbabilisticDynamicTracker (tk16 Kalman vx/vy velocity state)",
+      "obs['obstacle_center'] & obs['looming_center'] (red-only heuristic)",
+      "col_flow dense column vector",
+      "evaluator pose, dynamic body_id, segmentation pixel masks, scene names, seeds, future contact times"
+    ],
+    "validated_prefix_contract": {
+      "prefix_ticks": 10,
+      "prefix_dt_s": 0.5,
+      "note": "Neural predictor scores exact candidate action prefix [0..10] ticks; longer classical maneuvers retain geometry/VOI over full length."
+    }
+  }
+}

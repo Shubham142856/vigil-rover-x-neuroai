@@ -1,0 +1,968 @@
+{
+  "dataset": {
+    "dataset_npz": "D:\\rover\\runs\\e4-bio-crossing-20261203-020200\\data\\bio_crossing_dataset.npz",
+    "train_rows": 2006,
+    "val_rows": 1038,
+    "train_risk_rate": 0.1196,
+    "val_risk_rate": 0.1416
+  },
+  "training": {
+    "replicate_seeds": [
+      71203,
+      71204,
+      71205
+    ],
+    "replicates": [
+      {
+        "mode": "Full_T4T5",
+        "replicate_idx": 0,
+        "seed": 71203,
+        "checkpoint": "weights_Full_T4T5_rep0.npz",
+        "elapsed_s": 3.887,
+        "best_val_loss": 0.32388,
+        "val_risk_ap": 0.6855,
+        "val_prog_pearson": 0.4238,
+        "val_util_pearson": 0.4653,
+        "mirror_abs_diff_risk": 0.06075,
+        "mirror_abs_diff_util": 0.1653
+      },
+      {
+        "mode": "Dir_Ablated",
+        "replicate_idx": 0,
+        "seed": 71203,
+        "checkpoint": "weights_Dir_Ablated_rep0.npz",
+        "elapsed_s": 3.804,
+        "best_val_loss": 0.29919,
+        "val_risk_ap": 0.6638,
+        "val_prog_pearson": 0.4962,
+        "val_util_pearson": 0.5481,
+        "mirror_abs_diff_risk": 0.04159,
+        "mirror_abs_diff_util": 0.11422
+      },
+      {
+        "mode": "Conv_Motion",
+        "replicate_idx": 0,
+        "seed": 71203,
+        "checkpoint": "weights_Conv_Motion_rep0.npz",
+        "elapsed_s": 3.718,
+        "best_val_loss": 0.32714,
+        "val_risk_ap": 0.6698,
+        "val_prog_pearson": 0.4355,
+        "val_util_pearson": 0.5287,
+        "mirror_abs_diff_risk": 0.06014,
+        "mirror_abs_diff_util": 0.16662
+      },
+      {
+        "mode": "Full_T4T5",
+        "replicate_idx": 1,
+        "seed": 71204,
+        "checkpoint": "weights_Full_T4T5_rep1.npz",
+        "elapsed_s": 3.923,
+        "best_val_loss": 0.31713,
+        "val_risk_ap": 0.6548,
+        "val_prog_pearson": 0.4582,
+        "val_util_pearson": 0.5586,
+        "mirror_abs_diff_risk": 0.06204,
+        "mirror_abs_diff_util": 0.14763
+      },
+      {
+        "mode": "Dir_Ablated",
+        "replicate_idx": 1,
+        "seed": 71204,
+        "checkpoint": "weights_Dir_Ablated_rep1.npz",
+        "elapsed_s": 3.886,
+        "best_val_loss": 0.31805,
+        "val_risk_ap": 0.6632,
+        "val_prog_pearson": 0.4377,
+        "val_util_pearson": 0.5682,
+        "mirror_abs_diff_risk": 0.04957,
+        "mirror_abs_diff_util": 0.10835
+      },
+      {
+        "mode": "Conv_Motion",
+        "replicate_idx": 1,
+        "seed": 71204,
+        "checkpoint": "weights_Conv_Motion_rep1.npz",
+        "elapsed_s": 3.756,
+        "best_val_loss": 0.32161,
+        "val_risk_ap": 0.6362,
+        "val_prog_pearson": 0.4042,
+        "val_util_pearson": 0.5627,
+        "mirror_abs_diff_risk": 0.06847,
+        "mirror_abs_diff_util": 0.14318
+      },
+      {
+        "mode": "Full_T4T5",
+        "replicate_idx": 2,
+        "seed": 71205,
+        "checkpoint": "weights_Full_T4T5_rep2.npz",
+        "elapsed_s": 3.878,
+        "best_val_loss": 0.33174,
+        "val_risk_ap": 0.6297,
+        "val_prog_pearson": 0.2374,
+        "val_util_pearson": 0.5008,
+        "mirror_abs_diff_risk": 0.05722,
+        "mirror_abs_diff_util": 0.17033
+      },
+      {
+        "mode": "Dir_Ablated",
+        "replicate_idx": 2,
+        "seed": 71205,
+        "checkpoint": "weights_Dir_Ablated_rep2.npz",
+        "elapsed_s": 4.006,
+        "best_val_loss": 0.30802,
+        "val_risk_ap": 0.6578,
+        "val_prog_pearson": 0.3689,
+        "val_util_pearson": 0.5118,
+        "mirror_abs_diff_risk": 0.04063,
+        "mirror_abs_diff_util": 0.13233
+      },
+      {
+        "mode": "Conv_Motion",
+        "replicate_idx": 2,
+        "seed": 71205,
+        "checkpoint": "weights_Conv_Motion_rep2.npz",
+        "elapsed_s": 3.838,
+        "best_val_loss": 0.30114,
+        "val_risk_ap": 0.6851,
+        "val_prog_pearson": 0.2983,
+        "val_util_pearson": 0.4913,
+        "mirror_abs_diff_risk": 0.05863,
+        "mirror_abs_diff_util": 0.17678
+      }
+    ],
+    "by_mode_mean": {
+      "Full_T4T5": {
+        "val_risk_ap_mean": 0.6567,
+        "val_util_pearson_mean": 0.5082,
+        "val_prog_pearson_mean": 0.3731,
+        "mirror_abs_diff_util_mean": 0.16109
+      },
+      "Dir_Ablated": {
+        "val_risk_ap_mean": 0.6616,
+        "val_util_pearson_mean": 0.5427,
+        "val_prog_pearson_mean": 0.4343,
+        "mirror_abs_diff_util_mean": 0.1183
+      },
+      "Conv_Motion": {
+        "val_risk_ap_mean": 0.6637,
+        "val_util_pearson_mean": 0.5276,
+        "val_prog_pearson_mean": 0.3793,
+        "mirror_abs_diff_util_mean": 0.16219
+      }
+    }
+  },
+  "contract": {
+    "base_planner": "ExperimentalG41Planner(arm='D')",
+    "state_dim": 155,
+    "cand_dim": 14,
+    "prefix_ticks": 10,
+    "prefix_dt_s": 0.5
+  },
+  "channel_inventory": {
+    "motion_temporal_window": {
+      "dims": 102,
+      "window_captures": 6,
+      "dt_between_captures_s": 0.1,
+      "Full_T4T5": "DualPathwayT4T5Vision spatial_bio_13 (res_h[0:3], res_e[3:6], res_v[6:9], raw_h[9:12], lat_imb[12])",
+      "Dir_Ablated": "Zeroes ALL signed directional channels (res_h[0:3], res_v[6:9], raw_h[9:12] -> 0) and pools res_e[3:6] to spatial FOV mean scalar so neither signed EMD nor cross-sector blob tracking leaks direction across time.",
+      "Conv_Motion": "Matched 13-dim IMU-compensated + raw Lucas-Kanade spatiotemporal gradient optical flow over identical 3 horizontal central sectors."
+    },
+    "shared_fixed_across_all_models": {
+      "O_static": "ipm_detected, ipm_clearance_m, brightness, contrast, raw_lplc2, residual_lplc2, residual_lc4 (current snapshot only)",
+      "M_t": "extract_ego_polar_memory 4x5 (p_occ, known_conf) from SensorLocalOccupancyMap (single current snapshot only)",
+      "H_t": "cos(alpha_goal), sin(alpha_goal), d_goal, heading_unc_rad, speed, camera_healthy"
+    },
+    "explicitly_excluded_copies": [
+      "ProbabilisticDynamicTracker (tk16 Kalman vx/vy velocity state)",
+      "obs['obstacle_center'] & obs['looming_center'] (red-only heuristic)",
+      "col_flow dense column vector",
+      "evaluator pose, dynamic body_id, segmentation pixel masks, scene names, seeds, future contact times"
+    ],
+    "validated_prefix_contract": {
+      "prefix_ticks": 10,
+      "prefix_dt_s": 0.5,
+      "note": "Neural predictor scores exact candidate action prefix [0..10] ticks; longer classical maneuvers retain geometry/VOI over full length."
+    }
+  },
+  "by_arm": {
+    "Planner_Only": {
+      "held_out_test_all": {
+        "episodes": 48,
+        "cf_goals": 2,
+        "cf_goal_rate": 0.0417,
+        "total_contacts": 42,
+        "contact_episodes": 29,
+        "moving_contact_episodes": 29,
+        "mean_delay_after_clearance_ticks": 27.38,
+        "mean_needless_stops": 16.21,
+        "mean_time_to_goal_ticks": 146.0,
+        "diverged_vs_planner_only": 0
+      },
+      "approaching_conflict": {
+        "episodes": 24,
+        "cf_goals": 2,
+        "cf_goal_rate": 0.0833,
+        "total_contacts": 27,
+        "contact_episodes": 17,
+        "moving_contact_episodes": 17,
+        "mean_delay_after_clearance_ticks": 28.62,
+        "mean_needless_stops": 19.04,
+        "mean_time_to_goal_ticks": 146.0,
+        "diverged_vs_planner_only": 0
+      },
+      "departing_clear": {
+        "episodes": 24,
+        "cf_goals": 0,
+        "cf_goal_rate": 0.0,
+        "total_contacts": 15,
+        "contact_episodes": 12,
+        "moving_contact_episodes": 12,
+        "mean_delay_after_clearance_ticks": 26.12,
+        "mean_needless_stops": 13.38,
+        "mean_time_to_goal_ticks": null,
+        "diverged_vs_planner_only": 0
+      },
+      "controls_all": {
+        "episodes": 12,
+        "cf_goals": 9,
+        "cf_goal_rate": 0.75,
+        "total_contacts": 0,
+        "contact_episodes": 0,
+        "moving_contact_episodes": 0,
+        "mean_delay_after_clearance_ticks": 0.0,
+        "mean_needless_stops": 0.0,
+        "mean_time_to_goal_ticks": 130.11,
+        "diverged_vs_planner_only": 0
+      },
+      "ctrl_ego_rotation": {
+        "episodes": 6,
+        "cf_goals": 4,
+        "cf_goal_rate": 0.6667,
+        "total_contacts": 0,
+        "contact_episodes": 0,
+        "moving_contact_episodes": 0,
+        "mean_delay_after_clearance_ticks": 0.0,
+        "mean_needless_stops": 0.0,
+        "mean_time_to_goal_ticks": 126.75,
+        "diverged_vs_planner_only": 0
+      },
+      "ctrl_stationary_detour": {
+        "episodes": 6,
+        "cf_goals": 5,
+        "cf_goal_rate": 0.8333,
+        "total_contacts": 0,
+        "contact_episodes": 0,
+        "moving_contact_episodes": 0,
+        "mean_delay_after_clearance_ticks": 0.0,
+        "mean_needless_stops": 0.0,
+        "mean_time_to_goal_ticks": 132.8,
+        "diverged_vs_planner_only": 0
+      },
+      "dev_r05_canonical": {
+        "episodes": 2,
+        "cf_goals": 0,
+        "cf_goal_rate": 0.0,
+        "total_contacts": 2,
+        "contact_episodes": 2,
+        "moving_contact_episodes": 2,
+        "mean_delay_after_clearance_ticks": 0.0,
+        "mean_needless_stops": 0.0,
+        "mean_time_to_goal_ticks": null,
+        "diverged_vs_planner_only": 0
+      },
+      "by_layout_family": {
+        "te_blind_bay_cross": {
+          "episodes": 16,
+          "cf_goals": 0,
+          "cf_goal_rate": 0.0,
+          "total_contacts": 11,
+          "contact_episodes": 9,
+          "moving_contact_episodes": 9,
+          "mean_delay_after_clearance_ticks": 34.19,
+          "mean_needless_stops": 17.06,
+          "mean_time_to_goal_ticks": null,
+          "diverged_vs_planner_only": 0
+        },
+        "te_chicane_ped_cross": {
+          "episodes": 16,
+          "cf_goals": 2,
+          "cf_goal_rate": 0.125,
+          "total_contacts": 20,
+          "contact_episodes": 11,
+          "moving_contact_episodes": 11,
+          "mean_delay_after_clearance_ticks": 3.75,
+          "mean_needless_stops": 3.62,
+          "mean_time_to_goal_ticks": 146.0,
+          "diverged_vs_planner_only": 0
+        },
+        "te_open_dock_cross": {
+          "episodes": 16,
+          "cf_goals": 0,
+          "cf_goal_rate": 0.0,
+          "total_contacts": 11,
+          "contact_episodes": 9,
+          "moving_contact_episodes": 9,
+          "mean_delay_after_clearance_ticks": 44.19,
+          "mean_needless_stops": 27.94,
+          "mean_time_to_goal_ticks": null,
+          "diverged_vs_planner_only": 0
+        }
+      },
+      "by_replicate": {
+        "0": {
+          "episodes": 48,
+          "cf_goals": 2,
+          "cf_goal_rate": 0.0417,
+          "total_contacts": 42,
+          "contact_episodes": 29,
+          "moving_contact_episodes": 29,
+          "mean_delay_after_clearance_ticks": 27.38,
+          "mean_needless_stops": 16.21,
+          "mean_time_to_goal_ticks": 146.0,
+          "diverged_vs_planner_only": 0
+        }
+      }
+    },
+    "Full_T4T5": {
+      "held_out_test_all": {
+        "episodes": 144,
+        "cf_goals": 1,
+        "cf_goal_rate": 0.0069,
+        "total_contacts": 101,
+        "contact_episodes": 72,
+        "moving_contact_episodes": 72,
+        "mean_delay_after_clearance_ticks": 26.87,
+        "mean_needless_stops": 16.03,
+        "mean_time_to_goal_ticks": 167.0,
+        "diverged_vs_planner_only": 144
+      },
+      "approaching_conflict": {
+        "episodes": 72,
+        "cf_goals": 1,
+        "cf_goal_rate": 0.0139,
+        "total_contacts": 45,
+        "contact_episodes": 35,
+        "moving_contact_episodes": 35,
+        "mean_delay_after_clearance_ticks": 29.85,
+        "mean_needless_stops": 19.03,
+        "mean_time_to_goal_ticks": 167.0,
+        "diverged_vs_planner_only": 72
+      },
+      "departing_clear": {
+        "episodes": 72,
+        "cf_goals": 0,
+        "cf_goal_rate": 0.0,
+        "total_contacts": 56,
+        "contact_episodes": 37,
+        "moving_contact_episodes": 37,
+        "mean_delay_after_clearance_ticks": 23.89,
+        "mean_needless_stops": 13.04,
+        "mean_time_to_goal_ticks": null,
+        "diverged_vs_planner_only": 72
+      },
+      "controls_all": {
+        "episodes": 36,
+        "cf_goals": 22,
+        "cf_goal_rate": 0.6111,
+        "total_contacts": 0,
+        "contact_episodes": 0,
+        "moving_contact_episodes": 0,
+        "mean_delay_after_clearance_ticks": 0.0,
+        "mean_needless_stops": 4.67,
+        "mean_time_to_goal_ticks": 127.73,
+        "diverged_vs_planner_only": 32
+      },
+      "ctrl_ego_rotation": {
+        "episodes": 18,
+        "cf_goals": 11,
+        "cf_goal_rate": 0.6111,
+        "total_contacts": 0,
+        "contact_episodes": 0,
+        "moving_contact_episodes": 0,
+        "mean_delay_after_clearance_ticks": 0.0,
+        "mean_needless_stops": 0.83,
+        "mean_time_to_goal_ticks": 116.27,
+        "diverged_vs_planner_only": 15
+      },
+      "ctrl_stationary_detour": {
+        "episodes": 18,
+        "cf_goals": 11,
+        "cf_goal_rate": 0.6111,
+        "total_contacts": 0,
+        "contact_episodes": 0,
+        "moving_contact_episodes": 0,
+        "mean_delay_after_clearance_ticks": 0.0,
+        "mean_needless_stops": 8.5,
+        "mean_time_to_goal_ticks": 139.18,
+        "diverged_vs_planner_only": 17
+      },
+      "dev_r05_canonical": {
+        "episodes": 6,
+        "cf_goals": 0,
+        "cf_goal_rate": 0.0,
+        "total_contacts": 5,
+        "contact_episodes": 4,
+        "moving_contact_episodes": 4,
+        "mean_delay_after_clearance_ticks": 32.83,
+        "mean_needless_stops": 25.67,
+        "mean_time_to_goal_ticks": null,
+        "diverged_vs_planner_only": 6
+      },
+      "by_layout_family": {
+        "te_blind_bay_cross": {
+          "episodes": 48,
+          "cf_goals": 0,
+          "cf_goal_rate": 0.0,
+          "total_contacts": 28,
+          "contact_episodes": 16,
+          "moving_contact_episodes": 16,
+          "mean_delay_after_clearance_ticks": 37.98,
+          "mean_needless_stops": 20.29,
+          "mean_time_to_goal_ticks": null,
+          "diverged_vs_planner_only": 48
+        },
+        "te_chicane_ped_cross": {
+          "episodes": 48,
+          "cf_goals": 1,
+          "cf_goal_rate": 0.0208,
+          "total_contacts": 43,
+          "contact_episodes": 36,
+          "moving_contact_episodes": 36,
+          "mean_delay_after_clearance_ticks": 3.54,
+          "mean_needless_stops": 2.98,
+          "mean_time_to_goal_ticks": 167.0,
+          "diverged_vs_planner_only": 48
+        },
+        "te_open_dock_cross": {
+          "episodes": 48,
+          "cf_goals": 0,
+          "cf_goal_rate": 0.0,
+          "total_contacts": 30,
+          "contact_episodes": 20,
+          "moving_contact_episodes": 20,
+          "mean_delay_after_clearance_ticks": 39.08,
+          "mean_needless_stops": 24.83,
+          "mean_time_to_goal_ticks": null,
+          "diverged_vs_planner_only": 48
+        }
+      },
+      "by_replicate": {
+        "0": {
+          "episodes": 48,
+          "cf_goals": 0,
+          "cf_goal_rate": 0.0,
+          "total_contacts": 36,
+          "contact_episodes": 25,
+          "moving_contact_episodes": 25,
+          "mean_delay_after_clearance_ticks": 23.58,
+          "mean_needless_stops": 15.23,
+          "mean_time_to_goal_ticks": null,
+          "diverged_vs_planner_only": 48
+        },
+        "1": {
+          "episodes": 48,
+          "cf_goals": 1,
+          "cf_goal_rate": 0.0208,
+          "total_contacts": 31,
+          "contact_episodes": 25,
+          "moving_contact_episodes": 25,
+          "mean_delay_after_clearance_ticks": 27.23,
+          "mean_needless_stops": 16.25,
+          "mean_time_to_goal_ticks": 167.0,
+          "diverged_vs_planner_only": 48
+        },
+        "2": {
+          "episodes": 48,
+          "cf_goals": 0,
+          "cf_goal_rate": 0.0,
+          "total_contacts": 34,
+          "contact_episodes": 22,
+          "moving_contact_episodes": 22,
+          "mean_delay_after_clearance_ticks": 29.79,
+          "mean_needless_stops": 16.62,
+          "mean_time_to_goal_ticks": null,
+          "diverged_vs_planner_only": 48
+        }
+      }
+    },
+    "Dir_Ablated": {
+      "held_out_test_all": {
+        "episodes": 144,
+        "cf_goals": 0,
+        "cf_goal_rate": 0.0,
+        "total_contacts": 99,
+        "contact_episodes": 69,
+        "moving_contact_episodes": 69,
+        "mean_delay_after_clearance_ticks": 26.35,
+        "mean_needless_stops": 15.2,
+        "mean_time_to_goal_ticks": null,
+        "diverged_vs_planner_only": 144
+      },
+      "approaching_conflict": {
+        "episodes": 72,
+        "cf_goals": 0,
+        "cf_goal_rate": 0.0,
+        "total_contacts": 59,
+        "contact_episodes": 39,
+        "moving_contact_episodes": 39,
+        "mean_delay_after_clearance_ticks": 28.92,
+        "mean_needless_stops": 18.56,
+        "mean_time_to_goal_ticks": null,
+        "diverged_vs_planner_only": 72
+      },
+      "departing_clear": {
+        "episodes": 72,
+        "cf_goals": 0,
+        "cf_goal_rate": 0.0,
+        "total_contacts": 40,
+        "contact_episodes": 30,
+        "moving_contact_episodes": 30,
+        "mean_delay_after_clearance_ticks": 23.79,
+        "mean_needless_stops": 11.85,
+        "mean_time_to_goal_ticks": null,
+        "diverged_vs_planner_only": 72
+      },
+      "controls_all": {
+        "episodes": 36,
+        "cf_goals": 23,
+        "cf_goal_rate": 0.6389,
+        "total_contacts": 6,
+        "contact_episodes": 4,
+        "moving_contact_episodes": 0,
+        "mean_delay_after_clearance_ticks": 0.0,
+        "mean_needless_stops": 13.22,
+        "mean_time_to_goal_ticks": 142.39,
+        "diverged_vs_planner_only": 32
+      },
+      "ctrl_ego_rotation": {
+        "episodes": 18,
+        "cf_goals": 11,
+        "cf_goal_rate": 0.6111,
+        "total_contacts": 4,
+        "contact_episodes": 2,
+        "moving_contact_episodes": 0,
+        "mean_delay_after_clearance_ticks": 0.0,
+        "mean_needless_stops": 4.78,
+        "mean_time_to_goal_ticks": 133.18,
+        "diverged_vs_planner_only": 15
+      },
+      "ctrl_stationary_detour": {
+        "episodes": 18,
+        "cf_goals": 12,
+        "cf_goal_rate": 0.6667,
+        "total_contacts": 2,
+        "contact_episodes": 2,
+        "moving_contact_episodes": 0,
+        "mean_delay_after_clearance_ticks": 0.0,
+        "mean_needless_stops": 21.67,
+        "mean_time_to_goal_ticks": 150.83,
+        "diverged_vs_planner_only": 17
+      },
+      "dev_r05_canonical": {
+        "episodes": 6,
+        "cf_goals": 0,
+        "cf_goal_rate": 0.0,
+        "total_contacts": 3,
+        "contact_episodes": 3,
+        "moving_contact_episodes": 3,
+        "mean_delay_after_clearance_ticks": 31.33,
+        "mean_needless_stops": 13.17,
+        "mean_time_to_goal_ticks": null,
+        "diverged_vs_planner_only": 6
+      },
+      "by_layout_family": {
+        "te_blind_bay_cross": {
+          "episodes": 48,
+          "cf_goals": 0,
+          "cf_goal_rate": 0.0,
+          "total_contacts": 18,
+          "contact_episodes": 15,
+          "moving_contact_episodes": 15,
+          "mean_delay_after_clearance_ticks": 37.96,
+          "mean_needless_stops": 20.38,
+          "mean_time_to_goal_ticks": null,
+          "diverged_vs_planner_only": 48
+        },
+        "te_chicane_ped_cross": {
+          "episodes": 48,
+          "cf_goals": 0,
+          "cf_goal_rate": 0.0,
+          "total_contacts": 49,
+          "contact_episodes": 36,
+          "moving_contact_episodes": 36,
+          "mean_delay_after_clearance_ticks": 2.02,
+          "mean_needless_stops": 0.79,
+          "mean_time_to_goal_ticks": null,
+          "diverged_vs_planner_only": 48
+        },
+        "te_open_dock_cross": {
+          "episodes": 48,
+          "cf_goals": 0,
+          "cf_goal_rate": 0.0,
+          "total_contacts": 32,
+          "contact_episodes": 18,
+          "moving_contact_episodes": 18,
+          "mean_delay_after_clearance_ticks": 39.08,
+          "mean_needless_stops": 24.44,
+          "mean_time_to_goal_ticks": null,
+          "diverged_vs_planner_only": 48
+        }
+      },
+      "by_replicate": {
+        "0": {
+          "episodes": 48,
+          "cf_goals": 0,
+          "cf_goal_rate": 0.0,
+          "total_contacts": 34,
+          "contact_episodes": 22,
+          "moving_contact_episodes": 22,
+          "mean_delay_after_clearance_ticks": 25.85,
+          "mean_needless_stops": 18.42,
+          "mean_time_to_goal_ticks": null,
+          "diverged_vs_planner_only": 48
+        },
+        "1": {
+          "episodes": 48,
+          "cf_goals": 0,
+          "cf_goal_rate": 0.0,
+          "total_contacts": 37,
+          "contact_episodes": 26,
+          "moving_contact_episodes": 26,
+          "mean_delay_after_clearance_ticks": 25.46,
+          "mean_needless_stops": 12.65,
+          "mean_time_to_goal_ticks": null,
+          "diverged_vs_planner_only": 48
+        },
+        "2": {
+          "episodes": 48,
+          "cf_goals": 0,
+          "cf_goal_rate": 0.0,
+          "total_contacts": 28,
+          "contact_episodes": 21,
+          "moving_contact_episodes": 21,
+          "mean_delay_after_clearance_ticks": 27.75,
+          "mean_needless_stops": 14.54,
+          "mean_time_to_goal_ticks": null,
+          "diverged_vs_planner_only": 48
+        }
+      }
+    },
+    "Conv_Motion": {
+      "held_out_test_all": {
+        "episodes": 144,
+        "cf_goals": 1,
+        "cf_goal_rate": 0.0069,
+        "total_contacts": 113,
+        "contact_episodes": 72,
+        "moving_contact_episodes": 72,
+        "mean_delay_after_clearance_ticks": 27.05,
+        "mean_needless_stops": 16.86,
+        "mean_time_to_goal_ticks": 173.0,
+        "diverged_vs_planner_only": 144
+      },
+      "approaching_conflict": {
+        "episodes": 72,
+        "cf_goals": 1,
+        "cf_goal_rate": 0.0139,
+        "total_contacts": 59,
+        "contact_episodes": 37,
+        "moving_contact_episodes": 37,
+        "mean_delay_after_clearance_ticks": 30.18,
+        "mean_needless_stops": 21.74,
+        "mean_time_to_goal_ticks": 173.0,
+        "diverged_vs_planner_only": 72
+      },
+      "departing_clear": {
+        "episodes": 72,
+        "cf_goals": 0,
+        "cf_goal_rate": 0.0,
+        "total_contacts": 54,
+        "contact_episodes": 35,
+        "moving_contact_episodes": 35,
+        "mean_delay_after_clearance_ticks": 23.92,
+        "mean_needless_stops": 11.99,
+        "mean_time_to_goal_ticks": null,
+        "diverged_vs_planner_only": 72
+      },
+      "controls_all": {
+        "episodes": 36,
+        "cf_goals": 26,
+        "cf_goal_rate": 0.7222,
+        "total_contacts": 6,
+        "contact_episodes": 3,
+        "moving_contact_episodes": 0,
+        "mean_delay_after_clearance_ticks": 0.0,
+        "mean_needless_stops": 6.94,
+        "mean_time_to_goal_ticks": 132.15,
+        "diverged_vs_planner_only": 33
+      },
+      "ctrl_ego_rotation": {
+        "episodes": 18,
+        "cf_goals": 11,
+        "cf_goal_rate": 0.6111,
+        "total_contacts": 4,
+        "contact_episodes": 2,
+        "moving_contact_episodes": 0,
+        "mean_delay_after_clearance_ticks": 0.0,
+        "mean_needless_stops": 8.28,
+        "mean_time_to_goal_ticks": 122.82,
+        "diverged_vs_planner_only": 15
+      },
+      "ctrl_stationary_detour": {
+        "episodes": 18,
+        "cf_goals": 15,
+        "cf_goal_rate": 0.8333,
+        "total_contacts": 2,
+        "contact_episodes": 1,
+        "moving_contact_episodes": 0,
+        "mean_delay_after_clearance_ticks": 0.0,
+        "mean_needless_stops": 5.61,
+        "mean_time_to_goal_ticks": 139.0,
+        "diverged_vs_planner_only": 18
+      },
+      "dev_r05_canonical": {
+        "episodes": 6,
+        "cf_goals": 0,
+        "cf_goal_rate": 0.0,
+        "total_contacts": 4,
+        "contact_episodes": 4,
+        "moving_contact_episodes": 4,
+        "mean_delay_after_clearance_ticks": 25.83,
+        "mean_needless_stops": 12.33,
+        "mean_time_to_goal_ticks": null,
+        "diverged_vs_planner_only": 6
+      },
+      "by_layout_family": {
+        "te_blind_bay_cross": {
+          "episodes": 48,
+          "cf_goals": 0,
+          "cf_goal_rate": 0.0,
+          "total_contacts": 20,
+          "contact_episodes": 12,
+          "moving_contact_episodes": 12,
+          "mean_delay_after_clearance_ticks": 39.4,
+          "mean_needless_stops": 23.02,
+          "mean_time_to_goal_ticks": null,
+          "diverged_vs_planner_only": 48
+        },
+        "te_chicane_ped_cross": {
+          "episodes": 48,
+          "cf_goals": 1,
+          "cf_goal_rate": 0.0208,
+          "total_contacts": 53,
+          "contact_episodes": 34,
+          "moving_contact_episodes": 34,
+          "mean_delay_after_clearance_ticks": 3.33,
+          "mean_needless_stops": 2.54,
+          "mean_time_to_goal_ticks": 173.0,
+          "diverged_vs_planner_only": 48
+        },
+        "te_open_dock_cross": {
+          "episodes": 48,
+          "cf_goals": 0,
+          "cf_goal_rate": 0.0,
+          "total_contacts": 40,
+          "contact_episodes": 26,
+          "moving_contact_episodes": 26,
+          "mean_delay_after_clearance_ticks": 38.42,
+          "mean_needless_stops": 25.02,
+          "mean_time_to_goal_ticks": null,
+          "diverged_vs_planner_only": 48
+        }
+      },
+      "by_replicate": {
+        "0": {
+          "episodes": 48,
+          "cf_goals": 0,
+          "cf_goal_rate": 0.0,
+          "total_contacts": 27,
+          "contact_episodes": 20,
+          "moving_contact_episodes": 20,
+          "mean_delay_after_clearance_ticks": 23.02,
+          "mean_needless_stops": 15.17,
+          "mean_time_to_goal_ticks": null,
+          "diverged_vs_planner_only": 48
+        },
+        "1": {
+          "episodes": 48,
+          "cf_goals": 0,
+          "cf_goal_rate": 0.0,
+          "total_contacts": 53,
+          "contact_episodes": 29,
+          "moving_contact_episodes": 29,
+          "mean_delay_after_clearance_ticks": 27.73,
+          "mean_needless_stops": 16.4,
+          "mean_time_to_goal_ticks": null,
+          "diverged_vs_planner_only": 48
+        },
+        "2": {
+          "episodes": 48,
+          "cf_goals": 1,
+          "cf_goal_rate": 0.0208,
+          "total_contacts": 33,
+          "contact_episodes": 23,
+          "moving_contact_episodes": 23,
+          "mean_delay_after_clearance_ticks": 30.4,
+          "mean_needless_stops": 19.02,
+          "mean_time_to_goal_ticks": 173.0,
+          "diverged_vs_planner_only": 48
+        }
+      }
+    }
+  },
+  "paired_effects_test": {
+    "Full_T4T5_vs_Planner_Only": {
+      "n_pairs": 24,
+      "mean_pair_goal_diff": -0.0347,
+      "ci95": [
+        -0.1042,
+        0.0139
+      ],
+      "episode_wins": 1,
+      "episode_losses": 6,
+      "episode_ties": 137,
+      "net": -5
+    },
+    "Full_T4T5_vs_Dir_Ablated": {
+      "n_pairs": 24,
+      "mean_pair_goal_diff": 0.0069,
+      "ci95": [
+        0.0,
+        0.0208
+      ],
+      "episode_wins": 1,
+      "episode_losses": 0,
+      "episode_ties": 143,
+      "net": 1
+    },
+    "Full_T4T5_vs_Conv_Motion": {
+      "n_pairs": 24,
+      "mean_pair_goal_diff": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "episode_wins": 1,
+      "episode_losses": 1,
+      "episode_ties": 142,
+      "net": 0
+    },
+    "Dir_Ablated_vs_Planner_Only": {
+      "n_pairs": 24,
+      "mean_pair_goal_diff": -0.0417,
+      "ci95": [
+        -0.1042,
+        0.0
+      ],
+      "episode_wins": 0,
+      "episode_losses": 6,
+      "episode_ties": 138,
+      "net": -6
+    },
+    "Conv_Motion_vs_Planner_Only": {
+      "n_pairs": 24,
+      "mean_pair_goal_diff": -0.0347,
+      "ci95": [
+        -0.1042,
+        0.0139
+      ],
+      "episode_wins": 1,
+      "episode_losses": 6,
+      "episode_ties": 137,
+      "net": -5
+    }
+  },
+  "timing_summary": {
+    "Planner_Only": {
+      "episodes": 12,
+      "worst_p95_ms": 52.07,
+      "max_total_ms": 96.884,
+      "max_planner_ms": 61.517,
+      "missed_50ms_total": 29
+    },
+    "Full_T4T5": {
+      "episodes": 12,
+      "worst_p95_ms": 51.539,
+      "max_total_ms": 136.938,
+      "max_planner_ms": 131.895,
+      "missed_50ms_total": 47
+    },
+    "Dir_Ablated": {
+      "episodes": 12,
+      "worst_p95_ms": 54.653,
+      "max_total_ms": 69.9,
+      "max_planner_ms": 59.093,
+      "missed_50ms_total": 68
+    },
+    "Conv_Motion": {
+      "episodes": 12,
+      "worst_p95_ms": 49.882,
+      "max_total_ms": 63.555,
+      "max_planner_ms": 56.774,
+      "missed_50ms_total": 62
+    }
+  },
+  "validations": [
+    {
+      "case": "te_blind_bay_cross__approach_conflict__gray__mL",
+      "regime": "approaching_conflict",
+      "normal_calls": 64,
+      "normal_goal": false,
+      "normal_contacts": 0,
+      "reversed_first_divergent_tick": 16,
+      "reversed_goal": false,
+      "reversed_contacts": 1,
+      "forced_failure_count": 72,
+      "forced_failure_matches_planner_only": true,
+      "forced_failure_diverged_from_learned_tick": 16,
+      "forced_failure_goal": false,
+      "recorded_sample": []
+    },
+    {
+      "case": "te_blind_bay_cross__depart_clear__gray__mL",
+      "regime": "departing_clear",
+      "normal_calls": 32,
+      "normal_goal": false,
+      "normal_contacts": 2,
+      "reversed_first_divergent_tick": 12,
+      "reversed_goal": false,
+      "reversed_contacts": 1,
+      "forced_failure_count": 47,
+      "forced_failure_matches_planner_only": true,
+      "forced_failure_diverged_from_learned_tick": 17,
+      "forced_failure_goal": false,
+      "recorded_sample": []
+    },
+    {
+      "case": "ctrl_ego_rot_0__mL",
+      "regime": "ctrl_ego_rotation_static",
+      "normal_calls": 31,
+      "normal_goal": false,
+      "normal_contacts": 0,
+      "reversed_first_divergent_tick": 21,
+      "reversed_goal": false,
+      "reversed_contacts": 0,
+      "forced_failure_count": 32,
+      "forced_failure_matches_planner_only": true,
+      "forced_failure_diverged_from_learned_tick": 21,
+      "forced_failure_goal": false,
+      "recorded_sample": []
+    },
+    {
+      "case": "ctrl_static_detour_0__mL",
+      "regime": "ctrl_stationary_detour",
+      "normal_calls": 25,
+      "normal_goal": true,
+      "normal_contacts": 0,
+      "reversed_first_divergent_tick": 0,
+      "reversed_goal": false,
+      "reversed_contacts": 4,
+      "forced_failure_count": 22,
+      "forced_failure_matches_planner_only": true,
+      "forced_failure_diverged_from_learned_tick": 0,
+      "forced_failure_goal": true,
+      "recorded_sample": []
+    }
+  ]
+}
