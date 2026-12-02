@@ -131,7 +131,8 @@ class TestPhaseE1ContextGatedActiveIntelligence(unittest.TestCase):
         sealed = set(range(871072, 871096))
         gate_s = {r["seed"] for r in discriminative_gate_manifest()}
         fresh_s = {r["seed"] for r in fresh_post_repair_manifest()}
-        self.assertEqual(len(gate_s), 16)
+        self.assertEqual(len(gate_s), 8)
+        self.assertEqual(len({(r["seed"],r["variant"]) for r in discriminative_gate_manifest()}), 16)
         self.assertEqual(len(fresh_s), 28)
         self.assertTrue(sealed.isdisjoint(gate_s))
         self.assertTrue(sealed.isdisjoint(fresh_s))

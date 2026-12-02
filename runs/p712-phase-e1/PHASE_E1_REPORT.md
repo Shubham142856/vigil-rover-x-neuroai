@@ -1,3 +1,5 @@
+> **Scientific correction.** The archived reveal and decision-flip fields do not establish evidence-driven decisions. The original gate pairs used different nuisance seeds. See the [corrected raw-row summary](../p712-phase-e2/PHASE_E1_CORRECTION.md) and [paired intervention report](../p712-phase-e2/PHASE_E2_REPORT.md).
+
 # VIGIL-ROVER X Phase E.1 Technical Report
 
 ## 1. Executive Summary

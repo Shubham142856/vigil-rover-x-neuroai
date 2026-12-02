@@ -1,0 +1,21 @@
+{
+  "commit": "1aab578aaef2e9fc938c0d4e91fcb129da18fa9d",
+  "sha256": {
+    "VIGIL_NEURO_FINAL/p712_phase_e1_eval.py": "fd5d0d807e1262c1a8aa4c50629d376819c9d52f8c42d8b4bf64cca2611eec19",
+    "VIGIL_NEURO_FINAL/p712_phase_e1_arbitrator.py": "ea471c540200dd04c11324cebfaeadeeea012f63422682a16019a4dde163cd93",
+    "VIGIL_NEURO_FINAL/p712_phase_e1_worlds.py": "ee7f596b9b4a40b06f51edde813c8a5e93bee3ce0c8260953a808b485cfe49f2",
+    "VIGIL_NEURO_FINAL/p712_phase_e1_report.py": "66b84612458353fb298e5bfcd7813f57a6b3fe78be213d7617f8839021829fa9",
+    "VIGIL_NEURO_FINAL/rover_sim.py": "55a5e59b95f7d52265697ff1ce84c81cd66549fa99c617a8eaaa6fac1dc1de14",
+    "runs\\p712-phase-e1\\discriminative_gate_eval.json": "7fe67a703318db47293cd1ddb21374bd7fb66d01a0640a7396ff69347769c6e7",
+    "runs\\p712-phase-e1\\discriminative_world_check.json": "229dd2df56a4ac48d9e0803147b7eb558fbc6503832a727311a842ff44858f6f",
+    "runs\\p712-phase-e1\\factorial_confirm_e.json": "e914eaaa410f44ec480cf3d4dfc9d962036e2662f7afcb5ed001322e14e566f3",
+    "runs\\p712-phase-e1\\fresh_confirm_e1_eval.json": "c7bc675c5e4f1902e9a1dfbe4feb2e42cd607366f4c59b3526125a1e56573da5",
+    "runs\\p712-phase-e1\\fresh_confirm_e1_manifest.json": "7deb455ca5674ce378c926410e2b7a42c16323aafe110239f15dcbadf1676eab",
+    "runs\\p712-phase-e1\\gate_manifest.json": "5c3ef147399673395681a1d500ebcb2a5c9cf4e3052ea3c18af1b3d50cbd40d0",
+    "runs\\p712-phase-e1\\phase_e1_1760_serial_timing.json": "58b38e31679d7e64f3a2be7c87ee99f6a874df975e8fce8795e307658ed69814",
+    "runs\\p712-phase-e1\\phase_e1_audit.json": "9e631ad95306687ab22cafe716c7f0b3414cb8128267c70680d60681d673f74e",
+    "runs\\p712-phase-e1\\phase_e1_cuda_audit.json": "05e29033b0dd35a8589366defb9df3f1a756120ceaf5a535c82113c9324143c9",
+    "runs\\p712-phase-e1\\phase_e1_ledger.json": "f513bd0583805a0bec0d271e1ed120aaf4a8ecbf716ceea066bf83b3720e7a92",
+    "runs\\p712-phase-e1\\PHASE_E1_REPORT.md": "7d5956961d2c23eb969adb09765564d2d2b1bde43ac6c2f04546b80de252d192"
+  }
+}

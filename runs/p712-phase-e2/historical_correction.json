@@ -1,0 +1,134 @@
+{
+  "factorial_confirm_e": {
+    "Factorial_A_Orig_NoCausal": {
+      "episodes": 68,
+      "goals": 26,
+      "collision_episodes": 5,
+      "collision_events": 6
+    },
+    "Factorial_B_Exp_NoCausal": {
+      "episodes": 68,
+      "goals": 46,
+      "collision_episodes": 5,
+      "collision_events": 6
+    },
+    "Factorial_C_Orig_Causal": {
+      "episodes": 68,
+      "goals": 50,
+      "collision_episodes": 5,
+      "collision_events": 6
+    },
+    "Factorial_D_Exp_Causal": {
+      "episodes": 68,
+      "goals": 24,
+      "collision_episodes": 5,
+      "collision_events": 6
+    },
+    "E1_Context_Gated_VOI": {
+      "episodes": 68,
+      "goals": 50,
+      "collision_episodes": 6,
+      "collision_events": 8
+    },
+    "E1_Context_Gated_Learned": {
+      "episodes": 68,
+      "goals": 50,
+      "collision_episodes": 6,
+      "collision_events": 8
+    },
+    "E1_Context_Gated_Protected": {
+      "episodes": 68,
+      "goals": 49,
+      "collision_episodes": 6,
+      "collision_events": 8
+    }
+  },
+  "discriminative_gate_eval": {
+    "Factorial_A_Orig_NoCausal": {
+      "episodes": 16,
+      "goals": 0,
+      "collision_episodes": 0,
+      "collision_events": 0
+    },
+    "Factorial_B_Exp_NoCausal": {
+      "episodes": 16,
+      "goals": 0,
+      "collision_episodes": 0,
+      "collision_events": 0
+    },
+    "Factorial_C_Orig_Causal": {
+      "episodes": 16,
+      "goals": 8,
+      "collision_episodes": 0,
+      "collision_events": 0
+    },
+    "Factorial_D_Exp_Causal": {
+      "episodes": 16,
+      "goals": 8,
+      "collision_episodes": 0,
+      "collision_events": 0
+    },
+    "Fixed_Blind_Right": {
+      "episodes": 16,
+      "goals": 8,
+      "collision_episodes": 0,
+      "collision_events": 0
+    },
+    "Fixed_Blind_Left": {
+      "episodes": 16,
+      "goals": 8,
+      "collision_episodes": 0,
+      "collision_events": 0
+    },
+    "Random_Scan": {
+      "episodes": 16,
+      "goals": 0,
+      "collision_episodes": 0,
+      "collision_events": 0
+    },
+    "Naive_IG": {
+      "episodes": 16,
+      "goals": 0,
+      "collision_episodes": 0,
+      "collision_events": 0
+    },
+    "E1_Context_Gated_VOI": {
+      "episodes": 16,
+      "goals": 16,
+      "collision_episodes": 0,
+      "collision_events": 0
+    },
+    "E1_Context_Gated_Learned": {
+      "episodes": 16,
+      "goals": 8,
+      "collision_episodes": 0,
+      "collision_events": 0
+    }
+  },
+  "fresh_confirm_e1_eval": {
+    "Factorial_A_Orig_NoCausal": {
+      "episodes": 28,
+      "goals": 13,
+      "collision_episodes": 0,
+      "collision_events": 0
+    },
+    "E1_Context_Gated_VOI": {
+      "episodes": 28,
+      "goals": 25,
+      "collision_episodes": 0,
+      "collision_events": 0
+    },
+    "E1_Context_Gated_Learned": {
+      "episodes": 28,
+      "goals": 22,
+      "collision_episodes": 0,
+      "collision_events": 0
+    },
+    "E1_Context_Gated_Protected": {
+      "episodes": 28,
+      "goals": 22,
+      "collision_episodes": 0,
+      "collision_events": 0
+    }
+  }
+}

@@ -112,6 +112,8 @@ class ContextGatedActivePlanner:
         self.use_learned_head = use_learned_head
         self.context_gated = context_gated
         self.rec_predictor = rec_predictor
+        self.generic_recovery = False
+        self.utility_mode = "causal_voi"
         self.gate_margin = gate_margin
         self.total_budget_ms = total_budget_ms
         self.reserve_for_sensing_ms = reserve_for_sensing_ms
@@ -271,6 +273,9 @@ class ContextGatedActivePlanner:
                 fp_samples=getattr(occ_map, "fp_sample_count", 16),
                 maneuver_preds=man_preds_norm,
             )
+            if trace_out is not None:
+                trace_out.setdefault("ordinary", []).append((nm, bool(ok), float(j_v), s_rsn,
+                    (man_preds_norm or {}).get(nm, {})))
             if ok:
                 scored_norm.append((j_v, nm, sq, res, s_rsn))
         scored_norm.sort(key=lambda x: x[0], reverse=True)
@@ -287,6 +292,8 @@ class ContextGatedActivePlanner:
             and (best_normal_prog < 0.385 or self._active_hysteresis > 0)
             and (roi["u_task_roi"] >= 0.10)
         )
+        if self.generic_recovery:
+            need_wide_or_switch = bool(roi["forward_blocked"] and roi["u_task_roi"] > 0)
         i_relevant = bool(self.use_expanded_lattice and self.use_causal_scoring and need_wide_or_switch)
 
         # Reserve time budget before launching expanded sensing/causal search
@@ -304,7 +311,9 @@ class ContextGatedActivePlanner:
         elif i_healthy and i_relevant:
             # Evaluate extended sensing + cross-aisle (when past front blocker x>=0.48 or already laterally offset |y|>=0.16 and dead-ended)
             cornered = bool(best_normal_prog < 0.24 and (float(occ_map.pose[0]) >= 0.48 or abs(float(occ_map.pose[1])) >= 0.16))
-            lat_ext = build_cross_aisle_lattice(include_cross=cornered, yaw_est_rad=float(occ_map.pose[2]), pose_y_m=float(occ_map.pose[1]))
+            if self.generic_recovery:
+                cornered = False
+            lat_ext = build_cross_aisle_lattice(include_cross=cornered or self.generic_recovery, yaw_est_rad=float(occ_map.pose[2]), pose_y_m=float(occ_map.pose[1]))
             norm_names = {nm for nm, _ in lat_norm}
             lat_rec_only = [(nm, sq) for nm, sq in lat_ext if nm not in norm_names]
             ev_rec = occ_map.evaluate_batch(lat_rec_only, now=now) if lat_rec_only else []
@@ -321,8 +330,10 @@ class ContextGatedActivePlanner:
                 em = emb_provider()
                 mv = seq_encoder([tuple(sq) for _n, sq, _r in ev_all])
                 causal_map = evaluate_learned_causal_candidates(ev_all, occ_map, belief_snap, integrity, em, mv, self.rec_predictor)
+            elif self.utility_mode == "disabled":
+                causal_map = {}
             else:
-                causal_map = evaluate_causal_candidates(ev_all, occ_map, belief_snap, integrity, mode="causal_voi")
+                causal_map = evaluate_causal_candidates(ev_all, occ_map, belief_snap, integrity, mode=self.utility_mode)
 
             scored_rec = []
             cur_y = float(occ_map.pose[1])
@@ -339,6 +350,9 @@ class ContextGatedActivePlanner:
                     if cornered and "pe_cross" in nm and abs(float(res["terminal_y_m"]) - cur_y) >= 0.22:
                         j_v += 0.65
                     scored_rec.append((j_v, nm, sq, res, s_rsn))
+                if trace_out is not None:
+                    trace_out.setdefault("recovery", []).append((nm, bool(ok), float(j_v), s_rsn,
+                        man_all.get(nm, {}), causal_map.get(nm, {})))
             scored_rec.sort(key=lambda x: x[0], reverse=True)
 
             if scored_rec:

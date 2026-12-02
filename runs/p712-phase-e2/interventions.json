@@ -1,0 +1,2114 @@
+[
+  {
+    "mode": "engineered",
+    "seed": 897100,
+    "variant": "left_open_right_blocked",
+    "gate_x": 1.1,
+    "first": 8,
+    "arms": {
+      "actual": {
+        "goal": true,
+        "collisions": 0,
+        "x": 1.7469645542631926,
+        "observed": true,
+        "crossed": true,
+        "first_changed_action": null,
+        "record": "engineered-897100-left_open_right_blocked-actual.json.gz"
+      },
+      "repeat": {
+        "goal": true,
+        "collisions": 0,
+        "x": 1.7469645542631926,
+        "observed": true,
+        "crossed": true,
+        "first_changed_action": null,
+        "record": "engineered-897100-left_open_right_blocked-repeat.json.gz"
+      },
+      "withheld": {
+        "goal": true,
+        "collisions": 0,
+        "x": 1.7469645542631926,
+        "observed": true,
+        "crossed": true,
+        "first_changed_action": null,
+        "record": "engineered-897100-left_open_right_blocked-withheld.json.gz"
+      },
+      "sham": {
+        "goal": true,
+        "collisions": 0,
+        "x": 1.7469645542631926,
+        "observed": true,
+        "crossed": true,
+        "first_changed_action": null,
+        "record": "engineered-897100-left_open_right_blocked-sham.json.gz"
+      },
+      "delayed": {
+        "goal": true,
+        "collisions": 0,
+        "x": 1.3934744129845416,
+        "observed": true,
+        "crossed": true,
+        "first_changed_action": 15,
+        "record": "engineered-897100-left_open_right_blocked-delayed.json.gz"
+      },
+      "sustained_withheld": {
+        "goal": false,
+        "collisions": 0,
+        "x": 0.9340085838755473,
+        "observed": false,
+        "crossed": false,
+        "first_changed_action": 15,
+        "record": "engineered-897100-left_open_right_blocked-sustained_withheld.json.gz"
+      },
+      "sustained_sham": {
+        "goal": false,
+        "collisions": 0,
+        "x": 0.3157838059953859,
+        "observed": true,
+        "crossed": false,
+        "first_changed_action": 25,
+        "record": "engineered-897100-left_open_right_blocked-sustained_sham.json.gz"
+      }
+    },
+    "verified_common_ticks": 8
+  },
+  {
+    "mode": "engineered",
+    "seed": 897100,
+    "variant": "right_open_left_blocked",
+    "gate_x": 1.1,
+    "first": 80,
+    "arms": {
+      "actual": {
+        "goal": true,
+        "collisions": 0,
+        "x": 2.300511378783874,
+        "observed": true,
+        "crossed": true,
+        "first_changed_action": null,
+        "record": "engineered-897100-right_open_left_blocked-actual.json.gz"
+      },
+      "repeat": {
+        "goal": true,
+        "collisions": 0,
+        "x": 2.300511378783874,
+        "observed": true,
+        "crossed": true,
+        "first_changed_action": null,
+        "record": "engineered-897100-right_open_left_blocked-repeat.json.gz"
+      },
+      "withheld": {
+        "goal": true,
+        "collisions": 0,
+        "x": 2.300511378783874,
+        "observed": true,
+        "crossed": true,
+        "first_changed_action": null,
+        "record": "engineered-897100-right_open_left_blocked-withheld.json.gz"
+      },
+      "sham": {
+        "goal": true,
+        "collisions": 0,
+        "x": 2.255657742509226,
+        "observed": true,
+        "crossed": true,
+        "first_changed_action": 84,
+        "record": "engineered-897100-right_open_left_blocked-sham.json.gz"
+      },
+      "delayed": {
+        "goal": true,
+        "collisions": 0,
+        "x": 2.300511378783874,
+        "observed": true,
+        "crossed": true,
+        "first_changed_action": null,
+        "record": "engineered-897100-right_open_left_blocked-delayed.json.gz"
+      },
+      "sustained_withheld": {
+        "goal": true,
+        "collisions": 0,
+        "x": 2.300511378783874,
+        "observed": false,
+        "crossed": true,
+        "first_changed_action": null,
+        "record": "engineered-897100-right_open_left_blocked-sustained_withheld.json.gz"
+      },
+      "sustained_sham": {
+        "goal": true,
+        "collisions": 0,
+        "x": 2.27808456064655,
+        "observed": true,
+        "crossed": true,
+        "first_changed_action": 84,
+        "record": "engineered-897100-right_open_left_blocked-sustained_sham.json.gz"
+      }
+    },
+    "verified_common_ticks": 8
+  },
+  {
+    "mode": "engineered",
+    "seed": 897101,
+    "variant": "left_open_right_blocked",
+    "gate_x": 1.04,
+    "first": 6,
+    "arms": {
+      "actual": {
+        "goal": true,
+        "collisions": 0,
+        "x": 1.577435531527175,
+        "observed": true,
+        "crossed": true,
+        "first_changed_action": null,
+        "record": "engineered-897101-left_open_right_blocked-actual.json.gz"
+      },
+      "repeat": {
+        "goal": true,
+        "collisions": 0,
+        "x": 1.577435531527175,
+        "observed": true,
+        "crossed": true,
+        "first_changed_action": null,
+        "record": "engineered-897101-left_open_right_blocked-repeat.json.gz"
+      },
+      "withheld": {
+        "goal": true,
+        "collisions": 0,
+        "x": 1.577435531527175,
+        "observed": true,
+        "crossed": true,
+        "first_changed_action": null,
+        "record": "engineered-897101-left_open_right_blocked-withheld.json.gz"
+      },
+      "sham": {
+        "goal": true,
+        "collisions": 0,
+        "x": 1.577435531527175,
+        "observed": true,
+        "crossed": true,
+        "first_changed_action": null,
+        "record": "engineered-897101-left_open_right_blocked-sham.json.gz"
+      },
+      "delayed": {
+        "goal": false,
+        "collisions": 0,
+        "x": 1.087758515877871,
+        "observed": true,
+        "crossed": true,
+        "first_changed_action": 15,
+        "record": "engineered-897101-left_open_right_blocked-delayed.json.gz"
+      },
+      "sustained_withheld": {
+        "goal": false,
+        "collisions": 0,
+        "x": 0.8825768530089521,
+        "observed": false,
+        "crossed": false,
+        "first_changed_action": 15,
+        "record": "engineered-897101-left_open_right_blocked-sustained_withheld.json.gz"
+      },
+      "sustained_sham": {
+        "goal": false,
+        "collisions": 0,
+        "x": 0.29472411434994017,
+        "observed": true,
+        "crossed": false,
+        "first_changed_action": 25,
+        "record": "engineered-897101-left_open_right_blocked-sustained_sham.json.gz"
+      }
+    },
+    "verified_common_ticks": 6
+  },
+  {
+    "mode": "engineered",
+    "seed": 897101,
+    "variant": "right_open_left_blocked",
+    "gate_x": 1.04,
+    "first": 80,
+    "arms": {
+      "actual": {
+        "goal": true,
+        "collisions": 0,
+        "x": 2.300511378783874,
+        "observed": true,
+        "crossed": true,
+        "first_changed_action": null,
+        "record": "engineered-897101-right_open_left_blocked-actual.json.gz"
+      },
+      "repeat": {
+        "goal": true,
+        "collisions": 0,
+        "x": 2.300511378783874,
+        "observed": true,
+        "crossed": true,
+        "first_changed_action": null,
+        "record": "engineered-897101-right_open_left_blocked-repeat.json.gz"
+      },
+      "withheld": {
+        "goal": true,
+        "collisions": 0,
+        "x": 2.300511378783874,
+        "observed": true,
+        "crossed": true,
+        "first_changed_action": null,
+        "record": "engineered-897101-right_open_left_blocked-withheld.json.gz"
+      },
+      "sham": {
+        "goal": true,
+        "collisions": 0,
+        "x": 2.300511378783874,
+        "observed": true,
+        "crossed": true,
+        "first_changed_action": null,
+        "record": "engineered-897101-right_open_left_blocked-sham.json.gz"
+      },
+      "delayed": {
+        "goal": true,
+        "collisions": 0,
+        "x": 2.300511378783874,
+        "observed": true,
+        "crossed": true,
+        "first_changed_action": null,
+        "record": "engineered-897101-right_open_left_blocked-delayed.json.gz"
+      },
+      "sustained_withheld": {
+        "goal": true,
+        "collisions": 0,
+        "x": 2.300511378783874,
+        "observed": false,
+        "crossed": true,
+        "first_changed_action": null,
+        "record": "engineered-897101-right_open_left_blocked-sustained_withheld.json.gz"
+      },
+      "sustained_sham": {
+        "goal": true,
+        "collisions": 0,
+        "x": 2.300511378783874,
+        "observed": true,
+        "crossed": true,
+        "first_changed_action": null,
+        "record": "engineered-897101-right_open_left_blocked-sustained_sham.json.gz"
+      }
+    },
+    "verified_common_ticks": 6
+  },
+  {
+    "mode": "engineered",
+    "seed": 897102,
+    "variant": "left_open_right_blocked",
+    "gate_x": 1.16,
+    "first": 12,
+    "arms": {
+      "actual": {
+        "goal": true,
+        "collisions": 0,
+        "x": 1.92563634772038,
+        "observed": true,
+        "crossed": true,
+        "first_changed_action": null,
+        "record": "engineered-897102-left_open_right_blocked-actual.json.gz"
+      },
+      "repeat": {
+        "goal": true,
+        "collisions": 0,
+        "x": 1.92563634772038,
+        "observed": true,
+        "crossed": true,
+        "first_changed_action": null,
+        "record": "engineered-897102-left_open_right_blocked-repeat.json.gz"
+      },
+      "withheld": {
+        "goal": true,
+        "collisions": 0,
+        "x": 1.3232516235813925,
+        "observed": true,
+        "crossed": true,
+        "first_changed_action": 15,
+        "record": "engineered-897102-left_open_right_blocked-withheld.json.gz"
+      },
+      "sham": {
+        "goal": true,
+        "collisions": 0,
+        "x": 1.92563634772038,
+        "observed": true,
+        "crossed": true,
+        "first_changed_action": null,
+        "record": "engineered-897102-left_open_right_blocked-sham.json.gz"
+      },
+      "delayed": {
+        "goal": false,
+        "collisions": 0,
+        "x": 0.43101382897461504,
+        "observed": true,
+        "crossed": false,
+        "first_changed_action": 15,
+        "record": "engineered-897102-left_open_right_blocked-delayed.json.gz"
+      },
+      "sustained_withheld": {
+        "goal": false,
+        "collisions": 0,
+        "x": 1.002584225031008,
+        "observed": false,
+        "crossed": false,
+        "first_changed_action": 15,
+        "record": "engineered-897102-left_open_right_blocked-sustained_withheld.json.gz"
+      },
+      "sustained_sham": {
+        "goal": false,
+        "collisions": 0,
+        "x": 0.3150714253062277,
+        "observed": true,
+        "crossed": false,
+        "first_changed_action": 25,
+        "record": "engineered-897102-left_open_right_blocked-sustained_sham.json.gz"
+      }
+    },
+    "verified_common_ticks": 12
+  },
+  {
+    "mode": "engineered",
+    "seed": 897102,
+    "variant": "right_open_left_blocked",
+    "gate_x": 1.16,
+    "first": 80,
+    "arms": {
+      "actual": {
+        "goal": true,
+        "collisions": 0,
+        "x": 2.300511378783874,
+        "observed": true,
+        "crossed": true,
+        "first_changed_action": null,
+        "record": "engineered-897102-right_open_left_blocked-actual.json.gz"
+      },
+      "repeat": {
+        "goal": true,
+        "collisions": 0,
+        "x": 2.300511378783874,
+        "observed": true,
+        "crossed": true,
+        "first_changed_action": null,
+        "record": "engineered-897102-right_open_left_blocked-repeat.json.gz"
+      },
+      "withheld": {
+        "goal": true,
+        "collisions": 0,
+        "x": 2.300511378783874,
+        "observed": true,
+        "crossed": true,
+        "first_changed_action": null,
+        "record": "engineered-897102-right_open_left_blocked-withheld.json.gz"
+      },
+      "sham": {
+        "goal": true,
+        "collisions": 0,
+        "x": 2.300511378783874,
+        "observed": true,
+        "crossed": true,
+        "first_changed_action": null,
+        "record": "engineered-897102-right_open_left_blocked-sham.json.gz"
+      },
+      "delayed": {
+        "goal": true,
+        "collisions": 0,
+        "x": 2.300511378783874,
+        "observed": true,
+        "crossed": true,
+        "first_changed_action": null,
+        "record": "engineered-897102-right_open_left_blocked-delayed.json.gz"
+      },
+      "sustained_withheld": {
+        "goal": true,
+        "collisions": 0,
+        "x": 2.300511378783874,
+        "observed": false,
+        "crossed": true,
+        "first_changed_action": null,
+        "record": "engineered-897102-right_open_left_blocked-sustained_withheld.json.gz"
+      },
+      "sustained_sham": {
+        "goal": true,
+        "collisions": 0,
+        "x": 2.3006634370993893,
+        "observed": true,
+        "crossed": true,
+        "first_changed_action": 90,
+        "record": "engineered-897102-right_open_left_blocked-sustained_sham.json.gz"
+      }
+    },
+    "verified_common_ticks": 12
+  },
+  {
+    "mode": "generic",
+    "seed": 897100,
+    "variant": "left_open_right_blocked",
+    "gate_x": 1.1,
+    "first": 8,
+    "arms": {
+      "actual": {
+        "goal": true,
+        "collisions": 0,
+        "x": 1.5887791943985234,
+        "observed": true,
+        "crossed": false,
+        "first_changed_action": null,
+        "record": "generic-897100-left_open_right_blocked-actual.json.gz"
+      },
+      "repeat": {
+        "goal": true,
+        "collisions": 0,
+        "x": 1.5887791943985234,
+        "observed": true,
+        "crossed": false,
+        "first_changed_action": null,
+        "record": "generic-897100-left_open_right_blocked-repeat.json.gz"
+      },
+      "withheld": {
+        "goal": true,
+        "collisions": 0,
+        "x": 1.5887791943985234,
+        "observed": true,
+        "crossed": false,
+        "first_changed_action": null,
+        "record": "generic-897100-left_open_right_blocked-withheld.json.gz"
+      },
+      "sham": {
+        "goal": true,
+        "collisions": 0,
+        "x": 1.5887791943985234,
+        "observed": true,
+        "crossed": false,
+        "first_changed_action": null,
+        "record": "generic-897100-left_open_right_blocked-sham.json.gz"
+      },
+      "delayed": {
+        "goal": true,
+        "collisions": 0,
+        "x": 1.5887791943985234,
+        "observed": true,
+        "crossed": false,
+        "first_changed_action": null,
+        "record": "generic-897100-left_open_right_blocked-delayed.json.gz"
+      },
+      "sustained_withheld": {
+        "goal": true,
+        "collisions": 0,
+        "x": 1.5887791943985234,
+        "observed": false,
+        "crossed": false,
+        "first_changed_action": null,
+        "record": "generic-897100-left_open_right_blocked-sustained_withheld.json.gz"
+      },
+      "sustained_sham": {
+        "goal": true,
+        "collisions": 0,
+        "x": 1.5886271360830078,
+        "observed": true,
+        "crossed": false,
+        "first_changed_action": 133,
+        "record": "generic-897100-left_open_right_blocked-sustained_sham.json.gz"
+      }
+    },
+    "verified_common_ticks": 8
+  },
+  {
+    "mode": "generic",
+    "seed": 897100,
+    "variant": "right_open_left_blocked",
+    "gate_x": 1.1,
+    "first": 40,
+    "arms": {
+      "actual": {
+        "goal": false,
+        "collisions": 0,
+        "x": 0.45936621824176,
+        "observed": true,
+        "crossed": true,
+        "first_changed_action": null,
+        "record": "generic-897100-right_open_left_blocked-actual.json.gz"
+      },
+      "repeat": {
+        "goal": false,
+        "collisions": 0,
+        "x": 0.45936621824176,
+        "observed": true,
+        "crossed": true,
+        "first_changed_action": null,
+        "record": "generic-897100-right_open_left_blocked-repeat.json.gz"
+      },
+      "withheld": {
+        "goal": false,
+        "collisions": 0,
+        "x": 0.45936621824176,
+        "observed": true,
+        "crossed": true,
+        "first_changed_action": null,
+        "record": "generic-897100-right_open_left_blocked-withheld.json.gz"
+      },
+      "sham": {
+        "goal": false,
+        "collisions": 0,
+        "x": 0.45936621824176,
+        "observed": true,
+        "crossed": true,
+        "first_changed_action": null,
+        "record": "generic-897100-right_open_left_blocked-sham.json.gz"
+      },
+      "delayed": {
+        "goal": false,
+        "collisions": 0,
+        "x": 0.43339153190890456,
+        "observed": true,
+        "crossed": false,
+        "first_changed_action": 92,
+        "record": "generic-897100-right_open_left_blocked-delayed.json.gz"
+      },
+      "sustained_withheld": {
+        "goal": false,
+        "collisions": 0,
+        "x": 0.9423206316225071,
+        "observed": false,
+        "crossed": false,
+        "first_changed_action": 78,
+        "record": "generic-897100-right_open_left_blocked-sustained_withheld.json.gz"
+      },
+      "sustained_sham": {
+        "goal": false,
+        "collisions": 0,
+        "x": 0.4491426592901807,
+        "observed": true,
+        "crossed": false,
+        "first_changed_action": 75,
+        "record": "generic-897100-right_open_left_blocked-sustained_sham.json.gz"
+      }
+    },
+    "verified_common_ticks": 8
+  },
+  {
+    "mode": "generic",
+    "seed": 897101,
+    "variant": "left_open_right_blocked",
+    "gate_x": 1.04,
+    "first": 6,
+    "arms": {
+      "actual": {
+        "goal": true,
+        "collisions": 0,
+        "x": 1.5370378483582354,
+        "observed": true,
+        "crossed": false,
+        "first_changed_action": null,
+        "record": "generic-897101-left_open_right_blocked-actual.json.gz"
+      },
+      "repeat": {
+        "goal": true,
+        "collisions": 0,
+        "x": 1.5370378483582354,
+        "observed": true,
+        "crossed": false,
+        "first_changed_action": null,
+        "record": "generic-897101-left_open_right_blocked-repeat.json.gz"
+      },
+      "withheld": {
+        "goal": true,
+        "collisions": 0,
+        "x": 1.5370378483582354,
+        "observed": true,
+        "crossed": false,
+        "first_changed_action": null,
+        "record": "generic-897101-left_open_right_blocked-withheld.json.gz"
+      },
+      "sham": {
+        "goal": true,
+        "collisions": 0,
+        "x": 1.5370378483582354,
+        "observed": true,
+        "crossed": false,
+        "first_changed_action": null,
+        "record": "generic-897101-left_open_right_blocked-sham.json.gz"
+      },
+      "delayed": {
+        "goal": true,
+        "collisions": 0,
+        "x": 1.5887791943985234,
+        "observed": true,
+        "crossed": false,
+        "first_changed_action": 87,
+        "record": "generic-897101-left_open_right_blocked-delayed.json.gz"
+      },
+      "sustained_withheld": {
+        "goal": true,
+        "collisions": 0,
+        "x": 1.5887791943985234,
+        "observed": false,
+        "crossed": false,
+        "first_changed_action": 87,
+        "record": "generic-897101-left_open_right_blocked-sustained_withheld.json.gz"
+      },
+      "sustained_sham": {
+        "goal": true,
+        "collisions": 0,
+        "x": 1.5420361494672907,
+        "observed": true,
+        "crossed": false,
+        "first_changed_action": 102,
+        "record": "generic-897101-left_open_right_blocked-sustained_sham.json.gz"
+      }
+    },
+    "verified_common_ticks": 6
+  },
+  {
+    "mode": "generic",
+    "seed": 897101,
+    "variant": "right_open_left_blocked",
+    "gate_x": 1.04,
+    "first": 38,
+    "arms": {
+      "actual": {
+        "goal": false,
+        "collisions": 0,
+        "x": 0.7996773237100411,
+        "observed": true,
+        "crossed": false,
+        "first_changed_action": null,
+        "record": "generic-897101-right_open_left_blocked-actual.json.gz"
+      },
+      "repeat": {
+        "goal": false,
+        "collisions": 0,
+        "x": 0.7996773237100411,
+        "observed": true,
+        "crossed": false,
+        "first_changed_action": null,
+        "record": "generic-897101-right_open_left_blocked-repeat.json.gz"
+      },
+      "withheld": {
+        "goal": false,
+        "collisions": 0,
+        "x": 0.7996773237100411,
+        "observed": true,
+        "crossed": false,
+        "first_changed_action": null,
+        "record": "generic-897101-right_open_left_blocked-withheld.json.gz"
+      },
+      "sham": {
+        "goal": false,
+        "collisions": 0,
+        "x": 0.7996773237100411,
+        "observed": true,
+        "crossed": false,
+        "first_changed_action": null,
+        "record": "generic-897101-right_open_left_blocked-sham.json.gz"
+      },
+      "delayed": {
+        "goal": false,
+        "collisions": 0,
+        "x": 0.7996773237100411,
+        "observed": true,
+        "crossed": false,
+        "first_changed_action": null,
+        "record": "generic-897101-right_open_left_blocked-delayed.json.gz"
+      },
+      "sustained_withheld": {
+        "goal": false,
+        "collisions": 1,
+        "x": 0.9016751537916684,
+        "observed": false,
+        "crossed": false,
+        "first_changed_action": 100,
+        "record": "generic-897101-right_open_left_blocked-sustained_withheld.json.gz"
+      },
+      "sustained_sham": {
+        "goal": false,
+        "collisions": 0,
+        "x": 0.3534007457678838,
+        "observed": true,
+        "crossed": false,
+        "first_changed_action": 75,
+        "record": "generic-897101-right_open_left_blocked-sustained_sham.json.gz"
+      }
+    },
+    "verified_common_ticks": 6
+  },
+  {
+    "mode": "generic",
+    "seed": 897102,
+    "variant": "left_open_right_blocked",
+    "gate_x": 1.16,
+    "first": 12,
+    "arms": {
+      "actual": {
+        "goal": true,
+        "collisions": 0,
+        "x": 1.5887791943985234,
+        "observed": true,
+        "crossed": false,
+        "first_changed_action": null,
+        "record": "generic-897102-left_open_right_blocked-actual.json.gz"
+      },
+      "repeat": {
+        "goal": true,
+        "collisions": 0,
+        "x": 1.5887791943985234,
+        "observed": true,
+        "crossed": false,
+        "first_changed_action": null,
+        "record": "generic-897102-left_open_right_blocked-repeat.json.gz"
+      },
+      "withheld": {
+        "goal": true,
+        "collisions": 0,
+        "x": 1.5887791943985234,
+        "observed": true,
+        "crossed": false,
+        "first_changed_action": null,
+        "record": "generic-897102-left_open_right_blocked-withheld.json.gz"
+      },
+      "sham": {
+        "goal": true,
+        "collisions": 0,
+        "x": 1.5887791943985234,
+        "observed": true,
+        "crossed": false,
+        "first_changed_action": null,
+        "record": "generic-897102-left_open_right_blocked-sham.json.gz"
+      },
+      "delayed": {
+        "goal": true,
+        "collisions": 0,
+        "x": 1.5887791943985234,
+        "observed": true,
+        "crossed": false,
+        "first_changed_action": null,
+        "record": "generic-897102-left_open_right_blocked-delayed.json.gz"
+      },
+      "sustained_withheld": {
+        "goal": true,
+        "collisions": 0,
+        "x": 1.5887791943985234,
+        "observed": false,
+        "crossed": false,
+        "first_changed_action": null,
+        "record": "generic-897102-left_open_right_blocked-sustained_withheld.json.gz"
+      },
+      "sustained_sham": {
+        "goal": true,
+        "collisions": 0,
+        "x": 1.5887791943985234,
+        "observed": true,
+        "crossed": false,
+        "first_changed_action": null,
+        "record": "generic-897102-left_open_right_blocked-sustained_sham.json.gz"
+      }
+    },
+    "verified_common_ticks": 12
+  },
+  {
+    "mode": "generic",
+    "seed": 897102,
+    "variant": "right_open_left_blocked",
+    "gate_x": 1.16,
+    "first": 42,
+    "arms": {
+      "actual": {
+        "goal": false,
+        "collisions": 0,
+        "x": 0.6948089182641024,
+        "observed": true,
+        "crossed": false,
+        "first_changed_action": null,
+        "record": "generic-897102-right_open_left_blocked-actual.json.gz"
+      },
+      "repeat": {
+        "goal": false,
+        "collisions": 0,
+        "x": 0.6948089182641024,
+        "observed": true,
+        "crossed": false,
+        "first_changed_action": null,
+        "record": "generic-897102-right_open_left_blocked-repeat.json.gz"
+      },
+      "withheld": {
+        "goal": false,
+        "collisions": 0,
+        "x": 0.6948089182641024,
+        "observed": true,
+        "crossed": false,
+        "first_changed_action": null,
+        "record": "generic-897102-right_open_left_blocked-withheld.json.gz"
+      },
+      "sham": {
+        "goal": false,
+        "collisions": 0,
+        "x": 0.6948089182641024,
+        "observed": true,
+        "crossed": false,
+        "first_changed_action": null,
+        "record": "generic-897102-right_open_left_blocked-sham.json.gz"
+      },
+      "delayed": {
+        "goal": false,
+        "collisions": 0,
+        "x": 0.5130350422286464,
+        "observed": true,
+        "crossed": false,
+        "first_changed_action": 66,
+        "record": "generic-897102-right_open_left_blocked-delayed.json.gz"
+      },
+      "sustained_withheld": {
+        "goal": false,
+        "collisions": 0,
+        "x": 0.9937523624891024,
+        "observed": false,
+        "crossed": false,
+        "first_changed_action": 97,
+        "record": "generic-897102-right_open_left_blocked-sustained_withheld.json.gz"
+      },
+      "sustained_sham": {
+        "goal": false,
+        "collisions": 0,
+        "x": 1.0209908669656498,
+        "observed": true,
+        "crossed": false,
+        "first_changed_action": 84,
+        "record": "generic-897102-right_open_left_blocked-sustained_sham.json.gz"
+      }
+    },
+    "verified_common_ticks": 12
+  },
+  {
+    "mode": "learned",
+    "seed": 897100,
+    "variant": "left_open_right_blocked",
+    "gate_x": 1.1,
+    "first": 8,
+    "arms": {
+      "actual": {
+        "goal": false,
+        "collisions": 0,
+        "x": 0.48997577708628015,
+        "observed": true,
+        "crossed": false,
+        "first_changed_action": null,
+        "record": "learned-897100-left_open_right_blocked-actual.json.gz"
+      },
+      "repeat": {
+        "goal": false,
+        "collisions": 0,
+        "x": 0.48997577708628015,
+        "observed": true,
+        "crossed": false,
+        "first_changed_action": null,
+        "record": "learned-897100-left_open_right_blocked-repeat.json.gz"
+      },
+      "withheld": {
+        "goal": false,
+        "collisions": 0,
+        "x": 0.48997577708628015,
+        "observed": true,
+        "crossed": false,
+        "first_changed_action": null,
+        "record": "learned-897100-left_open_right_blocked-withheld.json.gz"
+      },
+      "sham": {
+        "goal": false,
+        "collisions": 0,
+        "x": 0.48997577708628015,
+        "observed": true,
+        "crossed": false,
+        "first_changed_action": null,
+        "record": "learned-897100-left_open_right_blocked-sham.json.gz"
+      },
+      "delayed": {
+        "goal": true,
+        "collisions": 0,
+        "x": 1.3934744129845416,
+        "observed": true,
+        "crossed": true,
+        "first_changed_action": 15,
+        "record": "learned-897100-left_open_right_blocked-delayed.json.gz"
+      },
+      "sustained_withheld": {
+        "goal": false,
+        "collisions": 0,
+        "x": 0.9340085838755473,
+        "observed": false,
+        "crossed": false,
+        "first_changed_action": 15,
+        "record": "learned-897100-left_open_right_blocked-sustained_withheld.json.gz"
+      },
+      "sustained_sham": {
+        "goal": false,
+        "collisions": 0,
+        "x": 0.3574633680852009,
+        "observed": true,
+        "crossed": false,
+        "first_changed_action": 28,
+        "record": "learned-897100-left_open_right_blocked-sustained_sham.json.gz"
+      }
+    },
+    "verified_common_ticks": 8
+  },
+  {
+    "mode": "learned",
+    "seed": 897100,
+    "variant": "right_open_left_blocked",
+    "gate_x": 1.1,
+    "first": 80,
+    "arms": {
+      "actual": {
+        "goal": true,
+        "collisions": 0,
+        "x": 2.300511378783874,
+        "observed": true,
+        "crossed": true,
+        "first_changed_action": null,
+        "record": "learned-897100-right_open_left_blocked-actual.json.gz"
+      },
+      "repeat": {
+        "goal": true,
+        "collisions": 0,
+        "x": 2.300511378783874,
+        "observed": true,
+        "crossed": true,
+        "first_changed_action": null,
+        "record": "learned-897100-right_open_left_blocked-repeat.json.gz"
+      },
+      "withheld": {
+        "goal": true,
+        "collisions": 0,
+        "x": 2.300511378783874,
+        "observed": true,
+        "crossed": true,
+        "first_changed_action": null,
+        "record": "learned-897100-right_open_left_blocked-withheld.json.gz"
+      },
+      "sham": {
+        "goal": true,
+        "collisions": 0,
+        "x": 2.255657742509226,
+        "observed": true,
+        "crossed": true,
+        "first_changed_action": 84,
+        "record": "learned-897100-right_open_left_blocked-sham.json.gz"
+      },
+      "delayed": {
+        "goal": true,
+        "collisions": 0,
+        "x": 2.300511378783874,
+        "observed": true,
+        "crossed": true,
+        "first_changed_action": null,
+        "record": "learned-897100-right_open_left_blocked-delayed.json.gz"
+      },
+      "sustained_withheld": {
+        "goal": true,
+        "collisions": 0,
+        "x": 2.300511378783874,
+        "observed": false,
+        "crossed": true,
+        "first_changed_action": null,
+        "record": "learned-897100-right_open_left_blocked-sustained_withheld.json.gz"
+      },
+      "sustained_sham": {
+        "goal": true,
+        "collisions": 0,
+        "x": 2.27808456064655,
+        "observed": true,
+        "crossed": true,
+        "first_changed_action": 84,
+        "record": "learned-897100-right_open_left_blocked-sustained_sham.json.gz"
+      }
+    },
+    "verified_common_ticks": 8
+  },
+  {
+    "mode": "learned",
+    "seed": 897101,
+    "variant": "left_open_right_blocked",
+    "gate_x": 1.04,
+    "first": 6,
+    "arms": {
+      "actual": {
+        "goal": true,
+        "collisions": 0,
+        "x": 1.577435531527175,
+        "observed": true,
+        "crossed": true,
+        "first_changed_action": null,
+        "record": "learned-897101-left_open_right_blocked-actual.json.gz"
+      },
+      "repeat": {
+        "goal": true,
+        "collisions": 0,
+        "x": 1.577435531527175,
+        "observed": true,
+        "crossed": true,
+        "first_changed_action": null,
+        "record": "learned-897101-left_open_right_blocked-repeat.json.gz"
+      },
+      "withheld": {
+        "goal": true,
+        "collisions": 0,
+        "x": 1.577435531527175,
+        "observed": true,
+        "crossed": true,
+        "first_changed_action": null,
+        "record": "learned-897101-left_open_right_blocked-withheld.json.gz"
+      },
+      "sham": {
+        "goal": true,
+        "collisions": 0,
+        "x": 1.577435531527175,
+        "observed": true,
+        "crossed": true,
+        "first_changed_action": null,
+        "record": "learned-897101-left_open_right_blocked-sham.json.gz"
+      },
+      "delayed": {
+        "goal": false,
+        "collisions": 0,
+        "x": 0.3170275625075612,
+        "observed": true,
+        "crossed": false,
+        "first_changed_action": 15,
+        "record": "learned-897101-left_open_right_blocked-delayed.json.gz"
+      },
+      "sustained_withheld": {
+        "goal": false,
+        "collisions": 0,
+        "x": 0.8825768530089521,
+        "observed": false,
+        "crossed": false,
+        "first_changed_action": 15,
+        "record": "learned-897101-left_open_right_blocked-sustained_withheld.json.gz"
+      },
+      "sustained_sham": {
+        "goal": false,
+        "collisions": 0,
+        "x": 0.3104746681557682,
+        "observed": true,
+        "crossed": false,
+        "first_changed_action": 25,
+        "record": "learned-897101-left_open_right_blocked-sustained_sham.json.gz"
+      }
+    },
+    "verified_common_ticks": 6
+  },
+  {
+    "mode": "learned",
+    "seed": 897101,
+    "variant": "right_open_left_blocked",
+    "gate_x": 1.04,
+    "first": 80,
+    "arms": {
+      "actual": {
+        "goal": true,
+        "collisions": 0,
+        "x": 2.300511378783874,
+        "observed": true,
+        "crossed": true,
+        "first_changed_action": null,
+        "record": "learned-897101-right_open_left_blocked-actual.json.gz"
+      },
+      "repeat": {
+        "goal": true,
+        "collisions": 0,
+        "x": 2.300511378783874,
+        "observed": true,
+        "crossed": true,
+        "first_changed_action": null,
+        "record": "learned-897101-right_open_left_blocked-repeat.json.gz"
+      },
+      "withheld": {
+        "goal": true,
+        "collisions": 0,
+        "x": 2.300511378783874,
+        "observed": true,
+        "crossed": true,
+        "first_changed_action": null,
+        "record": "learned-897101-right_open_left_blocked-withheld.json.gz"
+      },
+      "sham": {
+        "goal": true,
+        "collisions": 0,
+        "x": 2.300511378783874,
+        "observed": true,
+        "crossed": true,
+        "first_changed_action": null,
+        "record": "learned-897101-right_open_left_blocked-sham.json.gz"
+      },
+      "delayed": {
+        "goal": true,
+        "collisions": 0,
+        "x": 2.300511378783874,
+        "observed": true,
+        "crossed": true,
+        "first_changed_action": null,
+        "record": "learned-897101-right_open_left_blocked-delayed.json.gz"
+      },
+      "sustained_withheld": {
+        "goal": true,
+        "collisions": 0,
+        "x": 2.300511378783874,
+        "observed": false,
+        "crossed": true,
+        "first_changed_action": null,
+        "record": "learned-897101-right_open_left_blocked-sustained_withheld.json.gz"
+      },
+      "sustained_sham": {
+        "goal": true,
+        "collisions": 0,
+        "x": 2.300511378783874,
+        "observed": true,
+        "crossed": true,
+        "first_changed_action": null,
+        "record": "learned-897101-right_open_left_blocked-sustained_sham.json.gz"
+      }
+    },
+    "verified_common_ticks": 6
+  },
+  {
+    "mode": "learned",
+    "seed": 897102,
+    "variant": "left_open_right_blocked",
+    "gate_x": 1.16,
+    "first": 12,
+    "arms": {
+      "actual": {
+        "goal": true,
+        "collisions": 0,
+        "x": 1.92563634772038,
+        "observed": true,
+        "crossed": true,
+        "first_changed_action": null,
+        "record": "learned-897102-left_open_right_blocked-actual.json.gz"
+      },
+      "repeat": {
+        "goal": true,
+        "collisions": 0,
+        "x": 1.92563634772038,
+        "observed": true,
+        "crossed": true,
+        "first_changed_action": null,
+        "record": "learned-897102-left_open_right_blocked-repeat.json.gz"
+      },
+      "withheld": {
+        "goal": false,
+        "collisions": 0,
+        "x": 0.7681741531292731,
+        "observed": true,
+        "crossed": false,
+        "first_changed_action": 19,
+        "record": "learned-897102-left_open_right_blocked-withheld.json.gz"
+      },
+      "sham": {
+        "goal": true,
+        "collisions": 0,
+        "x": 1.92563634772038,
+        "observed": true,
+        "crossed": true,
+        "first_changed_action": null,
+        "record": "learned-897102-left_open_right_blocked-sham.json.gz"
+      },
+      "delayed": {
+        "goal": false,
+        "collisions": 0,
+        "x": 0.7681741531292731,
+        "observed": true,
+        "crossed": false,
+        "first_changed_action": 19,
+        "record": "learned-897102-left_open_right_blocked-delayed.json.gz"
+      },
+      "sustained_withheld": {
+        "goal": false,
+        "collisions": 0,
+        "x": 1.002584225031008,
+        "observed": false,
+        "crossed": false,
+        "first_changed_action": 15,
+        "record": "learned-897102-left_open_right_blocked-sustained_withheld.json.gz"
+      },
+      "sustained_sham": {
+        "goal": false,
+        "collisions": 0,
+        "x": 0.3150714253062277,
+        "observed": true,
+        "crossed": false,
+        "first_changed_action": 25,
+        "record": "learned-897102-left_open_right_blocked-sustained_sham.json.gz"
+      }
+    },
+    "verified_common_ticks": 12
+  },
+  {
+    "mode": "learned",
+    "seed": 897102,
+    "variant": "right_open_left_blocked",
+    "gate_x": 1.16,
+    "first": 80,
+    "arms": {
+      "actual": {
+        "goal": true,
+        "collisions": 0,
+        "x": 2.300511378783874,
+        "observed": true,
+        "crossed": true,
+        "first_changed_action": null,
+        "record": "learned-897102-right_open_left_blocked-actual.json.gz"
+      },
+      "repeat": {
+        "goal": true,
+        "collisions": 0,
+        "x": 2.300511378783874,
+        "observed": true,
+        "crossed": true,
+        "first_changed_action": null,
+        "record": "learned-897102-right_open_left_blocked-repeat.json.gz"
+      },
+      "withheld": {
+        "goal": true,
+        "collisions": 0,
+        "x": 2.300511378783874,
+        "observed": true,
+        "crossed": true,
+        "first_changed_action": null,
+        "record": "learned-897102-right_open_left_blocked-withheld.json.gz"
+      },
+      "sham": {
+        "goal": true,
+        "collisions": 0,
+        "x": 2.300511378783874,
+        "observed": true,
+        "crossed": true,
+        "first_changed_action": null,
+        "record": "learned-897102-right_open_left_blocked-sham.json.gz"
+      },
+      "delayed": {
+        "goal": true,
+        "collisions": 0,
+        "x": 2.300511378783874,
+        "observed": true,
+        "crossed": true,
+        "first_changed_action": null,
+        "record": "learned-897102-right_open_left_blocked-delayed.json.gz"
+      },
+      "sustained_withheld": {
+        "goal": true,
+        "collisions": 0,
+        "x": 2.300511378783874,
+        "observed": false,
+        "crossed": true,
+        "first_changed_action": null,
+        "record": "learned-897102-right_open_left_blocked-sustained_withheld.json.gz"
+      },
+      "sustained_sham": {
+        "goal": true,
+        "collisions": 0,
+        "x": 2.3006634370993893,
+        "observed": true,
+        "crossed": true,
+        "first_changed_action": 90,
+        "record": "learned-897102-right_open_left_blocked-sustained_sham.json.gz"
+      }
+    },
+    "verified_common_ticks": 12
+  },
+  {
+    "mode": "protected",
+    "seed": 897100,
+    "variant": "left_open_right_blocked",
+    "gate_x": 1.1,
+    "first": 8,
+    "arms": {
+      "actual": {
+        "goal": false,
+        "collisions": 0,
+        "x": 0.48997577708628015,
+        "observed": true,
+        "crossed": false,
+        "first_changed_action": null,
+        "record": "protected-897100-left_open_right_blocked-actual.json.gz"
+      }
+    },
+    "verified_common_ticks": 8
+  },
+  {
+    "mode": "protected",
+    "seed": 897100,
+    "variant": "right_open_left_blocked",
+    "gate_x": 1.1,
+    "first": 80,
+    "arms": {
+      "actual": {
+        "goal": true,
+        "collisions": 0,
+        "x": 2.300511378783874,
+        "observed": true,
+        "crossed": true,
+        "first_changed_action": null,
+        "record": "protected-897100-right_open_left_blocked-actual.json.gz"
+      }
+    },
+    "verified_common_ticks": 8
+  },
+  {
+    "mode": "protected",
+    "seed": 897101,
+    "variant": "left_open_right_blocked",
+    "gate_x": 1.04,
+    "first": 6,
+    "arms": {
+      "actual": {
+        "goal": true,
+        "collisions": 0,
+        "x": 1.577435531527175,
+        "observed": true,
+        "crossed": true,
+        "first_changed_action": null,
+        "record": "protected-897101-left_open_right_blocked-actual.json.gz"
+      }
+    },
+    "verified_common_ticks": 6
+  },
+  {
+    "mode": "protected",
+    "seed": 897101,
+    "variant": "right_open_left_blocked",
+    "gate_x": 1.04,
+    "first": 80,
+    "arms": {
+      "actual": {
+        "goal": true,
+        "collisions": 0,
+        "x": 2.300511378783874,
+        "observed": true,
+        "crossed": true,
+        "first_changed_action": null,
+        "record": "protected-897101-right_open_left_blocked-actual.json.gz"
+      }
+    },
+    "verified_common_ticks": 6
+  },
+  {
+    "mode": "protected",
+    "seed": 897102,
+    "variant": "left_open_right_blocked",
+    "gate_x": 1.16,
+    "first": 12,
+    "arms": {
+      "actual": {
+        "goal": true,
+        "collisions": 0,
+        "x": 1.92563634772038,
+        "observed": true,
+        "crossed": true,
+        "first_changed_action": null,
+        "record": "protected-897102-left_open_right_blocked-actual.json.gz"
+      }
+    },
+    "verified_common_ticks": 12
+  },
+  {
+    "mode": "protected",
+    "seed": 897102,
+    "variant": "right_open_left_blocked",
+    "gate_x": 1.16,
+    "first": 80,
+    "arms": {
+      "actual": {
+        "goal": true,
+        "collisions": 0,
+        "x": 2.300511378783874,
+        "observed": true,
+        "crossed": true,
+        "first_changed_action": null,
+        "record": "protected-897102-right_open_left_blocked-actual.json.gz"
+      }
+    },
+    "verified_common_ticks": 12
+  },
+  {
+    "mode": "sensing_disabled",
+    "seed": 897100,
+    "variant": "left_open_right_blocked",
+    "gate_x": 1.1,
+    "first": null,
+    "arms": {
+      "actual": {
+        "goal": false,
+        "collisions": 0,
+        "x": 0.3321136499746669,
+        "observed": false,
+        "crossed": false,
+        "first_changed_action": null,
+        "record": "sensing_disabled-897100-left_open_right_blocked-actual.json.gz"
+      }
+    },
+    "verified_common_ticks": 200
+  },
+  {
+    "mode": "sensing_disabled",
+    "seed": 897100,
+    "variant": "right_open_left_blocked",
+    "gate_x": 1.1,
+    "first": null,
+    "arms": {
+      "actual": {
+        "goal": false,
+        "collisions": 0,
+        "x": 0.3321136499746669,
+        "observed": false,
+        "crossed": false,
+        "first_changed_action": null,
+        "record": "sensing_disabled-897100-right_open_left_blocked-actual.json.gz"
+      }
+    },
+    "verified_common_ticks": 200
+  },
+  {
+    "mode": "sensing_disabled",
+    "seed": 897101,
+    "variant": "left_open_right_blocked",
+    "gate_x": 1.04,
+    "first": null,
+    "arms": {
+      "actual": {
+        "goal": false,
+        "collisions": 0,
+        "x": 0.3321136499746669,
+        "observed": false,
+        "crossed": false,
+        "first_changed_action": null,
+        "record": "sensing_disabled-897101-left_open_right_blocked-actual.json.gz"
+      }
+    },
+    "verified_common_ticks": 200
+  },
+  {
+    "mode": "sensing_disabled",
+    "seed": 897101,
+    "variant": "right_open_left_blocked",
+    "gate_x": 1.04,
+    "first": null,
+    "arms": {
+      "actual": {
+        "goal": false,
+        "collisions": 0,
+        "x": 0.3321136499746669,
+        "observed": false,
+        "crossed": false,
+        "first_changed_action": null,
+        "record": "sensing_disabled-897101-right_open_left_blocked-actual.json.gz"
+      }
+    },
+    "verified_common_ticks": 200
+  },
+  {
+    "mode": "sensing_disabled",
+    "seed": 897102,
+    "variant": "left_open_right_blocked",
+    "gate_x": 1.16,
+    "first": null,
+    "arms": {
+      "actual": {
+        "goal": false,
+        "collisions": 0,
+        "x": 0.3321136499746669,
+        "observed": false,
+        "crossed": false,
+        "first_changed_action": null,
+        "record": "sensing_disabled-897102-left_open_right_blocked-actual.json.gz"
+      }
+    },
+    "verified_common_ticks": 200
+  },
+  {
+    "mode": "sensing_disabled",
+    "seed": 897102,
+    "variant": "right_open_left_blocked",
+    "gate_x": 1.16,
+    "first": null,
+    "arms": {
+      "actual": {
+        "goal": false,
+        "collisions": 0,
+        "x": 0.3321136499746669,
+        "observed": false,
+        "crossed": false,
+        "first_changed_action": null,
+        "record": "sensing_disabled-897102-right_open_left_blocked-actual.json.gz"
+      }
+    },
+    "verified_common_ticks": 200
+  },
+  {
+    "mode": "fixed",
+    "seed": 897100,
+    "variant": "left_open_right_blocked",
+    "gate_x": 1.1,
+    "first": 8,
+    "arms": {
+      "actual": {
+        "goal": false,
+        "collisions": 0,
+        "x": 0.9544108237304961,
+        "observed": true,
+        "crossed": false,
+        "first_changed_action": null,
+        "record": "fixed-897100-left_open_right_blocked-actual.json.gz"
+      }
+    },
+    "verified_common_ticks": 8
+  },
+  {
+    "mode": "fixed",
+    "seed": 897100,
+    "variant": "right_open_left_blocked",
+    "gate_x": 1.1,
+    "first": 48,
+    "arms": {
+      "actual": {
+        "goal": true,
+        "collisions": 0,
+        "x": 3.0133697854797306,
+        "observed": true,
+        "crossed": false,
+        "first_changed_action": null,
+        "record": "fixed-897100-right_open_left_blocked-actual.json.gz"
+      }
+    },
+    "verified_common_ticks": 8
+  },
+  {
+    "mode": "fixed",
+    "seed": 897101,
+    "variant": "left_open_right_blocked",
+    "gate_x": 1.04,
+    "first": 6,
+    "arms": {
+      "actual": {
+        "goal": false,
+        "collisions": 0,
+        "x": 0.9019344487299686,
+        "observed": true,
+        "crossed": false,
+        "first_changed_action": null,
+        "record": "fixed-897101-left_open_right_blocked-actual.json.gz"
+      }
+    },
+    "verified_common_ticks": 6
+  },
+  {
+    "mode": "fixed",
+    "seed": 897101,
+    "variant": "right_open_left_blocked",
+    "gate_x": 1.04,
+    "first": 48,
+    "arms": {
+      "actual": {
+        "goal": true,
+        "collisions": 0,
+        "x": 3.0133697854797306,
+        "observed": true,
+        "crossed": false,
+        "first_changed_action": null,
+        "record": "fixed-897101-right_open_left_blocked-actual.json.gz"
+      }
+    },
+    "verified_common_ticks": 6
+  },
+  {
+    "mode": "fixed",
+    "seed": 897102,
+    "variant": "left_open_right_blocked",
+    "gate_x": 1.16,
+    "first": 14,
+    "arms": {
+      "actual": {
+        "goal": false,
+        "collisions": 0,
+        "x": 1.006887198731024,
+        "observed": true,
+        "crossed": false,
+        "first_changed_action": null,
+        "record": "fixed-897102-left_open_right_blocked-actual.json.gz"
+      }
+    },
+    "verified_common_ticks": 14
+  },
+  {
+    "mode": "fixed",
+    "seed": 897102,
+    "variant": "right_open_left_blocked",
+    "gate_x": 1.16,
+    "first": 46,
+    "arms": {
+      "actual": {
+        "goal": true,
+        "collisions": 0,
+        "x": 3.0133697854797306,
+        "observed": true,
+        "crossed": false,
+        "first_changed_action": null,
+        "record": "fixed-897102-right_open_left_blocked-actual.json.gz"
+      }
+    },
+    "verified_common_ticks": 14
+  },
+  {
+    "mode": "conventional",
+    "seed": 897100,
+    "variant": "left_open_right_blocked",
+    "gate_x": 1.1,
+    "first": 8,
+    "arms": {
+      "actual": {
+        "goal": true,
+        "collisions": 0,
+        "x": 1.7469645542631926,
+        "observed": true,
+        "crossed": true,
+        "first_changed_action": null,
+        "record": "conventional-897100-left_open_right_blocked-actual.json.gz"
+      }
+    },
+    "verified_common_ticks": 8
+  },
+  {
+    "mode": "conventional",
+    "seed": 897100,
+    "variant": "right_open_left_blocked",
+    "gate_x": 1.1,
+    "first": 80,
+    "arms": {
+      "actual": {
+        "goal": true,
+        "collisions": 0,
+        "x": 2.300511378783874,
+        "observed": true,
+        "crossed": true,
+        "first_changed_action": null,
+        "record": "conventional-897100-right_open_left_blocked-actual.json.gz"
+      }
+    },
+    "verified_common_ticks": 8
+  },
+  {
+    "mode": "conventional",
+    "seed": 897101,
+    "variant": "left_open_right_blocked",
+    "gate_x": 1.04,
+    "first": 6,
+    "arms": {
+      "actual": {
+        "goal": true,
+        "collisions": 0,
+        "x": 1.577435531527175,
+        "observed": true,
+        "crossed": true,
+        "first_changed_action": null,
+        "record": "conventional-897101-left_open_right_blocked-actual.json.gz"
+      }
+    },
+    "verified_common_ticks": 6
+  },
+  {
+    "mode": "conventional",
+    "seed": 897101,
+    "variant": "right_open_left_blocked",
+    "gate_x": 1.04,
+    "first": 80,
+    "arms": {
+      "actual": {
+        "goal": true,
+        "collisions": 0,
+        "x": 2.300511378783874,
+        "observed": true,
+        "crossed": true,
+        "first_changed_action": null,
+        "record": "conventional-897101-right_open_left_blocked-actual.json.gz"
+      }
+    },
+    "verified_common_ticks": 6
+  },
+  {
+    "mode": "conventional",
+    "seed": 897102,
+    "variant": "left_open_right_blocked",
+    "gate_x": 1.16,
+    "first": 12,
+    "arms": {
+      "actual": {
+        "goal": true,
+        "collisions": 0,
+        "x": 1.92563634772038,
+        "observed": true,
+        "crossed": true,
+        "first_changed_action": null,
+        "record": "conventional-897102-left_open_right_blocked-actual.json.gz"
+      }
+    },
+    "verified_common_ticks": 12
+  },
+  {
+    "mode": "conventional",
+    "seed": 897102,
+    "variant": "right_open_left_blocked",
+    "gate_x": 1.16,
+    "first": 80,
+    "arms": {
+      "actual": {
+        "goal": true,
+        "collisions": 0,
+        "x": 2.300511378783874,
+        "observed": true,
+        "crossed": true,
+        "first_changed_action": null,
+        "record": "conventional-897102-right_open_left_blocked-actual.json.gz"
+      }
+    },
+    "verified_common_ticks": 12
+  },
+  {
+    "mode": "random_projection",
+    "seed": 897100,
+    "variant": "left_open_right_blocked",
+    "gate_x": 1.1,
+    "first": 8,
+    "arms": {
+      "actual": {
+        "goal": false,
+        "collisions": 0,
+        "x": 0.48997577708628015,
+        "observed": true,
+        "crossed": false,
+        "first_changed_action": null,
+        "record": "random_projection-897100-left_open_right_blocked-actual.json.gz"
+      }
+    },
+    "verified_common_ticks": 8
+  },
+  {
+    "mode": "random_projection",
+    "seed": 897100,
+    "variant": "right_open_left_blocked",
+    "gate_x": 1.1,
+    "first": 80,
+    "arms": {
+      "actual": {
+        "goal": true,
+        "collisions": 0,
+        "x": 2.300511378783874,
+        "observed": true,
+        "crossed": true,
+        "first_changed_action": null,
+        "record": "random_projection-897100-right_open_left_blocked-actual.json.gz"
+      }
+    },
+    "verified_common_ticks": 8
+  },
+  {
+    "mode": "random_projection",
+    "seed": 897101,
+    "variant": "left_open_right_blocked",
+    "gate_x": 1.04,
+    "first": 6,
+    "arms": {
+      "actual": {
+        "goal": true,
+        "collisions": 0,
+        "x": 1.577435531527175,
+        "observed": true,
+        "crossed": true,
+        "first_changed_action": null,
+        "record": "random_projection-897101-left_open_right_blocked-actual.json.gz"
+      }
+    },
+    "verified_common_ticks": 6
+  },
+  {
+    "mode": "random_projection",
+    "seed": 897101,
+    "variant": "right_open_left_blocked",
+    "gate_x": 1.04,
+    "first": 80,
+    "arms": {
+      "actual": {
+        "goal": true,
+        "collisions": 0,
+        "x": 2.300511378783874,
+        "observed": true,
+        "crossed": true,
+        "first_changed_action": null,
+        "record": "random_projection-897101-right_open_left_blocked-actual.json.gz"
+      }
+    },
+    "verified_common_ticks": 6
+  },
+  {
+    "mode": "random_projection",
+    "seed": 897102,
+    "variant": "left_open_right_blocked",
+    "gate_x": 1.16,
+    "first": 12,
+    "arms": {
+      "actual": {
+        "goal": true,
+        "collisions": 0,
+        "x": 1.92563634772038,
+        "observed": true,
+        "crossed": true,
+        "first_changed_action": null,
+        "record": "random_projection-897102-left_open_right_blocked-actual.json.gz"
+      }
+    },
+    "verified_common_ticks": 12
+  },
+  {
+    "mode": "random_projection",
+    "seed": 897102,
+    "variant": "right_open_left_blocked",
+    "gate_x": 1.16,
+    "first": 80,
+    "arms": {
+      "actual": {
+        "goal": true,
+        "collisions": 0,
+        "x": 2.300511378783874,
+        "observed": true,
+        "crossed": true,
+        "first_changed_action": null,
+        "record": "random_projection-897102-right_open_left_blocked-actual.json.gz"
+      }
+    },
+    "verified_common_ticks": 12
+  },
+  {
+    "mode": "naive",
+    "seed": 897100,
+    "variant": "left_open_right_blocked",
+    "gate_x": 1.1,
+    "first": null,
+    "arms": {
+      "actual": {
+        "goal": false,
+        "collisions": 0,
+        "x": 0.3321136499746669,
+        "observed": false,
+        "crossed": false,
+        "first_changed_action": null,
+        "record": "naive-897100-left_open_right_blocked-actual.json.gz"
+      }
+    },
+    "verified_common_ticks": 200
+  },
+  {
+    "mode": "naive",
+    "seed": 897100,
+    "variant": "right_open_left_blocked",
+    "gate_x": 1.1,
+    "first": null,
+    "arms": {
+      "actual": {
+        "goal": false,
+        "collisions": 0,
+        "x": 0.3321136499746669,
+        "observed": false,
+        "crossed": false,
+        "first_changed_action": null,
+        "record": "naive-897100-right_open_left_blocked-actual.json.gz"
+      }
+    },
+    "verified_common_ticks": 200
+  },
+  {
+    "mode": "naive",
+    "seed": 897101,
+    "variant": "left_open_right_blocked",
+    "gate_x": 1.04,
+    "first": null,
+    "arms": {
+      "actual": {
+        "goal": false,
+        "collisions": 0,
+        "x": 0.3321136499746669,
+        "observed": false,
+        "crossed": false,
+        "first_changed_action": null,
+        "record": "naive-897101-left_open_right_blocked-actual.json.gz"
+      }
+    },
+    "verified_common_ticks": 200
+  },
+  {
+    "mode": "naive",
+    "seed": 897101,
+    "variant": "right_open_left_blocked",
+    "gate_x": 1.04,
+    "first": null,
+    "arms": {
+      "actual": {
+        "goal": false,
+        "collisions": 0,
+        "x": 0.3321136499746669,
+        "observed": false,
+        "crossed": false,
+        "first_changed_action": null,
+        "record": "naive-897101-right_open_left_blocked-actual.json.gz"
+      }
+    },
+    "verified_common_ticks": 200
+  },
+  {
+    "mode": "naive",
+    "seed": 897102,
+    "variant": "left_open_right_blocked",
+    "gate_x": 1.16,
+    "first": null,
+    "arms": {
+      "actual": {
+        "goal": false,
+        "collisions": 0,
+        "x": 0.3321136499746669,
+        "observed": false,
+        "crossed": false,
+        "first_changed_action": null,
+        "record": "naive-897102-left_open_right_blocked-actual.json.gz"
+      }
+    },
+    "verified_common_ticks": 200
+  },
+  {
+    "mode": "naive",
+    "seed": 897102,
+    "variant": "right_open_left_blocked",
+    "gate_x": 1.16,
+    "first": null,
+    "arms": {
+      "actual": {
+        "goal": false,
+        "collisions": 0,
+        "x": 0.3321136499746669,
+        "observed": false,
+        "crossed": false,
+        "first_changed_action": null,
+        "record": "naive-897102-right_open_left_blocked-actual.json.gz"
+      }
+    },
+    "verified_common_ticks": 200
+  },
+  {
+    "mode": "no_neural",
+    "seed": 897100,
+    "variant": "left_open_right_blocked",
+    "gate_x": 1.1,
+    "first": 8,
+    "arms": {
+      "actual": {
+        "goal": true,
+        "collisions": 0,
+        "x": 1.7469645542631926,
+        "observed": true,
+        "crossed": true,
+        "first_changed_action": null,
+        "record": "no_neural-897100-left_open_right_blocked-actual.json.gz"
+      }
+    },
+    "verified_common_ticks": 8
+  },
+  {
+    "mode": "no_neural",
+    "seed": 897100,
+    "variant": "right_open_left_blocked",
+    "gate_x": 1.1,
+    "first": 80,
+    "arms": {
+      "actual": {
+        "goal": true,
+        "collisions": 0,
+        "x": 2.300511378783874,
+        "observed": true,
+        "crossed": true,
+        "first_changed_action": null,
+        "record": "no_neural-897100-right_open_left_blocked-actual.json.gz"
+      }
+    },
+    "verified_common_ticks": 8
+  },
+  {
+    "mode": "no_neural",
+    "seed": 897101,
+    "variant": "left_open_right_blocked",
+    "gate_x": 1.04,
+    "first": 6,
+    "arms": {
+      "actual": {
+        "goal": true,
+        "collisions": 0,
+        "x": 1.6593273102453894,
+        "observed": true,
+        "crossed": true,
+        "first_changed_action": null,
+        "record": "no_neural-897101-left_open_right_blocked-actual.json.gz"
+      }
+    },
+    "verified_common_ticks": 6
+  },
+  {
+    "mode": "no_neural",
+    "seed": 897101,
+    "variant": "right_open_left_blocked",
+    "gate_x": 1.04,
+    "first": 80,
+    "arms": {
+      "actual": {
+        "goal": true,
+        "collisions": 0,
+        "x": 2.300511378783874,
+        "observed": true,
+        "crossed": true,
+        "first_changed_action": null,
+        "record": "no_neural-897101-right_open_left_blocked-actual.json.gz"
+      }
+    },
+    "verified_common_ticks": 6
+  },
+  {
+    "mode": "no_neural",
+    "seed": 897102,
+    "variant": "left_open_right_blocked",
+    "gate_x": 1.16,
+    "first": 12,
+    "arms": {
+      "actual": {
+        "goal": true,
+        "collisions": 0,
+        "x": 1.92563634772038,
+        "observed": true,
+        "crossed": true,
+        "first_changed_action": null,
+        "record": "no_neural-897102-left_open_right_blocked-actual.json.gz"
+      }
+    },
+    "verified_common_ticks": 12
+  },
+  {
+    "mode": "no_neural",
+    "seed": 897102,
+    "variant": "right_open_left_blocked",
+    "gate_x": 1.16,
+    "first": 80,
+    "arms": {
+      "actual": {
+        "goal": true,
+        "collisions": 0,
+        "x": 2.300511378783874,
+        "observed": true,
+        "crossed": true,
+        "first_changed_action": null,
+        "record": "no_neural-897102-right_open_left_blocked-actual.json.gz"
+      }
+    },
+    "verified_common_ticks": 12
+  }
+]

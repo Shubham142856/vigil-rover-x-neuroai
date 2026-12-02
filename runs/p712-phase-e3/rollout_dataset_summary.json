@@ -1,0 +1,11 @@
+{
+  "train_rows": 2557,
+  "val_rows": 833,
+  "train_pos_risk": 20,
+  "val_pos_risk": 5,
+  "train_mean_gain": 0.0612,
+  "val_mean_gain": 0.0662,
+  "unique_train_pairs": 18,
+  "unique_val_pairs": 6,
+  "pair_leakage_overlap": 0
+}

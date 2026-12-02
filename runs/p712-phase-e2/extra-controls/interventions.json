@@ -1,0 +1,230 @@
+[
+  {
+    "mode": "matched_ig",
+    "seed": 897100,
+    "variant": "left_open_right_blocked",
+    "gate_x": 1.1,
+    "first": null,
+    "arms": {
+      "actual": {
+        "goal": false,
+        "collisions": 0,
+        "x": 0.30410663350822664,
+        "observed": false,
+        "crossed": false,
+        "first_changed_action": null,
+        "record": "matched_ig-897100-left_open_right_blocked-actual.json.gz"
+      }
+    },
+    "verified_common_ticks": 22
+  },
+  {
+    "mode": "matched_ig",
+    "seed": 897100,
+    "variant": "right_open_left_blocked",
+    "gate_x": 1.1,
+    "first": 22,
+    "arms": {
+      "actual": {
+        "goal": false,
+        "collisions": 0,
+        "x": 0.30410663350822664,
+        "observed": true,
+        "crossed": false,
+        "first_changed_action": null,
+        "record": "matched_ig-897100-right_open_left_blocked-actual.json.gz"
+      }
+    },
+    "verified_common_ticks": 22
+  },
+  {
+    "mode": "matched_ig",
+    "seed": 897101,
+    "variant": "left_open_right_blocked",
+    "gate_x": 1.04,
+    "first": null,
+    "arms": {
+      "actual": {
+        "goal": false,
+        "collisions": 0,
+        "x": 0.30410663350822664,
+        "observed": false,
+        "crossed": false,
+        "first_changed_action": null,
+        "record": "matched_ig-897101-left_open_right_blocked-actual.json.gz"
+      }
+    },
+    "verified_common_ticks": 20
+  },
+  {
+    "mode": "matched_ig",
+    "seed": 897101,
+    "variant": "right_open_left_blocked",
+    "gate_x": 1.04,
+    "first": 20,
+    "arms": {
+      "actual": {
+        "goal": false,
+        "collisions": 0,
+        "x": 0.30410663350822664,
+        "observed": true,
+        "crossed": false,
+        "first_changed_action": null,
+        "record": "matched_ig-897101-right_open_left_blocked-actual.json.gz"
+      }
+    },
+    "verified_common_ticks": 20
+  },
+  {
+    "mode": "matched_ig",
+    "seed": 897102,
+    "variant": "left_open_right_blocked",
+    "gate_x": 1.16,
+    "first": null,
+    "arms": {
+      "actual": {
+        "goal": false,
+        "collisions": 0,
+        "x": 0.30410663350822664,
+        "observed": false,
+        "crossed": false,
+        "first_changed_action": null,
+        "record": "matched_ig-897102-left_open_right_blocked-actual.json.gz"
+      }
+    },
+    "verified_common_ticks": 24
+  },
+  {
+    "mode": "matched_ig",
+    "seed": 897102,
+    "variant": "right_open_left_blocked",
+    "gate_x": 1.16,
+    "first": 24,
+    "arms": {
+      "actual": {
+        "goal": false,
+        "collisions": 0,
+        "x": 0.30410663350822664,
+        "observed": true,
+        "crossed": false,
+        "first_changed_action": null,
+        "record": "matched_ig-897102-right_open_left_blocked-actual.json.gz"
+      }
+    },
+    "verified_common_ticks": 24
+  },
+  {
+    "mode": "random_encoder",
+    "seed": 897100,
+    "variant": "left_open_right_blocked",
+    "gate_x": 1.1,
+    "first": null,
+    "arms": {
+      "actual": {
+        "goal": false,
+        "collisions": 0,
+        "x": 0.3283765576182892,
+        "observed": false,
+        "crossed": false,
+        "first_changed_action": null,
+        "record": "random_encoder-897100-left_open_right_blocked-actual.json.gz"
+      }
+    },
+    "verified_common_ticks": 8
+  },
+  {
+    "mode": "random_encoder",
+    "seed": 897100,
+    "variant": "right_open_left_blocked",
+    "gate_x": 1.1,
+    "first": 8,
+    "arms": {
+      "actual": {
+        "goal": false,
+        "collisions": 0,
+        "x": 0.32796667610087515,
+        "observed": true,
+        "crossed": false,
+        "first_changed_action": null,
+        "record": "random_encoder-897100-right_open_left_blocked-actual.json.gz"
+      }
+    },
+    "verified_common_ticks": 8
+  },
+  {
+    "mode": "random_encoder",
+    "seed": 897101,
+    "variant": "left_open_right_blocked",
+    "gate_x": 1.04,
+    "first": null,
+    "arms": {
+      "actual": {
+        "goal": false,
+        "collisions": 0,
+        "x": 0.3283765576182892,
+        "observed": false,
+        "crossed": false,
+        "first_changed_action": null,
+        "record": "random_encoder-897101-left_open_right_blocked-actual.json.gz"
+      }
+    },
+    "verified_common_ticks": 6
+  },
+  {
+    "mode": "random_encoder",
+    "seed": 897101,
+    "variant": "right_open_left_blocked",
+    "gate_x": 1.04,
+    "first": 6,
+    "arms": {
+      "actual": {
+        "goal": false,
+        "collisions": 0,
+        "x": 0.4547740144835768,
+        "observed": true,
+        "crossed": false,
+        "first_changed_action": null,
+        "record": "random_encoder-897101-right_open_left_blocked-actual.json.gz"
+      }
+    },
+    "verified_common_ticks": 6
+  },
+  {
+    "mode": "random_encoder",
+    "seed": 897102,
+    "variant": "left_open_right_blocked",
+    "gate_x": 1.16,
+    "first": null,
+    "arms": {
+      "actual": {
+        "goal": false,
+        "collisions": 0,
+        "x": 0.3283765576182892,
+        "observed": false,
+        "crossed": false,
+        "first_changed_action": null,
+        "record": "random_encoder-897102-left_open_right_blocked-actual.json.gz"
+      }
+    },
+    "verified_common_ticks": 14
+  },
+  {
+    "mode": "random_encoder",
+    "seed": 897102,
+    "variant": "right_open_left_blocked",
+    "gate_x": 1.16,
+    "first": 14,
+    "arms": {
+      "actual": {
+        "goal": false,
+        "collisions": 0,
+        "x": 0.40237101369353834,
+        "observed": true,
+        "crossed": false,
+        "first_changed_action": null,
+        "record": "random_encoder-897102-right_open_left_blocked-actual.json.gz"
+      }
+    },
+    "verified_common_ticks": 14
+  }
+]

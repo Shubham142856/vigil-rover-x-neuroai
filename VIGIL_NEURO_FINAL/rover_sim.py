@@ -53,13 +53,16 @@ class RoverSim:
         rays=pb.rayTestBatch([tip(.101,k) for k in (.07,-.07)],[tip(.20,k) for k in (.07,-.07)],physicsClientId=self.client)
         return tuple(r[0] in self.solids for r in rays)
 
-    def render(self):
+    def camera_image(self):
         (x,y,_),yaw=self.pose()
         c,s=math.cos(yaw),math.sin(yaw)
         eye=[x+.09*c,y+.09*s,.14]
         view=pb.computeViewMatrix(eye,[eye[0]+c,eye[1]+s,.10],[0,0,1])
         proj=pb.computeProjectionMatrixFOV(66,128/96,.015,8)
-        rgba=pb.getCameraImage(128,96,view,proj,renderer=pb.ER_TINY_RENDERER,physicsClientId=self.client)[2]
+        return pb.getCameraImage(128,96,view,proj,renderer=pb.ER_TINY_RENDERER,physicsClientId=self.client)
+
+    def render(self):
+        rgba=self.camera_image()[2]
         return (np.asarray(rgba).reshape(96,128,4)[:,:,:3]*self.tint).astype(np.uint8)
 
     def update_camera(self):

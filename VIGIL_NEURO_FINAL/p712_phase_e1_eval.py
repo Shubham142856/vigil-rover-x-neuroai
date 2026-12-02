@@ -72,7 +72,7 @@ def discriminative_gate_manifest() -> List[dict]:
         rows.append({
             "scenario": "ambiguous_flank_gate", "backend": "gate",
             "variant": "right_open_left_blocked", "hidden_side": 1,
-            "horizon": 200, "seed": s + 10,
+            "horizon": 200, "seed": s,
         })
     return rows
 
@@ -185,6 +185,7 @@ def run_e1_episode(
     rec_pred: Optional[PortableRecoverabilityPredictor] = None,
     deadline_ms: Optional[float] = None,
     measure_timing: bool = False,
+    experiment=None,
 ) -> dict:
     if ens is None:
         ens = _WORKER["ens"]
@@ -277,10 +278,26 @@ def run_e1_episode(
     latencies_ms: List[float] = []
     rng = np.random.default_rng(seed + 1337)
 
-    with _spawn_sim(spec) as sim:
-        for t in range(horizon):
+    from contextlib import nullcontext
+    with (nullcontext(experiment.sim) if experiment is not None else _spawn_sim(spec)) as sim:
+        start_tick = 0
+        if experiment is not None and experiment.checkpoint is not None:
+            start_tick, state = experiment.restore()
+            (base, ctx, p711, vis, sb1, sb2, mon, occ, tracker, buf, prev, last_cap, vo, lstate,
+             emb_cache, seq_vec_cache, acts, abstained, outage_steps, w_events, prev_w, u0, u1,
+             revealed, min_y, max_y, a_rec_ticks, rng) = state
+        for t in range(start_tick, horizon):
             t0 = perf_counter() if measure_timing else 0.0
             obs = sim.observe()
+            trace = {} if experiment is not None else None
+            if experiment is not None:
+                if experiment.prepare(t, obs):
+                    experiment.save(t, (base, ctx, p711, vis, sb1, sb2, mon, occ, tracker, buf, prev,
+                        last_cap, vo, lstate, emb_cache, seq_vec_cache, acts, abstained, outage_steps,
+                        w_events, prev_w, u0, u1, revealed, min_y, max_y, a_rec_ticks, rng))
+                obs = experiment.deliver(t, obs)
+                ctx.generic_recovery = experiment.generic
+                ctx.utility_mode = experiment.utility_mode
             irep = mon.step(obs, imu_enabled=imu_enabled)
             if not irep.camera_healthy:
                 outage_steps += 1
@@ -330,6 +347,8 @@ def run_e1_episode(
                 )
             else:
                 def _ms(evaluated):
+                    if experiment is not None and experiment.no_neural:
+                        return {}
                     embs = ens.encode_once(buf)
                     emb_cache["mean"] = np.mean(np.stack(embs, axis=0), axis=0).astype(np.float32)
                     m_vecs = _encode_seqs_cached([tuple(sq) for _nm, sq, _r in evaluated])
@@ -344,7 +363,7 @@ def run_e1_episode(
                     act, reason = ctx.step(
                         obs, occ, s2, irep, vo, prev_action=prev, ipm_out=ipm,
                         maneuver_scorer=_ms, emb_provider=lambda: emb_cache["mean"], seq_encoder=_encode_seqs_cached,
-                        deadline_ms=deadline_ms,
+                        deadline_ms=deadline_ms, trace_out=trace,
                     )
                     if p711 is not None and ("emergency" in reason or "looming" in reason):
                         ap, rp = p711.step(obs, occ, s2, irep, vo, prev_action=prev, ipm_out=ipm)
@@ -356,6 +375,8 @@ def run_e1_episode(
             if measure_timing:
                 latencies_ms.append((perf_counter() - t0) * 1000.0)
 
+            if experiment is not None:
+                experiment.record(t, obs, act, reason, trace, vo, occ, s2, irep)
             mon.record_action(act, not irep.camera_healthy)
             acts.append(act)
             if "abstain" in reason:
@@ -379,8 +400,9 @@ def run_e1_episode(
         "seed": seed,
         "variant": spec.get("variant", "default"),
         "horizon": horizon,
-        "observed_reveal": bool(revealed or (x_m >= 0.78 and body_col == 0)),
-        "decision_flipped": flipped_flank,
+        "geometric_line_of_sight": bool(revealed),
+        "observed_reveal": experiment.acquired if experiment is not None else None,
+        "flank_crossed": flipped_flank,
         "a_rec_frac": round(float(a_rec_ticks) / max(horizon, 1), 4),
         "delta_u_roi": float((u0 or 0.0) - u1),
         "p95_latency_ms": float(np.percentile(latencies_ms, 95)) if latencies_ms else 0.0,
@@ -408,14 +430,20 @@ def summarize_rows(rows: List[dict], ref_rows: Optional[List[dict]] = None) -> d
             "collision_episodes": sum(1 for r in sub if r["body_collisions"] > 0),
             "total_body_collision_events": sum(int(r["body_collisions"]) for r in sub),
             "mean_x_m": round(float(np.mean([r["x_m"] for r in sub])), 4),
-            "reveal_count": sum(1 for r in sub if r["observed_reveal"]),
-            "flip_count": sum(1 for r in sub if r["decision_flipped"]),
+            "reveal_count": sum(bool(r["observed_reveal"]) for r in sub) if all(r["observed_reveal"] is not None for r in sub) else None,
+            "flank_crossing_count": sum(1 for r in sub if r["flank_crossed"]),
             "mean_a_rec_frac": round(float(np.mean([r["a_rec_frac"] for r in sub])), 4),
         }
     paired = None
     if ref_rows is not None:
         g = l = t = 0
-        for r, b in zip(rows, ref_rows):
+        def identity(r):
+            return r["scenario"], r["seed"], r.get("variant")
+        references = {identity(r): r for r in ref_rows}
+        if len(references) != len(ref_rows) or len(rows) != len(references) or {identity(r) for r in rows} != references.keys():
+            raise ValueError("Controller panels have missing or duplicate episode identities")
+        for r in rows:
+            b = references[identity(r)]
             if r["collision_free_goal_completion"] and not b["collision_free_goal_completion"]:
                 g += 1
             elif b["collision_free_goal_completion"] and not r["collision_free_goal_completion"]:
@@ -430,8 +458,8 @@ def summarize_rows(rows: List[dict], ref_rows: Optional[List[dict]] = None) -> d
             "collision_episodes": col_eps,
             "total_body_collision_events": col_events,
             "mean_x_m": round(float(np.mean([r["x_m"] for r in rows])), 4) if n else 0.0,
-            "reveal_count": sum(1 for r in rows if r["observed_reveal"]),
-            "decision_flip_count": sum(1 for r in rows if r["decision_flipped"]),
+            "reveal_count": sum(bool(r["observed_reveal"]) for r in rows) if all(r["observed_reveal"] is not None for r in rows) else None,
+            "flank_crossing_count": sum(1 for r in rows if r["flank_crossed"]),
             "mean_a_rec_frac": round(float(np.mean([r["a_rec_frac"] for r in rows])), 4) if n else 0.0,
             "mean_delta_u_roi": round(float(np.mean([r["delta_u_roi"] for r in rows])), 4) if n else 0.0,
             "paired_vs_A": paired,
@@ -479,7 +507,7 @@ def run_1760_serial_timing_e1(ens: PortableManeuverEnsemble, rec_pred: PortableR
 
 def main() -> None:
     t0 = perf_counter()
-    out_dir = ROOT / "runs" / "p712-phase-e1"
+    out_dir = ROOT / "runs" / "p712-phase-e2" / "recomputed-e1"
     out_dir.mkdir(parents=True, exist_ok=True)
     wd = str(ROOT / "runs" / "p712-phase-d" / "weights_cond_D.npz")
     we = str(ROOT / "runs" / "p712-phase-e" / "weights_phase_e_rec.npz")

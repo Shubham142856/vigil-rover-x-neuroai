@@ -1,0 +1,33 @@
+{
+  "counts": {
+    "train_e3": 36,
+    "val_e3": 12,
+    "confirm_e3": 30
+  },
+  "families": [
+    "variable_baffle_gate",
+    "alcove_junction",
+    "moving_occluded_hazard"
+  ],
+  "train_e3_equivalence": {
+    "checked_pairs": 18,
+    "max_pixel_diff": 0,
+    "max_scalar_diff": 0.0,
+    "strict_indistinguishable": true,
+    "bad_pairs": []
+  },
+  "val_e3_equivalence": {
+    "checked_pairs": 6,
+    "max_pixel_diff": 0,
+    "max_scalar_diff": 0.0,
+    "strict_indistinguishable": true,
+    "bad_pairs": []
+  },
+  "confirm_e3_equivalence": {
+    "checked_pairs": 15,
+    "max_pixel_diff": 0,
+    "max_scalar_diff": 0.0,
+    "strict_indistinguishable": true,
+    "bad_pairs": []
+  }
+}

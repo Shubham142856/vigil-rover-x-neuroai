@@ -1,0 +1,116 @@
+[
+  {
+    "mode": "passive_geometry",
+    "seed": 897100,
+    "variant": "left_open_right_blocked",
+    "gate_x": 1.1,
+    "first": null,
+    "arms": {
+      "actual": {
+        "goal": false,
+        "collisions": 0,
+        "x": 0.30410663350822664,
+        "observed": false,
+        "crossed": false,
+        "first_changed_action": null,
+        "record": "passive_geometry-897100-left_open_right_blocked-actual.json.gz"
+      }
+    },
+    "verified_common_ticks": 22
+  },
+  {
+    "mode": "passive_geometry",
+    "seed": 897100,
+    "variant": "right_open_left_blocked",
+    "gate_x": 1.1,
+    "first": 22,
+    "arms": {
+      "actual": {
+        "goal": false,
+        "collisions": 0,
+        "x": 0.30410663350822664,
+        "observed": true,
+        "crossed": false,
+        "first_changed_action": null,
+        "record": "passive_geometry-897100-right_open_left_blocked-actual.json.gz"
+      }
+    },
+    "verified_common_ticks": 22
+  },
+  {
+    "mode": "passive_geometry",
+    "seed": 897101,
+    "variant": "left_open_right_blocked",
+    "gate_x": 1.04,
+    "first": null,
+    "arms": {
+      "actual": {
+        "goal": false,
+        "collisions": 0,
+        "x": 0.30410663350822664,
+        "observed": false,
+        "crossed": false,
+        "first_changed_action": null,
+        "record": "passive_geometry-897101-left_open_right_blocked-actual.json.gz"
+      }
+    },
+    "verified_common_ticks": 20
+  },
+  {
+    "mode": "passive_geometry",
+    "seed": 897101,
+    "variant": "right_open_left_blocked",
+    "gate_x": 1.04,
+    "first": 20,
+    "arms": {
+      "actual": {
+        "goal": false,
+        "collisions": 0,
+        "x": 0.30410663350822664,
+        "observed": true,
+        "crossed": false,
+        "first_changed_action": null,
+        "record": "passive_geometry-897101-right_open_left_blocked-actual.json.gz"
+      }
+    },
+    "verified_common_ticks": 20
+  },
+  {
+    "mode": "passive_geometry",
+    "seed": 897102,
+    "variant": "left_open_right_blocked",
+    "gate_x": 1.16,
+    "first": null,
+    "arms": {
+      "actual": {
+        "goal": false,
+        "collisions": 0,
+        "x": 0.30410663350822664,
+        "observed": false,
+        "crossed": false,
+        "first_changed_action": null,
+        "record": "passive_geometry-897102-left_open_right_blocked-actual.json.gz"
+      }
+    },
+    "verified_common_ticks": 24
+  },
+  {
+    "mode": "passive_geometry",
+    "seed": 897102,
+    "variant": "right_open_left_blocked",
+    "gate_x": 1.16,
+    "first": 24,
+    "arms": {
+      "actual": {
+        "goal": false,
+        "collisions": 0,
+        "x": 0.30410663350822664,
+        "observed": true,
+        "crossed": false,
+        "first_changed_action": null,
+        "record": "passive_geometry-897102-right_open_left_blocked-actual.json.gz"
+      }
+    },
+    "verified_common_ticks": 24
+  }
+]

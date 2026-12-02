@@ -1,0 +1,40 @@
+{
+  "cuda_available": true,
+  "device_name": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "elapsed_s": 18.24,
+  "models": [
+    {
+      "mode": "E_learned_relational",
+      "device": "cuda",
+      "val_loss": 0.21649,
+      "val_risk_ap": 0.1623,
+      "val_prog_pearson": 0.9151,
+      "val_gain_pearson": 0.4961,
+      "val_util_pearson": 0.7794,
+      "mirror_mean_abs_diff_util": 0.01311,
+      "mirror_mean_abs_diff_risk": 0.00591
+    },
+    {
+      "mode": "F_control_conventional",
+      "device": "cuda",
+      "val_loss": 0.22596,
+      "val_risk_ap": 0.1641,
+      "val_prog_pearson": 0.8946,
+      "val_gain_pearson": 0.4996,
+      "val_util_pearson": 0.7858,
+      "mirror_mean_abs_diff_util": 0.00776,
+      "mirror_mean_abs_diff_risk": 0.00152
+    },
+    {
+      "mode": "F_control_random_enc",
+      "device": "cuda",
+      "val_loss": 0.21403,
+      "val_risk_ap": 0.2827,
+      "val_prog_pearson": 0.8716,
+      "val_gain_pearson": 0.5292,
+      "val_util_pearson": 0.7481,
+      "mirror_mean_abs_diff_util": 0.02797,
+      "mirror_mean_abs_diff_risk": 0.00653
+    }
+  ]
+}
