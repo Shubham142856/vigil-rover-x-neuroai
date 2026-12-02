@@ -1,0 +1,213 @@
+{
+  "summary": {
+    "P710_sensor_only": {
+      "warehouse_forklift_cross": {
+        "goals": 3,
+        "episodes": 12,
+        "collisions": 9,
+        "stalls": 0,
+        "mean_x_m": 1.0108,
+        "paired_vs_p710_gains": 0,
+        "paired_vs_p710_losses": 0
+      },
+      "looming_post": {
+        "goals": 0,
+        "episodes": 12,
+        "collisions": 0,
+        "stalls": 0,
+        "mean_x_m": 0.7489,
+        "paired_vs_p710_gains": 0,
+        "paired_vs_p710_losses": 0
+      },
+      "seed_871068": {
+        "goal": true,
+        "body_collisions": 0,
+        "first_collision_tick": null,
+        "x_m": 1.5206
+      }
+    },
+    "P711_sensor_only": {
+      "warehouse_forklift_cross": {
+        "goals": 6,
+        "episodes": 12,
+        "collisions": 6,
+        "stalls": 0,
+        "mean_x_m": 1.1105,
+        "paired_vs_p710_gains": 5,
+        "paired_vs_p710_losses": 2
+      },
+      "looming_post": {
+        "goals": 0,
+        "episodes": 12,
+        "collisions": 0,
+        "stalls": 0,
+        "mean_x_m": 0.7209,
+        "paired_vs_p710_gains": 0,
+        "paired_vs_p710_losses": 0
+      },
+      "seed_871068": {
+        "goal": true,
+        "body_collisions": 0,
+        "first_collision_tick": null,
+        "x_m": 0.8925
+      }
+    },
+    "R1_sym_excess_orig": {
+      "warehouse_forklift_cross": {
+        "goals": 8,
+        "episodes": 12,
+        "collisions": 4,
+        "stalls": 0,
+        "mean_x_m": 1.0859,
+        "paired_vs_p710_gains": 7,
+        "paired_vs_p710_losses": 2
+      },
+      "looming_post": {
+        "goals": 2,
+        "episodes": 12,
+        "collisions": 0,
+        "stalls": 0,
+        "mean_x_m": 0.7864,
+        "paired_vs_p710_gains": 2,
+        "paired_vs_p710_losses": 0
+      },
+      "seed_871068": {
+        "goal": false,
+        "body_collisions": 1,
+        "first_collision_tick": 116,
+        "x_m": 0.8269
+      }
+    },
+    "R1_sym_excess_repair": {
+      "warehouse_forklift_cross": {
+        "goals": 7,
+        "episodes": 12,
+        "collisions": 5,
+        "stalls": 0,
+        "mean_x_m": 1.0841,
+        "paired_vs_p710_gains": 4,
+        "paired_vs_p710_losses": 0
+      },
+      "looming_post": {
+        "goals": 1,
+        "episodes": 12,
+        "collisions": 0,
+        "stalls": 0,
+        "mean_x_m": 0.7774,
+        "paired_vs_p710_gains": 1,
+        "paired_vs_p710_losses": 0
+      },
+      "seed_871068": {
+        "goal": true,
+        "body_collisions": 0,
+        "first_collision_tick": null,
+        "x_m": 1.3144
+      }
+    },
+    "R1_p711_sym_excess_repair": {
+      "warehouse_forklift_cross": {
+        "goals": 3,
+        "episodes": 12,
+        "collisions": 9,
+        "stalls": 0,
+        "mean_x_m": 1.0349,
+        "paired_vs_p710_gains": 3,
+        "paired_vs_p710_losses": 3
+      },
+      "looming_post": {
+        "goals": 1,
+        "episodes": 12,
+        "collisions": 0,
+        "stalls": 0,
+        "mean_x_m": 0.7475,
+        "paired_vs_p710_gains": 1,
+        "paired_vs_p710_losses": 0
+      },
+      "seed_871068": {
+        "goal": false,
+        "body_collisions": 1,
+        "first_collision_tick": 102,
+        "x_m": 1.3561
+      }
+    },
+    "R2_replan4_repair": {
+      "warehouse_forklift_cross": {
+        "goals": 0,
+        "episodes": 12,
+        "collisions": 12,
+        "stalls": 0,
+        "mean_x_m": 0.8098,
+        "paired_vs_p710_gains": 0,
+        "paired_vs_p710_losses": 3
+      },
+      "looming_post": {
+        "goals": 0,
+        "episodes": 12,
+        "collisions": 0,
+        "stalls": 0,
+        "mean_x_m": 0.7827,
+        "paired_vs_p710_gains": 0,
+        "paired_vs_p710_losses": 0
+      },
+      "seed_871068": {
+        "goal": false,
+        "body_collisions": 1,
+        "first_collision_tick": 115,
+        "x_m": 0.7438
+      }
+    },
+    "R3_prog_info_orig": {
+      "warehouse_forklift_cross": {
+        "goals": 10,
+        "episodes": 12,
+        "collisions": 2,
+        "stalls": 0,
+        "mean_x_m": 1.0805,
+        "paired_vs_p710_gains": 8,
+        "paired_vs_p710_losses": 1
+      },
+      "looming_post": {
+        "goals": 2,
+        "episodes": 12,
+        "collisions": 0,
+        "stalls": 0,
+        "mean_x_m": 0.7864,
+        "paired_vs_p710_gains": 2,
+        "paired_vs_p710_losses": 0
+      },
+      "seed_871068": {
+        "goal": false,
+        "body_collisions": 1,
+        "first_collision_tick": 116,
+        "x_m": 0.8269
+      }
+    },
+    "R3_prog_info_repair": {
+      "warehouse_forklift_cross": {
+        "goals": 7,
+        "episodes": 12,
+        "collisions": 5,
+        "stalls": 0,
+        "mean_x_m": 1.0829,
+        "paired_vs_p710_gains": 4,
+        "paired_vs_p710_losses": 0
+      },
+      "looming_post": {
+        "goals": 1,
+        "episodes": 12,
+        "collisions": 0,
+        "stalls": 0,
+        "mean_x_m": 0.7738,
+        "paired_vs_p710_gains": 1,
+        "paired_vs_p710_losses": 0
+      },
+      "seed_871068": {
+        "goal": false,
+        "body_collisions": 1,
+        "first_collision_tick": 117,
+        "x_m": 0.9324
+      }
+    }
+  },
+  "elapsed_s": 56.344
+}

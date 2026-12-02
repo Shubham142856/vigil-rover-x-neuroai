@@ -1,0 +1,844 @@
+{
+  "unseen_calibration_failure": {
+    "scenario": "warehouse_forklift_cross",
+    "seed": 871068,
+    "sensor_only_first_collision_tick": null,
+    "sensor_only_final_x_m": 1.5049,
+    "p712_first_collision_tick": 108,
+    "p712_final_x_m": 1.1637,
+    "divergence_window_ticks_24_30": [
+      {
+        "tick": 24,
+        "x_m": 0.2679,
+        "y_m": 0.001,
+        "body_contact_events": 0,
+        "action": "forward",
+        "reason": "p7_1:persist(s_left_8_f13_right6_f8)",
+        "r_prot": {
+          "forward": 0.0844,
+          "slow": 0.0051,
+          "brake": 0.0001,
+          "left": 0.0059,
+          "right": 0.0042
+        },
+        "cf_protected_contacts": null
+      },
+      {
+        "tick": 25,
+        "x_m": 0.2811,
+        "y_m": 0.0061,
+        "body_contact_events": 0,
+        "action": "forward",
+        "reason": "p7_1:persist(s_left_8_f13_right6_f8)",
+        "r_prot": {
+          "forward": 0.1041,
+          "slow": 0.0029,
+          "brake": 0.0001,
+          "left": 0.0029,
+          "right": 0.0026
+        },
+        "cf_protected_contacts": {
+          "forward": false,
+          "slow": false,
+          "brake": false,
+          "left": false,
+          "right": false
+        }
+      },
+      {
+        "tick": 26,
+        "x_m": 0.296,
+        "y_m": 0.012,
+        "body_contact_events": 0,
+        "action": "right",
+        "reason": "p7_1:lattice(cautious_right_6_slow8,J=0.213,bio_term_ok)",
+        "r_prot": {
+          "forward": 0.3411,
+          "slow": 0.0239,
+          "brake": 0.0015,
+          "left": 0.0078,
+          "right": 0.0127
+        },
+        "cf_protected_contacts": {
+          "forward": false,
+          "slow": false,
+          "brake": false,
+          "left": false,
+          "right": false
+        }
+      },
+      {
+        "tick": 27,
+        "x_m": 0.3024,
+        "y_m": 0.0143,
+        "body_contact_events": 0,
+        "action": "right",
+        "reason": "p7_1:persist(cautious_right_6_slow8)",
+        "r_prot": {
+          "forward": 0.4524,
+          "slow": 0.0441,
+          "brake": 0.0014,
+          "left": 0.0128,
+          "right": 0.014
+        },
+        "cf_protected_contacts": null
+      },
+      {
+        "tick": 28,
+        "x_m": 0.3051,
+        "y_m": 0.0152,
+        "body_contact_events": 0,
+        "action": "right",
+        "reason": "p7_1:persist(cautious_right_6_slow8)",
+        "r_prot": {
+          "forward": 0.3177,
+          "slow": 0.0212,
+          "brake": 0.0014,
+          "left": 0.0072,
+          "right": 0.0071
+        },
+        "cf_protected_contacts": null
+      },
+      {
+        "tick": 29,
+        "x_m": 0.3063,
+        "y_m": 0.0155,
+        "body_contact_events": 0,
+        "action": "right",
+        "reason": "p7_1:persist(cautious_right_6_slow8)",
+        "r_prot": {
+          "forward": 0.276,
+          "slow": 0.0148,
+          "brake": 0.0004,
+          "left": 0.0073,
+          "right": 0.0048
+        },
+        "cf_protected_contacts": null
+      },
+      {
+        "tick": 30,
+        "x_m": 0.3068,
+        "y_m": 0.0157,
+        "body_contact_events": 0,
+        "action": "right",
+        "reason": "p7_1:persist(cautious_right_6_slow8)",
+        "r_prot": {
+          "forward": 0.2557,
+          "slow": 0.0154,
+          "brake": 0.0004,
+          "left": 0.0042,
+          "right": 0.0061
+        },
+        "cf_protected_contacts": null
+      }
+    ],
+    "pre_collision_window": [
+      {
+        "tick": 93,
+        "x_m": 0.8384,
+        "y_m": 0.092,
+        "body_contact_events": 0,
+        "action": "forward",
+        "reason": "p7_1:lattice(fwd_30,J=0.705,bio_term_ok)",
+        "r_prot": {
+          "forward": 0.278,
+          "slow": 0.2434,
+          "brake": 0.1323,
+          "left": 0.2291,
+          "right": 0.2551
+        },
+        "cf_protected_contacts": null
+      },
+      {
+        "tick": 94,
+        "x_m": 0.8556,
+        "y_m": 0.0911,
+        "body_contact_events": 0,
+        "action": "forward",
+        "reason": "p7_1:persist(fwd_30)",
+        "r_prot": {
+          "forward": 0.2612,
+          "slow": 0.272,
+          "brake": 0.1855,
+          "left": 0.2656,
+          "right": 0.2928
+        },
+        "cf_protected_contacts": null
+      },
+      {
+        "tick": 95,
+        "x_m": 0.8658,
+        "y_m": 0.0833,
+        "body_contact_events": 0,
+        "action": "forward",
+        "reason": "p7_1:persist(fwd_30)",
+        "r_prot": {
+          "forward": 0.3244,
+          "slow": 0.3539,
+          "brake": 0.2793,
+          "left": 0.3396,
+          "right": 0.3991
+        },
+        "cf_protected_contacts": null
+      },
+      {
+        "tick": 96,
+        "x_m": 0.876,
+        "y_m": 0.0749,
+        "body_contact_events": 0,
+        "action": "forward",
+        "reason": "p7_1:persist(fwd_30)",
+        "r_prot": {
+          "forward": 0.3189,
+          "slow": 0.3743,
+          "brake": 0.3037,
+          "left": 0.3696,
+          "right": 0.4439
+        },
+        "cf_protected_contacts": null
+      },
+      {
+        "tick": 97,
+        "x_m": 0.8867,
+        "y_m": 0.0663,
+        "body_contact_events": 0,
+        "action": "forward",
+        "reason": "p7_1:persist(fwd_30)",
+        "r_prot": {
+          "forward": 0.3017,
+          "slow": 0.3443,
+          "brake": 0.2855,
+          "left": 0.3385,
+          "right": 0.3886
+        },
+        "cf_protected_contacts": null
+      },
+      {
+        "tick": 98,
+        "x_m": 0.898,
+        "y_m": 0.0578,
+        "body_contact_events": 0,
+        "action": "forward",
+        "reason": "p7_1:persist(fwd_30)",
+        "r_prot": {
+          "forward": 0.134,
+          "slow": 0.0988,
+          "brake": 0.0279,
+          "left": 0.0913,
+          "right": 0.0903
+        },
+        "cf_protected_contacts": null
+      },
+      {
+        "tick": 99,
+        "x_m": 0.9097,
+        "y_m": 0.0489,
+        "body_contact_events": 0,
+        "action": "left",
+        "reason": "p7_1:lattice(s_left_5_f13_right6_f8,J=0.417,bio_term_ok)",
+        "r_prot": {
+          "forward": 0.2596,
+          "slow": 0.3361,
+          "brake": 0.2252,
+          "left": 0.293,
+          "right": 0.3387
+        },
+        "cf_protected_contacts": null
+      },
+      {
+        "tick": 100,
+        "x_m": 0.9133,
+        "y_m": 0.0438,
+        "body_contact_events": 0,
+        "action": "left",
+        "reason": "p7_1:persist(s_left_5_f13_right6_f8)",
+        "r_prot": {
+          "forward": 0.1864,
+          "slow": 0.229,
+          "brake": 0.0697,
+          "left": 0.163,
+          "right": 0.1344
+        },
+        "cf_protected_contacts": {
+          "forward": true,
+          "slow": true,
+          "brake": true,
+          "left": true,
+          "right": true
+        }
+      },
+      {
+        "tick": 101,
+        "x_m": 0.9143,
+        "y_m": 0.0409,
+        "body_contact_events": 0,
+        "action": "left",
+        "reason": "p7_1:persist(s_left_5_f13_right6_f8)",
+        "r_prot": {
+          "forward": 0.2234,
+          "slow": 0.2337,
+          "brake": 0.0284,
+          "left": 0.1489,
+          "right": 0.0849
+        },
+        "cf_protected_contacts": null
+      },
+      {
+        "tick": 102,
+        "x_m": 0.9141,
+        "y_m": 0.039,
+        "body_contact_events": 0,
+        "action": "left",
+        "reason": "p7_1:persist(s_left_5_f13_right6_f8)",
+        "r_prot": {
+          "forward": 0.1649,
+          "slow": 0.2145,
+          "brake": 0.0146,
+          "left": 0.12,
+          "right": 0.0488
+        },
+        "cf_protected_contacts": null
+      },
+      {
+        "tick": 103,
+        "x_m": 0.9133,
+        "y_m": 0.0375,
+        "body_contact_events": 0,
+        "action": "left",
+        "reason": "p7_1:persist(s_left_5_f13_right6_f8)",
+        "r_prot": {
+          "forward": 0.1449,
+          "slow": 0.1282,
+          "brake": 0.0038,
+          "left": 0.0372,
+          "right": 0.0132
+        },
+        "cf_protected_contacts": null
+      },
+      {
+        "tick": 104,
+        "x_m": 0.9127,
+        "y_m": 0.0366,
+        "body_contact_events": 0,
+        "action": "forward",
+        "reason": "p7_1:persist(s_left_5_f13_right6_f8)",
+        "r_prot": {
+          "forward": 0.1648,
+          "slow": 0.1665,
+          "brake": 0.0076,
+          "left": 0.0694,
+          "right": 0.034
+        },
+        "cf_protected_contacts": null
+      },
+      {
+        "tick": 105,
+        "x_m": 0.9221,
+        "y_m": 0.0349,
+        "body_contact_events": 0,
+        "action": "forward",
+        "reason": "p7_1:persist(s_left_5_f13_right6_f8)",
+        "r_prot": {
+          "forward": 0.2112,
+          "slow": 0.2474,
+          "brake": 0.0189,
+          "left": 0.146,
+          "right": 0.0767
+        },
+        "cf_protected_contacts": null
+      },
+      {
+        "tick": 106,
+        "x_m": 0.9362,
+        "y_m": 0.0332,
+        "body_contact_events": 0,
+        "action": "forward",
+        "reason": "p7_1:persist(s_left_5_f13_right6_f8)",
+        "r_prot": {
+          "forward": 0.1878,
+          "slow": 0.2651,
+          "brake": 0.038,
+          "left": 0.197,
+          "right": 0.1138
+        },
+        "cf_protected_contacts": null
+      },
+      {
+        "tick": 107,
+        "x_m": 0.9521,
+        "y_m": 0.0313,
+        "body_contact_events": 0,
+        "action": "forward",
+        "reason": "p7_1:persist(s_left_5_f13_right6_f8)",
+        "r_prot": {
+          "forward": 0.2378,
+          "slow": 0.2862,
+          "brake": 0.0535,
+          "left": 0.1999,
+          "right": 0.1603
+        },
+        "cf_protected_contacts": null
+      },
+      {
+        "tick": 108,
+        "x_m": 0.9685,
+        "y_m": 0.0326,
+        "body_contact_events": 1,
+        "action": "forward",
+        "reason": "p7_1:persist(s_left_5_f13_right6_f8)",
+        "r_prot": {
+          "forward": 0.2082,
+          "slow": 0.2481,
+          "brake": 0.0244,
+          "left": 0.1268,
+          "right": 0.0945
+        },
+        "cf_protected_contacts": null
+      },
+      {
+        "tick": 109,
+        "x_m": 0.9854,
+        "y_m": 0.0418,
+        "body_contact_events": 1,
+        "action": "forward",
+        "reason": "p7_1:persist(s_left_5_f13_right6_f8)",
+        "r_prot": {
+          "forward": 0.2612,
+          "slow": 0.2924,
+          "brake": 0.0425,
+          "left": 0.1405,
+          "right": 0.1361
+        },
+        "cf_protected_contacts": null
+      },
+      {
+        "tick": 110,
+        "x_m": 1.0023,
+        "y_m": 0.0557,
+        "body_contact_events": 1,
+        "action": "forward",
+        "reason": "p7_1:persist(s_left_5_f13_right6_f8)",
+        "r_prot": {
+          "forward": 0.2341,
+          "slow": 0.2744,
+          "brake": 0.0396,
+          "left": 0.1388,
+          "right": 0.1296
+        },
+        "cf_protected_contacts": null
+      }
+    ],
+    "sensor_only_matching_window": [
+      {
+        "tick": 93,
+        "x_m": 1.1108,
+        "y_m": 0.0887,
+        "body_contact_events": 0,
+        "action": "forward",
+        "reason": "p7_1:lattice(fwd_30,J=0.860,sensor_ok)",
+        "r_prot": null,
+        "cf_protected_contacts": null
+      },
+      {
+        "tick": 94,
+        "x_m": 1.1188,
+        "y_m": 0.0805,
+        "body_contact_events": 0,
+        "action": "forward",
+        "reason": "p7_1:persist(fwd_30)",
+        "r_prot": null,
+        "cf_protected_contacts": null
+      },
+      {
+        "tick": 95,
+        "x_m": 1.127,
+        "y_m": 0.0725,
+        "body_contact_events": 0,
+        "action": "forward",
+        "reason": "p7_1:persist(fwd_30)",
+        "r_prot": null,
+        "cf_protected_contacts": null
+      },
+      {
+        "tick": 96,
+        "x_m": 1.1359,
+        "y_m": 0.0648,
+        "body_contact_events": 0,
+        "action": "forward",
+        "reason": "p7_1:persist(fwd_30)",
+        "r_prot": null,
+        "cf_protected_contacts": null
+      },
+      {
+        "tick": 97,
+        "x_m": 1.1446,
+        "y_m": 0.0567,
+        "body_contact_events": 0,
+        "action": "forward",
+        "reason": "p7_1:persist(fwd_30)",
+        "r_prot": null,
+        "cf_protected_contacts": null
+      },
+      {
+        "tick": 98,
+        "x_m": 1.1537,
+        "y_m": 0.0487,
+        "body_contact_events": 0,
+        "action": "forward",
+        "reason": "p7_1:persist(fwd_30)",
+        "r_prot": null,
+        "cf_protected_contacts": null
+      },
+      {
+        "tick": 99,
+        "x_m": 1.1632,
+        "y_m": 0.0407,
+        "body_contact_events": 0,
+        "action": "forward",
+        "reason": "p7_1:persist(fwd_30)",
+        "r_prot": null,
+        "cf_protected_contacts": null
+      },
+      {
+        "tick": 100,
+        "x_m": 1.1765,
+        "y_m": 0.0357,
+        "body_contact_events": 0,
+        "action": "forward",
+        "reason": "p7_1:persist(fwd_30)",
+        "r_prot": null,
+        "cf_protected_contacts": {
+          "forward": false,
+          "slow": false,
+          "brake": false,
+          "left": false,
+          "right": false
+        }
+      },
+      {
+        "tick": 101,
+        "x_m": 1.1939,
+        "y_m": 0.0344,
+        "body_contact_events": 0,
+        "action": "forward",
+        "reason": "p7_1:lattice(fwd_30,J=0.875,sensor_ok)",
+        "r_prot": null,
+        "cf_protected_contacts": null
+      },
+      {
+        "tick": 102,
+        "x_m": 1.2114,
+        "y_m": 0.0331,
+        "body_contact_events": 0,
+        "action": "forward",
+        "reason": "p7_1:persist(fwd_30)",
+        "r_prot": null,
+        "cf_protected_contacts": null
+      },
+      {
+        "tick": 103,
+        "x_m": 1.2288,
+        "y_m": 0.0319,
+        "body_contact_events": 0,
+        "action": "forward",
+        "reason": "p7_1:persist(fwd_30)",
+        "r_prot": null,
+        "cf_protected_contacts": null
+      },
+      {
+        "tick": 104,
+        "x_m": 1.2461,
+        "y_m": 0.0306,
+        "body_contact_events": 0,
+        "action": "forward",
+        "reason": "p7_1:persist(fwd_30)",
+        "r_prot": null,
+        "cf_protected_contacts": null
+      },
+      {
+        "tick": 105,
+        "x_m": 1.2634,
+        "y_m": 0.0293,
+        "body_contact_events": 0,
+        "action": "forward",
+        "reason": "p7_1:persist(fwd_30)",
+        "r_prot": null,
+        "cf_protected_contacts": null
+      },
+      {
+        "tick": 106,
+        "x_m": 1.2807,
+        "y_m": 0.0281,
+        "body_contact_events": 0,
+        "action": "forward",
+        "reason": "p7_1:persist(fwd_30)",
+        "r_prot": null,
+        "cf_protected_contacts": null
+      },
+      {
+        "tick": 107,
+        "x_m": 1.2979,
+        "y_m": 0.0267,
+        "body_contact_events": 0,
+        "action": "forward",
+        "reason": "p7_1:persist(fwd_30)",
+        "r_prot": null,
+        "cf_protected_contacts": null
+      },
+      {
+        "tick": 108,
+        "x_m": 1.3152,
+        "y_m": 0.0254,
+        "body_contact_events": 0,
+        "action": "forward",
+        "reason": "p7_1:persist(fwd_30)",
+        "r_prot": null,
+        "cf_protected_contacts": null
+      },
+      {
+        "tick": 109,
+        "x_m": 1.3325,
+        "y_m": 0.0241,
+        "body_contact_events": 0,
+        "action": "forward",
+        "reason": "p7_1:lattice(fwd_30,J=0.878,sensor_ok)",
+        "r_prot": null,
+        "cf_protected_contacts": null
+      },
+      {
+        "tick": 110,
+        "x_m": 1.349,
+        "y_m": 0.0233,
+        "body_contact_events": 0,
+        "action": "forward",
+        "reason": "p7_1:persist(fwd_30)",
+        "r_prot": null,
+        "cf_protected_contacts": {
+          "forward": false,
+          "slow": false,
+          "brake": false,
+          "left": false,
+          "right": false
+        }
+      }
+    ]
+  },
+  "training_diagnostic_70036": [
+    {
+      "tick": 24,
+      "true_protected_contact": {
+        "forward": false,
+        "slow": false,
+        "brake": false,
+        "left": false,
+        "right": false
+      },
+      "p712_r_prot": {
+        "forward": 0.7166,
+        "slow": 0.4419,
+        "brake": 0.3,
+        "left": 0.2388,
+        "right": 0.3829
+      },
+      "p710_r_prot": {
+        "forward": 0.1086,
+        "slow": 0.0814,
+        "brake": 0.0001,
+        "left": 0.0688,
+        "right": 0.0853
+      }
+    },
+    {
+      "tick": 28,
+      "true_protected_contact": {
+        "forward": true,
+        "slow": false,
+        "brake": false,
+        "left": false,
+        "right": false
+      },
+      "p712_r_prot": {
+        "forward": 0.6723,
+        "slow": 0.3721,
+        "brake": 0.1748,
+        "left": 0.1253,
+        "right": 0.2307
+      },
+      "p710_r_prot": {
+        "forward": 0.1774,
+        "slow": 0.0811,
+        "brake": 0.0001,
+        "left": 0.0684,
+        "right": 0.0653
+      }
+    },
+    {
+      "tick": 32,
+      "true_protected_contact": {
+        "forward": true,
+        "slow": true,
+        "brake": false,
+        "left": false,
+        "right": false
+      },
+      "p712_r_prot": {
+        "forward": 0.6878,
+        "slow": 0.5628,
+        "brake": 0.4017,
+        "left": 0.37,
+        "right": 0.4284
+      },
+      "p710_r_prot": {
+        "forward": 0.2331,
+        "slow": 0.1178,
+        "brake": 0.0002,
+        "left": 0.104,
+        "right": 0.1131
+      }
+    },
+    {
+      "tick": 36,
+      "true_protected_contact": {
+        "forward": true,
+        "slow": true,
+        "brake": true,
+        "left": true,
+        "right": true
+      },
+      "p712_r_prot": {
+        "forward": 0.691,
+        "slow": 0.5851,
+        "brake": 0.3903,
+        "left": 0.3522,
+        "right": 0.4367
+      },
+      "p710_r_prot": {
+        "forward": 0.3372,
+        "slow": 0.1929,
+        "brake": 0.0002,
+        "left": 0.1597,
+        "right": 0.1569
+      }
+    },
+    {
+      "tick": 40,
+      "true_protected_contact": {
+        "forward": true,
+        "slow": true,
+        "brake": true,
+        "left": true,
+        "right": true
+      },
+      "p712_r_prot": {
+        "forward": 0.7824,
+        "slow": 0.7484,
+        "brake": 0.5514,
+        "left": 0.6383,
+        "right": 0.6437
+      },
+      "p710_r_prot": {
+        "forward": 0.2602,
+        "slow": 0.2945,
+        "brake": 0.0001,
+        "left": 0.2329,
+        "right": 0.2281
+      }
+    },
+    {
+      "tick": 44,
+      "true_protected_contact": {
+        "forward": true,
+        "slow": true,
+        "brake": true,
+        "left": true,
+        "right": true
+      },
+      "p712_r_prot": {
+        "forward": 0.6906,
+        "slow": 0.6539,
+        "brake": 0.5141,
+        "left": 0.5306,
+        "right": 0.5855
+      },
+      "p710_r_prot": {
+        "forward": 0.2321,
+        "slow": 0.2552,
+        "brake": 0.0002,
+        "left": 0.2461,
+        "right": 0.3292
+      }
+    },
+    {
+      "tick": 48,
+      "true_protected_contact": {
+        "forward": true,
+        "slow": true,
+        "brake": true,
+        "left": true,
+        "right": true
+      },
+      "p712_r_prot": {
+        "forward": 0.6023,
+        "slow": 0.5024,
+        "brake": 0.3681,
+        "left": 0.4802,
+        "right": 0.4606
+      },
+      "p710_r_prot": {
+        "forward": 0.2322,
+        "slow": 0.2236,
+        "brake": 0.0002,
+        "left": 0.2319,
+        "right": 0.2108
+      }
+    },
+    {
+      "tick": 52,
+      "true_protected_contact": {
+        "forward": true,
+        "slow": true,
+        "brake": true,
+        "left": true,
+        "right": true
+      },
+      "p712_r_prot": {
+        "forward": 0.6285,
+        "slow": 0.6068,
+        "brake": 0.5525,
+        "left": 0.6134,
+        "right": 0.5963
+      },
+      "p710_r_prot": {
+        "forward": 0.1925,
+        "slow": 0.2192,
+        "brake": 0.0001,
+        "left": 0.1922,
+        "right": 0.1744
+      }
+    },
+    {
+      "tick": 56,
+      "true_protected_contact": {
+        "forward": true,
+        "slow": true,
+        "brake": true,
+        "left": true,
+        "right": true
+      },
+      "p712_r_prot": {
+        "forward": 0.5917,
+        "slow": 0.5703,
+        "brake": 0.4405,
+        "left": 0.6078,
+        "right": 0.6155
+      },
+      "p710_r_prot": {
+        "forward": 0.1232,
+        "slow": 0.1171,
+        "brake": 0.0,
+        "left": 0.1421,
+        "right": 0.1215
+      }
+    }
+  ]
+}

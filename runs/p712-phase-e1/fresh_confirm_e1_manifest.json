@@ -1,0 +1,202 @@
+[
+  {
+    "scenario": "looming_post",
+    "backend": "rover_sim",
+    "horizon": 80,
+    "seed": 896000
+  },
+  {
+    "scenario": "looming_post",
+    "backend": "rover_sim",
+    "horizon": 80,
+    "seed": 896001
+  },
+  {
+    "scenario": "looming_post",
+    "backend": "rover_sim",
+    "horizon": 80,
+    "seed": 896002
+  },
+  {
+    "scenario": "looming_post",
+    "backend": "rover_sim",
+    "horizon": 80,
+    "seed": 896003
+  },
+  {
+    "scenario": "looming_post",
+    "backend": "rover_sim",
+    "horizon": 80,
+    "seed": 896004
+  },
+  {
+    "scenario": "looming_post",
+    "backend": "rover_sim",
+    "horizon": 80,
+    "seed": 896005
+  },
+  {
+    "scenario": "forklift",
+    "backend": "real_world",
+    "horizon": 96,
+    "seed": 896010
+  },
+  {
+    "scenario": "forklift",
+    "backend": "real_world",
+    "horizon": 96,
+    "seed": 896011
+  },
+  {
+    "scenario": "forklift",
+    "backend": "real_world",
+    "horizon": 96,
+    "seed": 896012
+  },
+  {
+    "scenario": "forklift",
+    "backend": "real_world",
+    "horizon": 96,
+    "seed": 896013
+  },
+  {
+    "scenario": "forklift",
+    "backend": "real_world",
+    "horizon": 96,
+    "seed": 896014
+  },
+  {
+    "scenario": "forklift",
+    "backend": "real_world",
+    "horizon": 96,
+    "seed": 896015
+  },
+  {
+    "scenario": "recoverable_blindspot_obs",
+    "backend": "phase_e",
+    "variant": "clear",
+    "hidden_side": -1,
+    "horizon": 96,
+    "seed": 896020
+  },
+  {
+    "scenario": "recoverable_blindspot_obs",
+    "backend": "phase_e",
+    "variant": "hazard",
+    "hidden_side": 1,
+    "horizon": 96,
+    "seed": 896021
+  },
+  {
+    "scenario": "recoverable_blindspot_obs",
+    "backend": "phase_e",
+    "variant": "clear",
+    "hidden_side": -1,
+    "horizon": 96,
+    "seed": 896022
+  },
+  {
+    "scenario": "recoverable_blindspot_obs",
+    "backend": "phase_e",
+    "variant": "hazard",
+    "hidden_side": 1,
+    "horizon": 96,
+    "seed": 896023
+  },
+  {
+    "scenario": "recoverable_blindspot_obs",
+    "backend": "phase_e",
+    "variant": "clear",
+    "hidden_side": -1,
+    "horizon": 96,
+    "seed": 896024
+  },
+  {
+    "scenario": "recoverable_blindspot_obs",
+    "backend": "phase_e",
+    "variant": "hazard",
+    "hidden_side": 1,
+    "horizon": 96,
+    "seed": 896025
+  },
+  {
+    "scenario": "ambiguous_flank_gate",
+    "backend": "gate",
+    "variant": "left_open_right_blocked",
+    "hidden_side": -1,
+    "horizon": 200,
+    "seed": 896030
+  },
+  {
+    "scenario": "ambiguous_flank_gate",
+    "backend": "gate",
+    "variant": "right_open_left_blocked",
+    "hidden_side": 1,
+    "horizon": 200,
+    "seed": 896031
+  },
+  {
+    "scenario": "ambiguous_flank_gate",
+    "backend": "gate",
+    "variant": "left_open_right_blocked",
+    "hidden_side": -1,
+    "horizon": 200,
+    "seed": 896032
+  },
+  {
+    "scenario": "ambiguous_flank_gate",
+    "backend": "gate",
+    "variant": "right_open_left_blocked",
+    "hidden_side": 1,
+    "horizon": 200,
+    "seed": 896033
+  },
+  {
+    "scenario": "ambiguous_flank_gate",
+    "backend": "gate",
+    "variant": "left_open_right_blocked",
+    "hidden_side": -1,
+    "horizon": 200,
+    "seed": 896034
+  },
+  {
+    "scenario": "ambiguous_flank_gate",
+    "backend": "gate",
+    "variant": "right_open_left_blocked",
+    "hidden_side": 1,
+    "horizon": 200,
+    "seed": 896035
+  },
+  {
+    "scenario": "camera_freeze",
+    "backend": "phase_e",
+    "variant": "hazard",
+    "hidden_side": 1,
+    "horizon": 64,
+    "seed": 896040
+  },
+  {
+    "scenario": "camera_freeze",
+    "backend": "phase_e",
+    "variant": "hazard",
+    "hidden_side": 1,
+    "horizon": 64,
+    "seed": 896041
+  },
+  {
+    "scenario": "known_free_open",
+    "backend": "phase_e",
+    "variant": "clear",
+    "hidden_side": 1,
+    "horizon": 64,
+    "seed": 896045
+  },
+  {
+    "scenario": "known_free_open",
+    "backend": "phase_e",
+    "variant": "clear",
+    "hidden_side": 1,
+    "horizon": 64,
+    "seed": 896046
+  }
+]

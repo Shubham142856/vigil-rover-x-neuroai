@@ -1,0 +1,29 @@
+{
+  "P710_sensor_only": {
+    "total_ticks": 304,
+    "budget_ms": 50.0,
+    "missed_deadlines": 0,
+    "p50_ms": 4.957,
+    "p95_ms": 12.608,
+    "p99_ms": 13.638,
+    "max_ms": 14.458
+  },
+  "P711_motion_confirmed": {
+    "total_ticks": 304,
+    "budget_ms": 50.0,
+    "missed_deadlines": 0,
+    "p50_ms": 4.987,
+    "p95_ms": 12.855,
+    "p99_ms": 14.832,
+    "max_ms": 15.86
+  },
+  "P712_repair_R1": {
+    "total_ticks": 304,
+    "budget_ms": 50.0,
+    "missed_deadlines": 0,
+    "p50_ms": 8.277,
+    "p95_ms": 16.06,
+    "p99_ms": 17.76,
+    "max_ms": 18.894
+  }
+}

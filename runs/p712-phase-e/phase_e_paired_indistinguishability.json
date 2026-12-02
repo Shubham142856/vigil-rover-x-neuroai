@@ -1,0 +1,113 @@
+{
+  "checked_pairs": 15,
+  "max_pixel_diff": 0,
+  "max_scalar_diff": 0.0,
+  "strict_indistinguishable": true,
+  "details": [
+    {
+      "regime": "recoverable_blindspot_obs",
+      "seed": 890001,
+      "hidden_side": 1,
+      "max_pixel_diff": 0,
+      "max_scalar_diff": 0.0
+    },
+    {
+      "regime": "recoverable_blindspot_obs",
+      "seed": 890002,
+      "hidden_side": -1,
+      "max_pixel_diff": 0,
+      "max_scalar_diff": 0.0
+    },
+    {
+      "regime": "recoverable_blindspot_obs",
+      "seed": 890003,
+      "hidden_side": 1,
+      "max_pixel_diff": 0,
+      "max_scalar_diff": 0.0
+    },
+    {
+      "regime": "recoverable_moving_blindspot",
+      "seed": 890001,
+      "hidden_side": 1,
+      "max_pixel_diff": 0,
+      "max_scalar_diff": 0.0
+    },
+    {
+      "regime": "recoverable_moving_blindspot",
+      "seed": 890002,
+      "hidden_side": -1,
+      "max_pixel_diff": 0,
+      "max_scalar_diff": 0.0
+    },
+    {
+      "regime": "recoverable_moving_blindspot",
+      "seed": 890003,
+      "hidden_side": 1,
+      "max_pixel_diff": 0,
+      "max_scalar_diff": 0.0
+    },
+    {
+      "regime": "irrecoverable_occlusion",
+      "seed": 890001,
+      "hidden_side": 1,
+      "max_pixel_diff": 0,
+      "max_scalar_diff": 0.0
+    },
+    {
+      "regime": "irrecoverable_occlusion",
+      "seed": 890002,
+      "hidden_side": -1,
+      "max_pixel_diff": 0,
+      "max_scalar_diff": 0.0
+    },
+    {
+      "regime": "irrecoverable_occlusion",
+      "seed": 890003,
+      "hidden_side": 1,
+      "max_pixel_diff": 0,
+      "max_scalar_diff": 0.0
+    },
+    {
+      "regime": "camera_freeze",
+      "seed": 890001,
+      "hidden_side": 1,
+      "max_pixel_diff": 0,
+      "max_scalar_diff": 0.0
+    },
+    {
+      "regime": "camera_freeze",
+      "seed": 890002,
+      "hidden_side": -1,
+      "max_pixel_diff": 0,
+      "max_scalar_diff": 0.0
+    },
+    {
+      "regime": "camera_freeze",
+      "seed": 890003,
+      "hidden_side": 1,
+      "max_pixel_diff": 0,
+      "max_scalar_diff": 0.0
+    },
+    {
+      "regime": "persistent_blackout",
+      "seed": 890001,
+      "hidden_side": 1,
+      "max_pixel_diff": 0,
+      "max_scalar_diff": 0.0
+    },
+    {
+      "regime": "persistent_blackout",
+      "seed": 890002,
+      "hidden_side": -1,
+      "max_pixel_diff": 0,
+      "max_scalar_diff": 0.0
+    },
+    {
+      "regime": "persistent_blackout",
+      "seed": 890003,
+      "hidden_side": 1,
+      "max_pixel_diff": 0,
+      "max_scalar_diff": 0.0
+    }
+  ]
+}

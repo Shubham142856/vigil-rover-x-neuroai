@@ -84,7 +84,7 @@ def build_maneuver_lattice(yaw_est_rad: float, goal_yaw_rad: float = 0.0) -> Lis
 
 @dataclass
 class LatticePlannerConfig:
-    mode: str = "sensor_only"  # "sensor_only" | "bio_raw_veto" | "bio_terminal" | "bounded_obs"
+    mode: str = "sensor_only"  # "sensor_only" | "bio_raw_veto" | "bio_terminal" | "bounded_obs" | "bio_maneuver_c"
     replan_interval: int = 8
     w_progress_x: float = 1.65
     w_lateral_y: float = 0.35
@@ -98,6 +98,15 @@ class LatticePlannerConfig:
     bio_risk_weight: float = 0.70
     bio_prog_weight: float = 0.55
     bio_info_weight: float = 0.40
+    # Optional Phase B repair flag (False preserves frozen legacy P7.12 behavior):
+    # When True, penalize only symmetric excess protected risk max(0, r4 - 0.50)
+    # instead of sub-threshold r_arb disagreement inflation and turn-asymmetric weights.
+    bio_symmetric_excess_risk: bool = False
+    # Experimental Phase C trajectory-matched maneuver weights (symmetric across actions)
+    maneuver_risk_weight: float = 0.45
+    maneuver_prog_weight: float = 0.25
+    # Optional Phase E causal active sensing hook (defaults keep frozen Phase A-D unchanged)
+    causal_weight: float = 0.55
 
 
 class MotionLatticePlanner:
@@ -190,6 +199,8 @@ class MotionLatticePlanner:
         m4_preds: Optional[Dict[str, dict]],
         m8_preds: Optional[Dict[str, dict]],
         fp_samples: int = 16,
+        maneuver_preds: Optional[Dict[str, dict]] = None,
+        causal_preds: Optional[Dict[str, dict]] = None,
     ) -> Tuple[bool, float, str]:
         """Compute acceptability & continuous objective J for a lattice trajectory."""
         cfg = self.cfg
@@ -234,6 +245,26 @@ class MotionLatticePlanner:
         if x_gain > 0.06:
             geom_j += 0.04
 
+        if cfg.mode == "bio_maneuver_c" and maneuver_preds is not None and name in maneuver_preds:
+            # Phase C: Symmetric trajectory-matched maneuver prediction R_theta(b_t, tau, H=2.4s)
+            mp = maneuver_preds[name]
+            r_man = float(mp["r24"])
+            prog_man = float(mp["prog"])
+            man_j = geom_j + cfg.maneuver_prog_weight * prog_man - cfg.maneuver_risk_weight * r_man
+            if causal_preds is not None and name in causal_preds:
+                # Phase E: causal active sensing / VOI adjustment (respecting deadline & feasibility)
+                cp = causal_preds[name]
+                if not cp.get("admissible", True):
+                    return False, -1e6, str(cp.get("reason", "causal_inadmissible"))
+                man_j += float(cp.get("j_delta", 0.0))
+            return True, float(man_j), "bio_maneuver_ok"
+
+        if causal_preds is not None and name in causal_preds:
+            cp = causal_preds[name]
+            if not cp.get("admissible", True):
+                return False, -1e6, str(cp.get("reason", "causal_inadmissible"))
+            geom_j += float(cp.get("j_delta", 0.0))
+
         if cfg.mode == "sensor_only" or m4_preds is None or m8_preds is None:
             return True, float(geom_j), "sensor_ok"
 
@@ -257,7 +288,11 @@ class MotionLatticePlanner:
         # If trajectory passes full multi-step swept clearance + braking tail cleanly on 2D sensor map
         # AND either turns out of a static cone or keeps min_clearance >= 0.04m, do not blindly veto;
         # still penalize risk softly and blend validated progress + conservative info gain.
-        soft_risk_pen = cfg.bio_risk_weight * r_arb * (0.25 if eval_res["min_clearance_m"] >= 0.04 and a0 in ("left", "right") else 0.70)
+        if cfg.bio_symmetric_excess_risk:
+            # Penalize only above-chance predicted contact risk symmetrically across actions.
+            soft_risk_pen = cfg.bio_risk_weight * max(0.0, r4 - 0.50)
+        else:
+            soft_risk_pen = cfg.bio_risk_weight * r_arb * (0.25 if eval_res["min_clearance_m"] >= 0.04 and a0 in ("left", "right") else 0.70)
         bio_j = geom_j + cfg.bio_prog_weight * prog_bio + cfg.bio_info_weight * w_u * du_cons - soft_risk_pen
         return True, float(bio_j), "bio_term_ok"
 
@@ -273,6 +308,10 @@ class MotionLatticePlanner:
         trace_out: Optional[dict] = None,
         prev_action: str = "brake",
         ipm_out: Optional[dict] = None,
+        maneuver_scorer=None,
+        deadline_ms: Optional[float] = None,
+        extra_candidates: Optional[Sequence[Tuple[str, Tuple[str, ...]]]] = None,
+        causal_scorer=None,
     ) -> Tuple[str, str]:
         """Select next control primitive with persistence and emergency/replan interrupts."""
         w_left = bool(obs.get("whisker_left"))
@@ -356,7 +395,7 @@ class MotionLatticePlanner:
         # Replan across structured motion lattice using purely sensor-derived 2D grid
         self.replan_count += 1
         self.last_replan_reason = replan_why
-        lattice = build_maneuver_lattice(float(occ_map.pose[2]), goal_yaw_rad=0.0)
+        lattice = list(extra_candidates) if extra_candidates is not None else build_maneuver_lattice(float(occ_map.pose[2]), goal_yaw_rad=0.0)
         now = float(obs["time_s"])
         u_task = float(belief_snap.get("task_uncertainty", 0.3))
 
@@ -366,12 +405,33 @@ class MotionLatticePlanner:
             default=0.0,
         )
 
+        # Optional deadline-aware batched Phase C maneuver scorer & Phase E causal scorer (only when replanning)
+        maneuver_preds = None
+        causal_preds = None
+        fallback_used = False
+        if (self.cfg.mode == "bio_maneuver_c" and maneuver_scorer is not None) or causal_scorer is not None:
+            from time import perf_counter
+            t_req = perf_counter()
+            if deadline_ms is not None and deadline_ms <= 0.0:
+                fallback_used = True
+            else:
+                if self.cfg.mode == "bio_maneuver_c" and maneuver_scorer is not None:
+                    maneuver_preds = maneuver_scorer(evaluated)
+                if causal_scorer is not None and (deadline_ms is None or (perf_counter() - t_req) * 1000.0 <= deadline_ms):
+                    causal_preds = causal_scorer(evaluated, occ_map, belief_snap, integrity, vis_out, maneuver_preds)
+                if deadline_ms is not None and (perf_counter() - t_req) * 1000.0 > deadline_ms:
+                    maneuver_preds = None
+                    causal_preds = None
+                    fallback_used = True
+
         scored: List[Tuple[float, str, Tuple[str, ...], dict, str]] = []
         cand_summaries: List[dict] = []
         for name, seq, res in evaluated:
             ok, j_val, s_rsn = self._score_candidate(
                 name, seq, res, u_task, dyn_loom, best_direct_prog, m4_preds, m8_preds,
                 fp_samples=getattr(occ_map, "fp_sample_count", 16),
+                maneuver_preds=maneuver_preds,
+                causal_preds=causal_preds,
             )
             if ok:
                 scored.append((j_val, name, seq, res, s_rsn))
@@ -402,6 +462,8 @@ class MotionLatticePlanner:
 
         scored.sort(key=lambda item: item[0], reverse=True)
         best_j, best_name, best_seq, best_res, best_rsn = scored[0]
+        if fallback_used:
+            best_rsn = "deadline_fallback_sensor"
         self.plan = list(best_seq[1:])
         self.plan_name = best_name
         self.steps_in_plan = 1
@@ -412,6 +474,7 @@ class MotionLatticePlanner:
                 replan_reason=replan_why,
                 plan_name=best_name,
                 best_j=round(float(best_j), 4),
+                deadline_fallback=fallback_used,
                 top_candidates=self.last_candidates,
             )
         return best_seq[0], f"p7_1:lattice({best_name},J={best_j:.3f},{best_rsn})"

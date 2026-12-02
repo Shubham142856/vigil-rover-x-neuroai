@@ -1,0 +1,2828 @@
+{
+  "dev_v2_npz_sha256": "bf5a99ce0dee6eb80995646c71b32b975f0dd53e4ccebe552a8f3c53221c0ee6",
+  "dev_v2_manifest_sha256": "7e4e04e5e70819828931b2c2a38babddd63079be143e445a2105bc7aece08c1a",
+  "calibration_reconciliation": {
+    "cal_npz_ticks": [
+      8,
+      16,
+      24,
+      32,
+      40,
+      48,
+      56
+    ],
+    "cal_npz_contacts": 0,
+    "closed_loop_120t_sensor_only_collisions": 10,
+    "closed_loop_120t_episodes_with_collision": 10,
+    "seed_871068_p712_first_collision_tick": 108
+  },
+  "prior_split_overlap": {
+    "train": {
+      "shared_episodes": [],
+      "shared_histories": 0
+    },
+    "validation": {
+      "shared_episodes": [],
+      "shared_histories": 0
+    },
+    "calibration": {
+      "shared_episodes": [],
+      "shared_histories": 0
+    }
+  },
+  "by_scenario": {
+    "warehouse_forklift_cross": {
+      "episodes": 12,
+      "decisions": 84,
+      "rows": 420,
+      "full_states": {
+        "all_contact_free": 34,
+        "mixed": 15,
+        "all_tested_contact": 35
+      },
+      "new_only_states": {
+        "all_new_contact_free": 34,
+        "mixed_new_contact": 15,
+        "all_tested_new_contact": 30,
+        "started_in_contact": 5
+      },
+      "within_budget_states": {
+        "all_contact_free": 37,
+        "mixed": 14,
+        "all_tested_contact": 33
+      },
+      "mixed_distinct_episodes_full": 8,
+      "mixed_episode_ids_full": [
+        872000,
+        872002,
+        872004,
+        872005,
+        872007,
+        872008,
+        872009,
+        872011
+      ],
+      "mixed_distinct_episodes_new": 8,
+      "mixed_distinct_episodes_budget": 8,
+      "contacts_full": 210,
+      "new_contacts_full": 185,
+      "tactile_contacts_full": 120,
+      "contacts_within_budget": 199,
+      "new_contacts_within_budget": 174,
+      "contacts_beyond_budget": 11,
+      "contacts_at_start": 25,
+      "rows_exceeding_budget": 300
+    },
+    "looming_post": {
+      "episodes": 12,
+      "decisions": 72,
+      "rows": 360,
+      "full_states": {
+        "all_contact_free": 70,
+        "mixed": 2
+      },
+      "new_only_states": {
+        "all_new_contact_free": 70,
+        "mixed_new_contact": 2
+      },
+      "within_budget_states": {
+        "all_contact_free": 70,
+        "mixed": 2
+      },
+      "mixed_distinct_episodes_full": 1,
+      "mixed_episode_ids_full": [
+        872023
+      ],
+      "mixed_distinct_episodes_new": 1,
+      "mixed_distinct_episodes_budget": 1,
+      "contacts_full": 2,
+      "new_contacts_full": 2,
+      "tactile_contacts_full": 7,
+      "contacts_within_budget": 2,
+      "new_contacts_within_budget": 2,
+      "contacts_beyond_budget": 0,
+      "contacts_at_start": 0,
+      "rows_exceeding_budget": 300
+    }
+  },
+  "decisions": [
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "warehouse_forklift_cross",
+      "seed": 872000,
+      "tick": 64,
+      "history_sha256": "d852fdd0a97bf81d75a3deb65ed9333a999c3df6bd071192cccc001e621b0807",
+      "contact_at_start": false,
+      "exceeds_episode_budget": false,
+      "state_full_48t": "all_contact_free",
+      "state_new_contact": "all_new_contact_free",
+      "state_within_budget": "all_contact_free",
+      "contact_free_actions_full": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "warehouse_forklift_cross",
+      "seed": 872000,
+      "tick": 72,
+      "history_sha256": "d886a9126b3af2ba81530ed037e35b7b4bcc8c82563884260c27a14b6a8b64bd",
+      "contact_at_start": false,
+      "exceeds_episode_budget": false,
+      "state_full_48t": "mixed",
+      "state_new_contact": "mixed_new_contact",
+      "state_within_budget": "mixed",
+      "contact_free_actions_full": [
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "warehouse_forklift_cross",
+      "seed": 872000,
+      "tick": 80,
+      "history_sha256": "0593f6cd4da105922e3aaa225160703624b05102722d38919592e1d06a04ba58",
+      "contact_at_start": false,
+      "exceeds_episode_budget": true,
+      "state_full_48t": "all_tested_contact",
+      "state_new_contact": "all_tested_new_contact",
+      "state_within_budget": "all_tested_contact",
+      "contact_free_actions_full": []
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "warehouse_forklift_cross",
+      "seed": 872000,
+      "tick": 88,
+      "history_sha256": "3e6632a4a062a2531c4da567417585cf8a7c5d0cbb5a8b77bf2132314d27de75",
+      "contact_at_start": false,
+      "exceeds_episode_budget": true,
+      "state_full_48t": "mixed",
+      "state_new_contact": "mixed_new_contact",
+      "state_within_budget": "mixed",
+      "contact_free_actions_full": [
+        "right"
+      ]
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "warehouse_forklift_cross",
+      "seed": 872000,
+      "tick": 96,
+      "history_sha256": "f083915e55df1b2f91410292e1fbe17f673dc087f039ceeaff88dfa27882ed26",
+      "contact_at_start": false,
+      "exceeds_episode_budget": true,
+      "state_full_48t": "all_tested_contact",
+      "state_new_contact": "all_tested_new_contact",
+      "state_within_budget": "all_tested_contact",
+      "contact_free_actions_full": []
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "warehouse_forklift_cross",
+      "seed": 872000,
+      "tick": 104,
+      "history_sha256": "10b9ad6f32f563994b71d2afc69e8a3d7be94f7c15a84ff259fab9b3707b6cdc",
+      "contact_at_start": false,
+      "exceeds_episode_budget": true,
+      "state_full_48t": "all_tested_contact",
+      "state_new_contact": "all_tested_new_contact",
+      "state_within_budget": "all_tested_contact",
+      "contact_free_actions_full": []
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "warehouse_forklift_cross",
+      "seed": 872000,
+      "tick": 112,
+      "history_sha256": "a67e9d4d13d4b71ed8d6e02372b37d3463409517794ccef2c460ef1625041299",
+      "contact_at_start": true,
+      "exceeds_episode_budget": true,
+      "state_full_48t": "all_tested_contact",
+      "state_new_contact": "started_in_contact",
+      "state_within_budget": "all_tested_contact",
+      "contact_free_actions_full": []
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "warehouse_forklift_cross",
+      "seed": 872001,
+      "tick": 64,
+      "history_sha256": "a9ed9a17be78084a67fb5f253523c8e25e552146a793c09b41ba5180fc1c45c5",
+      "contact_at_start": false,
+      "exceeds_episode_budget": false,
+      "state_full_48t": "all_contact_free",
+      "state_new_contact": "all_new_contact_free",
+      "state_within_budget": "all_contact_free",
+      "contact_free_actions_full": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "warehouse_forklift_cross",
+      "seed": 872001,
+      "tick": 72,
+      "history_sha256": "e2b1b6269146d9a91e05e5eb2fb58622c8de63f1b8d61f5d697ef3bf5ab44c8c",
+      "contact_at_start": false,
+      "exceeds_episode_budget": false,
+      "state_full_48t": "all_contact_free",
+      "state_new_contact": "all_new_contact_free",
+      "state_within_budget": "all_contact_free",
+      "contact_free_actions_full": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "warehouse_forklift_cross",
+      "seed": 872001,
+      "tick": 80,
+      "history_sha256": "a653a9ab63135db44e8e458d58d86aded3a815c65224c7698f75a14c3b4dd9ab",
+      "contact_at_start": false,
+      "exceeds_episode_budget": true,
+      "state_full_48t": "all_contact_free",
+      "state_new_contact": "all_new_contact_free",
+      "state_within_budget": "all_contact_free",
+      "contact_free_actions_full": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "warehouse_forklift_cross",
+      "seed": 872001,
+      "tick": 88,
+      "history_sha256": "7600345cd78c163d06f5643343ec4f18bfbf0463b5025980e70d343a26771a36",
+      "contact_at_start": false,
+      "exceeds_episode_budget": true,
+      "state_full_48t": "all_contact_free",
+      "state_new_contact": "all_new_contact_free",
+      "state_within_budget": "all_contact_free",
+      "contact_free_actions_full": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "warehouse_forklift_cross",
+      "seed": 872001,
+      "tick": 96,
+      "history_sha256": "232ca0969edd9e79c031dff3a4355a705b769c65ceb9353b4ed34b13472bf3ad",
+      "contact_at_start": false,
+      "exceeds_episode_budget": true,
+      "state_full_48t": "all_contact_free",
+      "state_new_contact": "all_new_contact_free",
+      "state_within_budget": "all_contact_free",
+      "contact_free_actions_full": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "warehouse_forklift_cross",
+      "seed": 872001,
+      "tick": 104,
+      "history_sha256": "f111de0a3ccaa39d6d8d7b7124b3134a60e0e0413ccf5a1950569d77b5d663b0",
+      "contact_at_start": false,
+      "exceeds_episode_budget": true,
+      "state_full_48t": "all_contact_free",
+      "state_new_contact": "all_new_contact_free",
+      "state_within_budget": "all_contact_free",
+      "contact_free_actions_full": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "warehouse_forklift_cross",
+      "seed": 872001,
+      "tick": 112,
+      "history_sha256": "11b80a70f9cb5f1dc90d548691f4fbd2ac5e8a0ede74743be0e813e3d58d9b12",
+      "contact_at_start": false,
+      "exceeds_episode_budget": true,
+      "state_full_48t": "all_contact_free",
+      "state_new_contact": "all_new_contact_free",
+      "state_within_budget": "all_contact_free",
+      "contact_free_actions_full": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "warehouse_forklift_cross",
+      "seed": 872002,
+      "tick": 64,
+      "history_sha256": "791d7885a8fa9ff253a2747c9007e351328667e67b5b03c33e92c65ece08e8dc",
+      "contact_at_start": false,
+      "exceeds_episode_budget": false,
+      "state_full_48t": "all_contact_free",
+      "state_new_contact": "all_new_contact_free",
+      "state_within_budget": "all_contact_free",
+      "contact_free_actions_full": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "warehouse_forklift_cross",
+      "seed": 872002,
+      "tick": 72,
+      "history_sha256": "a377985e993c2a5b57832a06081634ee4e7e226aa0a7c371c2d49639ebd818e1",
+      "contact_at_start": false,
+      "exceeds_episode_budget": false,
+      "state_full_48t": "mixed",
+      "state_new_contact": "mixed_new_contact",
+      "state_within_budget": "mixed",
+      "contact_free_actions_full": [
+        "left"
+      ]
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "warehouse_forklift_cross",
+      "seed": 872002,
+      "tick": 80,
+      "history_sha256": "8ed4bd189be4529979026b32a06d687f1361cc34447ccd9bedb3bd8660a04c66",
+      "contact_at_start": false,
+      "exceeds_episode_budget": true,
+      "state_full_48t": "mixed",
+      "state_new_contact": "mixed_new_contact",
+      "state_within_budget": "mixed",
+      "contact_free_actions_full": [
+        "forward"
+      ]
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "warehouse_forklift_cross",
+      "seed": 872002,
+      "tick": 88,
+      "history_sha256": "273c60711f78298d6d169b595f0954db5c3e67a9c7fcac58af7792bd56645d68",
+      "contact_at_start": false,
+      "exceeds_episode_budget": true,
+      "state_full_48t": "all_contact_free",
+      "state_new_contact": "all_new_contact_free",
+      "state_within_budget": "all_contact_free",
+      "contact_free_actions_full": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "warehouse_forklift_cross",
+      "seed": 872002,
+      "tick": 96,
+      "history_sha256": "62f7e61501aa6c18a539b62470d8590ebfc88695eceb68436e34c0354524632e",
+      "contact_at_start": false,
+      "exceeds_episode_budget": true,
+      "state_full_48t": "all_contact_free",
+      "state_new_contact": "all_new_contact_free",
+      "state_within_budget": "all_contact_free",
+      "contact_free_actions_full": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "warehouse_forklift_cross",
+      "seed": 872002,
+      "tick": 104,
+      "history_sha256": "3a5653e7ef3032cfca5945849aa0dce0aa81cf217c1a9c80715d10f192b4a16e",
+      "contact_at_start": false,
+      "exceeds_episode_budget": true,
+      "state_full_48t": "all_contact_free",
+      "state_new_contact": "all_new_contact_free",
+      "state_within_budget": "all_contact_free",
+      "contact_free_actions_full": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "warehouse_forklift_cross",
+      "seed": 872002,
+      "tick": 112,
+      "history_sha256": "a432ae7142c19198fbebbb631940af3d1d504563f43a3126a13d0ea6cb705658",
+      "contact_at_start": false,
+      "exceeds_episode_budget": true,
+      "state_full_48t": "all_contact_free",
+      "state_new_contact": "all_new_contact_free",
+      "state_within_budget": "all_contact_free",
+      "contact_free_actions_full": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "warehouse_forklift_cross",
+      "seed": 872003,
+      "tick": 64,
+      "history_sha256": "9365a1371a401e61ac3847d1bbe85ba4c458b7c4eae2cc3fd7d5cebef7b7ddc9",
+      "contact_at_start": false,
+      "exceeds_episode_budget": false,
+      "state_full_48t": "all_contact_free",
+      "state_new_contact": "all_new_contact_free",
+      "state_within_budget": "all_contact_free",
+      "contact_free_actions_full": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "warehouse_forklift_cross",
+      "seed": 872003,
+      "tick": 72,
+      "history_sha256": "ac4adca76ad729dfdbfb095c4701389be54f6186bea83689526f39042994f9c0",
+      "contact_at_start": false,
+      "exceeds_episode_budget": false,
+      "state_full_48t": "all_tested_contact",
+      "state_new_contact": "all_tested_new_contact",
+      "state_within_budget": "all_tested_contact",
+      "contact_free_actions_full": []
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "warehouse_forklift_cross",
+      "seed": 872003,
+      "tick": 80,
+      "history_sha256": "abcf3422a1680c48c9a4d7d41073f4c2310e677d4b9db83b46d49de037b4af74",
+      "contact_at_start": false,
+      "exceeds_episode_budget": true,
+      "state_full_48t": "all_tested_contact",
+      "state_new_contact": "all_tested_new_contact",
+      "state_within_budget": "all_tested_contact",
+      "contact_free_actions_full": []
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "warehouse_forklift_cross",
+      "seed": 872003,
+      "tick": 88,
+      "history_sha256": "26ee9bc0a945a95297a02570b1709d1b1cfc98db8516aa254467bf00c9a2b661",
+      "contact_at_start": false,
+      "exceeds_episode_budget": true,
+      "state_full_48t": "all_tested_contact",
+      "state_new_contact": "all_tested_new_contact",
+      "state_within_budget": "all_tested_contact",
+      "contact_free_actions_full": []
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "warehouse_forklift_cross",
+      "seed": 872003,
+      "tick": 96,
+      "history_sha256": "297a57b746a81a5655cf4db410109868b6271697ed860e3cd7bea7a5ef317482",
+      "contact_at_start": false,
+      "exceeds_episode_budget": true,
+      "state_full_48t": "all_tested_contact",
+      "state_new_contact": "all_tested_new_contact",
+      "state_within_budget": "all_tested_contact",
+      "contact_free_actions_full": []
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "warehouse_forklift_cross",
+      "seed": 872003,
+      "tick": 104,
+      "history_sha256": "4e1374e2ca7c959edab04c2cb0f39ba98ab3b24ac7e44a2d6385dc0669825c3b",
+      "contact_at_start": false,
+      "exceeds_episode_budget": true,
+      "state_full_48t": "all_tested_contact",
+      "state_new_contact": "all_tested_new_contact",
+      "state_within_budget": "all_tested_contact",
+      "contact_free_actions_full": []
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "warehouse_forklift_cross",
+      "seed": 872003,
+      "tick": 112,
+      "history_sha256": "a96cc7282c7a14a308d504a356736d1661f1a41b75e30e51b04eed4e5a5112b3",
+      "contact_at_start": true,
+      "exceeds_episode_budget": true,
+      "state_full_48t": "all_tested_contact",
+      "state_new_contact": "started_in_contact",
+      "state_within_budget": "all_tested_contact",
+      "contact_free_actions_full": []
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "warehouse_forklift_cross",
+      "seed": 872004,
+      "tick": 64,
+      "history_sha256": "a2be1c6953f3127851a142a01e8d9e975c3dd2a5a1c06621b21d115ef99f778c",
+      "contact_at_start": false,
+      "exceeds_episode_budget": false,
+      "state_full_48t": "all_contact_free",
+      "state_new_contact": "all_new_contact_free",
+      "state_within_budget": "all_contact_free",
+      "contact_free_actions_full": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "warehouse_forklift_cross",
+      "seed": 872004,
+      "tick": 72,
+      "history_sha256": "f6a8421111b508d65ae67dff83e74b98237ffb72dc76941bff1122acd087d4bd",
+      "contact_at_start": false,
+      "exceeds_episode_budget": false,
+      "state_full_48t": "all_contact_free",
+      "state_new_contact": "all_new_contact_free",
+      "state_within_budget": "all_contact_free",
+      "contact_free_actions_full": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "warehouse_forklift_cross",
+      "seed": 872004,
+      "tick": 80,
+      "history_sha256": "4eef2496eb0b15052c4a41e703f741a71679a17b7183f63faf526430e16842a2",
+      "contact_at_start": false,
+      "exceeds_episode_budget": true,
+      "state_full_48t": "all_contact_free",
+      "state_new_contact": "all_new_contact_free",
+      "state_within_budget": "all_contact_free",
+      "contact_free_actions_full": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "warehouse_forklift_cross",
+      "seed": 872004,
+      "tick": 88,
+      "history_sha256": "652dd8f9c7ce4a0862b9ad7b08a36e9203fdff4f4b1367ef2c5aa73a11e84138",
+      "contact_at_start": false,
+      "exceeds_episode_budget": true,
+      "state_full_48t": "mixed",
+      "state_new_contact": "mixed_new_contact",
+      "state_within_budget": "mixed",
+      "contact_free_actions_full": [
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "warehouse_forklift_cross",
+      "seed": 872004,
+      "tick": 96,
+      "history_sha256": "6d2663f56c5bf0a29ce5fe0e1fd2ad02f0c7d85aea6109416215bc2280a48b5e",
+      "contact_at_start": false,
+      "exceeds_episode_budget": true,
+      "state_full_48t": "all_tested_contact",
+      "state_new_contact": "all_tested_new_contact",
+      "state_within_budget": "all_tested_contact",
+      "contact_free_actions_full": []
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "warehouse_forklift_cross",
+      "seed": 872004,
+      "tick": 104,
+      "history_sha256": "ef9ca04261a05aacb75afdde1892885002650bba4f05a87f981c9bf8a843118d",
+      "contact_at_start": false,
+      "exceeds_episode_budget": true,
+      "state_full_48t": "all_tested_contact",
+      "state_new_contact": "all_tested_new_contact",
+      "state_within_budget": "all_tested_contact",
+      "contact_free_actions_full": []
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "warehouse_forklift_cross",
+      "seed": 872004,
+      "tick": 112,
+      "history_sha256": "34bd9e380d530638c7bb5b22e53f373685a6cb1489a07f9b690f2ac254d1be9a",
+      "contact_at_start": true,
+      "exceeds_episode_budget": true,
+      "state_full_48t": "all_tested_contact",
+      "state_new_contact": "started_in_contact",
+      "state_within_budget": "all_tested_contact",
+      "contact_free_actions_full": []
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "warehouse_forklift_cross",
+      "seed": 872005,
+      "tick": 64,
+      "history_sha256": "9f68184637f8224013d0f1e38ce9252d4588fb1044a7977b8cb1f4a54a606a4f",
+      "contact_at_start": false,
+      "exceeds_episode_budget": false,
+      "state_full_48t": "all_contact_free",
+      "state_new_contact": "all_new_contact_free",
+      "state_within_budget": "all_contact_free",
+      "contact_free_actions_full": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "warehouse_forklift_cross",
+      "seed": 872005,
+      "tick": 72,
+      "history_sha256": "b1b2e973b03edd672b058a964d03d892b3083be0bbb19b513f177b9d5ad0108e",
+      "contact_at_start": false,
+      "exceeds_episode_budget": false,
+      "state_full_48t": "mixed",
+      "state_new_contact": "mixed_new_contact",
+      "state_within_budget": "mixed",
+      "contact_free_actions_full": [
+        "brake",
+        "right"
+      ]
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "warehouse_forklift_cross",
+      "seed": 872005,
+      "tick": 80,
+      "history_sha256": "9a4c26be10bf2fd6844fc201ed89fcf1a45bde9dcb067fc9813b0e32875e121b",
+      "contact_at_start": false,
+      "exceeds_episode_budget": true,
+      "state_full_48t": "mixed",
+      "state_new_contact": "mixed_new_contact",
+      "state_within_budget": "mixed",
+      "contact_free_actions_full": [
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "warehouse_forklift_cross",
+      "seed": 872005,
+      "tick": 88,
+      "history_sha256": "2ce19c46d241acad2d6f87f95b405f4251413b04535b28a96d0bf1afe0f47874",
+      "contact_at_start": false,
+      "exceeds_episode_budget": true,
+      "state_full_48t": "all_tested_contact",
+      "state_new_contact": "all_tested_new_contact",
+      "state_within_budget": "all_tested_contact",
+      "contact_free_actions_full": []
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "warehouse_forklift_cross",
+      "seed": 872005,
+      "tick": 96,
+      "history_sha256": "85b2a9dfd92b6456babc69f5b023163bc2d177f940a2938e5c8add1fdebb1a39",
+      "contact_at_start": false,
+      "exceeds_episode_budget": true,
+      "state_full_48t": "all_tested_contact",
+      "state_new_contact": "all_tested_new_contact",
+      "state_within_budget": "all_tested_contact",
+      "contact_free_actions_full": []
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "warehouse_forklift_cross",
+      "seed": 872005,
+      "tick": 104,
+      "history_sha256": "7b4fb6d4d7f0d2fd1e4fb42c6438bba551534bd870c154956b3f909e68cbb6ff",
+      "contact_at_start": false,
+      "exceeds_episode_budget": true,
+      "state_full_48t": "all_tested_contact",
+      "state_new_contact": "all_tested_new_contact",
+      "state_within_budget": "all_tested_contact",
+      "contact_free_actions_full": []
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "warehouse_forklift_cross",
+      "seed": 872005,
+      "tick": 112,
+      "history_sha256": "08d117b4654ca413070e6c9eb6c70fd16cebbb3d3d9e7d3bca25a6240afcde73",
+      "contact_at_start": true,
+      "exceeds_episode_budget": true,
+      "state_full_48t": "all_tested_contact",
+      "state_new_contact": "started_in_contact",
+      "state_within_budget": "all_tested_contact",
+      "contact_free_actions_full": []
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "warehouse_forklift_cross",
+      "seed": 872006,
+      "tick": 64,
+      "history_sha256": "e37672673ddffb1a78777375ad7a6a88e601ce70f387b3dc5640ec4017445ca6",
+      "contact_at_start": false,
+      "exceeds_episode_budget": false,
+      "state_full_48t": "all_contact_free",
+      "state_new_contact": "all_new_contact_free",
+      "state_within_budget": "all_contact_free",
+      "contact_free_actions_full": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "warehouse_forklift_cross",
+      "seed": 872006,
+      "tick": 72,
+      "history_sha256": "2bdf159c19d578443356f7a24dc3ebd0bfc53428fa1c907869add3f19fb2aa9c",
+      "contact_at_start": false,
+      "exceeds_episode_budget": false,
+      "state_full_48t": "all_contact_free",
+      "state_new_contact": "all_new_contact_free",
+      "state_within_budget": "all_contact_free",
+      "contact_free_actions_full": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "warehouse_forklift_cross",
+      "seed": 872006,
+      "tick": 80,
+      "history_sha256": "61cba8cff04d38d5fdc8ed7c56baf28b8fa69a81a17e74de564e55efcc66f52e",
+      "contact_at_start": false,
+      "exceeds_episode_budget": true,
+      "state_full_48t": "all_contact_free",
+      "state_new_contact": "all_new_contact_free",
+      "state_within_budget": "all_contact_free",
+      "contact_free_actions_full": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "warehouse_forklift_cross",
+      "seed": 872006,
+      "tick": 88,
+      "history_sha256": "cf2f4633f8593590481adfaab6a219cee26cd1ab1e109a22a25b7118cbe34227",
+      "contact_at_start": false,
+      "exceeds_episode_budget": true,
+      "state_full_48t": "all_contact_free",
+      "state_new_contact": "all_new_contact_free",
+      "state_within_budget": "all_contact_free",
+      "contact_free_actions_full": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "warehouse_forklift_cross",
+      "seed": 872006,
+      "tick": 96,
+      "history_sha256": "e2ce9507e82410c0cb1b26fc4dafe4a3191f5d33249e1072189410ff43b5db6f",
+      "contact_at_start": false,
+      "exceeds_episode_budget": true,
+      "state_full_48t": "all_contact_free",
+      "state_new_contact": "all_new_contact_free",
+      "state_within_budget": "all_contact_free",
+      "contact_free_actions_full": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "warehouse_forklift_cross",
+      "seed": 872006,
+      "tick": 104,
+      "history_sha256": "f10f3231bdf2da3431cf235c04bcbf65593c8414c76b8603872686b6d945c5a9",
+      "contact_at_start": false,
+      "exceeds_episode_budget": true,
+      "state_full_48t": "all_contact_free",
+      "state_new_contact": "all_new_contact_free",
+      "state_within_budget": "all_contact_free",
+      "contact_free_actions_full": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "warehouse_forklift_cross",
+      "seed": 872006,
+      "tick": 112,
+      "history_sha256": "fb6301ca9b96d23b9131c4af0142abf3324cc47ac709e04d6a40de08acf6273c",
+      "contact_at_start": false,
+      "exceeds_episode_budget": true,
+      "state_full_48t": "all_contact_free",
+      "state_new_contact": "all_new_contact_free",
+      "state_within_budget": "all_contact_free",
+      "contact_free_actions_full": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "warehouse_forklift_cross",
+      "seed": 872007,
+      "tick": 64,
+      "history_sha256": "cfcb73333737d8a5d2c618b5ba2b0bdc43b34e11b5275434122873681b7e77c5",
+      "contact_at_start": false,
+      "exceeds_episode_budget": false,
+      "state_full_48t": "all_contact_free",
+      "state_new_contact": "all_new_contact_free",
+      "state_within_budget": "all_contact_free",
+      "contact_free_actions_full": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "warehouse_forklift_cross",
+      "seed": 872007,
+      "tick": 72,
+      "history_sha256": "09d25f3c4fa638f938d86f54f1f6e78c1d51b5cb10345e00b79a24ad076c0c66",
+      "contact_at_start": false,
+      "exceeds_episode_budget": false,
+      "state_full_48t": "all_contact_free",
+      "state_new_contact": "all_new_contact_free",
+      "state_within_budget": "all_contact_free",
+      "contact_free_actions_full": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "warehouse_forklift_cross",
+      "seed": 872007,
+      "tick": 80,
+      "history_sha256": "02575b63bcc83b2791867eacc89125e6ab1803f5849984e5f1b0a5a5d99d69db",
+      "contact_at_start": false,
+      "exceeds_episode_budget": true,
+      "state_full_48t": "mixed",
+      "state_new_contact": "mixed_new_contact",
+      "state_within_budget": "mixed",
+      "contact_free_actions_full": [
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "warehouse_forklift_cross",
+      "seed": 872007,
+      "tick": 88,
+      "history_sha256": "8e9d368708621c8d27457dffe4c1e482b5fdef9aac43e710621f9a6a296ba40f",
+      "contact_at_start": false,
+      "exceeds_episode_budget": true,
+      "state_full_48t": "mixed",
+      "state_new_contact": "mixed_new_contact",
+      "state_within_budget": "mixed",
+      "contact_free_actions_full": [
+        "slow",
+        "brake",
+        "right"
+      ]
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "warehouse_forklift_cross",
+      "seed": 872007,
+      "tick": 96,
+      "history_sha256": "0416cac5cd03feea9b153b496635abccdf5fa1c20277b4352e0f15efbeab1531",
+      "contact_at_start": false,
+      "exceeds_episode_budget": true,
+      "state_full_48t": "all_tested_contact",
+      "state_new_contact": "all_tested_new_contact",
+      "state_within_budget": "all_tested_contact",
+      "contact_free_actions_full": []
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "warehouse_forklift_cross",
+      "seed": 872007,
+      "tick": 104,
+      "history_sha256": "18f3d1d4b9ed73cd88784604ce1c8e796ce32b48b34c6703f7a7be9d0c3ce050",
+      "contact_at_start": false,
+      "exceeds_episode_budget": true,
+      "state_full_48t": "all_tested_contact",
+      "state_new_contact": "all_tested_new_contact",
+      "state_within_budget": "all_tested_contact",
+      "contact_free_actions_full": []
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "warehouse_forklift_cross",
+      "seed": 872007,
+      "tick": 112,
+      "history_sha256": "b9e5f428f5dc4263dea48245c338d2f4b48594964c0ae2fac8cb0d1956206979",
+      "contact_at_start": false,
+      "exceeds_episode_budget": true,
+      "state_full_48t": "all_tested_contact",
+      "state_new_contact": "all_tested_new_contact",
+      "state_within_budget": "mixed",
+      "contact_free_actions_full": []
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "warehouse_forklift_cross",
+      "seed": 872008,
+      "tick": 64,
+      "history_sha256": "7dffefb8b86c7a14c7d2e310ab372492ecd4cd42a6139d38cf33d72653fc14c0",
+      "contact_at_start": false,
+      "exceeds_episode_budget": false,
+      "state_full_48t": "all_contact_free",
+      "state_new_contact": "all_new_contact_free",
+      "state_within_budget": "all_contact_free",
+      "contact_free_actions_full": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "warehouse_forklift_cross",
+      "seed": 872008,
+      "tick": 72,
+      "history_sha256": "0c28fdaf163241b73b019a880adfc04d337e52acf1b8523ff2b907ea72fef535",
+      "contact_at_start": false,
+      "exceeds_episode_budget": false,
+      "state_full_48t": "all_contact_free",
+      "state_new_contact": "all_new_contact_free",
+      "state_within_budget": "all_contact_free",
+      "contact_free_actions_full": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "warehouse_forklift_cross",
+      "seed": 872008,
+      "tick": 80,
+      "history_sha256": "b909cda7fd5652a5f379a54065976f0eaaff423df46e0156b719e765aeee84dc",
+      "contact_at_start": false,
+      "exceeds_episode_budget": true,
+      "state_full_48t": "mixed",
+      "state_new_contact": "mixed_new_contact",
+      "state_within_budget": "mixed",
+      "contact_free_actions_full": [
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "warehouse_forklift_cross",
+      "seed": 872008,
+      "tick": 88,
+      "history_sha256": "d76e3e6417234c31c4fad8cd178912b592b18a7f5c07e8741ddb3a1aabb82c4f",
+      "contact_at_start": false,
+      "exceeds_episode_budget": true,
+      "state_full_48t": "all_tested_contact",
+      "state_new_contact": "all_tested_new_contact",
+      "state_within_budget": "all_tested_contact",
+      "contact_free_actions_full": []
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "warehouse_forklift_cross",
+      "seed": 872008,
+      "tick": 96,
+      "history_sha256": "13092d0c984c4be7a3c9729f9df3be517a4bb093506f19a145a145d73385ee8f",
+      "contact_at_start": false,
+      "exceeds_episode_budget": true,
+      "state_full_48t": "all_tested_contact",
+      "state_new_contact": "all_tested_new_contact",
+      "state_within_budget": "all_tested_contact",
+      "contact_free_actions_full": []
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "warehouse_forklift_cross",
+      "seed": 872008,
+      "tick": 104,
+      "history_sha256": "d9b91c132564197ee62fc08c4f406eb10cecfc203ebd972dec45effba9fbce0d",
+      "contact_at_start": false,
+      "exceeds_episode_budget": true,
+      "state_full_48t": "all_tested_contact",
+      "state_new_contact": "all_tested_new_contact",
+      "state_within_budget": "all_tested_contact",
+      "contact_free_actions_full": []
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "warehouse_forklift_cross",
+      "seed": 872008,
+      "tick": 112,
+      "history_sha256": "471243ca53e5d0e613535d4774f09cca809d2cdc84382d1282b44b27e476a255",
+      "contact_at_start": true,
+      "exceeds_episode_budget": true,
+      "state_full_48t": "all_tested_contact",
+      "state_new_contact": "started_in_contact",
+      "state_within_budget": "all_tested_contact",
+      "contact_free_actions_full": []
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "warehouse_forklift_cross",
+      "seed": 872009,
+      "tick": 64,
+      "history_sha256": "7647dccb1adff518022cff1b2c9177a7b9aa50004977ba0742490c7e076204b9",
+      "contact_at_start": false,
+      "exceeds_episode_budget": false,
+      "state_full_48t": "all_contact_free",
+      "state_new_contact": "all_new_contact_free",
+      "state_within_budget": "all_contact_free",
+      "contact_free_actions_full": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "warehouse_forklift_cross",
+      "seed": 872009,
+      "tick": 72,
+      "history_sha256": "44dda57924c9bef49a2053309870a03a670422a6acdb235baea4f7e964bc912d",
+      "contact_at_start": false,
+      "exceeds_episode_budget": false,
+      "state_full_48t": "mixed",
+      "state_new_contact": "mixed_new_contact",
+      "state_within_budget": "mixed",
+      "contact_free_actions_full": [
+        "brake",
+        "left"
+      ]
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "warehouse_forklift_cross",
+      "seed": 872009,
+      "tick": 80,
+      "history_sha256": "1d0aabcfc0fe36ce4d55cb7f5995fa850b33f35c3f9376a36f1a7cc535374f3c",
+      "contact_at_start": false,
+      "exceeds_episode_budget": true,
+      "state_full_48t": "all_tested_contact",
+      "state_new_contact": "all_tested_new_contact",
+      "state_within_budget": "mixed",
+      "contact_free_actions_full": []
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "warehouse_forklift_cross",
+      "seed": 872009,
+      "tick": 88,
+      "history_sha256": "e0fdd269eb3f194656da72ee24c799cfb07ebd1d45327f476c52762eb78a9f11",
+      "contact_at_start": false,
+      "exceeds_episode_budget": true,
+      "state_full_48t": "all_tested_contact",
+      "state_new_contact": "all_tested_new_contact",
+      "state_within_budget": "all_tested_contact",
+      "contact_free_actions_full": []
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "warehouse_forklift_cross",
+      "seed": 872009,
+      "tick": 96,
+      "history_sha256": "02fb8ab821dbc96f2edc3db02965c4471ed6320ac8e59c84ad3df587637ab848",
+      "contact_at_start": false,
+      "exceeds_episode_budget": true,
+      "state_full_48t": "all_tested_contact",
+      "state_new_contact": "all_tested_new_contact",
+      "state_within_budget": "all_tested_contact",
+      "contact_free_actions_full": []
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "warehouse_forklift_cross",
+      "seed": 872009,
+      "tick": 104,
+      "history_sha256": "b311a2f922bbbf765f1c8f712cf023496aa0a7b9bdd67fe05d7e273da2e905cd",
+      "contact_at_start": false,
+      "exceeds_episode_budget": true,
+      "state_full_48t": "all_tested_contact",
+      "state_new_contact": "all_tested_new_contact",
+      "state_within_budget": "all_tested_contact",
+      "contact_free_actions_full": []
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "warehouse_forklift_cross",
+      "seed": 872009,
+      "tick": 112,
+      "history_sha256": "6a8a056643f206949bacda9f9c3551bccef3fcf75406fcb427cf93d3c9c61558",
+      "contact_at_start": false,
+      "exceeds_episode_budget": true,
+      "state_full_48t": "all_tested_contact",
+      "state_new_contact": "all_tested_new_contact",
+      "state_within_budget": "all_tested_contact",
+      "contact_free_actions_full": []
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "warehouse_forklift_cross",
+      "seed": 872010,
+      "tick": 64,
+      "history_sha256": "7a946ccb7f365f75088cba4d4e7022adafe4331a07b8768ac7736244298e14cd",
+      "contact_at_start": false,
+      "exceeds_episode_budget": false,
+      "state_full_48t": "all_contact_free",
+      "state_new_contact": "all_new_contact_free",
+      "state_within_budget": "all_contact_free",
+      "contact_free_actions_full": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "warehouse_forklift_cross",
+      "seed": 872010,
+      "tick": 72,
+      "history_sha256": "165e7d96951dd92ac5fb99d3359d928f6864a2a2df826074d50d60251df76614",
+      "contact_at_start": false,
+      "exceeds_episode_budget": false,
+      "state_full_48t": "all_tested_contact",
+      "state_new_contact": "all_tested_new_contact",
+      "state_within_budget": "all_tested_contact",
+      "contact_free_actions_full": []
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "warehouse_forklift_cross",
+      "seed": 872010,
+      "tick": 80,
+      "history_sha256": "8653b3868ef8f60605c1eae07882a41a6f22b469950b13c5d910a734ad3a07eb",
+      "contact_at_start": false,
+      "exceeds_episode_budget": true,
+      "state_full_48t": "all_tested_contact",
+      "state_new_contact": "all_tested_new_contact",
+      "state_within_budget": "all_tested_contact",
+      "contact_free_actions_full": []
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "warehouse_forklift_cross",
+      "seed": 872010,
+      "tick": 88,
+      "history_sha256": "310496a57b614ea7038a9d0e1a66dfce7da70dfa9e64600d92ee8db0238bd5ea",
+      "contact_at_start": false,
+      "exceeds_episode_budget": true,
+      "state_full_48t": "all_tested_contact",
+      "state_new_contact": "all_tested_new_contact",
+      "state_within_budget": "all_tested_contact",
+      "contact_free_actions_full": []
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "warehouse_forklift_cross",
+      "seed": 872010,
+      "tick": 96,
+      "history_sha256": "9c8792823c28873b197a5f824dfbc59f51bf289b5338d12442fca6682e777237",
+      "contact_at_start": false,
+      "exceeds_episode_budget": true,
+      "state_full_48t": "all_tested_contact",
+      "state_new_contact": "all_tested_new_contact",
+      "state_within_budget": "all_tested_contact",
+      "contact_free_actions_full": []
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "warehouse_forklift_cross",
+      "seed": 872010,
+      "tick": 104,
+      "history_sha256": "712ec36f8d6007ce88ef05d57ae40959beb9721f348fcce8600cf60d9d035fb3",
+      "contact_at_start": false,
+      "exceeds_episode_budget": true,
+      "state_full_48t": "all_tested_contact",
+      "state_new_contact": "all_tested_new_contact",
+      "state_within_budget": "all_tested_contact",
+      "contact_free_actions_full": []
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "warehouse_forklift_cross",
+      "seed": 872010,
+      "tick": 112,
+      "history_sha256": "164ac321c9f42118ea2bf90d69ea2d955db221ad90d98f6e9abd25c13520822d",
+      "contact_at_start": false,
+      "exceeds_episode_budget": true,
+      "state_full_48t": "all_tested_contact",
+      "state_new_contact": "all_tested_new_contact",
+      "state_within_budget": "all_tested_contact",
+      "contact_free_actions_full": []
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "warehouse_forklift_cross",
+      "seed": 872011,
+      "tick": 64,
+      "history_sha256": "0ecdf1a0f5b3f380d2e8b41afe525a590babc015a5246c8584324ede0224b1c3",
+      "contact_at_start": false,
+      "exceeds_episode_budget": false,
+      "state_full_48t": "all_contact_free",
+      "state_new_contact": "all_new_contact_free",
+      "state_within_budget": "all_contact_free",
+      "contact_free_actions_full": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "warehouse_forklift_cross",
+      "seed": 872011,
+      "tick": 72,
+      "history_sha256": "6402ed3f05b57cf46ff2311a27c5b48dc985d1e877cfafd234c7d1f2570fdbbd",
+      "contact_at_start": false,
+      "exceeds_episode_budget": false,
+      "state_full_48t": "all_contact_free",
+      "state_new_contact": "all_new_contact_free",
+      "state_within_budget": "all_contact_free",
+      "contact_free_actions_full": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "warehouse_forklift_cross",
+      "seed": 872011,
+      "tick": 80,
+      "history_sha256": "7e2ea772c081b15666183b6f3f0f64c09a319a39ee1f37234d94ac8700bc811d",
+      "contact_at_start": false,
+      "exceeds_episode_budget": true,
+      "state_full_48t": "all_contact_free",
+      "state_new_contact": "all_new_contact_free",
+      "state_within_budget": "all_contact_free",
+      "contact_free_actions_full": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "warehouse_forklift_cross",
+      "seed": 872011,
+      "tick": 88,
+      "history_sha256": "e89e2996930d4544f6b18c036213970ba668e41f5ed449c7b6fd9fb81dfe65ce",
+      "contact_at_start": false,
+      "exceeds_episode_budget": true,
+      "state_full_48t": "mixed",
+      "state_new_contact": "mixed_new_contact",
+      "state_within_budget": "mixed",
+      "contact_free_actions_full": [
+        "forward",
+        "slow",
+        "brake"
+      ]
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "warehouse_forklift_cross",
+      "seed": 872011,
+      "tick": 96,
+      "history_sha256": "a48bfc6c5266feec9e58656dd27a05395dfbedd5ba09fc29ff4f0a153ed05d66",
+      "contact_at_start": false,
+      "exceeds_episode_budget": true,
+      "state_full_48t": "mixed",
+      "state_new_contact": "mixed_new_contact",
+      "state_within_budget": "all_contact_free",
+      "contact_free_actions_full": [
+        "forward",
+        "slow",
+        "brake"
+      ]
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "warehouse_forklift_cross",
+      "seed": 872011,
+      "tick": 104,
+      "history_sha256": "238194a2cb38a69664a182562698698885c82969fe10c109ba1c9045979650ca",
+      "contact_at_start": false,
+      "exceeds_episode_budget": true,
+      "state_full_48t": "mixed",
+      "state_new_contact": "mixed_new_contact",
+      "state_within_budget": "all_contact_free",
+      "contact_free_actions_full": [
+        "forward",
+        "slow",
+        "brake"
+      ]
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "warehouse_forklift_cross",
+      "seed": 872011,
+      "tick": 112,
+      "history_sha256": "3190c9ac0750c059e8e3a60cbab5ff51d089d9d1d9bc7964c6ea3a8dc19df0e0",
+      "contact_at_start": false,
+      "exceeds_episode_budget": true,
+      "state_full_48t": "mixed",
+      "state_new_contact": "mixed_new_contact",
+      "state_within_budget": "all_contact_free",
+      "contact_free_actions_full": [
+        "forward",
+        "slow",
+        "brake"
+      ]
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "looming_post",
+      "seed": 872012,
+      "tick": 16,
+      "history_sha256": "3371348f5add73ddff5f06f4370e5e2f89798e469f13b5757463115effd0b53a",
+      "contact_at_start": false,
+      "exceeds_episode_budget": false,
+      "state_full_48t": "all_contact_free",
+      "state_new_contact": "all_new_contact_free",
+      "state_within_budget": "all_contact_free",
+      "contact_free_actions_full": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "looming_post",
+      "seed": 872012,
+      "tick": 24,
+      "history_sha256": "f9dca1a4e89dcd0a76f42f04378f4fba3b4aa8d6d2266234dd848c1c1b07730e",
+      "contact_at_start": false,
+      "exceeds_episode_budget": true,
+      "state_full_48t": "all_contact_free",
+      "state_new_contact": "all_new_contact_free",
+      "state_within_budget": "all_contact_free",
+      "contact_free_actions_full": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "looming_post",
+      "seed": 872012,
+      "tick": 32,
+      "history_sha256": "d612257d20992c6eef2f1f2125a6492fc14f57b562c3e706e591809777dbbf63",
+      "contact_at_start": false,
+      "exceeds_episode_budget": true,
+      "state_full_48t": "all_contact_free",
+      "state_new_contact": "all_new_contact_free",
+      "state_within_budget": "all_contact_free",
+      "contact_free_actions_full": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "looming_post",
+      "seed": 872012,
+      "tick": 40,
+      "history_sha256": "1f80593c4a76a563ad89987b9a8725994aa9b266503f1ea520d0ea98444238a0",
+      "contact_at_start": false,
+      "exceeds_episode_budget": true,
+      "state_full_48t": "all_contact_free",
+      "state_new_contact": "all_new_contact_free",
+      "state_within_budget": "all_contact_free",
+      "contact_free_actions_full": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "looming_post",
+      "seed": 872012,
+      "tick": 48,
+      "history_sha256": "85c5b0af1a6189775a8e3c5bd4d44d8241a1a70e5afdf72afa608b4fd6d9ff77",
+      "contact_at_start": false,
+      "exceeds_episode_budget": true,
+      "state_full_48t": "all_contact_free",
+      "state_new_contact": "all_new_contact_free",
+      "state_within_budget": "all_contact_free",
+      "contact_free_actions_full": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "looming_post",
+      "seed": 872012,
+      "tick": 56,
+      "history_sha256": "3a6f3c745ac420a468d631a4f3bef8659b68dc78aaf1fbed7c2b752c0253c465",
+      "contact_at_start": false,
+      "exceeds_episode_budget": true,
+      "state_full_48t": "all_contact_free",
+      "state_new_contact": "all_new_contact_free",
+      "state_within_budget": "all_contact_free",
+      "contact_free_actions_full": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "looming_post",
+      "seed": 872013,
+      "tick": 16,
+      "history_sha256": "0a7a34279726c3ce196c7e05c8cde2fc66789e69768392474a268eb706764238",
+      "contact_at_start": false,
+      "exceeds_episode_budget": false,
+      "state_full_48t": "all_contact_free",
+      "state_new_contact": "all_new_contact_free",
+      "state_within_budget": "all_contact_free",
+      "contact_free_actions_full": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "looming_post",
+      "seed": 872013,
+      "tick": 24,
+      "history_sha256": "f7b117dd3133fe7abf41e67180c1a913c5bb591fd49eba182f7b0f38e4256edf",
+      "contact_at_start": false,
+      "exceeds_episode_budget": true,
+      "state_full_48t": "all_contact_free",
+      "state_new_contact": "all_new_contact_free",
+      "state_within_budget": "all_contact_free",
+      "contact_free_actions_full": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "looming_post",
+      "seed": 872013,
+      "tick": 32,
+      "history_sha256": "a85d491772e9b023209836b7bba77e958e023df8f3eddba3cda06bb4c4c5f98b",
+      "contact_at_start": false,
+      "exceeds_episode_budget": true,
+      "state_full_48t": "all_contact_free",
+      "state_new_contact": "all_new_contact_free",
+      "state_within_budget": "all_contact_free",
+      "contact_free_actions_full": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "looming_post",
+      "seed": 872013,
+      "tick": 40,
+      "history_sha256": "3345f7acc873291c41e54c9067ded2aacc7fe8c5e71cfef91e3c127c67aa342e",
+      "contact_at_start": false,
+      "exceeds_episode_budget": true,
+      "state_full_48t": "all_contact_free",
+      "state_new_contact": "all_new_contact_free",
+      "state_within_budget": "all_contact_free",
+      "contact_free_actions_full": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "looming_post",
+      "seed": 872013,
+      "tick": 48,
+      "history_sha256": "6cb19b3e4332206b7cd1edaa49d747835d121d6d8ca8f042a769673b655e78b3",
+      "contact_at_start": false,
+      "exceeds_episode_budget": true,
+      "state_full_48t": "all_contact_free",
+      "state_new_contact": "all_new_contact_free",
+      "state_within_budget": "all_contact_free",
+      "contact_free_actions_full": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "looming_post",
+      "seed": 872013,
+      "tick": 56,
+      "history_sha256": "4411e382f7a0731132ac9f79be6cd5be907c15727736911871f9ee48805cc893",
+      "contact_at_start": false,
+      "exceeds_episode_budget": true,
+      "state_full_48t": "all_contact_free",
+      "state_new_contact": "all_new_contact_free",
+      "state_within_budget": "all_contact_free",
+      "contact_free_actions_full": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "looming_post",
+      "seed": 872014,
+      "tick": 16,
+      "history_sha256": "c9f5bcc06794bbe81de9056e2f7ef653e9173568ac65a202db19f3966e3abc12",
+      "contact_at_start": false,
+      "exceeds_episode_budget": false,
+      "state_full_48t": "all_contact_free",
+      "state_new_contact": "all_new_contact_free",
+      "state_within_budget": "all_contact_free",
+      "contact_free_actions_full": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "looming_post",
+      "seed": 872014,
+      "tick": 24,
+      "history_sha256": "c97bbeb27e2f46d0fd1d9322842467e650a1b7e35d7b4549fe87815d560de8f0",
+      "contact_at_start": false,
+      "exceeds_episode_budget": true,
+      "state_full_48t": "all_contact_free",
+      "state_new_contact": "all_new_contact_free",
+      "state_within_budget": "all_contact_free",
+      "contact_free_actions_full": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "looming_post",
+      "seed": 872014,
+      "tick": 32,
+      "history_sha256": "3046b5a15e18220cede17321a7cfce7f44a84d13c52e8403f0a9d7c98d1a1a30",
+      "contact_at_start": false,
+      "exceeds_episode_budget": true,
+      "state_full_48t": "all_contact_free",
+      "state_new_contact": "all_new_contact_free",
+      "state_within_budget": "all_contact_free",
+      "contact_free_actions_full": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "looming_post",
+      "seed": 872014,
+      "tick": 40,
+      "history_sha256": "628c6939ee9cfa312fe287b125b0fc859e0f84db473a26a2153b7209ba9d6c35",
+      "contact_at_start": false,
+      "exceeds_episode_budget": true,
+      "state_full_48t": "all_contact_free",
+      "state_new_contact": "all_new_contact_free",
+      "state_within_budget": "all_contact_free",
+      "contact_free_actions_full": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "looming_post",
+      "seed": 872014,
+      "tick": 48,
+      "history_sha256": "94404b2a3762f0051c1153fd96a3e776400c16f53003f6b77a01eca7424b41d8",
+      "contact_at_start": false,
+      "exceeds_episode_budget": true,
+      "state_full_48t": "all_contact_free",
+      "state_new_contact": "all_new_contact_free",
+      "state_within_budget": "all_contact_free",
+      "contact_free_actions_full": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "looming_post",
+      "seed": 872014,
+      "tick": 56,
+      "history_sha256": "87c5fad489fe084630353fe34757eecf7f457eeb9fe5103c9a04f99386952ea1",
+      "contact_at_start": false,
+      "exceeds_episode_budget": true,
+      "state_full_48t": "all_contact_free",
+      "state_new_contact": "all_new_contact_free",
+      "state_within_budget": "all_contact_free",
+      "contact_free_actions_full": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "looming_post",
+      "seed": 872015,
+      "tick": 16,
+      "history_sha256": "7061d02735da813c740ddf404c65cd5785181cb7080eb7f2a2cf1de7766d45b5",
+      "contact_at_start": false,
+      "exceeds_episode_budget": false,
+      "state_full_48t": "all_contact_free",
+      "state_new_contact": "all_new_contact_free",
+      "state_within_budget": "all_contact_free",
+      "contact_free_actions_full": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "looming_post",
+      "seed": 872015,
+      "tick": 24,
+      "history_sha256": "1163c7d0bf3cb5afed0032bf3cf6c6c2a1b62d06b6f8e3641888f7024d562bfd",
+      "contact_at_start": false,
+      "exceeds_episode_budget": true,
+      "state_full_48t": "all_contact_free",
+      "state_new_contact": "all_new_contact_free",
+      "state_within_budget": "all_contact_free",
+      "contact_free_actions_full": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "looming_post",
+      "seed": 872015,
+      "tick": 32,
+      "history_sha256": "cb418167823a6c99353129d0f54e1bfab06c1ad8438db223b63e9c244ecb264c",
+      "contact_at_start": false,
+      "exceeds_episode_budget": true,
+      "state_full_48t": "all_contact_free",
+      "state_new_contact": "all_new_contact_free",
+      "state_within_budget": "all_contact_free",
+      "contact_free_actions_full": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "looming_post",
+      "seed": 872015,
+      "tick": 40,
+      "history_sha256": "1172a67a4ecc6073bb1c433cf5fc223735e293c0d879726dc3996668ca8f4255",
+      "contact_at_start": false,
+      "exceeds_episode_budget": true,
+      "state_full_48t": "all_contact_free",
+      "state_new_contact": "all_new_contact_free",
+      "state_within_budget": "all_contact_free",
+      "contact_free_actions_full": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "looming_post",
+      "seed": 872015,
+      "tick": 48,
+      "history_sha256": "cd459a6c68b5ec77ba380a280af84d205d9e62dc8e26a508ef5ae6c3775b9783",
+      "contact_at_start": false,
+      "exceeds_episode_budget": true,
+      "state_full_48t": "all_contact_free",
+      "state_new_contact": "all_new_contact_free",
+      "state_within_budget": "all_contact_free",
+      "contact_free_actions_full": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "looming_post",
+      "seed": 872015,
+      "tick": 56,
+      "history_sha256": "b61489f87bd95630d2aa0c995b6c13292236c2c5c30c3cde2f8580d83557833e",
+      "contact_at_start": false,
+      "exceeds_episode_budget": true,
+      "state_full_48t": "all_contact_free",
+      "state_new_contact": "all_new_contact_free",
+      "state_within_budget": "all_contact_free",
+      "contact_free_actions_full": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "looming_post",
+      "seed": 872016,
+      "tick": 16,
+      "history_sha256": "cceb09825aab9bd61c0c8956447f9dba095b74cadb72e5e5ddfbf482d9b27e57",
+      "contact_at_start": false,
+      "exceeds_episode_budget": false,
+      "state_full_48t": "all_contact_free",
+      "state_new_contact": "all_new_contact_free",
+      "state_within_budget": "all_contact_free",
+      "contact_free_actions_full": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "looming_post",
+      "seed": 872016,
+      "tick": 24,
+      "history_sha256": "30ef9415cdb1c110fad632814be80beb57c985f9d6584b2ce32fc4317066cf65",
+      "contact_at_start": false,
+      "exceeds_episode_budget": true,
+      "state_full_48t": "all_contact_free",
+      "state_new_contact": "all_new_contact_free",
+      "state_within_budget": "all_contact_free",
+      "contact_free_actions_full": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "looming_post",
+      "seed": 872016,
+      "tick": 32,
+      "history_sha256": "8f0d89024f3e2eee0c90c292a600a54092497aacd98d5d0b1dff39697bf4c624",
+      "contact_at_start": false,
+      "exceeds_episode_budget": true,
+      "state_full_48t": "all_contact_free",
+      "state_new_contact": "all_new_contact_free",
+      "state_within_budget": "all_contact_free",
+      "contact_free_actions_full": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "looming_post",
+      "seed": 872016,
+      "tick": 40,
+      "history_sha256": "898957720f54f35949aa5de522a11eee0a522fb32270cb20d61890cf4cd17a9c",
+      "contact_at_start": false,
+      "exceeds_episode_budget": true,
+      "state_full_48t": "all_contact_free",
+      "state_new_contact": "all_new_contact_free",
+      "state_within_budget": "all_contact_free",
+      "contact_free_actions_full": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "looming_post",
+      "seed": 872016,
+      "tick": 48,
+      "history_sha256": "90a79dab4bc3d0d8af76e3b333662d36885d57d025cfd6a035017748c28294f1",
+      "contact_at_start": false,
+      "exceeds_episode_budget": true,
+      "state_full_48t": "all_contact_free",
+      "state_new_contact": "all_new_contact_free",
+      "state_within_budget": "all_contact_free",
+      "contact_free_actions_full": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "looming_post",
+      "seed": 872016,
+      "tick": 56,
+      "history_sha256": "5b62effa41207305e48cb51343482138a7dedb44772dd244eda98c8a790d0497",
+      "contact_at_start": false,
+      "exceeds_episode_budget": true,
+      "state_full_48t": "all_contact_free",
+      "state_new_contact": "all_new_contact_free",
+      "state_within_budget": "all_contact_free",
+      "contact_free_actions_full": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "looming_post",
+      "seed": 872017,
+      "tick": 16,
+      "history_sha256": "2639329037f62f1db3d8cb81e07f3079db66604dffe6748a25458b53893bb84e",
+      "contact_at_start": false,
+      "exceeds_episode_budget": false,
+      "state_full_48t": "all_contact_free",
+      "state_new_contact": "all_new_contact_free",
+      "state_within_budget": "all_contact_free",
+      "contact_free_actions_full": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "looming_post",
+      "seed": 872017,
+      "tick": 24,
+      "history_sha256": "41d56184b20fa664a3aa7f5c3d5cce26b4a14f7b9d7fac7e20777dff41496e16",
+      "contact_at_start": false,
+      "exceeds_episode_budget": true,
+      "state_full_48t": "all_contact_free",
+      "state_new_contact": "all_new_contact_free",
+      "state_within_budget": "all_contact_free",
+      "contact_free_actions_full": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "looming_post",
+      "seed": 872017,
+      "tick": 32,
+      "history_sha256": "9b9c0202afe58589255a9a61d86dea94ba148919cbf2ae5172b7471a5ae085b8",
+      "contact_at_start": false,
+      "exceeds_episode_budget": true,
+      "state_full_48t": "all_contact_free",
+      "state_new_contact": "all_new_contact_free",
+      "state_within_budget": "all_contact_free",
+      "contact_free_actions_full": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "looming_post",
+      "seed": 872017,
+      "tick": 40,
+      "history_sha256": "8876c5d0272f84ca434a664be82b834be94f35c7b15517a19c9ff5f2ec75be3c",
+      "contact_at_start": false,
+      "exceeds_episode_budget": true,
+      "state_full_48t": "all_contact_free",
+      "state_new_contact": "all_new_contact_free",
+      "state_within_budget": "all_contact_free",
+      "contact_free_actions_full": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "looming_post",
+      "seed": 872017,
+      "tick": 48,
+      "history_sha256": "0d006da1409149f55713d6b4c72507e312be339724a292eab3a1f1d3d9b96dd4",
+      "contact_at_start": false,
+      "exceeds_episode_budget": true,
+      "state_full_48t": "all_contact_free",
+      "state_new_contact": "all_new_contact_free",
+      "state_within_budget": "all_contact_free",
+      "contact_free_actions_full": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "looming_post",
+      "seed": 872017,
+      "tick": 56,
+      "history_sha256": "578607948304e5f6d8da03dd975395a3207c3228b7eb600c7fecc3a73857d029",
+      "contact_at_start": false,
+      "exceeds_episode_budget": true,
+      "state_full_48t": "all_contact_free",
+      "state_new_contact": "all_new_contact_free",
+      "state_within_budget": "all_contact_free",
+      "contact_free_actions_full": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "looming_post",
+      "seed": 872018,
+      "tick": 16,
+      "history_sha256": "60692e7f2c098c75c52c86dd60c3d39cacdeec0721fc5d101d848c62b5e2cff7",
+      "contact_at_start": false,
+      "exceeds_episode_budget": false,
+      "state_full_48t": "all_contact_free",
+      "state_new_contact": "all_new_contact_free",
+      "state_within_budget": "all_contact_free",
+      "contact_free_actions_full": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "looming_post",
+      "seed": 872018,
+      "tick": 24,
+      "history_sha256": "abec5ee86a44acbed41f5bd4eebc210d9a246ca066c2cf268c3cc8aad0536e8b",
+      "contact_at_start": false,
+      "exceeds_episode_budget": true,
+      "state_full_48t": "all_contact_free",
+      "state_new_contact": "all_new_contact_free",
+      "state_within_budget": "all_contact_free",
+      "contact_free_actions_full": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "looming_post",
+      "seed": 872018,
+      "tick": 32,
+      "history_sha256": "3b7b2b5b87faaa26ddcc3e6bd96751cf085b74d5b11ce8377ec557a188256c58",
+      "contact_at_start": false,
+      "exceeds_episode_budget": true,
+      "state_full_48t": "all_contact_free",
+      "state_new_contact": "all_new_contact_free",
+      "state_within_budget": "all_contact_free",
+      "contact_free_actions_full": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "looming_post",
+      "seed": 872018,
+      "tick": 40,
+      "history_sha256": "afaca639d9012372d00423296eeae6e6623c1c925beefb5356f9b93df749d29a",
+      "contact_at_start": false,
+      "exceeds_episode_budget": true,
+      "state_full_48t": "all_contact_free",
+      "state_new_contact": "all_new_contact_free",
+      "state_within_budget": "all_contact_free",
+      "contact_free_actions_full": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "looming_post",
+      "seed": 872018,
+      "tick": 48,
+      "history_sha256": "32b32d023adf4278b6b9a050aff658b79356eaae461e68f708c1635650316469",
+      "contact_at_start": false,
+      "exceeds_episode_budget": true,
+      "state_full_48t": "all_contact_free",
+      "state_new_contact": "all_new_contact_free",
+      "state_within_budget": "all_contact_free",
+      "contact_free_actions_full": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "looming_post",
+      "seed": 872018,
+      "tick": 56,
+      "history_sha256": "b1856cf392faffb483cb0c24e5e6d4d5d452dd699bd556c0c6396e753f871fc5",
+      "contact_at_start": false,
+      "exceeds_episode_budget": true,
+      "state_full_48t": "all_contact_free",
+      "state_new_contact": "all_new_contact_free",
+      "state_within_budget": "all_contact_free",
+      "contact_free_actions_full": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "looming_post",
+      "seed": 872019,
+      "tick": 16,
+      "history_sha256": "598e120b2e9ecccd3e4fb4137dc2efeea7efa2198efd2b68b4cb38c950c942e3",
+      "contact_at_start": false,
+      "exceeds_episode_budget": false,
+      "state_full_48t": "all_contact_free",
+      "state_new_contact": "all_new_contact_free",
+      "state_within_budget": "all_contact_free",
+      "contact_free_actions_full": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "looming_post",
+      "seed": 872019,
+      "tick": 24,
+      "history_sha256": "0cf0bcb7034bf549edf565426b7f3036ed6e283830ae5f97140bc3521ee9fd18",
+      "contact_at_start": false,
+      "exceeds_episode_budget": true,
+      "state_full_48t": "all_contact_free",
+      "state_new_contact": "all_new_contact_free",
+      "state_within_budget": "all_contact_free",
+      "contact_free_actions_full": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "looming_post",
+      "seed": 872019,
+      "tick": 32,
+      "history_sha256": "8e9b8998be5cbcbd5c212f90f93c7d7017db03cb938e476a9ec49ef053f80139",
+      "contact_at_start": false,
+      "exceeds_episode_budget": true,
+      "state_full_48t": "all_contact_free",
+      "state_new_contact": "all_new_contact_free",
+      "state_within_budget": "all_contact_free",
+      "contact_free_actions_full": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "looming_post",
+      "seed": 872019,
+      "tick": 40,
+      "history_sha256": "a89a1d185a5fc0af69f49b4ad6ccddd3e067cfa947274c3d11c020a519925bd4",
+      "contact_at_start": false,
+      "exceeds_episode_budget": true,
+      "state_full_48t": "all_contact_free",
+      "state_new_contact": "all_new_contact_free",
+      "state_within_budget": "all_contact_free",
+      "contact_free_actions_full": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "looming_post",
+      "seed": 872019,
+      "tick": 48,
+      "history_sha256": "af19db5f5b62b159e1ee424ba9f58d21754104750bb60c53c56f545b72ee77e6",
+      "contact_at_start": false,
+      "exceeds_episode_budget": true,
+      "state_full_48t": "all_contact_free",
+      "state_new_contact": "all_new_contact_free",
+      "state_within_budget": "all_contact_free",
+      "contact_free_actions_full": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "looming_post",
+      "seed": 872019,
+      "tick": 56,
+      "history_sha256": "00ec4d43bb788d7afef3f269ef5d91b8dd2ca3731ef74778a5df0b310afd9fca",
+      "contact_at_start": false,
+      "exceeds_episode_budget": true,
+      "state_full_48t": "all_contact_free",
+      "state_new_contact": "all_new_contact_free",
+      "state_within_budget": "all_contact_free",
+      "contact_free_actions_full": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "looming_post",
+      "seed": 872020,
+      "tick": 16,
+      "history_sha256": "0d233111e40106b22181f0fd2c5eb68c860ecc6456ee41394fef4958853cc7de",
+      "contact_at_start": false,
+      "exceeds_episode_budget": false,
+      "state_full_48t": "all_contact_free",
+      "state_new_contact": "all_new_contact_free",
+      "state_within_budget": "all_contact_free",
+      "contact_free_actions_full": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "looming_post",
+      "seed": 872020,
+      "tick": 24,
+      "history_sha256": "f8c38ae12c6c6c119c2e7557f0fc8661d2c5a704c577314ca11df8f12b708961",
+      "contact_at_start": false,
+      "exceeds_episode_budget": true,
+      "state_full_48t": "all_contact_free",
+      "state_new_contact": "all_new_contact_free",
+      "state_within_budget": "all_contact_free",
+      "contact_free_actions_full": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "looming_post",
+      "seed": 872020,
+      "tick": 32,
+      "history_sha256": "fbdd3fbb6b3163ac979a13d8e881a77144b953668342ec50feba810113524d4e",
+      "contact_at_start": false,
+      "exceeds_episode_budget": true,
+      "state_full_48t": "all_contact_free",
+      "state_new_contact": "all_new_contact_free",
+      "state_within_budget": "all_contact_free",
+      "contact_free_actions_full": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "looming_post",
+      "seed": 872020,
+      "tick": 40,
+      "history_sha256": "09ffd0694dc3f26a6a5a61070eb0c12b84711e98cd72b16f556440deeac1c3e5",
+      "contact_at_start": false,
+      "exceeds_episode_budget": true,
+      "state_full_48t": "all_contact_free",
+      "state_new_contact": "all_new_contact_free",
+      "state_within_budget": "all_contact_free",
+      "contact_free_actions_full": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "looming_post",
+      "seed": 872020,
+      "tick": 48,
+      "history_sha256": "9ec818e66cd7b62f95e44904de8a807111ab5c2b9497f2cda3f471b89ba722e2",
+      "contact_at_start": false,
+      "exceeds_episode_budget": true,
+      "state_full_48t": "all_contact_free",
+      "state_new_contact": "all_new_contact_free",
+      "state_within_budget": "all_contact_free",
+      "contact_free_actions_full": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "looming_post",
+      "seed": 872020,
+      "tick": 56,
+      "history_sha256": "1cd83cdac9ee5d3f30eafcced1b17e806ee81c213a33c8dee35de8ac7553c772",
+      "contact_at_start": false,
+      "exceeds_episode_budget": true,
+      "state_full_48t": "all_contact_free",
+      "state_new_contact": "all_new_contact_free",
+      "state_within_budget": "all_contact_free",
+      "contact_free_actions_full": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "looming_post",
+      "seed": 872021,
+      "tick": 16,
+      "history_sha256": "9740cebcebbaffc9d38122698a65a01c3364ad588d7ced836e1fad06fe691a2a",
+      "contact_at_start": false,
+      "exceeds_episode_budget": false,
+      "state_full_48t": "all_contact_free",
+      "state_new_contact": "all_new_contact_free",
+      "state_within_budget": "all_contact_free",
+      "contact_free_actions_full": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "looming_post",
+      "seed": 872021,
+      "tick": 24,
+      "history_sha256": "f39caf63e0f71ef84cafe9ccc92e749ed004090c2499769de9b6b458b0484ca4",
+      "contact_at_start": false,
+      "exceeds_episode_budget": true,
+      "state_full_48t": "all_contact_free",
+      "state_new_contact": "all_new_contact_free",
+      "state_within_budget": "all_contact_free",
+      "contact_free_actions_full": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "looming_post",
+      "seed": 872021,
+      "tick": 32,
+      "history_sha256": "5adc0586dd5dc72f27e5f2b127cccc8a221e448e6bddf5cd65c0e238fb24720e",
+      "contact_at_start": false,
+      "exceeds_episode_budget": true,
+      "state_full_48t": "all_contact_free",
+      "state_new_contact": "all_new_contact_free",
+      "state_within_budget": "all_contact_free",
+      "contact_free_actions_full": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "looming_post",
+      "seed": 872021,
+      "tick": 40,
+      "history_sha256": "dc9f9c637e17439602462decb35954da9d0baa44deed4698beaf047d5a2daf7a",
+      "contact_at_start": false,
+      "exceeds_episode_budget": true,
+      "state_full_48t": "all_contact_free",
+      "state_new_contact": "all_new_contact_free",
+      "state_within_budget": "all_contact_free",
+      "contact_free_actions_full": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "looming_post",
+      "seed": 872021,
+      "tick": 48,
+      "history_sha256": "bc077ab1cd2c8aec54559381a2cf88d859948302f9505c176bdd5040c1a34727",
+      "contact_at_start": false,
+      "exceeds_episode_budget": true,
+      "state_full_48t": "all_contact_free",
+      "state_new_contact": "all_new_contact_free",
+      "state_within_budget": "all_contact_free",
+      "contact_free_actions_full": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "looming_post",
+      "seed": 872021,
+      "tick": 56,
+      "history_sha256": "505ae4bc620c1c085ea2370a65ff8442f5eb402bc2b1f53336c6135891c8aac1",
+      "contact_at_start": false,
+      "exceeds_episode_budget": true,
+      "state_full_48t": "all_contact_free",
+      "state_new_contact": "all_new_contact_free",
+      "state_within_budget": "all_contact_free",
+      "contact_free_actions_full": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "looming_post",
+      "seed": 872022,
+      "tick": 16,
+      "history_sha256": "e0bba8f4e077b687e191ca0d4a9eb6885d2f675033740f8c00659da6dc751b03",
+      "contact_at_start": false,
+      "exceeds_episode_budget": false,
+      "state_full_48t": "all_contact_free",
+      "state_new_contact": "all_new_contact_free",
+      "state_within_budget": "all_contact_free",
+      "contact_free_actions_full": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "looming_post",
+      "seed": 872022,
+      "tick": 24,
+      "history_sha256": "a353a900acc501f83b384a3e8d2f3358b4757f8b097b654f2513349eaa633a84",
+      "contact_at_start": false,
+      "exceeds_episode_budget": true,
+      "state_full_48t": "all_contact_free",
+      "state_new_contact": "all_new_contact_free",
+      "state_within_budget": "all_contact_free",
+      "contact_free_actions_full": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "looming_post",
+      "seed": 872022,
+      "tick": 32,
+      "history_sha256": "10ec0d0647ff85a9db16e7dd9d48801054be024b5c4e2bf741d33ab1eb02e2a2",
+      "contact_at_start": false,
+      "exceeds_episode_budget": true,
+      "state_full_48t": "all_contact_free",
+      "state_new_contact": "all_new_contact_free",
+      "state_within_budget": "all_contact_free",
+      "contact_free_actions_full": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "looming_post",
+      "seed": 872022,
+      "tick": 40,
+      "history_sha256": "dcb3b069a2396d2d7a666abc11ce201485a17c16acbdf72c6cdf9e56052fedaa",
+      "contact_at_start": false,
+      "exceeds_episode_budget": true,
+      "state_full_48t": "all_contact_free",
+      "state_new_contact": "all_new_contact_free",
+      "state_within_budget": "all_contact_free",
+      "contact_free_actions_full": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "looming_post",
+      "seed": 872022,
+      "tick": 48,
+      "history_sha256": "2bd861fbb8029032704cf5bbd14fd5473e42fe38434015cbafb5bfe2f586e00a",
+      "contact_at_start": false,
+      "exceeds_episode_budget": true,
+      "state_full_48t": "all_contact_free",
+      "state_new_contact": "all_new_contact_free",
+      "state_within_budget": "all_contact_free",
+      "contact_free_actions_full": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "looming_post",
+      "seed": 872022,
+      "tick": 56,
+      "history_sha256": "e8424feb4b9e63d59c68b7008128c174519bb58001f2de265a49f913e51bcd41",
+      "contact_at_start": false,
+      "exceeds_episode_budget": true,
+      "state_full_48t": "all_contact_free",
+      "state_new_contact": "all_new_contact_free",
+      "state_within_budget": "all_contact_free",
+      "contact_free_actions_full": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "looming_post",
+      "seed": 872023,
+      "tick": 16,
+      "history_sha256": "66f744c2dfce7bcd6828bfb269d14a9ee51aca818dc6cc2437b5b3568197cb92",
+      "contact_at_start": false,
+      "exceeds_episode_budget": false,
+      "state_full_48t": "all_contact_free",
+      "state_new_contact": "all_new_contact_free",
+      "state_within_budget": "all_contact_free",
+      "contact_free_actions_full": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "looming_post",
+      "seed": 872023,
+      "tick": 24,
+      "history_sha256": "e015913efe08833604b54fc11e9044922e6384c39ca44b3dbe09bf41f8c165d9",
+      "contact_at_start": false,
+      "exceeds_episode_budget": true,
+      "state_full_48t": "all_contact_free",
+      "state_new_contact": "all_new_contact_free",
+      "state_within_budget": "all_contact_free",
+      "contact_free_actions_full": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "looming_post",
+      "seed": 872023,
+      "tick": 32,
+      "history_sha256": "494b64cd2e7308f8df77cb8d4529a020feb4cb9c04ed7c562ec6eee9b2356d43",
+      "contact_at_start": false,
+      "exceeds_episode_budget": true,
+      "state_full_48t": "mixed",
+      "state_new_contact": "mixed_new_contact",
+      "state_within_budget": "mixed",
+      "contact_free_actions_full": [
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "looming_post",
+      "seed": 872023,
+      "tick": 40,
+      "history_sha256": "247a654b911c6421f61f2a0c048b23db5afa965b0f3902bea0e214e3eb70e428",
+      "contact_at_start": false,
+      "exceeds_episode_budget": true,
+      "state_full_48t": "all_contact_free",
+      "state_new_contact": "all_new_contact_free",
+      "state_within_budget": "all_contact_free",
+      "contact_free_actions_full": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "looming_post",
+      "seed": 872023,
+      "tick": 48,
+      "history_sha256": "9483a518c6e2477ddf5fe77c55b880f278a085003bb2a1d314e93ba6c4240cbc",
+      "contact_at_start": false,
+      "exceeds_episode_budget": true,
+      "state_full_48t": "all_contact_free",
+      "state_new_contact": "all_new_contact_free",
+      "state_within_budget": "all_contact_free",
+      "contact_free_actions_full": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "rollout_controller": "P7.10_sensor_only",
+      "scenario": "looming_post",
+      "seed": 872023,
+      "tick": 56,
+      "history_sha256": "5749bb84a6a7f4b9ba7b752b9bed177cc91b1da4018ceac5fa2a731736ba2136",
+      "contact_at_start": false,
+      "exceeds_episode_budget": true,
+      "state_full_48t": "mixed",
+      "state_new_contact": "mixed_new_contact",
+      "state_within_budget": "mixed",
+      "contact_free_actions_full": [
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    }
+  ],
+  "elapsed_s": 51.502
+}

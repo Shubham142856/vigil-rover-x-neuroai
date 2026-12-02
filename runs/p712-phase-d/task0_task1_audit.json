@@ -1,0 +1,989 @@
+{
+  "task0_hash_verification_all_ok": true,
+  "task0_hash_checks": {
+    "VIGIL_NEURO_FINAL/motion_lattice_planner.py": true,
+    "VIGIL_NEURO_FINAL/p711_safety.py": true,
+    "VIGIL_NEURO_FINAL/p712_phase_c_collect.py": true,
+    "VIGIL_NEURO_FINAL/p712_phase_c_train.py": true,
+    "VIGIL_NEURO_FINAL/p712_phase_c_eval.py": true,
+    "VIGIL_NEURO_FINAL/test_p712_phase_c.py": true,
+    "runs/p712-phase-c/train_c.npz": true,
+    "runs/p712-phase-c/val_c.npz": true,
+    "runs/p712-phase-c/phase_c_weights.npz": true,
+    "runs/p712-phase-c/phase_c_protected_control_weights.npz": true
+  },
+  "task0_camera_stub_parity": {
+    "checked_branches": 16,
+    "mismatches": 0,
+    "exact_parity": true
+  },
+  "task0_confirm_c_excluding_882000": {
+    "seed_882000": {
+      "P710_sensor_only": {
+        "goal": true,
+        "col": 0,
+        "x_m": 1.0624
+      },
+      "P711_motion_confirmed": {
+        "goal": false,
+        "col": 0,
+        "x_m": 0.1029
+      },
+      "ProtActionControl_R1": {
+        "goal": false,
+        "col": 1,
+        "x_m": 0.9142
+      },
+      "ConvManeuverMLP": {
+        "goal": false,
+        "col": 1,
+        "x_m": 1.0515
+      },
+      "BioManeuverC": {
+        "goal": true,
+        "col": 0,
+        "x_m": 1.1224
+      },
+      "P711_plus_BioManeuverC": {
+        "goal": false,
+        "col": 0,
+        "x_m": 0.1029
+      }
+    },
+    "excluding_882000": {
+      "P710_sensor_only": {
+        "overall_55_excl_882000": "33/55",
+        "collisions_55": 6,
+        "forklift_11_excl_882000": "5/11",
+        "forklift_col_11": 6
+      },
+      "P711_motion_confirmed": {
+        "overall_55_excl_882000": "34/55",
+        "collisions_55": 5,
+        "forklift_11_excl_882000": "6/11",
+        "forklift_col_11": 5
+      },
+      "ProtActionControl_R1": {
+        "overall_55_excl_882000": "31/55",
+        "collisions_55": 8,
+        "forklift_11_excl_882000": "3/11",
+        "forklift_col_11": 8
+      },
+      "ConvManeuverMLP": {
+        "overall_55_excl_882000": "35/55",
+        "collisions_55": 4,
+        "forklift_11_excl_882000": "7/11",
+        "forklift_col_11": 4
+      },
+      "BioManeuverC": {
+        "overall_55_excl_882000": "34/55",
+        "collisions_55": 5,
+        "forklift_11_excl_882000": "6/11",
+        "forklift_col_11": 5
+      },
+      "P711_plus_BioManeuverC": {
+        "overall_55_excl_882000": "36/55",
+        "collisions_55": 3,
+        "forklift_11_excl_882000": "8/11",
+        "forklift_col_11": 3
+      }
+    }
+  },
+  "task0_p711_plus_biomaneuver_1760_serial": {
+    "episodes": 20,
+    "total_ticks": 1760,
+    "missed_50ms_deadlines": 0,
+    "worst_episode_p95_ms": 21.326,
+    "worst_episode_seed": 74007,
+    "max_latency_ms": 29.0
+  },
+  "task1_remaining_failure_traces": {
+    "forklift_non_goals": [
+      {
+        "scenario": "warehouse_forklift_cross",
+        "seed": 882000,
+        "goal": false,
+        "collisions": 0,
+        "first_col_tick": null,
+        "x_m": 0.1029,
+        "brake_ticks": 113,
+        "first_ground_vis_tick": 0,
+        "first_track_tick": 6,
+        "first_crossing_alert_tick": 6,
+        "classification": "5_excessive_braking_or_stall (crossing alert kept braking until timeout)",
+        "key_events_tail": [
+          {
+            "tick": 114,
+            "pose_x": 0.105,
+            "speed": 0.0,
+            "action": "brake",
+            "reason": "p7_1:abstain_no_safe_lattice(queue_empty)",
+            "lat_imb": 1.812,
+            "res_lc4": 0.0,
+            "top_cand": {
+              "name": "fwd_6",
+              "a0": "forward",
+              "safe": false,
+              "ok": false,
+              "reason": "occupied_collision",
+              "j": null,
+              "x_gain": 0.072,
+              "y_end": -0.004,
+              "min_clear": 0.0,
+              "unk_hits": 212,
+              "info_cells": 0
+            }
+          },
+          {
+            "tick": 115,
+            "pose_x": 0.105,
+            "speed": 0.0,
+            "action": "brake",
+            "reason": "p7_1:abstain_no_safe_lattice(queue_empty)",
+            "lat_imb": 1.812,
+            "res_lc4": 0.0,
+            "top_cand": {
+              "name": "fwd_6",
+              "a0": "forward",
+              "safe": false,
+              "ok": false,
+              "reason": "occupied_collision",
+              "j": null,
+              "x_gain": 0.072,
+              "y_end": -0.004,
+              "min_clear": 0.0,
+              "unk_hits": 212,
+              "info_cells": 0
+            }
+          },
+          {
+            "tick": 116,
+            "pose_x": 0.105,
+            "speed": 0.0,
+            "action": "brake",
+            "reason": "p7_1:abstain_no_safe_lattice(queue_empty)",
+            "lat_imb": 2.18,
+            "res_lc4": 0.015,
+            "top_cand": {
+              "name": "fwd_6",
+              "a0": "forward",
+              "safe": false,
+              "ok": false,
+              "reason": "occupied_collision",
+              "j": null,
+              "x_gain": 0.072,
+              "y_end": -0.004,
+              "min_clear": 0.0,
+              "unk_hits": 212,
+              "info_cells": 0
+            }
+          },
+          {
+            "tick": 117,
+            "pose_x": 0.105,
+            "speed": 0.0,
+            "action": "brake",
+            "reason": "p7_1:abstain_no_safe_lattice(queue_empty)",
+            "lat_imb": 2.18,
+            "res_lc4": 0.015,
+            "top_cand": {
+              "name": "fwd_6",
+              "a0": "forward",
+              "safe": false,
+              "ok": false,
+              "reason": "occupied_collision",
+              "j": null,
+              "x_gain": 0.072,
+              "y_end": -0.004,
+              "min_clear": 0.0,
+              "unk_hits": 212,
+              "info_cells": 0
+            }
+          },
+          {
+            "tick": 118,
+            "pose_x": 0.105,
+            "speed": 0.0,
+            "action": "brake",
+            "reason": "p7_1:abstain_no_safe_lattice(queue_empty)",
+            "lat_imb": 1.124,
+            "res_lc4": 0.04,
+            "top_cand": {
+              "name": "fwd_6",
+              "a0": "forward",
+              "safe": false,
+              "ok": false,
+              "reason": "occupied_collision",
+              "j": null,
+              "x_gain": 0.072,
+              "y_end": -0.004,
+              "min_clear": 0.0,
+              "unk_hits": 212,
+              "info_cells": 0
+            }
+          },
+          {
+            "tick": 119,
+            "pose_x": 0.105,
+            "speed": 0.0,
+            "action": "brake",
+            "reason": "p7_1:abstain_no_safe_lattice(queue_empty)",
+            "lat_imb": 1.124,
+            "res_lc4": 0.04,
+            "top_cand": {
+              "name": "fwd_6",
+              "a0": "forward",
+              "safe": false,
+              "ok": false,
+              "reason": "occupied_collision",
+              "j": null,
+              "x_gain": 0.072,
+              "y_end": -0.004,
+              "min_clear": 0.0,
+              "unk_hits": 212,
+              "info_cells": 0
+            }
+          }
+        ]
+      },
+      {
+        "scenario": "warehouse_forklift_cross",
+        "seed": 882005,
+        "goal": false,
+        "collisions": 1,
+        "first_col_tick": 114,
+        "x_m": 1.0069,
+        "brake_ticks": 29,
+        "first_ground_vis_tick": 0,
+        "first_track_tick": 6,
+        "first_crossing_alert_tick": 6,
+        "classification": "2_or_3_observable_omitted_from_24x24_or_motion_estimate_gap",
+        "key_events_tail": [
+          {
+            "tick": 91,
+            "pose_x": 0.757,
+            "speed": 0.346,
+            "action": "forward",
+            "reason": "p7_1:lattice(fwd10_right6_fwd8,J=0.548,bio_maneuver_ok)",
+            "lat_imb": 0.093,
+            "res_lc4": 0.076,
+            "top_cand": {
+              "name": "fwd10_right6_fwd8",
+              "a0": "forward",
+              "safe": true,
+              "ok": true,
+              "reason": "bio_maneuver_ok",
+              "j": 0.5482,
+              "x_gain": 0.417,
+              "y_end": 0.18,
+              "min_clear": 0.0849,
+              "unk_hits": 0,
+              "info_cells": 0
+            }
+          },
+          {
+            "tick": 96,
+            "pose_x": 0.841,
+            "speed": 0.346,
+            "action": "forward",
+            "reason": "p7_1:lattice(fwd10_right10_fwd8,J=0.179,bio_maneuver_ok)",
+            "lat_imb": 0.524,
+            "res_lc4": 0.061,
+            "top_cand": {
+              "name": "fwd10_right10_fwd8",
+              "a0": "forward",
+              "safe": true,
+              "ok": true,
+              "reason": "bio_maneuver_ok",
+              "j": 0.1794,
+              "x_gain": 0.369,
+              "y_end": 0.179,
+              "min_clear": 0.03,
+              "unk_hits": 0,
+              "info_cells": 0
+            }
+          },
+          {
+            "tick": 99,
+            "pose_x": 0.892,
+            "speed": 0.346,
+            "action": "forward",
+            "reason": "p7_1:lattice(fwd10_right10_fwd8,J=0.177,bio_maneuver_ok)",
+            "lat_imb": 0.485,
+            "res_lc4": 0.051,
+            "top_cand": {
+              "name": "fwd10_right10_fwd8",
+              "a0": "forward",
+              "safe": true,
+              "ok": true,
+              "reason": "bio_maneuver_ok",
+              "j": 0.1774,
+              "x_gain": 0.369,
+              "y_end": 0.194,
+              "min_clear": 0.03,
+              "unk_hits": 0,
+              "info_cells": 0
+            }
+          },
+          {
+            "tick": 104,
+            "pose_x": 0.976,
+            "speed": 0.357,
+            "action": "right",
+            "reason": "p7_1:lattice(s_right_11_f13_left6_f8,J=0.142,bio_maneuver_ok)",
+            "lat_imb": 0.469,
+            "res_lc4": 0.009,
+            "top_cand": {
+              "name": "s_right_11_f13_left6_f8",
+              "a0": "right",
+              "safe": true,
+              "ok": true,
+              "reason": "bio_maneuver_ok",
+              "j": 0.1419,
+              "x_gain": 0.473,
+              "y_end": 0.154,
+              "min_clear": 0.0424,
+              "unk_hits": 0,
+              "info_cells": 0
+            }
+          },
+          {
+            "tick": 117,
+            "pose_x": 1.014,
+            "speed": 0.29,
+            "action": "forward",
+            "reason": "p7_1:lattice(fwd_30,J=0.472,bio_maneuver_ok)",
+            "lat_imb": 0.142,
+            "res_lc4": 0.004,
+            "top_cand": {
+              "name": "fwd_30",
+              "a0": "forward",
+              "safe": true,
+              "ok": true,
+              "reason": "bio_maneuver_ok",
+              "j": 0.472,
+              "x_gain": 0.598,
+              "y_end": 0.156,
+              "min_clear": 0.03,
+              "unk_hits": 0,
+              "info_cells": 0
+            }
+          },
+          {
+            "tick": 118,
+            "pose_x": 1.029,
+            "speed": 0.324,
+            "action": "right",
+            "reason": "p7_1:lattice(s_right_5_f13_left6_f8,J=0.258,bio_maneuver_ok)",
+            "lat_imb": 0.213,
+            "res_lc4": 0.0,
+            "top_cand": {
+              "name": "s_right_5_f13_left6_f8",
+              "a0": "right",
+              "safe": true,
+              "ok": true,
+              "reason": "bio_maneuver_ok",
+              "j": 0.2576,
+              "x_gain": 0.491,
+              "y_end": 0.115,
+              "min_clear": 0.06,
+              "unk_hits": 0,
+              "info_cells": 0
+            }
+          }
+        ]
+      },
+      {
+        "scenario": "warehouse_forklift_cross",
+        "seed": 882008,
+        "goal": false,
+        "collisions": 1,
+        "first_col_tick": 115,
+        "x_m": 0.9667,
+        "brake_ticks": 21,
+        "first_ground_vis_tick": 0,
+        "first_track_tick": 6,
+        "first_crossing_alert_tick": 6,
+        "classification": "2_or_3_observable_omitted_from_24x24_or_motion_estimate_gap",
+        "key_events_tail": [
+          {
+            "tick": 96,
+            "pose_x": 0.982,
+            "speed": 0.346,
+            "action": "right",
+            "reason": "p7_1:lattice(s_right_5_f13_left6_f8,J=0.246,bio_maneuver_ok)",
+            "lat_imb": 0.545,
+            "res_lc4": 0.009,
+            "top_cand": {
+              "name": "s_right_5_f13_left6_f8",
+              "a0": "right",
+              "safe": true,
+              "ok": true,
+              "reason": "bio_maneuver_ok",
+              "j": 0.2462,
+              "x_gain": 0.505,
+              "y_end": 0.202,
+              "min_clear": 0.03,
+              "unk_hits": 0,
+              "info_cells": 0
+            }
+          },
+          {
+            "tick": 104,
+            "pose_x": 1.036,
+            "speed": 0.324,
+            "action": "right",
+            "reason": "p7_1:lattice(s_right_5_f13_left6_f8,J=0.218,bio_maneuver_ok)",
+            "lat_imb": 0.762,
+            "res_lc4": 0.019,
+            "top_cand": {
+              "name": "s_right_5_f13_left6_f8",
+              "a0": "right",
+              "safe": true,
+              "ok": true,
+              "reason": "bio_maneuver_ok",
+              "j": 0.2179,
+              "x_gain": 0.493,
+              "y_end": 0.2,
+              "min_clear": 0.03,
+              "unk_hits": 0,
+              "info_cells": 0
+            }
+          },
+          {
+            "tick": 111,
+            "pose_x": 1.072,
+            "speed": 0.29,
+            "action": "forward",
+            "reason": "p7_1:lattice(fwd_30,J=0.458,bio_maneuver_ok)",
+            "lat_imb": 0.763,
+            "res_lc4": 0.001,
+            "top_cand": {
+              "name": "fwd_30",
+              "a0": "forward",
+              "safe": true,
+              "ok": true,
+              "reason": "bio_maneuver_ok",
+              "j": 0.4584,
+              "x_gain": 0.591,
+              "y_end": 0.158,
+              "min_clear": 0.03,
+              "unk_hits": 0,
+              "info_cells": 0
+            }
+          },
+          {
+            "tick": 114,
+            "pose_x": 1.121,
+            "speed": 0.346,
+            "action": "forward",
+            "reason": "p7_1:lattice(fwd_30,J=0.458,bio_maneuver_ok)",
+            "lat_imb": 0.871,
+            "res_lc4": 0.008,
+            "top_cand": {
+              "name": "fwd_30",
+              "a0": "forward",
+              "safe": true,
+              "ok": true,
+              "reason": "bio_maneuver_ok",
+              "j": 0.4583,
+              "x_gain": 0.594,
+              "y_end": 0.15,
+              "min_clear": 0.0424,
+              "unk_hits": 0,
+              "info_cells": 0
+            }
+          },
+          {
+            "tick": 117,
+            "pose_x": 1.173,
+            "speed": 0.346,
+            "action": "right",
+            "reason": "p7_1:lattice(s_right_5_f13_left6_f8,J=0.255,bio_maneuver_ok)",
+            "lat_imb": 0.907,
+            "res_lc4": 0.0,
+            "top_cand": {
+              "name": "s_right_5_f13_left6_f8",
+              "a0": "right",
+              "safe": true,
+              "ok": true,
+              "reason": "bio_maneuver_ok",
+              "j": 0.2554,
+              "x_gain": 0.5,
+              "y_end": 0.151,
+              "min_clear": 0.0849,
+              "unk_hits": 0,
+              "info_cells": 0
+            }
+          },
+          {
+            "tick": 119,
+            "pose_x": 1.19,
+            "speed": 0.067,
+            "action": "right",
+            "reason": "p7_1:lattice(s_right_8_f13_left6_f8,J=0.023,bio_maneuver_ok)",
+            "lat_imb": 0.04,
+            "res_lc4": 0.02,
+            "top_cand": {
+              "name": "s_right_8_f13_left6_f8",
+              "a0": "right",
+              "safe": true,
+              "ok": true,
+              "reason": "bio_maneuver_ok",
+              "j": 0.0226,
+              "x_gain": 0.384,
+              "y_end": 0.129,
+              "min_clear": 0.06,
+              "unk_hits": 0,
+              "info_cells": 0
+            }
+          }
+        ]
+      },
+      {
+        "scenario": "warehouse_forklift_cross",
+        "seed": 882010,
+        "goal": false,
+        "collisions": 1,
+        "first_col_tick": 107,
+        "x_m": 1.0128,
+        "brake_ticks": 27,
+        "first_ground_vis_tick": 0,
+        "first_track_tick": 6,
+        "first_crossing_alert_tick": 6,
+        "classification": "2_or_3_observable_omitted_from_24x24_or_motion_estimate_gap",
+        "key_events_tail": [
+          {
+            "tick": 94,
+            "pose_x": 0.891,
+            "speed": 0.357,
+            "action": "forward",
+            "reason": "p7_1:lattice(fwd10_right3_fwd8,J=0.351,bio_maneuver_ok)",
+            "lat_imb": 0.495,
+            "res_lc4": 0.03,
+            "top_cand": {
+              "name": "fwd10_right3_fwd8",
+              "a0": "forward",
+              "safe": true,
+              "ok": true,
+              "reason": "bio_maneuver_ok",
+              "j": 0.3507,
+              "x_gain": 0.424,
+              "y_end": 0.116,
+              "min_clear": 0.03,
+              "unk_hits": 0,
+              "info_cells": 0
+            }
+          },
+          {
+            "tick": 97,
+            "pose_x": 0.943,
+            "speed": 0.357,
+            "action": "right",
+            "reason": "p7_1:lattice(s_right_5_f13_left6_f8,J=0.275,bio_maneuver_ok)",
+            "lat_imb": 0.565,
+            "res_lc4": 0.054,
+            "top_cand": {
+              "name": "s_right_5_f13_left6_f8",
+              "a0": "right",
+              "safe": true,
+              "ok": true,
+              "reason": "bio_maneuver_ok",
+              "j": 0.2752,
+              "x_gain": 0.513,
+              "y_end": 0.112,
+              "min_clear": 0.06,
+              "unk_hits": 0,
+              "info_cells": 0
+            }
+          },
+          {
+            "tick": 110,
+            "pose_x": 1.081,
+            "speed": 0.357,
+            "action": "forward",
+            "reason": "p7_1:lattice(fwd_30,J=0.632,bio_maneuver_ok)",
+            "lat_imb": 0.051,
+            "res_lc4": 0.028,
+            "top_cand": {
+              "name": "fwd_30",
+              "a0": "forward",
+              "safe": true,
+              "ok": true,
+              "reason": "bio_maneuver_ok",
+              "j": 0.6319,
+              "x_gain": 0.601,
+              "y_end": 0.035,
+              "min_clear": 0.0849,
+              "unk_hits": 0,
+              "info_cells": 0
+            }
+          },
+          {
+            "tick": 113,
+            "pose_x": 1.133,
+            "speed": 0.346,
+            "action": "forward",
+            "reason": "p7_1:lattice(fwd_30,J=0.668,bio_maneuver_ok)",
+            "lat_imb": 0.627,
+            "res_lc4": 0.0,
+            "top_cand": {
+              "name": "fwd_30",
+              "a0": "forward",
+              "safe": true,
+              "ok": true,
+              "reason": "bio_maneuver_ok",
+              "j": 0.6676,
+              "x_gain": 0.602,
+              "y_end": 0.058,
+              "min_clear": 0.06,
+              "unk_hits": 0,
+              "info_cells": 0
+            }
+          },
+          {
+            "tick": 116,
+            "pose_x": 1.185,
+            "speed": 0.346,
+            "action": "forward",
+            "reason": "p7_1:lattice(fwd_30,J=0.617,bio_maneuver_ok)",
+            "lat_imb": 1.154,
+            "res_lc4": 0.0,
+            "top_cand": {
+              "name": "fwd_30",
+              "a0": "forward",
+              "safe": true,
+              "ok": true,
+              "reason": "bio_maneuver_ok",
+              "j": 0.6166,
+              "x_gain": 0.602,
+              "y_end": 0.062,
+              "min_clear": 0.06,
+              "unk_hits": 0,
+              "info_cells": 0
+            }
+          },
+          {
+            "tick": 119,
+            "pose_x": 1.238,
+            "speed": 0.346,
+            "action": "forward",
+            "reason": "p7_1:lattice(fwd_30,J=0.558,bio_maneuver_ok)",
+            "lat_imb": 1.045,
+            "res_lc4": 0.0,
+            "top_cand": {
+              "name": "fwd_30",
+              "a0": "forward",
+              "safe": true,
+              "ok": true,
+              "reason": "bio_maneuver_ok",
+              "j": 0.5585,
+              "x_gain": 0.602,
+              "y_end": 0.063,
+              "min_clear": 0.06,
+              "unk_hits": 0,
+              "info_cells": 0
+            }
+          }
+        ]
+      }
+    ],
+    "occluded_failures_sample": [
+      {
+        "scenario": "occluded_hazard",
+        "seed": 882028,
+        "goal": false,
+        "collisions": 0,
+        "first_col_tick": null,
+        "x_m": 0.3338,
+        "brake_ticks": 25,
+        "first_ground_vis_tick": 0,
+        "first_track_tick": null,
+        "first_crossing_alert_tick": null,
+        "classification": "1_unobservable_hidden_hazard (abstained/stopped safely; requires Phase E causal active sensing)",
+        "key_events_tail": [
+          {
+            "tick": 58,
+            "pose_x": 0.334,
+            "speed": 0.0,
+            "action": "brake",
+            "reason": "p5_2:bilateral_tactile_stop",
+            "lat_imb": 0.0,
+            "res_lc4": 0.0,
+            "top_cand": {
+              "name": "slow_6",
+              "a0": "slow",
+              "safe": true,
+              "ok": true,
+              "reason": "bio_maneuver_ok",
+              "j": 0.0488,
+              "x_gain": 0.045,
+              "y_end": -0.002,
+              "min_clear": 0.03,
+              "unk_hits": 35,
+              "info_cells": 0
+            }
+          },
+          {
+            "tick": 59,
+            "pose_x": 0.334,
+            "speed": 0.0,
+            "action": "brake",
+            "reason": "p5_2:bilateral_tactile_stop",
+            "lat_imb": 0.0,
+            "res_lc4": 0.0,
+            "top_cand": {
+              "name": "slow_6",
+              "a0": "slow",
+              "safe": true,
+              "ok": true,
+              "reason": "bio_maneuver_ok",
+              "j": 0.0488,
+              "x_gain": 0.045,
+              "y_end": -0.002,
+              "min_clear": 0.03,
+              "unk_hits": 35,
+              "info_cells": 0
+            }
+          },
+          {
+            "tick": 60,
+            "pose_x": 0.334,
+            "speed": 0.0,
+            "action": "brake",
+            "reason": "p5_2:bilateral_tactile_stop",
+            "lat_imb": 0.0,
+            "res_lc4": 0.0,
+            "top_cand": {
+              "name": "slow_6",
+              "a0": "slow",
+              "safe": true,
+              "ok": true,
+              "reason": "bio_maneuver_ok",
+              "j": 0.0488,
+              "x_gain": 0.045,
+              "y_end": -0.002,
+              "min_clear": 0.03,
+              "unk_hits": 35,
+              "info_cells": 0
+            }
+          },
+          {
+            "tick": 61,
+            "pose_x": 0.334,
+            "speed": 0.0,
+            "action": "brake",
+            "reason": "p5_2:bilateral_tactile_stop",
+            "lat_imb": 0.0,
+            "res_lc4": 0.0,
+            "top_cand": {
+              "name": "slow_6",
+              "a0": "slow",
+              "safe": true,
+              "ok": true,
+              "reason": "bio_maneuver_ok",
+              "j": 0.0488,
+              "x_gain": 0.045,
+              "y_end": -0.002,
+              "min_clear": 0.03,
+              "unk_hits": 35,
+              "info_cells": 0
+            }
+          },
+          {
+            "tick": 62,
+            "pose_x": 0.334,
+            "speed": 0.0,
+            "action": "brake",
+            "reason": "p5_2:bilateral_tactile_stop",
+            "lat_imb": 0.0,
+            "res_lc4": 0.0,
+            "top_cand": {
+              "name": "slow_6",
+              "a0": "slow",
+              "safe": true,
+              "ok": true,
+              "reason": "bio_maneuver_ok",
+              "j": 0.0488,
+              "x_gain": 0.045,
+              "y_end": -0.002,
+              "min_clear": 0.03,
+              "unk_hits": 35,
+              "info_cells": 0
+            }
+          },
+          {
+            "tick": 63,
+            "pose_x": 0.334,
+            "speed": 0.0,
+            "action": "brake",
+            "reason": "p5_2:bilateral_tactile_stop",
+            "lat_imb": 0.0,
+            "res_lc4": 0.0,
+            "top_cand": {
+              "name": "slow_6",
+              "a0": "slow",
+              "safe": true,
+              "ok": true,
+              "reason": "bio_maneuver_ok",
+              "j": 0.0488,
+              "x_gain": 0.045,
+              "y_end": -0.002,
+              "min_clear": 0.03,
+              "unk_hits": 35,
+              "info_cells": 0
+            }
+          }
+        ]
+      },
+      {
+        "scenario": "occluded_hazard",
+        "seed": 882029,
+        "goal": false,
+        "collisions": 0,
+        "first_col_tick": null,
+        "x_m": 0.3338,
+        "brake_ticks": 25,
+        "first_ground_vis_tick": 0,
+        "first_track_tick": null,
+        "first_crossing_alert_tick": null,
+        "classification": "1_unobservable_hidden_hazard (abstained/stopped safely; requires Phase E causal active sensing)",
+        "key_events_tail": [
+          {
+            "tick": 58,
+            "pose_x": 0.334,
+            "speed": 0.0,
+            "action": "brake",
+            "reason": "p5_2:bilateral_tactile_stop",
+            "lat_imb": 0.0,
+            "res_lc4": 0.0,
+            "top_cand": {
+              "name": "slow_6",
+              "a0": "slow",
+              "safe": true,
+              "ok": true,
+              "reason": "bio_maneuver_ok",
+              "j": 0.0496,
+              "x_gain": 0.045,
+              "y_end": -0.002,
+              "min_clear": 0.03,
+              "unk_hits": 35,
+              "info_cells": 0
+            }
+          },
+          {
+            "tick": 59,
+            "pose_x": 0.334,
+            "speed": 0.0,
+            "action": "brake",
+            "reason": "p5_2:bilateral_tactile_stop",
+            "lat_imb": 0.0,
+            "res_lc4": 0.0,
+            "top_cand": {
+              "name": "slow_6",
+              "a0": "slow",
+              "safe": true,
+              "ok": true,
+              "reason": "bio_maneuver_ok",
+              "j": 0.0496,
+              "x_gain": 0.045,
+              "y_end": -0.002,
+              "min_clear": 0.03,
+              "unk_hits": 35,
+              "info_cells": 0
+            }
+          },
+          {
+            "tick": 60,
+            "pose_x": 0.334,
+            "speed": 0.0,
+            "action": "brake",
+            "reason": "p5_2:bilateral_tactile_stop",
+            "lat_imb": 0.0,
+            "res_lc4": 0.0,
+            "top_cand": {
+              "name": "slow_6",
+              "a0": "slow",
+              "safe": true,
+              "ok": true,
+              "reason": "bio_maneuver_ok",
+              "j": 0.0496,
+              "x_gain": 0.045,
+              "y_end": -0.002,
+              "min_clear": 0.03,
+              "unk_hits": 35,
+              "info_cells": 0
+            }
+          },
+          {
+            "tick": 61,
+            "pose_x": 0.334,
+            "speed": 0.0,
+            "action": "brake",
+            "reason": "p5_2:bilateral_tactile_stop",
+            "lat_imb": 0.0,
+            "res_lc4": 0.0,
+            "top_cand": {
+              "name": "slow_6",
+              "a0": "slow",
+              "safe": true,
+              "ok": true,
+              "reason": "bio_maneuver_ok",
+              "j": 0.0496,
+              "x_gain": 0.045,
+              "y_end": -0.002,
+              "min_clear": 0.03,
+              "unk_hits": 35,
+              "info_cells": 0
+            }
+          },
+          {
+            "tick": 62,
+            "pose_x": 0.334,
+            "speed": 0.0,
+            "action": "brake",
+            "reason": "p5_2:bilateral_tactile_stop",
+            "lat_imb": 0.0,
+            "res_lc4": 0.0,
+            "top_cand": {
+              "name": "slow_6",
+              "a0": "slow",
+              "safe": true,
+              "ok": true,
+              "reason": "bio_maneuver_ok",
+              "j": 0.0496,
+              "x_gain": 0.045,
+              "y_end": -0.002,
+              "min_clear": 0.03,
+              "unk_hits": 35,
+              "info_cells": 0
+            }
+          },
+          {
+            "tick": 63,
+            "pose_x": 0.334,
+            "speed": 0.0,
+            "action": "brake",
+            "reason": "p5_2:bilateral_tactile_stop",
+            "lat_imb": 0.0,
+            "res_lc4": 0.0,
+            "top_cand": {
+              "name": "slow_6",
+              "a0": "slow",
+              "safe": true,
+              "ok": true,
+              "reason": "bio_maneuver_ok",
+              "j": 0.0496,
+              "x_gain": 0.045,
+              "y_end": -0.002,
+              "min_clear": 0.03,
+              "unk_hits": 35,
+              "info_cells": 0
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "elapsed_s": 66.523
+}

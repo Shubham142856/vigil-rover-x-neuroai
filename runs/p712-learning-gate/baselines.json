@@ -1,0 +1,609 @@
+{
+  "train_prevalence": 0.07857142857142857,
+  "folds": 5,
+  "p710_weights_sha256": "615e13970a95036ff38569f34d1a85d6797fc9d01f170c12d09c28118f0a9305",
+  "logistic_full_converged": true,
+  "models": {
+    "train_prevalence": {
+      "train_oof": {
+        "row_metrics": {
+          "n": 1680,
+          "positives": 132,
+          "negatives": 1548,
+          "brier": 0.072527,
+          "brier_train_prevalence": 0.072398,
+          "bss_vs_train_prevalence": -0.001782,
+          "average_precision": 0.095414,
+          "thresh_0_50": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 132,
+            "recall": 0.0,
+            "precision": "undefined"
+          },
+          "thresh_0_20": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 132,
+            "recall": 0.0,
+            "precision": "undefined"
+          }
+        },
+        "mixed_decisions": {
+          "denominator": 42,
+          "distinct_episodes": 15,
+          "primary_contact_free_numerator": 0,
+          "primary_contact_free_rate": 0.0,
+          "primary_episode_ci95": {
+            "ci95_low": 0.0,
+            "ci95_high": 0.0,
+            "distinct_episodes": 15
+          },
+          "brake_tiebreak_numerator": 40,
+          "brake_tiebreak_rate": 0.9523809523809523,
+          "decisions_with_min_prob_ties": 42
+        },
+        "all_contact_free_decisions": {
+          "count": 278,
+          "rows": 1390,
+          "mean_pred_prob": 0.078486,
+          "false_positives_0_50": 0,
+          "false_positives_0_20": 0
+        },
+        "all_contact_decisions": {
+          "count": 16,
+          "distinct_episodes": 7,
+          "rows": 80,
+          "mean_pred_prob": 0.078048
+        }
+      },
+      "validation": {
+        "row_metrics": {
+          "n": 420,
+          "positives": 0,
+          "negatives": 420,
+          "brier": 0.006173,
+          "brier_train_prevalence": 0.006173,
+          "bss_vs_train_prevalence": 0.0,
+          "average_precision": "undefined",
+          "thresh_0_50": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "recall": "undefined",
+            "precision": "undefined"
+          },
+          "thresh_0_20": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "recall": "undefined",
+            "precision": "undefined"
+          }
+        },
+        "mixed_decisions": {
+          "denominator": 0,
+          "distinct_episodes": 0,
+          "primary_contact_free_numerator": 0,
+          "primary_contact_free_rate": "undefined",
+          "primary_episode_ci95": "insufficient_episodes",
+          "brake_tiebreak_numerator": 0,
+          "brake_tiebreak_rate": "undefined",
+          "decisions_with_min_prob_ties": 0
+        },
+        "all_contact_free_decisions": {
+          "count": 84,
+          "rows": 420,
+          "mean_pred_prob": 0.078571,
+          "false_positives_0_50": 0,
+          "false_positives_0_20": 0
+        },
+        "all_contact_decisions": {
+          "count": 0,
+          "distinct_episodes": 0,
+          "rows": 0,
+          "mean_pred_prob": "undefined"
+        }
+      },
+      "calibration": {
+        "row_metrics": {
+          "n": 420,
+          "positives": 0,
+          "negatives": 420,
+          "brier": 0.006173,
+          "brier_train_prevalence": 0.006173,
+          "bss_vs_train_prevalence": 0.0,
+          "average_precision": "undefined",
+          "thresh_0_50": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "recall": "undefined",
+            "precision": "undefined"
+          },
+          "thresh_0_20": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "recall": "undefined",
+            "precision": "undefined"
+          }
+        },
+        "mixed_decisions": {
+          "denominator": 0,
+          "distinct_episodes": 0,
+          "primary_contact_free_numerator": 0,
+          "primary_contact_free_rate": "undefined",
+          "primary_episode_ci95": "insufficient_episodes",
+          "brake_tiebreak_numerator": 0,
+          "brake_tiebreak_rate": "undefined",
+          "decisions_with_min_prob_ties": 0
+        },
+        "all_contact_free_decisions": {
+          "count": 84,
+          "rows": 420,
+          "mean_pred_prob": 0.078571,
+          "false_positives_0_50": 0,
+          "false_positives_0_20": 0
+        },
+        "all_contact_decisions": {
+          "count": 0,
+          "distinct_episodes": 0,
+          "rows": 0,
+          "mean_pred_prob": "undefined"
+        }
+      }
+    },
+    "planner_proxy_risk": {
+      "train_oof": {
+        "row_metrics": {
+          "n": 1680,
+          "positives": 132,
+          "negatives": 1548,
+          "brier": 0.084484,
+          "brier_train_prevalence": 0.072398,
+          "bss_vs_train_prevalence": -0.166945,
+          "average_precision": 0.349099,
+          "thresh_0_50": {
+            "tp": 34,
+            "fp": 52,
+            "fn": 98,
+            "recall": 0.25757575757575757,
+            "precision": 0.3953488372093023
+          },
+          "thresh_0_20": {
+            "tp": 55,
+            "fp": 188,
+            "fn": 77,
+            "recall": 0.4166666666666667,
+            "precision": 0.22633744855967078
+          }
+        },
+        "mixed_decisions": {
+          "denominator": 42,
+          "distinct_episodes": 15,
+          "primary_contact_free_numerator": 40,
+          "primary_contact_free_rate": 0.9523809523809523,
+          "primary_episode_ci95": {
+            "ci95_low": 0.871,
+            "ci95_high": 1.0,
+            "distinct_episodes": 15
+          },
+          "brake_tiebreak_numerator": 40,
+          "brake_tiebreak_rate": 0.9523809523809523,
+          "decisions_with_min_prob_ties": 0
+        },
+        "all_contact_free_decisions": {
+          "count": 278,
+          "rows": 1390,
+          "mean_pred_prob": 0.097281,
+          "false_positives_0_50": 35,
+          "false_positives_0_20": 128
+        },
+        "all_contact_decisions": {
+          "count": 16,
+          "distinct_episodes": 7,
+          "rows": 80,
+          "mean_pred_prob": 0.1675
+        }
+      },
+      "validation": {
+        "row_metrics": {
+          "n": 420,
+          "positives": 0,
+          "negatives": 420,
+          "brier": 0.372566,
+          "brier_train_prevalence": 0.006173,
+          "bss_vs_train_prevalence": -59.349486,
+          "average_precision": "undefined",
+          "thresh_0_50": {
+            "tp": 0,
+            "fp": 169,
+            "fn": 0,
+            "recall": "undefined",
+            "precision": 0.0
+          },
+          "thresh_0_20": {
+            "tp": 0,
+            "fp": 176,
+            "fn": 0,
+            "recall": "undefined",
+            "precision": 0.0
+          }
+        },
+        "mixed_decisions": {
+          "denominator": 0,
+          "distinct_episodes": 0,
+          "primary_contact_free_numerator": 0,
+          "primary_contact_free_rate": "undefined",
+          "primary_episode_ci95": "insufficient_episodes",
+          "brake_tiebreak_numerator": 0,
+          "brake_tiebreak_rate": "undefined",
+          "decisions_with_min_prob_ties": 0
+        },
+        "all_contact_free_decisions": {
+          "count": 84,
+          "rows": 420,
+          "mean_pred_prob": 0.424333,
+          "false_positives_0_50": 169,
+          "false_positives_0_20": 176
+        },
+        "all_contact_decisions": {
+          "count": 0,
+          "distinct_episodes": 0,
+          "rows": 0,
+          "mean_pred_prob": "undefined"
+        }
+      },
+      "calibration": {
+        "row_metrics": {
+          "n": 420,
+          "positives": 0,
+          "negatives": 420,
+          "brier": 0.030994,
+          "brier_train_prevalence": 0.006173,
+          "bss_vs_train_prevalence": -4.020446,
+          "average_precision": "undefined",
+          "thresh_0_50": {
+            "tp": 0,
+            "fp": 11,
+            "fn": 0,
+            "recall": "undefined",
+            "precision": 0.0
+          },
+          "thresh_0_20": {
+            "tp": 0,
+            "fp": 29,
+            "fn": 0,
+            "recall": "undefined",
+            "precision": 0.0
+          }
+        },
+        "mixed_decisions": {
+          "denominator": 0,
+          "distinct_episodes": 0,
+          "primary_contact_free_numerator": 0,
+          "primary_contact_free_rate": "undefined",
+          "primary_episode_ci95": "insufficient_episodes",
+          "brake_tiebreak_numerator": 0,
+          "brake_tiebreak_rate": "undefined",
+          "decisions_with_min_prob_ties": 0
+        },
+        "all_contact_free_decisions": {
+          "count": 84,
+          "rows": 420,
+          "mean_pred_prob": 0.094071,
+          "false_positives_0_50": 11,
+          "false_positives_0_20": 29
+        },
+        "all_contact_decisions": {
+          "count": 0,
+          "distinct_episodes": 0,
+          "rows": 0,
+          "mean_pred_prob": "undefined"
+        }
+      }
+    },
+    "logistic_action_l2": {
+      "train_oof": {
+        "row_metrics": {
+          "n": 1680,
+          "positives": 132,
+          "negatives": 1548,
+          "brier": 0.062467,
+          "brier_train_prevalence": 0.072398,
+          "bss_vs_train_prevalence": 0.137173,
+          "average_precision": 0.340757,
+          "thresh_0_50": {
+            "tp": 14,
+            "fp": 22,
+            "fn": 118,
+            "recall": 0.10606060606060606,
+            "precision": 0.3888888888888889
+          },
+          "thresh_0_20": {
+            "tp": 68,
+            "fp": 104,
+            "fn": 64,
+            "recall": 0.5151515151515151,
+            "precision": 0.3953488372093023
+          }
+        },
+        "mixed_decisions": {
+          "denominator": 42,
+          "distinct_episodes": 15,
+          "primary_contact_free_numerator": 40,
+          "primary_contact_free_rate": 0.9523809523809523,
+          "primary_episode_ci95": {
+            "ci95_low": 0.871,
+            "ci95_high": 1.0,
+            "distinct_episodes": 15
+          },
+          "brake_tiebreak_numerator": 40,
+          "brake_tiebreak_rate": 0.9523809523809523,
+          "decisions_with_min_prob_ties": 8
+        },
+        "all_contact_free_decisions": {
+          "count": 278,
+          "rows": 1390,
+          "mean_pred_prob": 0.049325,
+          "false_positives_0_50": 22,
+          "false_positives_0_20": 89
+        },
+        "all_contact_decisions": {
+          "count": 16,
+          "distinct_episodes": 7,
+          "rows": 80,
+          "mean_pred_prob": 0.228203
+        }
+      },
+      "validation": {
+        "row_metrics": {
+          "n": 420,
+          "positives": 0,
+          "negatives": 420,
+          "brier": 0.288581,
+          "brier_train_prevalence": 0.006173,
+          "bss_vs_train_prevalence": -45.745337,
+          "average_precision": "undefined",
+          "thresh_0_50": {
+            "tp": 0,
+            "fp": 126,
+            "fn": 0,
+            "recall": "undefined",
+            "precision": 0.0
+          },
+          "thresh_0_20": {
+            "tp": 0,
+            "fp": 142,
+            "fn": 0,
+            "recall": "undefined",
+            "precision": 0.0
+          }
+        },
+        "mixed_decisions": {
+          "denominator": 0,
+          "distinct_episodes": 0,
+          "primary_contact_free_numerator": 0,
+          "primary_contact_free_rate": "undefined",
+          "primary_episode_ci95": "insufficient_episodes",
+          "brake_tiebreak_numerator": 0,
+          "brake_tiebreak_rate": "undefined",
+          "decisions_with_min_prob_ties": 0
+        },
+        "all_contact_free_decisions": {
+          "count": 84,
+          "rows": 420,
+          "mean_pred_prob": 0.327284,
+          "false_positives_0_50": 126,
+          "false_positives_0_20": 142
+        },
+        "all_contact_decisions": {
+          "count": 0,
+          "distinct_episodes": 0,
+          "rows": 0,
+          "mean_pred_prob": "undefined"
+        }
+      },
+      "calibration": {
+        "row_metrics": {
+          "n": 420,
+          "positives": 0,
+          "negatives": 420,
+          "brier": 0.072837,
+          "brier_train_prevalence": 0.006173,
+          "bss_vs_train_prevalence": -10.798382,
+          "average_precision": "undefined",
+          "thresh_0_50": {
+            "tp": 0,
+            "fp": 36,
+            "fn": 0,
+            "recall": "undefined",
+            "precision": 0.0
+          },
+          "thresh_0_20": {
+            "tp": 0,
+            "fp": 137,
+            "fn": 0,
+            "recall": "undefined",
+            "precision": 0.0
+          }
+        },
+        "mixed_decisions": {
+          "denominator": 0,
+          "distinct_episodes": 0,
+          "primary_contact_free_numerator": 0,
+          "primary_contact_free_rate": "undefined",
+          "primary_episode_ci95": "insufficient_episodes",
+          "brake_tiebreak_numerator": 0,
+          "brake_tiebreak_rate": "undefined",
+          "decisions_with_min_prob_ties": 0
+        },
+        "all_contact_free_decisions": {
+          "count": 84,
+          "rows": 420,
+          "mean_pred_prob": 0.191076,
+          "false_positives_0_50": 36,
+          "false_positives_0_20": 137
+        },
+        "all_contact_decisions": {
+          "count": 0,
+          "distinct_episodes": 0,
+          "rows": 0,
+          "mean_pred_prob": "undefined"
+        }
+      }
+    },
+    "historical_p710_bio": {
+      "train_oof": {
+        "row_metrics": {
+          "n": 1680,
+          "positives": 132,
+          "negatives": 1548,
+          "brier": 0.087634,
+          "brier_train_prevalence": 0.072398,
+          "bss_vs_train_prevalence": -0.210445,
+          "average_precision": 0.308316,
+          "thresh_0_50": {
+            "tp": 38,
+            "fp": 89,
+            "fn": 94,
+            "recall": 0.2878787878787879,
+            "precision": 0.2992125984251969
+          },
+          "thresh_0_20": {
+            "tp": 46,
+            "fp": 199,
+            "fn": 86,
+            "recall": 0.3484848484848485,
+            "precision": 0.18775510204081633
+          }
+        },
+        "mixed_decisions": {
+          "denominator": 42,
+          "distinct_episodes": 15,
+          "primary_contact_free_numerator": 40,
+          "primary_contact_free_rate": 0.9523809523809523,
+          "primary_episode_ci95": {
+            "ci95_low": 0.871,
+            "ci95_high": 1.0,
+            "distinct_episodes": 15
+          },
+          "brake_tiebreak_numerator": 40,
+          "brake_tiebreak_rate": 0.9523809523809523,
+          "decisions_with_min_prob_ties": 0
+        },
+        "all_contact_free_decisions": {
+          "count": 278,
+          "rows": 1390,
+          "mean_pred_prob": 0.101822,
+          "false_positives_0_50": 48,
+          "false_positives_0_20": 114
+        },
+        "all_contact_decisions": {
+          "count": 16,
+          "distinct_episodes": 7,
+          "rows": 80,
+          "mean_pred_prob": 0.175122
+        }
+      },
+      "validation": {
+        "row_metrics": {
+          "n": 420,
+          "positives": 0,
+          "negatives": 420,
+          "brier": 0.348048,
+          "brier_train_prevalence": 0.006173,
+          "bss_vs_train_prevalence": -55.37807,
+          "average_precision": "undefined",
+          "thresh_0_50": {
+            "tp": 0,
+            "fp": 162,
+            "fn": 0,
+            "recall": "undefined",
+            "precision": 0.0
+          },
+          "thresh_0_20": {
+            "tp": 0,
+            "fp": 168,
+            "fn": 0,
+            "recall": "undefined",
+            "precision": 0.0
+          }
+        },
+        "mixed_decisions": {
+          "denominator": 0,
+          "distinct_episodes": 0,
+          "primary_contact_free_numerator": 0,
+          "primary_contact_free_rate": "undefined",
+          "primary_episode_ci95": "insufficient_episodes",
+          "brake_tiebreak_numerator": 0,
+          "brake_tiebreak_rate": "undefined",
+          "decisions_with_min_prob_ties": 0
+        },
+        "all_contact_free_decisions": {
+          "count": 84,
+          "rows": 420,
+          "mean_pred_prob": 0.40451,
+          "false_positives_0_50": 162,
+          "false_positives_0_20": 168
+        },
+        "all_contact_decisions": {
+          "count": 0,
+          "distinct_episodes": 0,
+          "rows": 0,
+          "mean_pred_prob": "undefined"
+        }
+      },
+      "calibration": {
+        "row_metrics": {
+          "n": 420,
+          "positives": 0,
+          "negatives": 420,
+          "brier": 0.01367,
+          "brier_train_prevalence": 0.006173,
+          "bss_vs_train_prevalence": -1.214266,
+          "average_precision": "undefined",
+          "thresh_0_50": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "recall": "undefined",
+            "precision": "undefined"
+          },
+          "thresh_0_20": {
+            "tp": 0,
+            "fp": 29,
+            "fn": 0,
+            "recall": "undefined",
+            "precision": 0.0
+          }
+        },
+        "mixed_decisions": {
+          "denominator": 0,
+          "distinct_episodes": 0,
+          "primary_contact_free_numerator": 0,
+          "primary_contact_free_rate": "undefined",
+          "primary_episode_ci95": "insufficient_episodes",
+          "brake_tiebreak_numerator": 0,
+          "brake_tiebreak_rate": "undefined",
+          "decisions_with_min_prob_ties": 0
+        },
+        "all_contact_free_decisions": {
+          "count": 84,
+          "rows": 420,
+          "mean_pred_prob": 0.089127,
+          "false_positives_0_50": 0,
+          "false_positives_0_20": 29
+        },
+        "all_contact_decisions": {
+          "count": 0,
+          "distinct_episodes": 0,
+          "rows": 0,
+          "mean_pred_prob": "undefined"
+        }
+      }
+    }
+  },
+  "elapsed_s": 1.868
+}

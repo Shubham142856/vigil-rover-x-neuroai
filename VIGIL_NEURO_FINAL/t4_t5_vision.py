@@ -135,6 +135,9 @@ class _SinglePathT4T5:
                 "t5_energy": 0.0,
                 "lateral_imbalance": 0.0,
                 "quad_out": (0.0, 0.0, 0.0, 0.0),
+                "sector_h": (0.0, 0.0, 0.0),
+                "sector_v": (0.0, 0.0, 0.0),
+                "sector_e": (0.0, 0.0, 0.0),
             }
 
         prev_l = self.prev_lum if warp_fn is None else warp_fn(self.prev_lum)
@@ -201,6 +204,17 @@ class _SinglePathT4T5:
 
         lc4 = float(q_out.mean() * radial_gate)
 
+        # Preserve coarse 3-sector horizontal spatial T4/T5 responses (left, center, right)
+        # over the central vertical band rather than collapsing spatial bearing to one scalar.
+        hw = w - 1
+        c1, c2 = hw // 3, (2 * hw) // 3
+        band_h = horiz[cy - strip : cy + strip, :]
+        band_v = vert[cy - strip : cy + strip, :]
+        sec_slices = (slice(0, c1), slice(c1, c2), slice(c2, hw))
+        sector_h = tuple(float(band_h[:, s].mean() * 1e3) for s in sec_slices)
+        sector_v = tuple(float(band_v[:, s].mean() * 1e3) for s in sec_slices)
+        sector_e = tuple(float((np.abs(band_h[:, s]) + np.abs(band_v[:, s])).mean() * 1e3) for s in sec_slices)
+
         return {
             "lplc2": lplc2,
             "lc4": lc4,
@@ -208,6 +222,9 @@ class _SinglePathT4T5:
             "t5_energy": float((np.mean(np.abs(t5_h)) + np.mean(np.abs(t5_v))) * 1e3),
             "lateral_imbalance": float(net_lat),
             "quad_out": tuple(float(v) for v in q_out),
+            "sector_h": sector_h,
+            "sector_v": sector_v,
+            "sector_e": sector_e,
         }
 
 
@@ -253,6 +270,16 @@ class DualPathwayT4T5Vision:
             )
         )
         res_out = self.residual_path.update(lum, dt, warp_fn=warp_fn)
+        # Compact 13-dim spatial biological motion vector (strictly sensor-derived):
+        # [res_h_L, res_h_C, res_h_R, res_e_L, res_e_C, res_e_R,
+        #  res_v_L, res_v_C, res_v_R, raw_h_L, raw_h_C, raw_h_R, lateral_imbalance]
+        spatial_bio_13 = tuple(
+            list(res_out["sector_h"])
+            + list(res_out["sector_e"])
+            + list(res_out["sector_v"])
+            + list(raw_out["sector_h"])
+            + [float(res_out["lateral_imbalance"])]
+        )
         return {
             "raw_lplc2": raw_out["lplc2"],
             "raw_lc4": raw_out["lc4"],
@@ -265,4 +292,5 @@ class DualPathwayT4T5Vision:
             "lateral_imbalance": res_out["lateral_imbalance"],
             "quad_out_raw": raw_out["quad_out"],
             "quad_out_residual": res_out["quad_out"],
+            "spatial_bio_13": spatial_bio_13,
         }

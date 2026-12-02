@@ -1,0 +1,3434 @@
+{
+ "MotionLatticePlanner": {
+  "episode": {
+   "scenario": "warehouse_forklift_cross",
+   "x_m": 1.1290935907283803,
+   "y_m": 0.2326468118594894,
+   "dist_m": 1.1528125934826927,
+   "body_collisions": 1,
+   "whisker_contacts": 0,
+   "goal_completion": true,
+   "collision_free_goal_completion": false,
+   "collision_free_timeout": false,
+   "appropriate_abstention": false,
+   "unnecessary_abstention": false,
+   "permanent_stall": false,
+   "info_recovery_delta_u": 0.38952628644750176,
+   "path_efficiency": 0.9409113256069837,
+   "action_switches": 13,
+   "recovery_latency_steps": 8,
+   "outage_steps": 0,
+   "mode": "lattice_sensor_only",
+   "seed": 74007,
+   "suite": "tick_profile",
+   "max_steps": 120,
+   "rear_x": 1.0086,
+   "brake_ticks": 8,
+   "actions": "fffffffffffffffllllllllfffrrrrrrrrffffbbbbffbbbblllllllllllfffffffffffffffffffrrrrrrrrrrrfffrrrrrfffffffffffffffffffffff",
+   "ctrl_mean_ms": 4.883,
+   "ctrl_p95_ms": 10.306,
+   "ctrl_max_ms": 13.601,
+   "missed_50ms_deadlines": 0,
+   "replans": 20,
+   "layout": null
+  },
+  "ticks": [
+   {
+    "tick": 0,
+    "wall_ms": 6.9103,
+    "thread_cpu_ms": 15.625,
+    "stages_ms": {
+     "integrity": 0.0354,
+     "vision": 0.1073,
+     "ground_range": 0.4228,
+     "belief": 0.7806,
+     "occupancy": 1.2668,
+     "planner": 3.807
+    },
+    "action": "forward",
+    "reason": "p7_1:lattice(fwd_30,J=0.711,sensor_ok)"
+   },
+   {
+    "tick": 1,
+    "wall_ms": 1.0191,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0243,
+     "belief": 0.6343,
+     "occupancy": 0.0247,
+     "planner": 0.3242
+    },
+    "action": "forward",
+    "reason": "p7_1:persist(fwd_30)"
+   },
+   {
+    "tick": 2,
+    "wall_ms": 7.472,
+    "thread_cpu_ms": 15.625,
+    "stages_ms": {
+     "integrity": 0.0253,
+     "vision": 3.9181,
+     "ground_range": 0.4146,
+     "belief": 0.6372,
+     "occupancy": 1.2612,
+     "planner": 0.6717
+    },
+    "action": "forward",
+    "reason": "p7_1:persist(fwd_30)"
+   },
+   {
+    "tick": 3,
+    "wall_ms": 0.9904,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0273,
+     "belief": 0.6293,
+     "occupancy": 0.0207,
+     "planner": 0.3004
+    },
+    "action": "forward",
+    "reason": "p7_1:persist(fwd_30)"
+   },
+   {
+    "tick": 4,
+    "wall_ms": 6.4748,
+    "thread_cpu_ms": 15.625,
+    "stages_ms": {
+     "integrity": 0.0267,
+     "vision": 3.115,
+     "ground_range": 0.3303,
+     "belief": 0.8708,
+     "occupancy": 1.1527,
+     "planner": 0.5004
+    },
+    "action": "forward",
+    "reason": "p7_1:persist(fwd_30)"
+   },
+   {
+    "tick": 5,
+    "wall_ms": 0.913,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0224,
+     "belief": 0.5834,
+     "occupancy": 0.0189,
+     "planner": 0.2785
+    },
+    "action": "forward",
+    "reason": "p7_1:persist(fwd_30)"
+   },
+   {
+    "tick": 6,
+    "wall_ms": 10.2892,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0268,
+     "vision": 3.5922,
+     "ground_range": 0.4103,
+     "belief": 0.6518,
+     "occupancy": 1.2025,
+     "planner": 3.8725
+    },
+    "action": "forward",
+    "reason": "p7_1:lattice(fwd_30,J=0.903,sensor_ok)"
+   },
+   {
+    "tick": 7,
+    "wall_ms": 1.2849,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.048,
+     "belief": 0.8018,
+     "occupancy": 0.0279,
+     "planner": 0.3861
+    },
+    "action": "forward",
+    "reason": "p7_1:persist(fwd_30)"
+   },
+   {
+    "tick": 8,
+    "wall_ms": 6.0947,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0256,
+     "vision": 3.2635,
+     "ground_range": 0.3427,
+     "belief": 0.5704,
+     "occupancy": 0.9431,
+     "planner": 0.4964
+    },
+    "action": "forward",
+    "reason": "p7_1:persist(fwd_30)"
+   },
+   {
+    "tick": 9,
+    "wall_ms": 3.2235,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0216,
+     "belief": 0.5604,
+     "occupancy": 0.018,
+     "planner": 2.6151
+    },
+    "action": "forward",
+    "reason": "p7_1:lattice(fwd_30,J=0.888,sensor_ok)"
+   },
+   {
+    "tick": 10,
+    "wall_ms": 6.9071,
+    "thread_cpu_ms": 15.625,
+    "stages_ms": {
+     "integrity": 0.0263,
+     "vision": 3.4253,
+     "ground_range": 0.4094,
+     "belief": 0.6562,
+     "occupancy": 1.0732,
+     "planner": 0.751
+    },
+    "action": "forward",
+    "reason": "p7_1:persist(fwd_30)"
+   },
+   {
+    "tick": 11,
+    "wall_ms": 0.9556,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0262,
+     "belief": 0.6109,
+     "occupancy": 0.0227,
+     "planner": 0.283
+    },
+    "action": "forward",
+    "reason": "p7_1:persist(fwd_30)"
+   },
+   {
+    "tick": 12,
+    "wall_ms": 8.5871,
+    "thread_cpu_ms": 15.625,
+    "stages_ms": {
+     "integrity": 0.0248,
+     "vision": 3.241,
+     "ground_range": 0.3485,
+     "belief": 0.5922,
+     "occupancy": 0.9845,
+     "planner": 2.9369
+    },
+    "action": "forward",
+    "reason": "p7_1:lattice(fwd_18,J=0.603,sensor_ok)"
+   },
+   {
+    "tick": 13,
+    "wall_ms": 1.517,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.1013,
+     "belief": 0.9383,
+     "occupancy": 0.0369,
+     "planner": 0.4209
+    },
+    "action": "forward",
+    "reason": "p7_1:persist(fwd_18)"
+   },
+   {
+    "tick": 14,
+    "wall_ms": 9.3645,
+    "thread_cpu_ms": 15.625,
+    "stages_ms": {
+     "integrity": 0.0336,
+     "vision": 5.9975,
+     "ground_range": 0.3638,
+     "belief": 0.9667,
+     "occupancy": 0.9985,
+     "planner": 0.5056
+    },
+    "action": "forward",
+    "reason": "p7_1:persist(fwd_18)"
+   },
+   {
+    "tick": 15,
+    "wall_ms": 4.0491,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0221,
+     "belief": 0.5873,
+     "occupancy": 0.0268,
+     "planner": 3.4031
+    },
+    "action": "left",
+    "reason": "p7_1:lattice(s_left_8_f13_right6_f8,J=0.536,sensor_ok)"
+   },
+   {
+    "tick": 16,
+    "wall_ms": 6.9595,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0334,
+     "vision": 3.9062,
+     "ground_range": 0.3745,
+     "belief": 0.7135,
+     "occupancy": 0.9657,
+     "planner": 0.5126
+    },
+    "action": "left",
+    "reason": "p7_1:persist(s_left_8_f13_right6_f8)"
+   },
+   {
+    "tick": 17,
+    "wall_ms": 1.8629,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0228,
+     "belief": 1.1328,
+     "occupancy": 0.0549,
+     "planner": 0.6351
+    },
+    "action": "left",
+    "reason": "p7_1:persist(s_left_8_f13_right6_f8)"
+   },
+   {
+    "tick": 18,
+    "wall_ms": 7.5676,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0419,
+     "vision": 4.1491,
+     "ground_range": 0.3817,
+     "belief": 0.9548,
+     "occupancy": 1.0851,
+     "planner": 0.4993
+    },
+    "action": "left",
+    "reason": "p7_1:persist(s_left_8_f13_right6_f8)"
+   },
+   {
+    "tick": 19,
+    "wall_ms": 0.9712,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0222,
+     "belief": 0.6426,
+     "occupancy": 0.0204,
+     "planner": 0.2756
+    },
+    "action": "left",
+    "reason": "p7_1:persist(s_left_8_f13_right6_f8)"
+   },
+   {
+    "tick": 20,
+    "wall_ms": 8.0099,
+    "thread_cpu_ms": 15.625,
+    "stages_ms": {
+     "integrity": 0.0262,
+     "vision": 4.7187,
+     "ground_range": 0.456,
+     "belief": 0.691,
+     "occupancy": 1.0192,
+     "planner": 0.5965
+    },
+    "action": "left",
+    "reason": "p7_1:persist(s_left_8_f13_right6_f8)"
+   },
+   {
+    "tick": 21,
+    "wall_ms": 1.8938,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0294,
+     "belief": 0.9367,
+     "occupancy": 0.0336,
+     "planner": 0.8774
+    },
+    "action": "left",
+    "reason": "p7_1:persist(s_left_8_f13_right6_f8)"
+   },
+   {
+    "tick": 22,
+    "wall_ms": 9.4972,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.025,
+     "vision": 5.9037,
+     "ground_range": 0.3955,
+     "belief": 0.6568,
+     "occupancy": 1.2319,
+     "planner": 0.8299
+    },
+    "action": "left",
+    "reason": "p7_1:persist(s_left_8_f13_right6_f8)"
+   },
+   {
+    "tick": 23,
+    "wall_ms": 0.9767,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0268,
+     "belief": 0.6321,
+     "occupancy": 0.0203,
+     "planner": 0.286
+    },
+    "action": "forward",
+    "reason": "p7_1:persist(s_left_8_f13_right6_f8)"
+   },
+   {
+    "tick": 24,
+    "wall_ms": 8.3786,
+    "thread_cpu_ms": 15.625,
+    "stages_ms": {
+     "integrity": 0.0258,
+     "vision": 4.4279,
+     "ground_range": 0.5789,
+     "belief": 0.7745,
+     "occupancy": 1.3339,
+     "planner": 0.6031
+    },
+    "action": "forward",
+    "reason": "p7_1:persist(s_left_8_f13_right6_f8)"
+   },
+   {
+    "tick": 25,
+    "wall_ms": 1.4263,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0285,
+     "belief": 0.9156,
+     "occupancy": 0.0322,
+     "planner": 0.4334
+    },
+    "action": "forward",
+    "reason": "p7_1:persist(s_left_8_f13_right6_f8)"
+   },
+   {
+    "tick": 26,
+    "wall_ms": 11.9637,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.042,
+     "vision": 4.4678,
+     "ground_range": 0.6308,
+     "belief": 0.7553,
+     "occupancy": 1.1024,
+     "planner": 4.3555
+    },
+    "action": "right",
+    "reason": "p7_1:lattice(align_right_8_fwd10,J=0.323,sensor_ok)"
+   },
+   {
+    "tick": 27,
+    "wall_ms": 1.3635,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0323,
+     "belief": 0.9012,
+     "occupancy": 0.0263,
+     "planner": 0.3882
+    },
+    "action": "right",
+    "reason": "p7_1:persist(align_right_8_fwd10)"
+   },
+   {
+    "tick": 28,
+    "wall_ms": 8.9273,
+    "thread_cpu_ms": 15.625,
+    "stages_ms": {
+     "integrity": 0.0458,
+     "vision": 4.8948,
+     "ground_range": 0.6913,
+     "belief": 0.7894,
+     "occupancy": 1.2051,
+     "planner": 0.6373
+    },
+    "action": "right",
+    "reason": "p7_1:persist(align_right_8_fwd10)"
+   },
+   {
+    "tick": 29,
+    "wall_ms": 1.613,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.052,
+     "belief": 1.1037,
+     "occupancy": 0.0367,
+     "planner": 0.3997
+    },
+    "action": "right",
+    "reason": "p7_1:persist(align_right_8_fwd10)"
+   },
+   {
+    "tick": 30,
+    "wall_ms": 7.3196,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0251,
+     "vision": 4.2164,
+     "ground_range": 0.3813,
+     "belief": 0.6057,
+     "occupancy": 0.9274,
+     "planner": 0.7042
+    },
+    "action": "right",
+    "reason": "p7_1:persist(align_right_8_fwd10)"
+   },
+   {
+    "tick": 31,
+    "wall_ms": 1.3716,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0234,
+     "belief": 0.6029,
+     "occupancy": 0.0203,
+     "planner": 0.7148
+    },
+    "action": "right",
+    "reason": "p7_1:persist(align_right_8_fwd10)"
+   },
+   {
+    "tick": 32,
+    "wall_ms": 8.6059,
+    "thread_cpu_ms": 15.625,
+    "stages_ms": {
+     "integrity": 0.0516,
+     "vision": 4.3754,
+     "ground_range": 0.4745,
+     "belief": 0.9798,
+     "occupancy": 1.4959,
+     "planner": 0.683
+    },
+    "action": "right",
+    "reason": "p7_1:persist(align_right_8_fwd10)"
+   },
+   {
+    "tick": 33,
+    "wall_ms": 1.0143,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0307,
+     "belief": 0.6806,
+     "occupancy": 0.0199,
+     "planner": 0.2714
+    },
+    "action": "right",
+    "reason": "p7_1:persist(align_right_8_fwd10)"
+   },
+   {
+    "tick": 34,
+    "wall_ms": 6.1879,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0344,
+     "vision": 3.518,
+     "ground_range": 0.3605,
+     "belief": 0.6219,
+     "occupancy": 0.927,
+     "planner": 0.2791
+    },
+    "action": "forward",
+    "reason": "p7_1:persist(align_right_8_fwd10)"
+   },
+   {
+    "tick": 35,
+    "wall_ms": 1.321,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0211,
+     "belief": 0.6618,
+     "occupancy": 0.0195,
+     "planner": 0.6098
+    },
+    "action": "forward",
+    "reason": "p7_1:persist(align_right_8_fwd10)"
+   },
+   {
+    "tick": 36,
+    "wall_ms": 6.7144,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0418,
+     "vision": 3.6402,
+     "ground_range": 0.4342,
+     "belief": 0.6109,
+     "occupancy": 1.0195,
+     "planner": 0.5091
+    },
+    "action": "forward",
+    "reason": "p7_1:persist(align_right_8_fwd10)"
+   },
+   {
+    "tick": 37,
+    "wall_ms": 3.2579,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0307,
+     "belief": 0.6337,
+     "occupancy": 0.029,
+     "planner": 2.553
+    },
+    "action": "forward",
+    "reason": "p7_1:lattice(fwd_6,J=0.312,sensor_ok)"
+   },
+   {
+    "tick": 38,
+    "wall_ms": 8.475,
+    "thread_cpu_ms": 15.625,
+    "stages_ms": {
+     "integrity": 0.0242,
+     "vision": 3.0935,
+     "ground_range": 0.3413,
+     "belief": 0.7783,
+     "occupancy": 1.0892,
+     "planner": 2.7056
+    },
+    "action": "brake",
+    "reason": "p7_1:lattice(hold_brake,J=0.097,sensor_ok)"
+   },
+   {
+    "tick": 39,
+    "wall_ms": 0.9243,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0252,
+     "belief": 0.6361,
+     "occupancy": 0.0203,
+     "planner": 0.2326
+    },
+    "action": "brake",
+    "reason": "p7_1:persist(hold_brake)"
+   },
+   {
+    "tick": 40,
+    "wall_ms": 8.538,
+    "thread_cpu_ms": 15.625,
+    "stages_ms": {
+     "integrity": 0.0259,
+     "vision": 4.3682,
+     "ground_range": 0.3831,
+     "belief": 0.9397,
+     "occupancy": 1.8399,
+     "planner": 0.5354
+    },
+    "action": "brake",
+    "reason": "p7_1:persist(hold_brake)"
+   },
+   {
+    "tick": 41,
+    "wall_ms": 0.9712,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0255,
+     "belief": 0.6379,
+     "occupancy": 0.0242,
+     "planner": 0.2725
+    },
+    "action": "brake",
+    "reason": "p7_1:persist(hold_brake)"
+   },
+   {
+    "tick": 42,
+    "wall_ms": 8.428,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0251,
+     "vision": 3.1709,
+     "ground_range": 0.3092,
+     "belief": 0.6006,
+     "occupancy": 1.0386,
+     "planner": 2.8039
+    },
+    "action": "forward",
+    "reason": "p7_1:lattice(fwd_6,J=0.156,sensor_ok)"
+   },
+   {
+    "tick": 43,
+    "wall_ms": 1.4836,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0257,
+     "belief": 0.9312,
+     "occupancy": 0.0414,
+     "planner": 0.4678
+    },
+    "action": "forward",
+    "reason": "p7_1:persist(fwd_6)"
+   },
+   {
+    "tick": 44,
+    "wall_ms": 8.3862,
+    "thread_cpu_ms": 15.625,
+    "stages_ms": {
+     "integrity": 0.0238,
+     "vision": 3.2482,
+     "ground_range": 0.3098,
+     "belief": 0.5776,
+     "occupancy": 0.9948,
+     "planner": 2.7783
+    },
+    "action": "brake",
+    "reason": "p7_1:lattice(hold_brake,J=0.073,sensor_ok)"
+   },
+   {
+    "tick": 45,
+    "wall_ms": 0.9184,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0226,
+     "belief": 0.6297,
+     "occupancy": 0.0199,
+     "planner": 0.2363
+    },
+    "action": "brake",
+    "reason": "p7_1:persist(hold_brake)"
+   },
+   {
+    "tick": 46,
+    "wall_ms": 6.0298,
+    "thread_cpu_ms": 15.625,
+    "stages_ms": {
+     "integrity": 0.0301,
+     "vision": 3.1593,
+     "ground_range": 0.306,
+     "belief": 0.6175,
+     "occupancy": 1.0135,
+     "planner": 0.4519
+    },
+    "action": "brake",
+    "reason": "p7_1:persist(hold_brake)"
+   },
+   {
+    "tick": 47,
+    "wall_ms": 0.8511,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0222,
+     "belief": 0.5876,
+     "occupancy": 0.0191,
+     "planner": 0.2125
+    },
+    "action": "brake",
+    "reason": "p7_1:persist(hold_brake)"
+   },
+   {
+    "tick": 48,
+    "wall_ms": 8.2944,
+    "thread_cpu_ms": 15.625,
+    "stages_ms": {
+     "integrity": 0.0374,
+     "vision": 3.2133,
+     "ground_range": 0.3139,
+     "belief": 0.6051,
+     "occupancy": 1.0504,
+     "planner": 2.6224
+    },
+    "action": "left",
+    "reason": "p7_1:lattice(s_left_11_f13_right6_f8,J=0.282,sensor_ok)"
+   },
+   {
+    "tick": 49,
+    "wall_ms": 0.923,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0213,
+     "belief": 0.6136,
+     "occupancy": 0.0191,
+     "planner": 0.2599
+    },
+    "action": "left",
+    "reason": "p7_1:persist(s_left_11_f13_right6_f8)"
+   },
+   {
+    "tick": 50,
+    "wall_ms": 8.639,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0263,
+     "vision": 3.5308,
+     "ground_range": 0.5452,
+     "belief": 1.0425,
+     "occupancy": 1.8151,
+     "planner": 0.9269
+    },
+    "action": "left",
+    "reason": "p7_1:persist(s_left_11_f13_right6_f8)"
+   },
+   {
+    "tick": 51,
+    "wall_ms": 1.5309,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0472,
+     "belief": 0.9749,
+     "occupancy": 0.0449,
+     "planner": 0.4409
+    },
+    "action": "left",
+    "reason": "p7_1:persist(s_left_11_f13_right6_f8)"
+   },
+   {
+    "tick": 52,
+    "wall_ms": 6.9812,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.035,
+     "vision": 3.6982,
+     "ground_range": 0.3521,
+     "belief": 0.6051,
+     "occupancy": 1.3002,
+     "planner": 0.5196
+    },
+    "action": "left",
+    "reason": "p7_1:persist(s_left_11_f13_right6_f8)"
+   },
+   {
+    "tick": 53,
+    "wall_ms": 0.94,
+    "thread_cpu_ms": 15.625,
+    "stages_ms": {
+     "integrity": 0.0275,
+     "belief": 0.6167,
+     "occupancy": 0.0196,
+     "planner": 0.2655
+    },
+    "action": "left",
+    "reason": "p7_1:persist(s_left_11_f13_right6_f8)"
+   },
+   {
+    "tick": 54,
+    "wall_ms": 7.3332,
+    "thread_cpu_ms": 15.625,
+    "stages_ms": {
+     "integrity": 0.023,
+     "vision": 4.2698,
+     "ground_range": 0.4714,
+     "belief": 0.6357,
+     "occupancy": 0.9953,
+     "planner": 0.494
+    },
+    "action": "left",
+    "reason": "p7_1:persist(s_left_11_f13_right6_f8)"
+   },
+   {
+    "tick": 55,
+    "wall_ms": 1.1156,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0209,
+     "belief": 0.588,
+     "occupancy": 0.0185,
+     "planner": 0.4793
+    },
+    "action": "left",
+    "reason": "p7_1:persist(s_left_11_f13_right6_f8)"
+   },
+   {
+    "tick": 56,
+    "wall_ms": 7.5588,
+    "thread_cpu_ms": 15.625,
+    "stages_ms": {
+     "integrity": 0.0381,
+     "vision": 4.3849,
+     "ground_range": 0.4704,
+     "belief": 0.6683,
+     "occupancy": 1.012,
+     "planner": 0.4963
+    },
+    "action": "left",
+    "reason": "p7_1:persist(s_left_11_f13_right6_f8)"
+   },
+   {
+    "tick": 57,
+    "wall_ms": 0.9297,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0209,
+     "belief": 0.6023,
+     "occupancy": 0.0193,
+     "planner": 0.2777
+    },
+    "action": "left",
+    "reason": "p7_1:persist(s_left_11_f13_right6_f8)"
+   },
+   {
+    "tick": 58,
+    "wall_ms": 6.2811,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.026,
+     "vision": 3.1463,
+     "ground_range": 0.3368,
+     "belief": 0.5991,
+     "occupancy": 1.0267,
+     "planner": 0.5796
+    },
+    "action": "left",
+    "reason": "p7_1:persist(s_left_11_f13_right6_f8)"
+   },
+   {
+    "tick": 59,
+    "wall_ms": 1.0451,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0241,
+     "belief": 0.6183,
+     "occupancy": 0.0276,
+     "planner": 0.3645
+    },
+    "action": "forward",
+    "reason": "p7_1:persist(s_left_11_f13_right6_f8)"
+   },
+   {
+    "tick": 60,
+    "wall_ms": 8.4642,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0442,
+     "vision": 4.3032,
+     "ground_range": 0.4155,
+     "belief": 0.8014,
+     "occupancy": 1.3765,
+     "planner": 1.0355
+    },
+    "action": "forward",
+    "reason": "p7_1:persist(s_left_11_f13_right6_f8)"
+   },
+   {
+    "tick": 61,
+    "wall_ms": 1.1108,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0305,
+     "belief": 0.7361,
+     "occupancy": 0.0261,
+     "planner": 0.3029
+    },
+    "action": "forward",
+    "reason": "p7_1:persist(s_left_11_f13_right6_f8)"
+   },
+   {
+    "tick": 62,
+    "wall_ms": 12.3319,
+    "thread_cpu_ms": 15.625,
+    "stages_ms": {
+     "integrity": 0.2193,
+     "vision": 6.8811,
+     "ground_range": 1.0241,
+     "belief": 0.9038,
+     "occupancy": 1.5655,
+     "planner": 0.8186
+    },
+    "action": "forward",
+    "reason": "p7_1:persist(s_left_11_f13_right6_f8)"
+   },
+   {
+    "tick": 63,
+    "wall_ms": 1.0696,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0254,
+     "belief": 0.6803,
+     "occupancy": 0.022,
+     "planner": 0.3285
+    },
+    "action": "forward",
+    "reason": "p7_1:persist(s_left_11_f13_right6_f8)"
+   },
+   {
+    "tick": 64,
+    "wall_ms": 8.1204,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0284,
+     "vision": 4.4825,
+     "ground_range": 0.5249,
+     "belief": 0.6422,
+     "occupancy": 1.1695,
+     "planner": 0.717
+    },
+    "action": "forward",
+    "reason": "p7_1:persist(s_left_11_f13_right6_f8)"
+   },
+   {
+    "tick": 65,
+    "wall_ms": 2.2227,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0413,
+     "belief": 1.397,
+     "occupancy": 0.1098,
+     "planner": 0.6324
+    },
+    "action": "forward",
+    "reason": "p7_1:persist(s_left_11_f13_right6_f8)"
+   },
+   {
+    "tick": 66,
+    "wall_ms": 13.1696,
+    "thread_cpu_ms": 15.625,
+    "stages_ms": {
+     "integrity": 0.0614,
+     "vision": 4.0796,
+     "ground_range": 0.6944,
+     "belief": 1.1612,
+     "occupancy": 1.7606,
+     "planner": 4.4951
+    },
+    "action": "forward",
+    "reason": "p7_1:lattice(fwd_30,J=0.546,sensor_ok)"
+   },
+   {
+    "tick": 67,
+    "wall_ms": 1.619,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0314,
+     "belief": 0.9907,
+     "occupancy": 0.0411,
+     "planner": 0.5328
+    },
+    "action": "forward",
+    "reason": "p7_1:persist(fwd_30)"
+   },
+   {
+    "tick": 68,
+    "wall_ms": 8.6257,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0343,
+     "vision": 4.1334,
+     "ground_range": 0.5716,
+     "belief": 0.8796,
+     "occupancy": 1.6945,
+     "planner": 0.7377
+    },
+    "action": "forward",
+    "reason": "p7_1:persist(fwd_30)"
+   },
+   {
+    "tick": 69,
+    "wall_ms": 4.6442,
+    "thread_cpu_ms": 15.625,
+    "stages_ms": {
+     "integrity": 0.0296,
+     "belief": 0.9033,
+     "occupancy": 0.0391,
+     "planner": 3.6539
+    },
+    "action": "forward",
+    "reason": "p7_1:lattice(fwd_30,J=0.530,sensor_ok)"
+   },
+   {
+    "tick": 70,
+    "wall_ms": 7.7638,
+    "thread_cpu_ms": 15.625,
+    "stages_ms": {
+     "integrity": 0.0428,
+     "vision": 4.4018,
+     "ground_range": 0.4106,
+     "belief": 0.7519,
+     "occupancy": 1.1189,
+     "planner": 0.5571
+    },
+    "action": "forward",
+    "reason": "p7_1:persist(fwd_30)"
+   },
+   {
+    "tick": 71,
+    "wall_ms": 1.268,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0324,
+     "belief": 0.7444,
+     "occupancy": 0.034,
+     "planner": 0.4399
+    },
+    "action": "forward",
+    "reason": "p7_1:persist(fwd_30)"
+   },
+   {
+    "tick": 72,
+    "wall_ms": 10.2778,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0478,
+     "vision": 3.5845,
+     "ground_range": 0.4432,
+     "belief": 0.6697,
+     "occupancy": 1.0703,
+     "planner": 3.9458
+    },
+    "action": "forward",
+    "reason": "p7_1:lattice(fwd_30,J=0.493,sensor_ok)"
+   },
+   {
+    "tick": 73,
+    "wall_ms": 1.2758,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0382,
+     "belief": 0.7573,
+     "occupancy": 0.0225,
+     "planner": 0.443
+    },
+    "action": "forward",
+    "reason": "p7_1:persist(fwd_30)"
+   },
+   {
+    "tick": 74,
+    "wall_ms": 9.0692,
+    "thread_cpu_ms": 15.625,
+    "stages_ms": {
+     "integrity": 0.0278,
+     "vision": 5.5507,
+     "ground_range": 0.4588,
+     "belief": 0.7634,
+     "occupancy": 1.1351,
+     "planner": 0.567
+    },
+    "action": "forward",
+    "reason": "p7_1:persist(fwd_30)"
+   },
+   {
+    "tick": 75,
+    "wall_ms": 4.2237,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0392,
+     "belief": 0.7266,
+     "occupancy": 0.0212,
+     "planner": 3.4227
+    },
+    "action": "forward",
+    "reason": "p7_1:lattice(fwd_30,J=0.479,sensor_ok)"
+   },
+   {
+    "tick": 76,
+    "wall_ms": 6.338,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0319,
+     "vision": 3.3553,
+     "ground_range": 0.3659,
+     "belief": 0.6118,
+     "occupancy": 0.9692,
+     "planner": 0.5476
+    },
+    "action": "forward",
+    "reason": "p7_1:persist(fwd_30)"
+   },
+   {
+    "tick": 77,
+    "wall_ms": 1.4099,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.043,
+     "belief": 0.8743,
+     "occupancy": 0.026,
+     "planner": 0.4471
+    },
+    "action": "forward",
+    "reason": "p7_1:persist(fwd_30)"
+   },
+   {
+    "tick": 78,
+    "wall_ms": 10.1549,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0362,
+     "vision": 3.6067,
+     "ground_range": 0.4558,
+     "belief": 0.6541,
+     "occupancy": 1.0635,
+     "planner": 3.6289
+    },
+    "action": "right",
+    "reason": "p7_1:lattice(s_right_11_f13_left6_f8,J=0.411,sensor_ok)"
+   },
+   {
+    "tick": 79,
+    "wall_ms": 1.0761,
+    "thread_cpu_ms": 15.625,
+    "stages_ms": {
+     "integrity": 0.0307,
+     "belief": 0.6868,
+     "occupancy": 0.0226,
+     "planner": 0.3207
+    },
+    "action": "right",
+    "reason": "p7_1:persist(s_right_11_f13_left6_f8)"
+   },
+   {
+    "tick": 80,
+    "wall_ms": 9.3844,
+    "thread_cpu_ms": 15.625,
+    "stages_ms": {
+     "integrity": 0.0345,
+     "vision": 4.4769,
+     "ground_range": 0.4716,
+     "belief": 0.8126,
+     "occupancy": 1.909,
+     "planner": 0.998
+    },
+    "action": "right",
+    "reason": "p7_1:persist(s_right_11_f13_left6_f8)"
+   },
+   {
+    "tick": 81,
+    "wall_ms": 1.0166,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0304,
+     "belief": 0.6729,
+     "occupancy": 0.0319,
+     "planner": 0.2688
+    },
+    "action": "right",
+    "reason": "p7_1:persist(s_right_11_f13_left6_f8)"
+   },
+   {
+    "tick": 82,
+    "wall_ms": 10.3371,
+    "thread_cpu_ms": 15.625,
+    "stages_ms": {
+     "integrity": 0.0383,
+     "vision": 5.3049,
+     "ground_range": 0.6006,
+     "belief": 1.0241,
+     "occupancy": 1.4523,
+     "planner": 1.1752
+    },
+    "action": "right",
+    "reason": "p7_1:persist(s_right_11_f13_left6_f8)"
+   },
+   {
+    "tick": 83,
+    "wall_ms": 1.8663,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.032,
+     "belief": 1.417,
+     "occupancy": 0.0238,
+     "planner": 0.3613
+    },
+    "action": "right",
+    "reason": "p7_1:persist(s_right_11_f13_left6_f8)"
+   },
+   {
+    "tick": 84,
+    "wall_ms": 8.6999,
+    "thread_cpu_ms": 15.625,
+    "stages_ms": {
+     "integrity": 0.0465,
+     "vision": 4.9223,
+     "ground_range": 0.4406,
+     "belief": 1.0537,
+     "occupancy": 1.0804,
+     "planner": 0.575
+    },
+    "action": "right",
+    "reason": "p7_1:persist(s_right_11_f13_left6_f8)"
+   },
+   {
+    "tick": 85,
+    "wall_ms": 1.7156,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0282,
+     "belief": 1.1728,
+     "occupancy": 0.0519,
+     "planner": 0.4443
+    },
+    "action": "right",
+    "reason": "p7_1:persist(s_right_11_f13_left6_f8)"
+   },
+   {
+    "tick": 86,
+    "wall_ms": 8.4816,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0419,
+     "vision": 5.0055,
+     "ground_range": 0.4363,
+     "belief": 0.6779,
+     "occupancy": 1.1137,
+     "planner": 0.6471
+    },
+    "action": "right",
+    "reason": "p7_1:persist(s_right_11_f13_left6_f8)"
+   },
+   {
+    "tick": 87,
+    "wall_ms": 0.9612,
+    "thread_cpu_ms": 15.625,
+    "stages_ms": {
+     "integrity": 0.0269,
+     "belief": 0.6284,
+     "occupancy": 0.0234,
+     "planner": 0.2695
+    },
+    "action": "right",
+    "reason": "p7_1:persist(s_right_11_f13_left6_f8)"
+   },
+   {
+    "tick": 88,
+    "wall_ms": 7.9801,
+    "thread_cpu_ms": 15.625,
+    "stages_ms": {
+     "integrity": 0.036,
+     "vision": 4.0797,
+     "ground_range": 0.5026,
+     "belief": 0.9608,
+     "occupancy": 1.2285,
+     "planner": 0.5752
+    },
+    "action": "right",
+    "reason": "p7_1:persist(s_right_11_f13_left6_f8)"
+   },
+   {
+    "tick": 89,
+    "wall_ms": 1.0333,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0312,
+     "belief": 0.6652,
+     "occupancy": 0.0234,
+     "planner": 0.2983
+    },
+    "action": "forward",
+    "reason": "p7_1:persist(s_right_11_f13_left6_f8)"
+   },
+   {
+    "tick": 90,
+    "wall_ms": 6.5748,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0484,
+     "vision": 3.2893,
+     "ground_range": 0.3519,
+     "belief": 0.6432,
+     "occupancy": 1.0866,
+     "planner": 0.6246
+    },
+    "action": "forward",
+    "reason": "p7_1:persist(s_right_11_f13_left6_f8)"
+   },
+   {
+    "tick": 91,
+    "wall_ms": 0.9559,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0265,
+     "belief": 0.6232,
+     "occupancy": 0.0204,
+     "planner": 0.2747
+    },
+    "action": "forward",
+    "reason": "p7_1:persist(s_right_11_f13_left6_f8)"
+   },
+   {
+    "tick": 92,
+    "wall_ms": 9.9835,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0303,
+     "vision": 3.4451,
+     "ground_range": 0.4172,
+     "belief": 0.6687,
+     "occupancy": 1.3204,
+     "planner": 3.5917
+    },
+    "action": "right",
+    "reason": "p7_1:lattice(s_right_5_f13_left6_f8,J=0.606,sensor_ok)"
+   },
+   {
+    "tick": 93,
+    "wall_ms": 1.2398,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0292,
+     "belief": 0.7945,
+     "occupancy": 0.0302,
+     "planner": 0.367
+    },
+    "action": "right",
+    "reason": "p7_1:persist(s_right_5_f13_left6_f8)"
+   },
+   {
+    "tick": 94,
+    "wall_ms": 7.2774,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0269,
+     "vision": 3.6001,
+     "ground_range": 0.469,
+     "belief": 0.8264,
+     "occupancy": 1.0804,
+     "planner": 0.5466
+    },
+    "action": "right",
+    "reason": "p7_1:persist(s_right_5_f13_left6_f8)"
+   },
+   {
+    "tick": 95,
+    "wall_ms": 0.9546,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0292,
+     "belief": 0.6204,
+     "occupancy": 0.0203,
+     "planner": 0.273
+    },
+    "action": "right",
+    "reason": "p7_1:persist(s_right_5_f13_left6_f8)"
+   },
+   {
+    "tick": 96,
+    "wall_ms": 6.3129,
+    "thread_cpu_ms": 15.625,
+    "stages_ms": {
+     "integrity": 0.0267,
+     "vision": 3.504,
+     "ground_range": 0.2958,
+     "belief": 0.5917,
+     "occupancy": 0.9644,
+     "planner": 0.4908
+    },
+    "action": "right",
+    "reason": "p7_1:persist(s_right_5_f13_left6_f8)"
+   },
+   {
+    "tick": 97,
+    "wall_ms": 0.8703,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0208,
+     "belief": 0.5716,
+     "occupancy": 0.018,
+     "planner": 0.2516
+    },
+    "action": "forward",
+    "reason": "p7_1:persist(s_right_5_f13_left6_f8)"
+   },
+   {
+    "tick": 98,
+    "wall_ms": 5.9299,
+    "thread_cpu_ms": 15.625,
+    "stages_ms": {
+     "integrity": 0.0232,
+     "vision": 3.1503,
+     "ground_range": 0.2992,
+     "belief": 0.5821,
+     "occupancy": 0.9599,
+     "planner": 0.4765
+    },
+    "action": "forward",
+    "reason": "p7_1:persist(s_right_5_f13_left6_f8)"
+   },
+   {
+    "tick": 99,
+    "wall_ms": 0.9038,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0205,
+     "belief": 0.602,
+     "occupancy": 0.0189,
+     "planner": 0.2543
+    },
+    "action": "forward",
+    "reason": "p7_1:persist(s_right_5_f13_left6_f8)"
+   },
+   {
+    "tick": 100,
+    "wall_ms": 11.5159,
+    "thread_cpu_ms": 15.625,
+    "stages_ms": {
+     "integrity": 0.0254,
+     "vision": 4.7887,
+     "ground_range": 0.3728,
+     "belief": 0.8362,
+     "occupancy": 1.1205,
+     "planner": 3.8321
+    },
+    "action": "forward",
+    "reason": "p7_1:lattice(fwd_30,J=0.802,sensor_ok)"
+   },
+   {
+    "tick": 101,
+    "wall_ms": 1.1609,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0292,
+     "belief": 0.7655,
+     "occupancy": 0.0268,
+     "planner": 0.3233
+    },
+    "action": "forward",
+    "reason": "p7_1:persist(fwd_30)"
+   },
+   {
+    "tick": 102,
+    "wall_ms": 6.1942,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0331,
+     "vision": 3.3133,
+     "ground_range": 0.3035,
+     "belief": 0.6186,
+     "occupancy": 0.9648,
+     "planner": 0.4975
+    },
+    "action": "forward",
+    "reason": "p7_1:persist(fwd_30)"
+   },
+   {
+    "tick": 103,
+    "wall_ms": 1.1054,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0205,
+     "belief": 0.655,
+     "occupancy": 0.0273,
+     "planner": 0.3922
+    },
+    "action": "forward",
+    "reason": "p7_1:persist(fwd_30)"
+   },
+   {
+    "tick": 104,
+    "wall_ms": 5.959,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0244,
+     "vision": 3.0938,
+     "ground_range": 0.3115,
+     "belief": 0.6065,
+     "occupancy": 0.9561,
+     "planner": 0.4944
+    },
+    "action": "forward",
+    "reason": "p7_1:persist(fwd_30)"
+   },
+   {
+    "tick": 105,
+    "wall_ms": 0.9884,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0205,
+     "belief": 0.5952,
+     "occupancy": 0.0362,
+     "planner": 0.3268
+    },
+    "action": "forward",
+    "reason": "p7_1:persist(fwd_30)"
+   },
+   {
+    "tick": 106,
+    "wall_ms": 6.2122,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.033,
+     "vision": 3.3085,
+     "ground_range": 0.3289,
+     "belief": 0.5991,
+     "occupancy": 0.9298,
+     "planner": 0.4615
+    },
+    "action": "forward",
+    "reason": "p7_1:persist(fwd_30)"
+   },
+   {
+    "tick": 107,
+    "wall_ms": 1.1873,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0204,
+     "belief": 0.7804,
+     "occupancy": 0.0242,
+     "planner": 0.3528
+    },
+    "action": "forward",
+    "reason": "p7_1:persist(fwd_30)"
+   },
+   {
+    "tick": 108,
+    "wall_ms": 9.9654,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0377,
+     "vision": 3.177,
+     "ground_range": 0.3455,
+     "belief": 0.6667,
+     "occupancy": 1.0161,
+     "planner": 4.2003
+    },
+    "action": "forward",
+    "reason": "p7_1:lattice(fwd_30,J=0.814,sensor_ok)"
+   },
+   {
+    "tick": 109,
+    "wall_ms": 1.645,
+    "thread_cpu_ms": 15.625,
+    "stages_ms": {
+     "integrity": 0.0308,
+     "belief": 0.9238,
+     "occupancy": 0.0214,
+     "planner": 0.6558
+    },
+    "action": "forward",
+    "reason": "p7_1:persist(fwd_30)"
+   },
+   {
+    "tick": 110,
+    "wall_ms": 6.7319,
+    "thread_cpu_ms": 15.625,
+    "stages_ms": {
+     "integrity": 0.0458,
+     "vision": 3.6031,
+     "ground_range": 0.3076,
+     "belief": 0.6174,
+     "occupancy": 1.092,
+     "planner": 0.6109
+    },
+    "action": "forward",
+    "reason": "p7_1:persist(fwd_30)"
+   },
+   {
+    "tick": 111,
+    "wall_ms": 1.7255,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0219,
+     "belief": 1.2262,
+     "occupancy": 0.0357,
+     "planner": 0.4284
+    },
+    "action": "forward",
+    "reason": "p7_1:persist(fwd_30)"
+   },
+   {
+    "tick": 112,
+    "wall_ms": 7.1619,
+    "thread_cpu_ms": 15.625,
+    "stages_ms": {
+     "integrity": 0.0242,
+     "vision": 4.1799,
+     "ground_range": 0.3123,
+     "belief": 0.9186,
+     "occupancy": 0.7545,
+     "planner": 0.525
+    },
+    "action": "forward",
+    "reason": "p7_1:persist(fwd_30)"
+   },
+   {
+    "tick": 113,
+    "wall_ms": 1.4597,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0257,
+     "belief": 0.9332,
+     "occupancy": 0.0318,
+     "planner": 0.4556
+    },
+    "action": "forward",
+    "reason": "p7_1:persist(fwd_30)"
+   },
+   {
+    "tick": 114,
+    "wall_ms": 8.9208,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0376,
+     "vision": 3.7296,
+     "ground_range": 0.3148,
+     "belief": 0.8359,
+     "occupancy": 1.9246,
+     "planner": 1.6361
+    },
+    "action": "forward",
+    "reason": "p7_1:persist(fwd_30)"
+   },
+   {
+    "tick": 115,
+    "wall_ms": 1.7657,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.051,
+     "belief": 1.0047,
+     "occupancy": 0.0258,
+     "planner": 0.6667
+    },
+    "action": "forward",
+    "reason": "p7_1:persist(fwd_30)"
+   },
+   {
+    "tick": 116,
+    "wall_ms": 13.5842,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0389,
+     "vision": 6.4975,
+     "ground_range": 0.3516,
+     "belief": 1.242,
+     "occupancy": 1.7234,
+     "planner": 3.0776
+    },
+    "action": "forward",
+    "reason": "p7_1:lattice(fwd_30,J=0.849,sensor_ok)"
+   },
+   {
+    "tick": 117,
+    "wall_ms": 1.5762,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0415,
+     "belief": 1.1555,
+     "occupancy": 0.0384,
+     "planner": 0.3137
+    },
+    "action": "forward",
+    "reason": "p7_1:persist(fwd_30)"
+   },
+   {
+    "tick": 118,
+    "wall_ms": 8.2695,
+    "thread_cpu_ms": 15.625,
+    "stages_ms": {
+     "integrity": 0.035,
+     "vision": 3.75,
+     "ground_range": 0.5787,
+     "belief": 0.9775,
+     "occupancy": 1.7896,
+     "planner": 0.5282
+    },
+    "action": "forward",
+    "reason": "p7_1:persist(fwd_30)"
+   },
+   {
+    "tick": 119,
+    "wall_ms": 1.1258,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0236,
+     "belief": 0.7201,
+     "occupancy": 0.021,
+     "planner": 0.3486
+    },
+    "action": "forward",
+    "reason": "p7_1:persist(fwd_30)"
+   }
+  ]
+ },
+ "MotionConfirmedPlanner": {
+  "episode": {
+   "scenario": "warehouse_forklift_cross",
+   "x_m": 1.0611206852977646,
+   "y_m": 0.3900094668249227,
+   "dist_m": 1.1305239904486142,
+   "body_collisions": 0,
+   "whisker_contacts": 0,
+   "goal_completion": true,
+   "collision_free_goal_completion": true,
+   "collision_free_timeout": false,
+   "appropriate_abstention": false,
+   "unnecessary_abstention": false,
+   "permanent_stall": false,
+   "info_recovery_delta_u": 0.8789167569136629,
+   "path_efficiency": 0.8842672377481372,
+   "action_switches": 14,
+   "recovery_latency_steps": 6,
+   "outage_steps": 0,
+   "mode": "lattice_sensor_only",
+   "seed": 74007,
+   "suite": "tick_profile",
+   "max_steps": 120,
+   "rear_x": 0.9593,
+   "brake_ticks": 21,
+   "actions": "ffffffbbbbbbffbbbbbflllllffbbbbbfbbbbblllllffffffffffffffffffffffffffffffffffffffffffffffffrrrrrrrrrrrrrffffffssssssssss",
+   "ctrl_mean_ms": 5.211,
+   "ctrl_p95_ms": 11.498,
+   "ctrl_max_ms": 20.151,
+   "missed_50ms_deadlines": 0,
+   "replans": 22,
+   "layout": null
+  },
+  "ticks": [
+   {
+    "tick": 0,
+    "wall_ms": 8.6227,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0281,
+     "vision": 0.138,
+     "ground_range": 0.5007,
+     "belief": 0.6845,
+     "occupancy": 1.433,
+     "planner": 5.3149
+    },
+    "action": "forward",
+    "reason": "p7_1:lattice(fwd_30,J=0.711,sensor_ok)"
+   },
+   {
+    "tick": 1,
+    "wall_ms": 1.8027,
+    "thread_cpu_ms": 15.625,
+    "stages_ms": {
+     "integrity": 0.0416,
+     "belief": 1.1511,
+     "occupancy": 0.0757,
+     "planner": 0.504
+    },
+    "action": "forward",
+    "reason": "p7_1:persist(fwd_30)"
+   },
+   {
+    "tick": 2,
+    "wall_ms": 8.7124,
+    "thread_cpu_ms": 15.625,
+    "stages_ms": {
+     "integrity": 0.0699,
+     "vision": 4.7462,
+     "ground_range": 0.436,
+     "belief": 0.6405,
+     "occupancy": 1.2749,
+     "planner": 1.004
+    },
+    "action": "forward",
+    "reason": "p7_1:persist(fwd_30)"
+   },
+   {
+    "tick": 3,
+    "wall_ms": 1.127,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0335,
+     "belief": 0.707,
+     "occupancy": 0.0271,
+     "planner": 0.3448
+    },
+    "action": "forward",
+    "reason": "p7_1:persist(fwd_30)"
+   },
+   {
+    "tick": 4,
+    "wall_ms": 7.6244,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0439,
+     "vision": 3.5782,
+     "ground_range": 0.4426,
+     "belief": 0.6602,
+     "occupancy": 1.4073,
+     "planner": 0.9499
+    },
+    "action": "forward",
+    "reason": "p7_1:persist(fwd_30)"
+   },
+   {
+    "tick": 5,
+    "wall_ms": 1.5878,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0436,
+     "belief": 1.0504,
+     "occupancy": 0.0588,
+     "planner": 0.4052
+    },
+    "action": "forward",
+    "reason": "p7_1:persist(fwd_30)"
+   },
+   {
+    "tick": 6,
+    "wall_ms": 7.6092,
+    "thread_cpu_ms": 15.625,
+    "stages_ms": {
+     "integrity": 0.0285,
+     "vision": 3.6462,
+     "ground_range": 0.5354,
+     "belief": 0.642,
+     "occupancy": 1.3685,
+     "planner": 0.6733
+    },
+    "action": "brake",
+    "reason": "p711:predicted_crossing"
+   },
+   {
+    "tick": 7,
+    "wall_ms": 1.226,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.051,
+     "belief": 0.9918,
+     "occupancy": 0.0443,
+     "planner": 0.1172
+    },
+    "action": "brake",
+    "reason": "p711:predicted_crossing"
+   },
+   {
+    "tick": 8,
+    "wall_ms": 7.6265,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0426,
+     "vision": 4.2553,
+     "ground_range": 0.5242,
+     "belief": 0.7829,
+     "occupancy": 1.0272,
+     "planner": 0.408
+    },
+    "action": "brake",
+    "reason": "p711:predicted_crossing"
+   },
+   {
+    "tick": 9,
+    "wall_ms": 1.3052,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0456,
+     "belief": 1.1348,
+     "occupancy": 0.0301,
+     "planner": 0.0765
+    },
+    "action": "brake",
+    "reason": "p711:predicted_crossing"
+   },
+   {
+    "tick": 10,
+    "wall_ms": 7.9613,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0428,
+     "vision": 3.5758,
+     "ground_range": 0.431,
+     "belief": 0.798,
+     "occupancy": 1.783,
+     "planner": 0.7549
+    },
+    "action": "brake",
+    "reason": "p711:predicted_crossing"
+   },
+   {
+    "tick": 11,
+    "wall_ms": 0.9121,
+    "thread_cpu_ms": 15.625,
+    "stages_ms": {
+     "integrity": 0.0388,
+     "belief": 0.7299,
+     "occupancy": 0.0373,
+     "planner": 0.0849
+    },
+    "action": "brake",
+    "reason": "p711:predicted_crossing"
+   },
+   {
+    "tick": 12,
+    "wall_ms": 14.1838,
+    "thread_cpu_ms": 15.625,
+    "stages_ms": {
+     "integrity": 0.0404,
+     "vision": 4.6489,
+     "ground_range": 0.4896,
+     "belief": 0.9735,
+     "occupancy": 1.2612,
+     "planner": 6.2154
+    },
+    "action": "forward",
+    "reason": "p7_1:lattice(fwd_30,J=0.763,sensor_ok)"
+   },
+   {
+    "tick": 13,
+    "wall_ms": 2.3469,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0377,
+     "belief": 1.6044,
+     "occupancy": 0.0758,
+     "planner": 0.6004
+    },
+    "action": "forward",
+    "reason": "p7_1:persist(fwd_30)"
+   },
+   {
+    "tick": 14,
+    "wall_ms": 7.7977,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0574,
+     "vision": 4.3685,
+     "ground_range": 0.5425,
+     "belief": 0.6795,
+     "occupancy": 1.1161,
+     "planner": 0.4708
+    },
+    "action": "brake",
+    "reason": "p711:predicted_crossing"
+   },
+   {
+    "tick": 15,
+    "wall_ms": 0.7108,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0291,
+     "belief": 0.5859,
+     "occupancy": 0.0223,
+     "planner": 0.0622
+    },
+    "action": "brake",
+    "reason": "p711:braking_to_rest"
+   },
+   {
+    "tick": 16,
+    "wall_ms": 6.6485,
+    "thread_cpu_ms": 15.625,
+    "stages_ms": {
+     "integrity": 0.0236,
+     "vision": 3.3304,
+     "ground_range": 0.3509,
+     "belief": 0.5994,
+     "occupancy": 1.3451,
+     "planner": 0.4872
+    },
+    "action": "brake",
+    "reason": "p711:braking_to_rest"
+   },
+   {
+    "tick": 17,
+    "wall_ms": 0.7871,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0277,
+     "belief": 0.6479,
+     "occupancy": 0.0262,
+     "planner": 0.0736
+    },
+    "action": "brake",
+    "reason": "p711:braking_to_rest"
+   },
+   {
+    "tick": 18,
+    "wall_ms": 6.4897,
+    "thread_cpu_ms": 15.625,
+    "stages_ms": {
+     "integrity": 0.0443,
+     "vision": 3.3736,
+     "ground_range": 0.4112,
+     "belief": 0.655,
+     "occupancy": 0.9982,
+     "planner": 0.4436
+    },
+    "action": "brake",
+    "reason": "p711:braking_to_rest"
+   },
+   {
+    "tick": 19,
+    "wall_ms": 4.3477,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0246,
+     "belief": 0.5747,
+     "occupancy": 0.0222,
+     "planner": 3.7167
+    },
+    "action": "forward",
+    "reason": "p7_1:lattice(fwd_24,J=0.625,sensor_ok)"
+   },
+   {
+    "tick": 20,
+    "wall_ms": 11.4808,
+    "thread_cpu_ms": 15.625,
+    "stages_ms": {
+     "integrity": 0.0404,
+     "vision": 3.3446,
+     "ground_range": 1.0135,
+     "belief": 1.0139,
+     "occupancy": 1.5326,
+     "planner": 3.5896
+    },
+    "action": "left",
+    "reason": "p7_1:lattice(s_left_5_f13_right6_f8,J=0.518,sensor_ok)"
+   },
+   {
+    "tick": 21,
+    "wall_ms": 1.0856,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0242,
+     "belief": 0.6969,
+     "occupancy": 0.0215,
+     "planner": 0.332
+    },
+    "action": "left",
+    "reason": "p7_1:persist(s_left_5_f13_right6_f8)"
+   },
+   {
+    "tick": 22,
+    "wall_ms": 8.0842,
+    "thread_cpu_ms": 15.625,
+    "stages_ms": {
+     "integrity": 0.0482,
+     "vision": 4.4317,
+     "ground_range": 0.4275,
+     "belief": 0.7523,
+     "occupancy": 0.9327,
+     "planner": 0.8619
+    },
+    "action": "left",
+    "reason": "p7_1:persist(s_left_5_f13_right6_f8)"
+   },
+   {
+    "tick": 23,
+    "wall_ms": 0.9392,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0228,
+     "belief": 0.5962,
+     "occupancy": 0.0199,
+     "planner": 0.2916
+    },
+    "action": "left",
+    "reason": "p7_1:persist(s_left_5_f13_right6_f8)"
+   },
+   {
+    "tick": 24,
+    "wall_ms": 7.8823,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0313,
+     "vision": 3.7419,
+     "ground_range": 0.7527,
+     "belief": 0.6988,
+     "occupancy": 0.994,
+     "planner": 0.8894
+    },
+    "action": "left",
+    "reason": "p7_1:persist(s_left_5_f13_right6_f8)"
+   },
+   {
+    "tick": 25,
+    "wall_ms": 1.0161,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0245,
+     "belief": 0.6426,
+     "occupancy": 0.0209,
+     "planner": 0.3184
+    },
+    "action": "forward",
+    "reason": "p7_1:persist(s_left_5_f13_right6_f8)"
+   },
+   {
+    "tick": 26,
+    "wall_ms": 7.1053,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0302,
+     "vision": 3.8299,
+     "ground_range": 0.3387,
+     "belief": 0.6419,
+     "occupancy": 0.9098,
+     "planner": 0.8659
+    },
+    "action": "forward",
+    "reason": "p7_1:persist(s_left_5_f13_right6_f8)"
+   },
+   {
+    "tick": 27,
+    "wall_ms": 0.6841,
+    "thread_cpu_ms": 15.625,
+    "stages_ms": {
+     "integrity": 0.0218,
+     "belief": 0.5751,
+     "occupancy": 0.0197,
+     "planner": 0.0584
+    },
+    "action": "brake",
+    "reason": "p711:predicted_crossing"
+   },
+   {
+    "tick": 28,
+    "wall_ms": 5.9367,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0244,
+     "vision": 3.26,
+     "ground_range": 0.3487,
+     "belief": 0.5809,
+     "occupancy": 0.9217,
+     "planner": 0.3573
+    },
+    "action": "brake",
+    "reason": "p711:predicted_crossing"
+   },
+   {
+    "tick": 29,
+    "wall_ms": 0.6836,
+    "thread_cpu_ms": 15.625,
+    "stages_ms": {
+     "integrity": 0.0227,
+     "belief": 0.5841,
+     "occupancy": 0.0203,
+     "planner": 0.0471
+    },
+    "action": "brake",
+    "reason": "p711:predicted_crossing"
+   },
+   {
+    "tick": 30,
+    "wall_ms": 6.3526,
+    "thread_cpu_ms": 15.625,
+    "stages_ms": {
+     "integrity": 0.0385,
+     "vision": 3.3695,
+     "ground_range": 0.3499,
+     "belief": 0.6287,
+     "occupancy": 1.0723,
+     "planner": 0.3989
+    },
+    "action": "brake",
+    "reason": "p711:predicted_crossing"
+   },
+   {
+    "tick": 31,
+    "wall_ms": 0.6834,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0245,
+     "belief": 0.5798,
+     "occupancy": 0.0201,
+     "planner": 0.0497
+    },
+    "action": "brake",
+    "reason": "p711:predicted_crossing"
+   },
+   {
+    "tick": 32,
+    "wall_ms": 10.9954,
+    "thread_cpu_ms": 15.625,
+    "stages_ms": {
+     "integrity": 0.0255,
+     "vision": 3.8744,
+     "ground_range": 0.3751,
+     "belief": 0.9467,
+     "occupancy": 1.0922,
+     "planner": 4.235
+    },
+    "action": "forward",
+    "reason": "p7_1:lattice(fwd_18,J=0.379,sensor_ok)"
+   },
+   {
+    "tick": 33,
+    "wall_ms": 1.0397,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0319,
+     "belief": 0.7768,
+     "occupancy": 0.0261,
+     "planner": 0.1896
+    },
+    "action": "brake",
+    "reason": "p711:predicted_crossing"
+   },
+   {
+    "tick": 34,
+    "wall_ms": 7.4764,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0561,
+     "vision": 4.2755,
+     "ground_range": 0.3647,
+     "belief": 0.6977,
+     "occupancy": 1.2152,
+     "planner": 0.378
+    },
+    "action": "brake",
+    "reason": "p711:braking_to_rest"
+   },
+   {
+    "tick": 35,
+    "wall_ms": 0.6909,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0246,
+     "belief": 0.5807,
+     "occupancy": 0.0204,
+     "planner": 0.0542
+    },
+    "action": "brake",
+    "reason": "p711:braking_to_rest"
+   },
+   {
+    "tick": 36,
+    "wall_ms": 10.3864,
+    "thread_cpu_ms": 15.625,
+    "stages_ms": {
+     "integrity": 0.0425,
+     "vision": 6.3146,
+     "ground_range": 0.4996,
+     "belief": 0.8295,
+     "occupancy": 1.4967,
+     "planner": 0.5284
+    },
+    "action": "brake",
+    "reason": "p711:braking_to_rest"
+   },
+   {
+    "tick": 37,
+    "wall_ms": 1.4303,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0583,
+     "belief": 1.1707,
+     "occupancy": 0.0476,
+     "planner": 0.1263
+    },
+    "action": "brake",
+    "reason": "p711:braking_to_rest"
+   },
+   {
+    "tick": 38,
+    "wall_ms": 14.165,
+    "thread_cpu_ms": 15.625,
+    "stages_ms": {
+     "integrity": 0.0628,
+     "vision": 5.56,
+     "ground_range": 0.4083,
+     "belief": 0.7757,
+     "occupancy": 1.253,
+     "planner": 5.0926
+    },
+    "action": "left",
+    "reason": "p7_1:lattice(s_left_5_f13_right6_f8,J=0.369,sensor_ok)"
+   },
+   {
+    "tick": 39,
+    "wall_ms": 1.6924,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0326,
+     "belief": 1.1429,
+     "occupancy": 0.0323,
+     "planner": 0.4664
+    },
+    "action": "left",
+    "reason": "p7_1:persist(s_left_5_f13_right6_f8)"
+   },
+   {
+    "tick": 40,
+    "wall_ms": 10.1107,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0428,
+     "vision": 5.8267,
+     "ground_range": 0.44,
+     "belief": 0.7035,
+     "occupancy": 1.2126,
+     "planner": 1.3988
+    },
+    "action": "left",
+    "reason": "p7_1:persist(s_left_5_f13_right6_f8)"
+   },
+   {
+    "tick": 41,
+    "wall_ms": 1.5394,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0411,
+     "belief": 0.8338,
+     "occupancy": 0.0362,
+     "planner": 0.6114
+    },
+    "action": "left",
+    "reason": "p7_1:persist(s_left_5_f13_right6_f8)"
+   },
+   {
+    "tick": 42,
+    "wall_ms": 8.991,
+    "thread_cpu_ms": 15.625,
+    "stages_ms": {
+     "integrity": 0.0287,
+     "vision": 4.6807,
+     "ground_range": 0.6728,
+     "belief": 0.7488,
+     "occupancy": 1.3044,
+     "planner": 0.9832
+    },
+    "action": "left",
+    "reason": "p7_1:persist(s_left_5_f13_right6_f8)"
+   },
+   {
+    "tick": 43,
+    "wall_ms": 2.2406,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0526,
+     "belief": 1.331,
+     "occupancy": 0.0567,
+     "planner": 0.7729
+    },
+    "action": "forward",
+    "reason": "p7_1:persist(s_left_5_f13_right6_f8)"
+   },
+   {
+    "tick": 44,
+    "wall_ms": 8.0326,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0653,
+     "vision": 3.6198,
+     "ground_range": 0.4389,
+     "belief": 0.6608,
+     "occupancy": 1.6721,
+     "planner": 1.0557
+    },
+    "action": "forward",
+    "reason": "p7_1:persist(s_left_5_f13_right6_f8)"
+   },
+   {
+    "tick": 45,
+    "wall_ms": 1.0992,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0353,
+     "belief": 0.6922,
+     "occupancy": 0.0225,
+     "planner": 0.3365
+    },
+    "action": "forward",
+    "reason": "p7_1:persist(s_left_5_f13_right6_f8)"
+   },
+   {
+    "tick": 46,
+    "wall_ms": 8.135,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0393,
+     "vision": 3.9193,
+     "ground_range": 0.4278,
+     "belief": 0.8392,
+     "occupancy": 1.2188,
+     "planner": 1.0212
+    },
+    "action": "forward",
+    "reason": "p7_1:persist(s_left_5_f13_right6_f8)"
+   },
+   {
+    "tick": 47,
+    "wall_ms": 1.1249,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0268,
+     "belief": 0.6719,
+     "occupancy": 0.0419,
+     "planner": 0.3716
+    },
+    "action": "forward",
+    "reason": "p7_1:persist(s_left_5_f13_right6_f8)"
+   },
+   {
+    "tick": 48,
+    "wall_ms": 11.0582,
+    "thread_cpu_ms": 15.625,
+    "stages_ms": {
+     "integrity": 0.0394,
+     "vision": 3.9903,
+     "ground_range": 1.0451,
+     "belief": 1.1015,
+     "occupancy": 2.1121,
+     "planner": 1.7663
+    },
+    "action": "forward",
+    "reason": "p7_1:persist(s_left_5_f13_right6_f8)"
+   },
+   {
+    "tick": 49,
+    "wall_ms": 1.29,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.033,
+     "belief": 0.8121,
+     "occupancy": 0.0327,
+     "planner": 0.3931
+    },
+    "action": "forward",
+    "reason": "p7_1:persist(s_left_5_f13_right6_f8)"
+   },
+   {
+    "tick": 50,
+    "wall_ms": 8.5856,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0422,
+     "vision": 3.9438,
+     "ground_range": 0.6755,
+     "belief": 1.1912,
+     "occupancy": 1.1402,
+     "planner": 0.7588
+    },
+    "action": "forward",
+    "reason": "p7_1:persist(s_left_5_f13_right6_f8)"
+   },
+   {
+    "tick": 51,
+    "wall_ms": 4.7912,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0351,
+     "belief": 0.9314,
+     "occupancy": 0.0345,
+     "planner": 3.7725
+    },
+    "action": "forward",
+    "reason": "p7_1:lattice(fwd_30,J=0.563,sensor_ok)"
+   },
+   {
+    "tick": 52,
+    "wall_ms": 20.1336,
+    "thread_cpu_ms": 15.625,
+    "stages_ms": {
+     "integrity": 0.0438,
+     "vision": 9.376,
+     "ground_range": 0.5705,
+     "belief": 0.959,
+     "occupancy": 3.4279,
+     "planner": 5.0083
+    },
+    "action": "forward",
+    "reason": "p7_1:persist(fwd_30)"
+   },
+   {
+    "tick": 53,
+    "wall_ms": 1.7713,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0449,
+     "belief": 1.0307,
+     "occupancy": 0.0347,
+     "planner": 0.6397
+    },
+    "action": "forward",
+    "reason": "p7_1:persist(fwd_30)"
+   },
+   {
+    "tick": 54,
+    "wall_ms": 12.9917,
+    "thread_cpu_ms": 15.625,
+    "stages_ms": {
+     "integrity": 0.0288,
+     "vision": 4.9262,
+     "ground_range": 0.3738,
+     "belief": 1.2965,
+     "occupancy": 4.2782,
+     "planner": 1.5571
+    },
+    "action": "forward",
+    "reason": "p7_1:persist(fwd_30)"
+   },
+   {
+    "tick": 55,
+    "wall_ms": 1.3547,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0386,
+     "belief": 0.8743,
+     "occupancy": 0.0273,
+     "planner": 0.3971
+    },
+    "action": "forward",
+    "reason": "p7_1:persist(fwd_30)"
+   },
+   {
+    "tick": 56,
+    "wall_ms": 7.0792,
+    "thread_cpu_ms": 15.625,
+    "stages_ms": {
+     "integrity": 0.0288,
+     "vision": 3.6257,
+     "ground_range": 0.3897,
+     "belief": 0.6765,
+     "occupancy": 1.0246,
+     "planner": 0.7772
+    },
+    "action": "forward",
+    "reason": "p7_1:persist(fwd_30)"
+   },
+   {
+    "tick": 57,
+    "wall_ms": 1.4546,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0299,
+     "belief": 0.8863,
+     "occupancy": 0.0363,
+     "planner": 0.4701
+    },
+    "action": "forward",
+    "reason": "p7_1:persist(fwd_30)"
+   },
+   {
+    "tick": 58,
+    "wall_ms": 11.5962,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0294,
+     "vision": 4.1119,
+     "ground_range": 0.4875,
+     "belief": 0.8574,
+     "occupancy": 1.4277,
+     "planner": 4.0421
+    },
+    "action": "forward",
+    "reason": "p7_1:lattice(fwd_30,J=0.547,sensor_ok)"
+   },
+   {
+    "tick": 59,
+    "wall_ms": 1.4213,
+    "thread_cpu_ms": 15.625,
+    "stages_ms": {
+     "integrity": 0.0254,
+     "belief": 0.879,
+     "occupancy": 0.0275,
+     "planner": 0.4741
+    },
+    "action": "forward",
+    "reason": "p7_1:persist(fwd_30)"
+   },
+   {
+    "tick": 60,
+    "wall_ms": 6.942,
+    "thread_cpu_ms": 15.625,
+    "stages_ms": {
+     "integrity": 0.0422,
+     "vision": 3.7019,
+     "ground_range": 0.3808,
+     "belief": 0.61,
+     "occupancy": 0.9611,
+     "planner": 0.7647
+    },
+    "action": "forward",
+    "reason": "p7_1:persist(fwd_30)"
+   },
+   {
+    "tick": 61,
+    "wall_ms": 4.352,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0416,
+     "belief": 0.7637,
+     "occupancy": 0.0259,
+     "planner": 3.5053
+    },
+    "action": "forward",
+    "reason": "p7_1:lattice(fwd_30,J=0.537,sensor_ok)"
+   },
+   {
+    "tick": 62,
+    "wall_ms": 7.5409,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0296,
+     "vision": 3.389,
+     "ground_range": 0.4605,
+     "belief": 0.9566,
+     "occupancy": 1.063,
+     "planner": 0.7592
+    },
+    "action": "forward",
+    "reason": "p7_1:persist(fwd_30)"
+   },
+   {
+    "tick": 63,
+    "wall_ms": 0.9178,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.023,
+     "belief": 0.5951,
+     "occupancy": 0.0201,
+     "planner": 0.2693
+    },
+    "action": "forward",
+    "reason": "p7_1:persist(fwd_30)"
+   },
+   {
+    "tick": 64,
+    "wall_ms": 10.7445,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0519,
+     "vision": 3.3833,
+     "ground_range": 0.3561,
+     "belief": 0.9291,
+     "occupancy": 1.1707,
+     "planner": 4.072
+    },
+    "action": "forward",
+    "reason": "p7_1:lattice(fwd_30,J=0.537,sensor_ok)"
+   },
+   {
+    "tick": 65,
+    "wall_ms": 1.2744,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.034,
+     "belief": 0.8077,
+     "occupancy": 0.0321,
+     "planner": 0.3798
+    },
+    "action": "forward",
+    "reason": "p7_1:persist(fwd_30)"
+   },
+   {
+    "tick": 66,
+    "wall_ms": 7.6927,
+    "thread_cpu_ms": 15.625,
+    "stages_ms": {
+     "integrity": 0.0279,
+     "vision": 3.7555,
+     "ground_range": 0.3619,
+     "belief": 0.8438,
+     "occupancy": 1.3837,
+     "planner": 0.8628
+    },
+    "action": "forward",
+    "reason": "p7_1:persist(fwd_30)"
+   },
+   {
+    "tick": 67,
+    "wall_ms": 4.6329,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0454,
+     "belief": 0.7027,
+     "occupancy": 0.0241,
+     "planner": 3.846
+    },
+    "action": "forward",
+    "reason": "p7_1:lattice(fwd_30,J=0.524,sensor_ok)"
+   },
+   {
+    "tick": 68,
+    "wall_ms": 7.0381,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0297,
+     "vision": 3.5033,
+     "ground_range": 0.3634,
+     "belief": 0.6908,
+     "occupancy": 1.1435,
+     "planner": 0.8472
+    },
+    "action": "forward",
+    "reason": "p7_1:persist(fwd_30)"
+   },
+   {
+    "tick": 69,
+    "wall_ms": 1.1559,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0331,
+     "belief": 0.7375,
+     "occupancy": 0.024,
+     "planner": 0.347
+    },
+    "action": "forward",
+    "reason": "p7_1:persist(fwd_30)"
+   },
+   {
+    "tick": 70,
+    "wall_ms": 11.3826,
+    "thread_cpu_ms": 15.625,
+    "stages_ms": {
+     "integrity": 0.0511,
+     "vision": 4.0015,
+     "ground_range": 0.3713,
+     "belief": 0.6348,
+     "occupancy": 0.9644,
+     "planner": 4.8887
+    },
+    "action": "forward",
+    "reason": "p7_1:lattice(fwd_30,J=0.534,sensor_ok)"
+   },
+   {
+    "tick": 71,
+    "wall_ms": 1.2803,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0349,
+     "belief": 0.8035,
+     "occupancy": 0.0252,
+     "planner": 0.4001
+    },
+    "action": "forward",
+    "reason": "p7_1:persist(fwd_30)"
+   },
+   {
+    "tick": 72,
+    "wall_ms": 6.9105,
+    "thread_cpu_ms": 15.625,
+    "stages_ms": {
+     "integrity": 0.039,
+     "vision": 3.2542,
+     "ground_range": 0.4398,
+     "belief": 0.6557,
+     "occupancy": 1.1282,
+     "planner": 0.8453
+    },
+    "action": "forward",
+    "reason": "p7_1:persist(fwd_30)"
+   },
+   {
+    "tick": 73,
+    "wall_ms": 4.727,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0805,
+     "belief": 0.9175,
+     "occupancy": 0.0253,
+     "planner": 3.6864
+    },
+    "action": "forward",
+    "reason": "p7_1:lattice(fwd_30,J=0.505,sensor_ok)"
+   },
+   {
+    "tick": 74,
+    "wall_ms": 7.1938,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0537,
+     "vision": 3.7534,
+     "ground_range": 0.3985,
+     "belief": 0.6394,
+     "occupancy": 1.1129,
+     "planner": 0.739
+    },
+    "action": "forward",
+    "reason": "p7_1:persist(fwd_30)"
+   },
+   {
+    "tick": 75,
+    "wall_ms": 1.0079,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0236,
+     "belief": 0.6228,
+     "occupancy": 0.0291,
+     "planner": 0.3209
+    },
+    "action": "forward",
+    "reason": "p7_1:persist(fwd_30)"
+   },
+   {
+    "tick": 76,
+    "wall_ms": 10.0869,
+    "thread_cpu_ms": 15.625,
+    "stages_ms": {
+     "integrity": 0.0285,
+     "vision": 3.3911,
+     "ground_range": 0.3455,
+     "belief": 0.6271,
+     "occupancy": 1.0393,
+     "planner": 4.1979
+    },
+    "action": "forward",
+    "reason": "p7_1:lattice(fwd_24,J=0.399,sensor_ok)"
+   },
+   {
+    "tick": 77,
+    "wall_ms": 1.2427,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0247,
+     "belief": 0.8302,
+     "occupancy": 0.028,
+     "planner": 0.344
+    },
+    "action": "forward",
+    "reason": "p7_1:persist(fwd_24)"
+   },
+   {
+    "tick": 78,
+    "wall_ms": 7.919,
+    "thread_cpu_ms": 15.625,
+    "stages_ms": {
+     "integrity": 0.0357,
+     "vision": 3.3588,
+     "ground_range": 0.4161,
+     "belief": 1.1024,
+     "occupancy": 1.2753,
+     "planner": 1.1527
+    },
+    "action": "forward",
+    "reason": "p7_1:persist(fwd_24)"
+   },
+   {
+    "tick": 79,
+    "wall_ms": 1.2146,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0277,
+     "belief": 0.8026,
+     "occupancy": 0.0288,
+     "planner": 0.3401
+    },
+    "action": "forward",
+    "reason": "p7_1:persist(fwd_24)"
+   },
+   {
+    "tick": 80,
+    "wall_ms": 10.7225,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0454,
+     "vision": 4.1722,
+     "ground_range": 0.3924,
+     "belief": 0.5977,
+     "occupancy": 0.9712,
+     "planner": 4.0774
+    },
+    "action": "forward",
+    "reason": "p7_1:lattice(fwd10_right10_fwd8,J=0.323,sensor_ok)"
+   },
+   {
+    "tick": 81,
+    "wall_ms": 1.7325,
+    "thread_cpu_ms": 15.625,
+    "stages_ms": {
+     "integrity": 0.0315,
+     "belief": 0.8201,
+     "occupancy": 0.0264,
+     "planner": 0.8409
+    },
+    "action": "forward",
+    "reason": "p7_1:persist(fwd10_right10_fwd8)"
+   },
+   {
+    "tick": 82,
+    "wall_ms": 6.5553,
+    "thread_cpu_ms": 15.625,
+    "stages_ms": {
+     "integrity": 0.0355,
+     "vision": 3.27,
+     "ground_range": 0.3829,
+     "belief": 0.6663,
+     "occupancy": 0.8248,
+     "planner": 0.8492
+    },
+    "action": "forward",
+    "reason": "p7_1:persist(fwd10_right10_fwd8)"
+   },
+   {
+    "tick": 83,
+    "wall_ms": 4.9524,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0361,
+     "belief": 0.7478,
+     "occupancy": 0.0255,
+     "planner": 4.1251
+    },
+    "action": "forward",
+    "reason": "p7_1:lattice(fwd10_right12_fwd8,J=0.269,sensor_ok)"
+   },
+   {
+    "tick": 84,
+    "wall_ms": 7.1441,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0395,
+     "vision": 4.9703,
+     "ground_range": 0.4196,
+     "belief": 0.6425,
+     "occupancy": 0.0264,
+     "planner": 0.5313
+    },
+    "action": "forward",
+    "reason": "p7_1:persist(fwd10_right12_fwd8)"
+   },
+   {
+    "tick": 85,
+    "wall_ms": 2.1288,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0225,
+     "belief": 0.572,
+     "occupancy": 1.0336,
+     "planner": 0.491
+    },
+    "action": "forward",
+    "reason": "p7_1:persist(fwd10_right12_fwd8)"
+   },
+   {
+    "tick": 86,
+    "wall_ms": 7.2385,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0409,
+     "vision": 3.7887,
+     "ground_range": 0.5271,
+     "belief": 0.5964,
+     "occupancy": 0.9857,
+     "planner": 0.7579
+    },
+    "action": "forward",
+    "reason": "p7_1:persist(fwd10_right12_fwd8)"
+   },
+   {
+    "tick": 87,
+    "wall_ms": 0.9992,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0272,
+     "belief": 0.6578,
+     "occupancy": 0.0206,
+     "planner": 0.2806
+    },
+    "action": "forward",
+    "reason": "p7_1:persist(fwd10_right12_fwd8)"
+   },
+   {
+    "tick": 88,
+    "wall_ms": 6.7527,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0495,
+     "vision": 3.29,
+     "ground_range": 0.4208,
+     "belief": 0.7019,
+     "occupancy": 1.0506,
+     "planner": 0.6961
+    },
+    "action": "forward",
+    "reason": "p7_1:persist(fwd10_right12_fwd8)"
+   },
+   {
+    "tick": 89,
+    "wall_ms": 0.8893,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0259,
+     "belief": 0.5721,
+     "occupancy": 0.0189,
+     "planner": 0.2624
+    },
+    "action": "forward",
+    "reason": "p7_1:persist(fwd10_right12_fwd8)"
+   },
+   {
+    "tick": 90,
+    "wall_ms": 6.8209,
+    "thread_cpu_ms": 15.625,
+    "stages_ms": {
+     "integrity": 0.0362,
+     "vision": 3.2833,
+     "ground_range": 0.4175,
+     "belief": 0.6415,
+     "occupancy": 1.0719,
+     "planner": 0.8244
+    },
+    "action": "forward",
+    "reason": "p7_1:persist(fwd10_right12_fwd8)"
+   },
+   {
+    "tick": 91,
+    "wall_ms": 4.414,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0351,
+     "belief": 0.6083,
+     "occupancy": 0.0204,
+     "planner": 3.7369
+    },
+    "action": "right",
+    "reason": "p7_1:lattice(detour_right_13_fwd12,J=0.173,sensor_ok)"
+   },
+   {
+    "tick": 92,
+    "wall_ms": 6.9187,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0514,
+     "vision": 3.7967,
+     "ground_range": 0.4436,
+     "belief": 0.6203,
+     "occupancy": 0.7203,
+     "planner": 0.7469
+    },
+    "action": "right",
+    "reason": "p7_1:persist(detour_right_13_fwd12)"
+   },
+   {
+    "tick": 93,
+    "wall_ms": 0.903,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0219,
+     "belief": 0.5842,
+     "occupancy": 0.0192,
+     "planner": 0.2681
+    },
+    "action": "right",
+    "reason": "p7_1:persist(detour_right_13_fwd12)"
+   },
+   {
+    "tick": 94,
+    "wall_ms": 5.9162,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0253,
+     "vision": 3.1267,
+     "ground_range": 0.3049,
+     "belief": 0.6029,
+     "occupancy": 0.6847,
+     "planner": 0.7242
+    },
+    "action": "right",
+    "reason": "p7_1:persist(detour_right_13_fwd12)"
+   },
+   {
+    "tick": 95,
+    "wall_ms": 0.9485,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0251,
+     "belief": 0.6018,
+     "occupancy": 0.0202,
+     "planner": 0.2907
+    },
+    "action": "right",
+    "reason": "p7_1:persist(detour_right_13_fwd12)"
+   },
+   {
+    "tick": 96,
+    "wall_ms": 7.8529,
+    "thread_cpu_ms": 15.625,
+    "stages_ms": {
+     "integrity": 0.0332,
+     "vision": 4.4266,
+     "ground_range": 0.395,
+     "belief": 0.6822,
+     "occupancy": 0.8565,
+     "planner": 0.8512
+    },
+    "action": "right",
+    "reason": "p7_1:persist(detour_right_13_fwd12)"
+   },
+   {
+    "tick": 97,
+    "wall_ms": 1.1382,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0294,
+     "belief": 0.717,
+     "occupancy": 0.029,
+     "planner": 0.3469
+    },
+    "action": "right",
+    "reason": "p7_1:persist(detour_right_13_fwd12)"
+   },
+   {
+    "tick": 98,
+    "wall_ms": 7.2699,
+    "thread_cpu_ms": 15.625,
+    "stages_ms": {
+     "integrity": 0.0429,
+     "vision": 4.0528,
+     "ground_range": 0.3909,
+     "belief": 0.7508,
+     "occupancy": 0.7251,
+     "planner": 0.794
+    },
+    "action": "right",
+    "reason": "p7_1:persist(detour_right_13_fwd12)"
+   },
+   {
+    "tick": 99,
+    "wall_ms": 1.0741,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0255,
+     "belief": 0.6546,
+     "occupancy": 0.0221,
+     "planner": 0.3608
+    },
+    "action": "right",
+    "reason": "p7_1:persist(detour_right_13_fwd12)"
+   },
+   {
+    "tick": 100,
+    "wall_ms": 9.0139,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0432,
+     "vision": 4.7283,
+     "ground_range": 0.4254,
+     "belief": 1.1023,
+     "occupancy": 0.9895,
+     "planner": 1.0287
+    },
+    "action": "right",
+    "reason": "p7_1:persist(detour_right_13_fwd12)"
+   },
+   {
+    "tick": 101,
+    "wall_ms": 1.0088,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0244,
+     "belief": 0.6566,
+     "occupancy": 0.0217,
+     "planner": 0.2936
+    },
+    "action": "right",
+    "reason": "p7_1:persist(detour_right_13_fwd12)"
+   },
+   {
+    "tick": 102,
+    "wall_ms": 6.3799,
+    "thread_cpu_ms": 15.625,
+    "stages_ms": {
+     "integrity": 0.0376,
+     "vision": 3.3549,
+     "ground_range": 0.3296,
+     "belief": 0.6727,
+     "occupancy": 0.7309,
+     "planner": 0.7938
+    },
+    "action": "right",
+    "reason": "p7_1:persist(detour_right_13_fwd12)"
+   },
+   {
+    "tick": 103,
+    "wall_ms": 1.2755,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0246,
+     "belief": 0.6659,
+     "occupancy": 0.0337,
+     "planner": 0.5376
+    },
+    "action": "right",
+    "reason": "p7_1:persist(detour_right_13_fwd12)"
+   },
+   {
+    "tick": 104,
+    "wall_ms": 7.2586,
+    "thread_cpu_ms": 15.625,
+    "stages_ms": {
+     "integrity": 0.0303,
+     "vision": 3.6673,
+     "ground_range": 0.4775,
+     "belief": 0.6586,
+     "occupancy": 0.9498,
+     "planner": 0.8698
+    },
+    "action": "forward",
+    "reason": "p7_1:persist(detour_right_13_fwd12)"
+   },
+   {
+    "tick": 105,
+    "wall_ms": 1.3675,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0462,
+     "belief": 0.8018,
+     "occupancy": 0.029,
+     "planner": 0.4694
+    },
+    "action": "forward",
+    "reason": "p7_1:persist(detour_right_13_fwd12)"
+   },
+   {
+    "tick": 106,
+    "wall_ms": 11.4271,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0392,
+     "vision": 4.1118,
+     "ground_range": 0.5904,
+     "belief": 0.7698,
+     "occupancy": 1.4234,
+     "planner": 3.9158
+    },
+    "action": "forward",
+    "reason": "p7_1:lattice(fwd_6,J=0.180,sensor_ok)"
+   },
+   {
+    "tick": 107,
+    "wall_ms": 1.1001,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0264,
+     "belief": 0.6956,
+     "occupancy": 0.026,
+     "planner": 0.337
+    },
+    "action": "forward",
+    "reason": "p7_1:persist(fwd_6)"
+   },
+   {
+    "tick": 108,
+    "wall_ms": 7.5752,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0273,
+     "vision": 3.8772,
+     "ground_range": 0.4824,
+     "belief": 0.6823,
+     "occupancy": 1.0825,
+     "planner": 0.86
+    },
+    "action": "forward",
+    "reason": "p7_1:persist(fwd_6)"
+   },
+   {
+    "tick": 109,
+    "wall_ms": 1.1365,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0336,
+     "belief": 0.7216,
+     "occupancy": 0.0275,
+     "planner": 0.3388
+    },
+    "action": "forward",
+    "reason": "p7_1:persist(fwd_6)"
+   },
+   {
+    "tick": 110,
+    "wall_ms": 11.6251,
+    "thread_cpu_ms": 15.625,
+    "stages_ms": {
+     "integrity": 0.0394,
+     "vision": 3.3468,
+     "ground_range": 0.445,
+     "belief": 0.676,
+     "occupancy": 1.1833,
+     "planner": 5.3863
+    },
+    "action": "slow",
+    "reason": "p7_1:lattice(slow_12,J=0.047,sensor_ok)"
+   },
+   {
+    "tick": 111,
+    "wall_ms": 1.2312,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0346,
+     "belief": 0.7941,
+     "occupancy": 0.0284,
+     "planner": 0.3552
+    },
+    "action": "slow",
+    "reason": "p7_1:persist(slow_12)"
+   },
+   {
+    "tick": 112,
+    "wall_ms": 6.4867,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0344,
+     "vision": 3.3598,
+     "ground_range": 0.3506,
+     "belief": 0.6766,
+     "occupancy": 0.7595,
+     "planner": 0.7859
+    },
+    "action": "slow",
+    "reason": "p7_1:persist(slow_12)"
+   },
+   {
+    "tick": 113,
+    "wall_ms": 3.2276,
+    "thread_cpu_ms": 15.625,
+    "stages_ms": {
+     "integrity": 0.0273,
+     "belief": 0.5883,
+     "occupancy": 0.0213,
+     "planner": 2.5804
+    },
+    "action": "slow",
+    "reason": "p7_1:lattice(slow_12,J=-0.005,sensor_ok)"
+   },
+   {
+    "tick": 114,
+    "wall_ms": 9.3821,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0425,
+     "vision": 5.0922,
+     "ground_range": 0.8366,
+     "belief": 0.7003,
+     "occupancy": 0.7705,
+     "planner": 0.8465
+    },
+    "action": "slow",
+    "reason": "p7_1:persist(slow_12)"
+   },
+   {
+    "tick": 115,
+    "wall_ms": 0.9375,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0317,
+     "belief": 0.5959,
+     "occupancy": 0.02,
+     "planner": 0.2782
+    },
+    "action": "slow",
+    "reason": "p7_1:persist(slow_12)"
+   },
+   {
+    "tick": 116,
+    "wall_ms": 11.2816,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.0357,
+     "vision": 3.9832,
+     "ground_range": 0.3901,
+     "belief": 1.2304,
+     "occupancy": 1.2042,
+     "planner": 3.6955
+    },
+    "action": "slow",
+    "reason": "p7_1:lattice(slow_12,J=-0.017,sensor_ok)"
+   },
+   {
+    "tick": 117,
+    "wall_ms": 1.2737,
+    "thread_cpu_ms": 15.625,
+    "stages_ms": {
+     "integrity": 0.0271,
+     "belief": 0.658,
+     "occupancy": 0.0256,
+     "planner": 0.5499
+    },
+    "action": "slow",
+    "reason": "p7_1:persist(slow_12)"
+   },
+   {
+    "tick": 118,
+    "wall_ms": 6.0216,
+    "thread_cpu_ms": 15.625,
+    "stages_ms": {
+     "integrity": 0.0283,
+     "vision": 3.2272,
+     "ground_range": 0.344,
+     "belief": 0.6487,
+     "occupancy": 0.7388,
+     "planner": 0.5058
+    },
+    "action": "slow",
+    "reason": "p7_1:persist(slow_12)"
+   },
+   {
+    "tick": 119,
+    "wall_ms": 3.1771,
+    "thread_cpu_ms": 0.0,
+    "stages_ms": {
+     "integrity": 0.02,
+     "belief": 0.5821,
+     "occupancy": 0.0182,
+     "planner": 2.5484
+    },
+    "action": "slow",
+    "reason": "p7_1:lattice(slow_12,J=-0.028,sensor_ok)"
+   }
+  ]
+ }
+}

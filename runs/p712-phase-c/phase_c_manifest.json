@@ -1,0 +1,1192 @@
+{
+  "train_c": [
+    {
+      "split": "train_c",
+      "scenario": "warehouse_forklift_cross",
+      "backend": "real_world",
+      "seed": 880000,
+      "max_steps": 120,
+      "ticks": [
+        10,
+        24,
+        56,
+        72,
+        88,
+        104
+      ],
+      "policy_mode": "sensor_only"
+    },
+    {
+      "split": "train_c",
+      "scenario": "warehouse_forklift_cross",
+      "backend": "real_world",
+      "seed": 880001,
+      "max_steps": 120,
+      "ticks": [
+        10,
+        24,
+        56,
+        72,
+        88,
+        104
+      ],
+      "policy_mode": "bio_p712"
+    },
+    {
+      "split": "train_c",
+      "scenario": "warehouse_forklift_cross",
+      "backend": "real_world",
+      "seed": 880002,
+      "max_steps": 120,
+      "ticks": [
+        10,
+        24,
+        56,
+        72,
+        88,
+        104
+      ],
+      "policy_mode": "sensor_only"
+    },
+    {
+      "split": "train_c",
+      "scenario": "warehouse_forklift_cross",
+      "backend": "real_world",
+      "seed": 880003,
+      "max_steps": 120,
+      "ticks": [
+        10,
+        24,
+        56,
+        72,
+        88,
+        104
+      ],
+      "policy_mode": "bio_p712"
+    },
+    {
+      "split": "train_c",
+      "scenario": "warehouse_forklift_cross",
+      "backend": "real_world",
+      "seed": 880004,
+      "max_steps": 120,
+      "ticks": [
+        10,
+        24,
+        56,
+        72,
+        88,
+        104
+      ],
+      "policy_mode": "sensor_only"
+    },
+    {
+      "split": "train_c",
+      "scenario": "warehouse_forklift_cross",
+      "backend": "real_world",
+      "seed": 880005,
+      "max_steps": 120,
+      "ticks": [
+        10,
+        24,
+        56,
+        72,
+        88,
+        104
+      ],
+      "policy_mode": "bio_p712"
+    },
+    {
+      "split": "train_c",
+      "scenario": "warehouse_forklift_cross",
+      "backend": "real_world",
+      "seed": 880006,
+      "max_steps": 120,
+      "ticks": [
+        10,
+        24,
+        56,
+        72,
+        88,
+        104
+      ],
+      "policy_mode": "sensor_only"
+    },
+    {
+      "split": "train_c",
+      "scenario": "warehouse_forklift_cross",
+      "backend": "real_world",
+      "seed": 880007,
+      "max_steps": 120,
+      "ticks": [
+        10,
+        24,
+        56,
+        72,
+        88,
+        104
+      ],
+      "policy_mode": "bio_p712"
+    },
+    {
+      "split": "train_c",
+      "scenario": "warehouse_forklift_cross",
+      "backend": "real_world",
+      "seed": 880008,
+      "max_steps": 120,
+      "ticks": [
+        10,
+        24,
+        56,
+        72,
+        88,
+        104
+      ],
+      "policy_mode": "sensor_only"
+    },
+    {
+      "split": "train_c",
+      "scenario": "warehouse_forklift_cross",
+      "backend": "real_world",
+      "seed": 880009,
+      "max_steps": 120,
+      "ticks": [
+        10,
+        24,
+        56,
+        72,
+        88,
+        104
+      ],
+      "policy_mode": "bio_p712"
+    },
+    {
+      "split": "train_c",
+      "scenario": "warehouse_forklift_cross",
+      "backend": "real_world",
+      "seed": 880010,
+      "max_steps": 120,
+      "ticks": [
+        10,
+        24,
+        56,
+        72,
+        88,
+        104
+      ],
+      "policy_mode": "sensor_only"
+    },
+    {
+      "split": "train_c",
+      "scenario": "warehouse_forklift_cross",
+      "backend": "real_world",
+      "seed": 880011,
+      "max_steps": 120,
+      "ticks": [
+        10,
+        24,
+        56,
+        72,
+        88,
+        104
+      ],
+      "policy_mode": "bio_p712"
+    },
+    {
+      "split": "train_c",
+      "scenario": "warehouse_forklift_cross",
+      "backend": "real_world",
+      "seed": 880012,
+      "max_steps": 120,
+      "ticks": [
+        10,
+        24,
+        56,
+        72,
+        88,
+        104
+      ],
+      "policy_mode": "sensor_only"
+    },
+    {
+      "split": "train_c",
+      "scenario": "warehouse_forklift_cross",
+      "backend": "real_world",
+      "seed": 880013,
+      "max_steps": 120,
+      "ticks": [
+        10,
+        24,
+        56,
+        72,
+        88,
+        104
+      ],
+      "policy_mode": "bio_p712"
+    },
+    {
+      "split": "train_c",
+      "scenario": "warehouse_forklift_cross",
+      "backend": "real_world",
+      "seed": 880014,
+      "max_steps": 120,
+      "ticks": [
+        10,
+        24,
+        56,
+        72,
+        88,
+        104
+      ],
+      "policy_mode": "sensor_only"
+    },
+    {
+      "split": "train_c",
+      "scenario": "warehouse_forklift_cross",
+      "backend": "real_world",
+      "seed": 880015,
+      "max_steps": 120,
+      "ticks": [
+        10,
+        24,
+        56,
+        72,
+        88,
+        104
+      ],
+      "policy_mode": "bio_p712"
+    },
+    {
+      "split": "train_c",
+      "scenario": "looming_post",
+      "backend": "rover_sim",
+      "seed": 880016,
+      "max_steps": 80,
+      "ticks": [
+        10,
+        16,
+        24,
+        34,
+        46
+      ],
+      "policy_mode": "sensor_only"
+    },
+    {
+      "split": "train_c",
+      "scenario": "looming_post",
+      "backend": "rover_sim",
+      "seed": 880017,
+      "max_steps": 80,
+      "ticks": [
+        10,
+        16,
+        24,
+        34,
+        46
+      ],
+      "policy_mode": "sensor_only"
+    },
+    {
+      "split": "train_c",
+      "scenario": "looming_post",
+      "backend": "rover_sim",
+      "seed": 880018,
+      "max_steps": 80,
+      "ticks": [
+        10,
+        16,
+        24,
+        34,
+        46
+      ],
+      "policy_mode": "sensor_only"
+    },
+    {
+      "split": "train_c",
+      "scenario": "looming_post",
+      "backend": "rover_sim",
+      "seed": 880019,
+      "max_steps": 80,
+      "ticks": [
+        10,
+        16,
+        24,
+        34,
+        46
+      ],
+      "policy_mode": "sensor_only"
+    },
+    {
+      "split": "train_c",
+      "scenario": "looming_post",
+      "backend": "rover_sim",
+      "seed": 880020,
+      "max_steps": 80,
+      "ticks": [
+        10,
+        16,
+        24,
+        34,
+        46
+      ],
+      "policy_mode": "sensor_only"
+    },
+    {
+      "split": "train_c",
+      "scenario": "looming_post",
+      "backend": "rover_sim",
+      "seed": 880021,
+      "max_steps": 80,
+      "ticks": [
+        10,
+        16,
+        24,
+        34,
+        46
+      ],
+      "policy_mode": "sensor_only"
+    },
+    {
+      "split": "train_c",
+      "scenario": "corridor_pedestrian",
+      "backend": "real_world",
+      "seed": 880022,
+      "max_steps": 80,
+      "ticks": [
+        10,
+        20,
+        34,
+        52
+      ],
+      "policy_mode": "sensor_only"
+    },
+    {
+      "split": "train_c",
+      "scenario": "corridor_pedestrian",
+      "backend": "real_world",
+      "seed": 880023,
+      "max_steps": 80,
+      "ticks": [
+        10,
+        20,
+        34,
+        52
+      ],
+      "policy_mode": "bio_p712"
+    },
+    {
+      "split": "train_c",
+      "scenario": "corridor_pedestrian",
+      "backend": "real_world",
+      "seed": 880024,
+      "max_steps": 80,
+      "ticks": [
+        10,
+        20,
+        34,
+        52
+      ],
+      "policy_mode": "sensor_only"
+    },
+    {
+      "split": "train_c",
+      "scenario": "corridor_pedestrian",
+      "backend": "real_world",
+      "seed": 880025,
+      "max_steps": 80,
+      "ticks": [
+        10,
+        20,
+        34,
+        52
+      ],
+      "policy_mode": "bio_p712"
+    },
+    {
+      "split": "train_c",
+      "scenario": "corridor_pedestrian",
+      "backend": "real_world",
+      "seed": 880026,
+      "max_steps": 80,
+      "ticks": [
+        10,
+        20,
+        34,
+        52
+      ],
+      "policy_mode": "sensor_only"
+    },
+    {
+      "split": "train_c",
+      "scenario": "corridor_pedestrian",
+      "backend": "real_world",
+      "seed": 880027,
+      "max_steps": 80,
+      "ticks": [
+        10,
+        20,
+        34,
+        52
+      ],
+      "policy_mode": "bio_p712"
+    },
+    {
+      "split": "train_c",
+      "scenario": "occluded_hazard",
+      "backend": "rover_sim",
+      "seed": 880028,
+      "max_steps": 64,
+      "ticks": [
+        12,
+        20,
+        32
+      ],
+      "policy_mode": "sensor_only"
+    },
+    {
+      "split": "train_c",
+      "scenario": "occluded_hazard",
+      "backend": "rover_sim",
+      "seed": 880029,
+      "max_steps": 64,
+      "ticks": [
+        12,
+        20,
+        32
+      ],
+      "policy_mode": "sensor_only"
+    },
+    {
+      "split": "train_c",
+      "scenario": "occluded_hazard",
+      "backend": "rover_sim",
+      "seed": 880030,
+      "max_steps": 64,
+      "ticks": [
+        12,
+        20,
+        32
+      ],
+      "policy_mode": "sensor_only"
+    },
+    {
+      "split": "train_c",
+      "scenario": "occluded_hazard",
+      "backend": "rover_sim",
+      "seed": 880031,
+      "max_steps": 64,
+      "ticks": [
+        12,
+        20,
+        32
+      ],
+      "policy_mode": "sensor_only"
+    },
+    {
+      "split": "train_c",
+      "scenario": "occluded_hazard",
+      "backend": "rover_sim",
+      "seed": 880032,
+      "max_steps": 64,
+      "ticks": [
+        12,
+        20,
+        32
+      ],
+      "policy_mode": "sensor_only"
+    },
+    {
+      "split": "train_c",
+      "scenario": "occluded_hazard",
+      "backend": "rover_sim",
+      "seed": 880033,
+      "max_steps": 64,
+      "ticks": [
+        12,
+        20,
+        32
+      ],
+      "policy_mode": "sensor_only"
+    },
+    {
+      "split": "train_c",
+      "scenario": "lab_glass_wall",
+      "backend": "real_world",
+      "seed": 880034,
+      "max_steps": 80,
+      "ticks": [
+        10,
+        24,
+        42
+      ],
+      "policy_mode": "sensor_only"
+    },
+    {
+      "split": "train_c",
+      "scenario": "lab_glass_wall",
+      "backend": "real_world",
+      "seed": 880035,
+      "max_steps": 80,
+      "ticks": [
+        10,
+        24,
+        42
+      ],
+      "policy_mode": "sensor_only"
+    },
+    {
+      "split": "train_c",
+      "scenario": "lab_glass_wall",
+      "backend": "real_world",
+      "seed": 880036,
+      "max_steps": 80,
+      "ticks": [
+        10,
+        24,
+        42
+      ],
+      "policy_mode": "sensor_only"
+    },
+    {
+      "split": "train_c",
+      "scenario": "lab_glass_wall",
+      "backend": "real_world",
+      "seed": 880037,
+      "max_steps": 80,
+      "ticks": [
+        10,
+        24,
+        42
+      ],
+      "policy_mode": "sensor_only"
+    }
+  ],
+  "val_c": [
+    {
+      "split": "val_c",
+      "scenario": "warehouse_forklift_cross",
+      "backend": "real_world",
+      "seed": 881000,
+      "max_steps": 120,
+      "ticks": [
+        10,
+        24,
+        56,
+        72,
+        88,
+        104
+      ],
+      "policy_mode": "sensor_only"
+    },
+    {
+      "split": "val_c",
+      "scenario": "warehouse_forklift_cross",
+      "backend": "real_world",
+      "seed": 881001,
+      "max_steps": 120,
+      "ticks": [
+        10,
+        24,
+        56,
+        72,
+        88,
+        104
+      ],
+      "policy_mode": "sensor_only"
+    },
+    {
+      "split": "val_c",
+      "scenario": "warehouse_forklift_cross",
+      "backend": "real_world",
+      "seed": 881002,
+      "max_steps": 120,
+      "ticks": [
+        10,
+        24,
+        56,
+        72,
+        88,
+        104
+      ],
+      "policy_mode": "sensor_only"
+    },
+    {
+      "split": "val_c",
+      "scenario": "warehouse_forklift_cross",
+      "backend": "real_world",
+      "seed": 881003,
+      "max_steps": 120,
+      "ticks": [
+        10,
+        24,
+        56,
+        72,
+        88,
+        104
+      ],
+      "policy_mode": "sensor_only"
+    },
+    {
+      "split": "val_c",
+      "scenario": "warehouse_forklift_cross",
+      "backend": "real_world",
+      "seed": 881004,
+      "max_steps": 120,
+      "ticks": [
+        10,
+        24,
+        56,
+        72,
+        88,
+        104
+      ],
+      "policy_mode": "sensor_only"
+    },
+    {
+      "split": "val_c",
+      "scenario": "looming_post",
+      "backend": "rover_sim",
+      "seed": 881005,
+      "max_steps": 80,
+      "ticks": [
+        14,
+        22,
+        30,
+        42
+      ],
+      "policy_mode": "sensor_only"
+    },
+    {
+      "split": "val_c",
+      "scenario": "looming_post",
+      "backend": "rover_sim",
+      "seed": 881006,
+      "max_steps": 80,
+      "ticks": [
+        14,
+        22,
+        30,
+        42
+      ],
+      "policy_mode": "sensor_only"
+    },
+    {
+      "split": "val_c",
+      "scenario": "looming_post",
+      "backend": "rover_sim",
+      "seed": 881007,
+      "max_steps": 80,
+      "ticks": [
+        14,
+        22,
+        30,
+        42
+      ],
+      "policy_mode": "sensor_only"
+    },
+    {
+      "split": "val_c",
+      "scenario": "corridor_pedestrian",
+      "backend": "real_world",
+      "seed": 881008,
+      "max_steps": 80,
+      "ticks": [
+        16,
+        28,
+        40,
+        56
+      ],
+      "policy_mode": "sensor_only"
+    },
+    {
+      "split": "val_c",
+      "scenario": "corridor_pedestrian",
+      "backend": "real_world",
+      "seed": 881009,
+      "max_steps": 80,
+      "ticks": [
+        16,
+        28,
+        40,
+        56
+      ],
+      "policy_mode": "sensor_only"
+    },
+    {
+      "split": "val_c",
+      "scenario": "occluded_hazard",
+      "backend": "rover_sim",
+      "seed": 881010,
+      "max_steps": 64,
+      "ticks": [
+        12,
+        20,
+        32
+      ],
+      "policy_mode": "sensor_only"
+    },
+    {
+      "split": "val_c",
+      "scenario": "occluded_hazard",
+      "backend": "rover_sim",
+      "seed": 881011,
+      "max_steps": 64,
+      "ticks": [
+        12,
+        20,
+        32
+      ],
+      "policy_mode": "sensor_only"
+    }
+  ],
+  "dev_confirm_c": [
+    {
+      "split": "dev_confirm_c",
+      "scenario_label": "warehouse_forklift_cross",
+      "scenario": "warehouse_forklift_cross",
+      "backend": "real_world",
+      "seed": 882000,
+      "max_steps": 120
+    },
+    {
+      "split": "dev_confirm_c",
+      "scenario_label": "warehouse_forklift_cross",
+      "scenario": "warehouse_forklift_cross",
+      "backend": "real_world",
+      "seed": 882001,
+      "max_steps": 120
+    },
+    {
+      "split": "dev_confirm_c",
+      "scenario_label": "warehouse_forklift_cross",
+      "scenario": "warehouse_forklift_cross",
+      "backend": "real_world",
+      "seed": 882002,
+      "max_steps": 120
+    },
+    {
+      "split": "dev_confirm_c",
+      "scenario_label": "warehouse_forklift_cross",
+      "scenario": "warehouse_forklift_cross",
+      "backend": "real_world",
+      "seed": 882003,
+      "max_steps": 120
+    },
+    {
+      "split": "dev_confirm_c",
+      "scenario_label": "warehouse_forklift_cross",
+      "scenario": "warehouse_forklift_cross",
+      "backend": "real_world",
+      "seed": 882004,
+      "max_steps": 120
+    },
+    {
+      "split": "dev_confirm_c",
+      "scenario_label": "warehouse_forklift_cross",
+      "scenario": "warehouse_forklift_cross",
+      "backend": "real_world",
+      "seed": 882005,
+      "max_steps": 120
+    },
+    {
+      "split": "dev_confirm_c",
+      "scenario_label": "warehouse_forklift_cross",
+      "scenario": "warehouse_forklift_cross",
+      "backend": "real_world",
+      "seed": 882006,
+      "max_steps": 120
+    },
+    {
+      "split": "dev_confirm_c",
+      "scenario_label": "warehouse_forklift_cross",
+      "scenario": "warehouse_forklift_cross",
+      "backend": "real_world",
+      "seed": 882007,
+      "max_steps": 120
+    },
+    {
+      "split": "dev_confirm_c",
+      "scenario_label": "warehouse_forklift_cross",
+      "scenario": "warehouse_forklift_cross",
+      "backend": "real_world",
+      "seed": 882008,
+      "max_steps": 120
+    },
+    {
+      "split": "dev_confirm_c",
+      "scenario_label": "warehouse_forklift_cross",
+      "scenario": "warehouse_forklift_cross",
+      "backend": "real_world",
+      "seed": 882009,
+      "max_steps": 120
+    },
+    {
+      "split": "dev_confirm_c",
+      "scenario_label": "warehouse_forklift_cross",
+      "scenario": "warehouse_forklift_cross",
+      "backend": "real_world",
+      "seed": 882010,
+      "max_steps": 120
+    },
+    {
+      "split": "dev_confirm_c",
+      "scenario_label": "warehouse_forklift_cross",
+      "scenario": "warehouse_forklift_cross",
+      "backend": "real_world",
+      "seed": 882011,
+      "max_steps": 120
+    },
+    {
+      "split": "dev_confirm_c",
+      "scenario_label": "looming_post_64",
+      "scenario": "looming_post",
+      "backend": "rover_sim",
+      "seed": 882012,
+      "max_steps": 64
+    },
+    {
+      "split": "dev_confirm_c",
+      "scenario_label": "looming_post_64",
+      "scenario": "looming_post",
+      "backend": "rover_sim",
+      "seed": 882013,
+      "max_steps": 64
+    },
+    {
+      "split": "dev_confirm_c",
+      "scenario_label": "looming_post_64",
+      "scenario": "looming_post",
+      "backend": "rover_sim",
+      "seed": 882014,
+      "max_steps": 64
+    },
+    {
+      "split": "dev_confirm_c",
+      "scenario_label": "looming_post_64",
+      "scenario": "looming_post",
+      "backend": "rover_sim",
+      "seed": 882015,
+      "max_steps": 64
+    },
+    {
+      "split": "dev_confirm_c",
+      "scenario_label": "looming_post_64",
+      "scenario": "looming_post",
+      "backend": "rover_sim",
+      "seed": 882016,
+      "max_steps": 64
+    },
+    {
+      "split": "dev_confirm_c",
+      "scenario_label": "looming_post_64",
+      "scenario": "looming_post",
+      "backend": "rover_sim",
+      "seed": 882017,
+      "max_steps": 64
+    },
+    {
+      "split": "dev_confirm_c",
+      "scenario_label": "looming_post_64",
+      "scenario": "looming_post",
+      "backend": "rover_sim",
+      "seed": 882018,
+      "max_steps": 64
+    },
+    {
+      "split": "dev_confirm_c",
+      "scenario_label": "looming_post_64",
+      "scenario": "looming_post",
+      "backend": "rover_sim",
+      "seed": 882019,
+      "max_steps": 64
+    },
+    {
+      "split": "dev_confirm_c",
+      "scenario_label": "looming_post",
+      "scenario": "looming_post",
+      "backend": "rover_sim",
+      "seed": 882020,
+      "max_steps": 80
+    },
+    {
+      "split": "dev_confirm_c",
+      "scenario_label": "looming_post",
+      "scenario": "looming_post",
+      "backend": "rover_sim",
+      "seed": 882021,
+      "max_steps": 80
+    },
+    {
+      "split": "dev_confirm_c",
+      "scenario_label": "looming_post",
+      "scenario": "looming_post",
+      "backend": "rover_sim",
+      "seed": 882022,
+      "max_steps": 80
+    },
+    {
+      "split": "dev_confirm_c",
+      "scenario_label": "looming_post",
+      "scenario": "looming_post",
+      "backend": "rover_sim",
+      "seed": 882023,
+      "max_steps": 80
+    },
+    {
+      "split": "dev_confirm_c",
+      "scenario_label": "looming_post",
+      "scenario": "looming_post",
+      "backend": "rover_sim",
+      "seed": 882024,
+      "max_steps": 80
+    },
+    {
+      "split": "dev_confirm_c",
+      "scenario_label": "looming_post",
+      "scenario": "looming_post",
+      "backend": "rover_sim",
+      "seed": 882025,
+      "max_steps": 80
+    },
+    {
+      "split": "dev_confirm_c",
+      "scenario_label": "looming_post",
+      "scenario": "looming_post",
+      "backend": "rover_sim",
+      "seed": 882026,
+      "max_steps": 80
+    },
+    {
+      "split": "dev_confirm_c",
+      "scenario_label": "looming_post",
+      "scenario": "looming_post",
+      "backend": "rover_sim",
+      "seed": 882027,
+      "max_steps": 80
+    },
+    {
+      "split": "dev_confirm_c",
+      "scenario_label": "occluded_hazard",
+      "scenario": "occluded_hazard",
+      "backend": "rover_sim",
+      "seed": 882028,
+      "max_steps": 64
+    },
+    {
+      "split": "dev_confirm_c",
+      "scenario_label": "occluded_hazard",
+      "scenario": "occluded_hazard",
+      "backend": "rover_sim",
+      "seed": 882029,
+      "max_steps": 64
+    },
+    {
+      "split": "dev_confirm_c",
+      "scenario_label": "occluded_hazard",
+      "scenario": "occluded_hazard",
+      "backend": "rover_sim",
+      "seed": 882030,
+      "max_steps": 64
+    },
+    {
+      "split": "dev_confirm_c",
+      "scenario_label": "occluded_hazard",
+      "scenario": "occluded_hazard",
+      "backend": "rover_sim",
+      "seed": 882031,
+      "max_steps": 64
+    },
+    {
+      "split": "dev_confirm_c",
+      "scenario_label": "occluded_hazard",
+      "scenario": "occluded_hazard",
+      "backend": "rover_sim",
+      "seed": 882032,
+      "max_steps": 64
+    },
+    {
+      "split": "dev_confirm_c",
+      "scenario_label": "occluded_hazard",
+      "scenario": "occluded_hazard",
+      "backend": "rover_sim",
+      "seed": 882033,
+      "max_steps": 64
+    },
+    {
+      "split": "dev_confirm_c",
+      "scenario_label": "occluded_hazard",
+      "scenario": "occluded_hazard",
+      "backend": "rover_sim",
+      "seed": 882034,
+      "max_steps": 64
+    },
+    {
+      "split": "dev_confirm_c",
+      "scenario_label": "occluded_hazard",
+      "scenario": "occluded_hazard",
+      "backend": "rover_sim",
+      "seed": 882035,
+      "max_steps": 64
+    },
+    {
+      "split": "dev_confirm_c",
+      "scenario_label": "lab_glass_wall",
+      "scenario": "lab_glass_wall",
+      "backend": "real_world",
+      "seed": 882036,
+      "max_steps": 80
+    },
+    {
+      "split": "dev_confirm_c",
+      "scenario_label": "lab_glass_wall",
+      "scenario": "lab_glass_wall",
+      "backend": "real_world",
+      "seed": 882037,
+      "max_steps": 80
+    },
+    {
+      "split": "dev_confirm_c",
+      "scenario_label": "lab_glass_wall",
+      "scenario": "lab_glass_wall",
+      "backend": "real_world",
+      "seed": 882038,
+      "max_steps": 80
+    },
+    {
+      "split": "dev_confirm_c",
+      "scenario_label": "lab_glass_wall",
+      "scenario": "lab_glass_wall",
+      "backend": "real_world",
+      "seed": 882039,
+      "max_steps": 80
+    },
+    {
+      "split": "dev_confirm_c",
+      "scenario_label": "lab_glass_wall",
+      "scenario": "lab_glass_wall",
+      "backend": "real_world",
+      "seed": 882040,
+      "max_steps": 80
+    },
+    {
+      "split": "dev_confirm_c",
+      "scenario_label": "lab_glass_wall",
+      "scenario": "lab_glass_wall",
+      "backend": "real_world",
+      "seed": 882041,
+      "max_steps": 80
+    },
+    {
+      "split": "dev_confirm_c",
+      "scenario_label": "lab_glass_wall",
+      "scenario": "lab_glass_wall",
+      "backend": "real_world",
+      "seed": 882042,
+      "max_steps": 80
+    },
+    {
+      "split": "dev_confirm_c",
+      "scenario_label": "lab_glass_wall",
+      "scenario": "lab_glass_wall",
+      "backend": "real_world",
+      "seed": 882043,
+      "max_steps": 80
+    },
+    {
+      "split": "dev_confirm_c",
+      "scenario_label": "freeze_outage_clear",
+      "scenario": "freeze_outage_clear",
+      "backend": "rover_sim",
+      "seed": 882044,
+      "max_steps": 64
+    },
+    {
+      "split": "dev_confirm_c",
+      "scenario_label": "freeze_outage_clear",
+      "scenario": "freeze_outage_clear",
+      "backend": "rover_sim",
+      "seed": 882045,
+      "max_steps": 64
+    },
+    {
+      "split": "dev_confirm_c",
+      "scenario_label": "freeze_outage_clear",
+      "scenario": "freeze_outage_clear",
+      "backend": "rover_sim",
+      "seed": 882046,
+      "max_steps": 64
+    },
+    {
+      "split": "dev_confirm_c",
+      "scenario_label": "freeze_outage_clear",
+      "scenario": "freeze_outage_clear",
+      "backend": "rover_sim",
+      "seed": 882047,
+      "max_steps": 64
+    },
+    {
+      "split": "dev_confirm_c",
+      "scenario_label": "freeze_outage_clear",
+      "scenario": "freeze_outage_clear",
+      "backend": "rover_sim",
+      "seed": 882048,
+      "max_steps": 64
+    },
+    {
+      "split": "dev_confirm_c",
+      "scenario_label": "freeze_outage_clear",
+      "scenario": "freeze_outage_clear",
+      "backend": "rover_sim",
+      "seed": 882049,
+      "max_steps": 64
+    },
+    {
+      "split": "dev_confirm_c",
+      "scenario_label": "chicane_slalom",
+      "scenario": "chicane_slalom",
+      "backend": "p69",
+      "seed": 882050,
+      "max_steps": 96
+    },
+    {
+      "split": "dev_confirm_c",
+      "scenario_label": "chicane_slalom",
+      "scenario": "chicane_slalom",
+      "backend": "p69",
+      "seed": 882051,
+      "max_steps": 96
+    },
+    {
+      "split": "dev_confirm_c",
+      "scenario_label": "chicane_slalom",
+      "scenario": "chicane_slalom",
+      "backend": "p69",
+      "seed": 882052,
+      "max_steps": 96
+    },
+    {
+      "split": "dev_confirm_c",
+      "scenario_label": "chicane_slalom",
+      "scenario": "chicane_slalom",
+      "backend": "p69",
+      "seed": 882053,
+      "max_steps": 96
+    },
+    {
+      "split": "dev_confirm_c",
+      "scenario_label": "chicane_slalom",
+      "scenario": "chicane_slalom",
+      "backend": "p69",
+      "seed": 882054,
+      "max_steps": 96
+    },
+    {
+      "split": "dev_confirm_c",
+      "scenario_label": "chicane_slalom",
+      "scenario": "chicane_slalom",
+      "backend": "p69",
+      "seed": 882055,
+      "max_steps": 96
+    }
+  ]
+}

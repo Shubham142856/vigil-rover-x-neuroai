@@ -61,8 +61,11 @@ def profile(planner, steps):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("--steps", type=int, default=120, choices=range(1, 121), metavar="1..120")
-    steps = parser.parse_args().steps
+    parser.add_argument("--output-dir", type=Path, default=Path("runs/p711-safety"))
+    args = parser.parse_args()
+    steps = args.steps
+    args.output_dir.mkdir(parents=True, exist_ok=True)
     report = {p.__name__: profile(p, steps) for p in (MotionLatticePlanner, MotionConfirmedPlanner)}
-    out = Path(f"runs/p711-safety/tick-profile-74007-{steps}.json")
+    out = args.output_dir / f"tick-profile-74007-{steps}.json"
     out.write_text(json.dumps(report, indent=1), encoding="utf-8")
     print(out.resolve())

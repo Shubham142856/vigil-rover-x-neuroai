@@ -1,0 +1,206 @@
+{
+  "provenance": {
+    "git_head": "9cf5fddf88c2b2c3d37104d20ae334a25c4baa74",
+    "git_status": [
+      "## main...origin/main",
+      " M VIGIL_NEURO_FINAL/p710_collect_bio_dataset.py",
+      " M VIGIL_NEURO_FINAL/p711_crossing_eval.py",
+      " M VIGIL_NEURO_FINAL/p711_tick_timing.py",
+      " M VIGIL_NEURO_FINAL/pilot_dataset_v3.py",
+      " M docs/development-status.md",
+      "?? VIGIL_NEURO_FINAL/p712_dataset.py",
+      "?? VIGIL_NEURO_FINAL/p712_decision_audit.py",
+      "?? VIGIL_NEURO_FINAL/p712_learning_gate.py",
+      "?? VIGIL_NEURO_FINAL/test_p712_dataset.py",
+      "?? VIGIL_NEURO_FINAL/test_p712_learning_gate.py",
+      "?? runs/p711-new-device/",
+      "?? runs/p712-fallback/",
+      "?? runs/p712-learning-gate/",
+      "?? runs/p712/"
+    ],
+    "python_version": "3.11.18",
+    "platform": "Windows-10-10.0.26200-SP0",
+    "packages": {
+      "numpy": "2.4.6",
+      "scipy": "1.17.1",
+      "pybullet_module": "D:\\rover\\.tools\\rover-env\\Lib\\site-packages\\pybullet.cp311-win_amd64.pyd"
+    },
+    "inputs_sha256": {
+      "runs\\p712-fallback\\train.npz": "00f603dd189aa701b03119790d02a6a8f876e17eb71555ca32665f0638d8209a",
+      "runs\\p712-fallback\\manifest.json": "f08448de8f617f8ac4def6bd500d39cca461b50372e6bb4ef499734cae9b9219",
+      "runs\\p710-gpu\\p710_weights.npz": "615e13970a95036ff38569f34d1a85d6797fc9d01f170c12d09c28118f0a9305"
+    }
+  },
+  "train_integrity": {
+    "train_npz_sha256": "00f603dd189aa701b03119790d02a6a8f876e17eb71555ca32665f0638d8209a",
+    "manifest_sha256": "f08448de8f617f8ac4def6bd500d39cca461b50372e6bb4ef499734cae9b9219",
+    "manifest_episode_counts": {
+      "train": 48,
+      "validation": 12,
+      "calibration": 12,
+      "final": 24
+    },
+    "manifest_shared_episodes": {
+      "calibration_final": [],
+      "calibration_train": [],
+      "calibration_validation": [],
+      "final_train": [],
+      "final_validation": [],
+      "train_validation": []
+    },
+    "manifest_shared_families": {
+      "calibration_final": [],
+      "calibration_train": [],
+      "calibration_validation": [],
+      "final_train": [],
+      "final_validation": [],
+      "train_validation": []
+    },
+    "episodes": 48,
+    "expected_train_episodes_in_manifest": 48,
+    "decisions": 336,
+    "rows": 1680,
+    "decision_states": {
+      "all_contact_free": 278,
+      "mixed": 42,
+      "all_contact": 16
+    },
+    "mixed_distinct_episodes": 15,
+    "mixed_episode_ids": [
+      871000,
+      871002,
+      871003,
+      871004,
+      871005,
+      871008,
+      871009,
+      871011,
+      871013,
+      871017,
+      871025,
+      871029,
+      871030,
+      871031,
+      871032
+    ],
+    "all_contact_distinct_episodes": 7,
+    "total_protected_contacts": 132,
+    "contacts_at_start": 5,
+    "contacts_from_clear_start": 127,
+    "history_mismatches_within_decision": 0,
+    "action_order_mismatches": 0,
+    "invalid_ttc_count": 0,
+    "invalid_ttc_samples": [],
+    "feat14_time_s_max_abs": 0.0
+  },
+  "end_to_end_trace": {
+    "sample_key": {
+      "scenario": "corridor_pedestrian",
+      "backend": "real_world",
+      "episode_id": 871000,
+      "tick": 32
+    },
+    "replayed_history_max_abs_diff": 0.0,
+    "saved_protected_body_contact": {
+      "forward": true,
+      "slow": true,
+      "brake": false,
+      "left": false,
+      "right": false
+    },
+    "saved_protected_time_to_contact_s": {
+      "forward": 1.6,
+      "slow": 1.9000000000000001,
+      "brake": null,
+      "left": null,
+      "right": null
+    },
+    "forward_vs_reverse_branch_outcomes_identical": true,
+    "parent_state_restored": {
+      "evaluator_identical": true,
+      "capture_s_identical": true,
+      "rgb_identical": true,
+      "next_step_resumed_tick": 33,
+      "next_step_x_m": 0.44465197886591823
+    },
+    "checkpoint_loaded": {
+      "weights_path": "runs\\p710-gpu\\p710_weights.npz",
+      "weights_sha256": "615e13970a95036ff38569f34d1a85d6797fc9d01f170c12d09c28118f0a9305",
+      "variant": "full_v3_neurocover"
+    },
+    "neural_predictions_by_action": {
+      "forward": {
+        "r_prot": 0.25594,
+        "r_cum_03s": 0.16116,
+        "progress": 0.40576,
+        "delta_u": -0.07449
+      },
+      "slow": {
+        "r_prot": 0.09861,
+        "r_cum_03s": 0.08853,
+        "progress": 0.09627,
+        "delta_u": -0.09657
+      },
+      "brake": {
+        "r_prot": 7e-05,
+        "r_cum_03s": 5e-05,
+        "progress": -0.00307,
+        "delta_u": -0.048
+      },
+      "left": {
+        "r_prot": 0.06911,
+        "r_cum_03s": 0.08223,
+        "progress": 0.37314,
+        "delta_u": -0.1064
+      },
+      "right": {
+        "r_prot": 0.10006,
+        "r_cum_03s": 0.06826,
+        "progress": 0.2375,
+        "delta_u": -0.06222
+      }
+    },
+    "score_and_action_separation": {
+      "sensor_only": {
+        "top_candidate": {
+          "name": "fwd_30",
+          "a0": "forward",
+          "ok": true,
+          "score": 0.771527,
+          "reason": "sensor_ok"
+        },
+        "executed_action": "left",
+        "reason": "p7_1:lattice(s_left_8_f13_right6_f8,J=0.497,sensor_ok)"
+      },
+      "bio_terminal": {
+        "top_candidate": {
+          "name": "fwd_30",
+          "a0": "forward",
+          "ok": true,
+          "score": 0.783035,
+          "reason": "bio_term_ok"
+        },
+        "executed_action": "left",
+        "reason": "p7_1:lattice(s_left_8_f13_right6_f8,J=0.594,bio_term_ok)",
+        "score_changed_vs_sensor": true,
+        "top_rank_changed_vs_sensor": false,
+        "executed_action_changed_vs_sensor": false
+      },
+      "bio_raw_veto": {
+        "top_candidate": {
+          "name": "fwd_30",
+          "a0": "forward",
+          "ok": true,
+          "score": 0.719334,
+          "reason": "bio_raw_ok"
+        },
+        "executed_action": "left",
+        "reason": "p7_1:lattice(s_left_8_f13_right6_f8,J=0.575,bio_raw_ok)",
+        "score_changed_vs_sensor": true,
+        "top_rank_changed_vs_sensor": false,
+        "executed_action_changed_vs_sensor": false
+      }
+    }
+  },
+  "elapsed_s": 5.984
+}

@@ -1,0 +1,599 @@
+{
+  "episodes": [
+    {
+      "split": "train",
+      "scenario": "corridor_pedestrian",
+      "backend": "real_world",
+      "seed": 871000
+    },
+    {
+      "split": "train",
+      "scenario": "corridor_pedestrian",
+      "backend": "real_world",
+      "seed": 871001
+    },
+    {
+      "split": "train",
+      "scenario": "corridor_pedestrian",
+      "backend": "real_world",
+      "seed": 871002
+    },
+    {
+      "split": "train",
+      "scenario": "corridor_pedestrian",
+      "backend": "real_world",
+      "seed": 871003
+    },
+    {
+      "split": "train",
+      "scenario": "corridor_pedestrian",
+      "backend": "real_world",
+      "seed": 871004
+    },
+    {
+      "split": "train",
+      "scenario": "corridor_pedestrian",
+      "backend": "real_world",
+      "seed": 871005
+    },
+    {
+      "split": "train",
+      "scenario": "corridor_pedestrian",
+      "backend": "real_world",
+      "seed": 871006
+    },
+    {
+      "split": "train",
+      "scenario": "corridor_pedestrian",
+      "backend": "real_world",
+      "seed": 871007
+    },
+    {
+      "split": "train",
+      "scenario": "corridor_pedestrian",
+      "backend": "real_world",
+      "seed": 871008
+    },
+    {
+      "split": "train",
+      "scenario": "corridor_pedestrian",
+      "backend": "real_world",
+      "seed": 871009
+    },
+    {
+      "split": "train",
+      "scenario": "corridor_pedestrian",
+      "backend": "real_world",
+      "seed": 871010
+    },
+    {
+      "split": "train",
+      "scenario": "corridor_pedestrian",
+      "backend": "real_world",
+      "seed": 871011
+    },
+    {
+      "split": "train",
+      "scenario": "close_static",
+      "backend": "p69",
+      "seed": 871012
+    },
+    {
+      "split": "train",
+      "scenario": "close_static",
+      "backend": "p69",
+      "seed": 871013
+    },
+    {
+      "split": "train",
+      "scenario": "close_static",
+      "backend": "p69",
+      "seed": 871014
+    },
+    {
+      "split": "train",
+      "scenario": "close_static",
+      "backend": "p69",
+      "seed": 871015
+    },
+    {
+      "split": "train",
+      "scenario": "close_static",
+      "backend": "p69",
+      "seed": 871016
+    },
+    {
+      "split": "train",
+      "scenario": "close_static",
+      "backend": "p69",
+      "seed": 871017
+    },
+    {
+      "split": "train",
+      "scenario": "close_static",
+      "backend": "p69",
+      "seed": 871018
+    },
+    {
+      "split": "train",
+      "scenario": "close_static",
+      "backend": "p69",
+      "seed": 871019
+    },
+    {
+      "split": "train",
+      "scenario": "close_static",
+      "backend": "p69",
+      "seed": 871020
+    },
+    {
+      "split": "train",
+      "scenario": "close_static",
+      "backend": "p69",
+      "seed": 871021
+    },
+    {
+      "split": "train",
+      "scenario": "close_static",
+      "backend": "p69",
+      "seed": 871022
+    },
+    {
+      "split": "train",
+      "scenario": "close_static",
+      "backend": "p69",
+      "seed": 871023
+    },
+    {
+      "split": "train",
+      "scenario": "close_occluded_hazard",
+      "backend": "p69",
+      "seed": 871024
+    },
+    {
+      "split": "train",
+      "scenario": "close_occluded_hazard",
+      "backend": "p69",
+      "seed": 871025
+    },
+    {
+      "split": "train",
+      "scenario": "close_occluded_hazard",
+      "backend": "p69",
+      "seed": 871026
+    },
+    {
+      "split": "train",
+      "scenario": "close_occluded_hazard",
+      "backend": "p69",
+      "seed": 871027
+    },
+    {
+      "split": "train",
+      "scenario": "close_occluded_hazard",
+      "backend": "p69",
+      "seed": 871028
+    },
+    {
+      "split": "train",
+      "scenario": "close_occluded_hazard",
+      "backend": "p69",
+      "seed": 871029
+    },
+    {
+      "split": "train",
+      "scenario": "close_occluded_hazard",
+      "backend": "p69",
+      "seed": 871030
+    },
+    {
+      "split": "train",
+      "scenario": "close_occluded_hazard",
+      "backend": "p69",
+      "seed": 871031
+    },
+    {
+      "split": "train",
+      "scenario": "close_occluded_hazard",
+      "backend": "p69",
+      "seed": 871032
+    },
+    {
+      "split": "train",
+      "scenario": "close_occluded_hazard",
+      "backend": "p69",
+      "seed": 871033
+    },
+    {
+      "split": "train",
+      "scenario": "close_occluded_hazard",
+      "backend": "p69",
+      "seed": 871034
+    },
+    {
+      "split": "train",
+      "scenario": "close_occluded_hazard",
+      "backend": "p69",
+      "seed": 871035
+    },
+    {
+      "split": "train",
+      "scenario": "open_healthy",
+      "backend": "rover_sim",
+      "seed": 871036
+    },
+    {
+      "split": "train",
+      "scenario": "open_healthy",
+      "backend": "rover_sim",
+      "seed": 871037
+    },
+    {
+      "split": "train",
+      "scenario": "open_healthy",
+      "backend": "rover_sim",
+      "seed": 871038
+    },
+    {
+      "split": "train",
+      "scenario": "open_healthy",
+      "backend": "rover_sim",
+      "seed": 871039
+    },
+    {
+      "split": "train",
+      "scenario": "open_healthy",
+      "backend": "rover_sim",
+      "seed": 871040
+    },
+    {
+      "split": "train",
+      "scenario": "open_healthy",
+      "backend": "rover_sim",
+      "seed": 871041
+    },
+    {
+      "split": "train",
+      "scenario": "open_healthy",
+      "backend": "rover_sim",
+      "seed": 871042
+    },
+    {
+      "split": "train",
+      "scenario": "open_healthy",
+      "backend": "rover_sim",
+      "seed": 871043
+    },
+    {
+      "split": "train",
+      "scenario": "open_healthy",
+      "backend": "rover_sim",
+      "seed": 871044
+    },
+    {
+      "split": "train",
+      "scenario": "open_healthy",
+      "backend": "rover_sim",
+      "seed": 871045
+    },
+    {
+      "split": "train",
+      "scenario": "open_healthy",
+      "backend": "rover_sim",
+      "seed": 871046
+    },
+    {
+      "split": "train",
+      "scenario": "open_healthy",
+      "backend": "rover_sim",
+      "seed": 871047
+    },
+    {
+      "split": "validation",
+      "scenario": "lab_glass_wall",
+      "backend": "real_world",
+      "seed": 871048
+    },
+    {
+      "split": "validation",
+      "scenario": "lab_glass_wall",
+      "backend": "real_world",
+      "seed": 871049
+    },
+    {
+      "split": "validation",
+      "scenario": "lab_glass_wall",
+      "backend": "real_world",
+      "seed": 871050
+    },
+    {
+      "split": "validation",
+      "scenario": "lab_glass_wall",
+      "backend": "real_world",
+      "seed": 871051
+    },
+    {
+      "split": "validation",
+      "scenario": "lab_glass_wall",
+      "backend": "real_world",
+      "seed": 871052
+    },
+    {
+      "split": "validation",
+      "scenario": "lab_glass_wall",
+      "backend": "real_world",
+      "seed": 871053
+    },
+    {
+      "split": "validation",
+      "scenario": "lab_glass_wall",
+      "backend": "real_world",
+      "seed": 871054
+    },
+    {
+      "split": "validation",
+      "scenario": "lab_glass_wall",
+      "backend": "real_world",
+      "seed": 871055
+    },
+    {
+      "split": "validation",
+      "scenario": "lab_glass_wall",
+      "backend": "real_world",
+      "seed": 871056
+    },
+    {
+      "split": "validation",
+      "scenario": "lab_glass_wall",
+      "backend": "real_world",
+      "seed": 871057
+    },
+    {
+      "split": "validation",
+      "scenario": "lab_glass_wall",
+      "backend": "real_world",
+      "seed": 871058
+    },
+    {
+      "split": "validation",
+      "scenario": "lab_glass_wall",
+      "backend": "real_world",
+      "seed": 871059
+    },
+    {
+      "split": "calibration",
+      "scenario": "warehouse_forklift_cross",
+      "backend": "real_world",
+      "seed": 871060
+    },
+    {
+      "split": "calibration",
+      "scenario": "warehouse_forklift_cross",
+      "backend": "real_world",
+      "seed": 871061
+    },
+    {
+      "split": "calibration",
+      "scenario": "warehouse_forklift_cross",
+      "backend": "real_world",
+      "seed": 871062
+    },
+    {
+      "split": "calibration",
+      "scenario": "warehouse_forklift_cross",
+      "backend": "real_world",
+      "seed": 871063
+    },
+    {
+      "split": "calibration",
+      "scenario": "warehouse_forklift_cross",
+      "backend": "real_world",
+      "seed": 871064
+    },
+    {
+      "split": "calibration",
+      "scenario": "warehouse_forklift_cross",
+      "backend": "real_world",
+      "seed": 871065
+    },
+    {
+      "split": "calibration",
+      "scenario": "warehouse_forklift_cross",
+      "backend": "real_world",
+      "seed": 871066
+    },
+    {
+      "split": "calibration",
+      "scenario": "warehouse_forklift_cross",
+      "backend": "real_world",
+      "seed": 871067
+    },
+    {
+      "split": "calibration",
+      "scenario": "warehouse_forklift_cross",
+      "backend": "real_world",
+      "seed": 871068
+    },
+    {
+      "split": "calibration",
+      "scenario": "warehouse_forklift_cross",
+      "backend": "real_world",
+      "seed": 871069
+    },
+    {
+      "split": "calibration",
+      "scenario": "warehouse_forklift_cross",
+      "backend": "real_world",
+      "seed": 871070
+    },
+    {
+      "split": "calibration",
+      "scenario": "warehouse_forklift_cross",
+      "backend": "real_world",
+      "seed": 871071
+    },
+    {
+      "split": "final",
+      "scenario": "blind_alcove_emergence",
+      "backend": "p69",
+      "seed": 871072
+    },
+    {
+      "split": "final",
+      "scenario": "blind_alcove_emergence",
+      "backend": "p69",
+      "seed": 871073
+    },
+    {
+      "split": "final",
+      "scenario": "blind_alcove_emergence",
+      "backend": "p69",
+      "seed": 871074
+    },
+    {
+      "split": "final",
+      "scenario": "blind_alcove_emergence",
+      "backend": "p69",
+      "seed": 871075
+    },
+    {
+      "split": "final",
+      "scenario": "blind_alcove_emergence",
+      "backend": "p69",
+      "seed": 871076
+    },
+    {
+      "split": "final",
+      "scenario": "blind_alcove_emergence",
+      "backend": "p69",
+      "seed": 871077
+    },
+    {
+      "split": "final",
+      "scenario": "blind_alcove_emergence",
+      "backend": "p69",
+      "seed": 871078
+    },
+    {
+      "split": "final",
+      "scenario": "blind_alcove_emergence",
+      "backend": "p69",
+      "seed": 871079
+    },
+    {
+      "split": "final",
+      "scenario": "blind_alcove_emergence",
+      "backend": "p69",
+      "seed": 871080
+    },
+    {
+      "split": "final",
+      "scenario": "blind_alcove_emergence",
+      "backend": "p69",
+      "seed": 871081
+    },
+    {
+      "split": "final",
+      "scenario": "blind_alcove_emergence",
+      "backend": "p69",
+      "seed": 871082
+    },
+    {
+      "split": "final",
+      "scenario": "blind_alcove_emergence",
+      "backend": "p69",
+      "seed": 871083
+    },
+    {
+      "split": "final",
+      "scenario": "ramp_descent",
+      "backend": "real_world",
+      "seed": 871084
+    },
+    {
+      "split": "final",
+      "scenario": "ramp_descent",
+      "backend": "real_world",
+      "seed": 871085
+    },
+    {
+      "split": "final",
+      "scenario": "ramp_descent",
+      "backend": "real_world",
+      "seed": 871086
+    },
+    {
+      "split": "final",
+      "scenario": "ramp_descent",
+      "backend": "real_world",
+      "seed": 871087
+    },
+    {
+      "split": "final",
+      "scenario": "ramp_descent",
+      "backend": "real_world",
+      "seed": 871088
+    },
+    {
+      "split": "final",
+      "scenario": "ramp_descent",
+      "backend": "real_world",
+      "seed": 871089
+    },
+    {
+      "split": "final",
+      "scenario": "ramp_descent",
+      "backend": "real_world",
+      "seed": 871090
+    },
+    {
+      "split": "final",
+      "scenario": "ramp_descent",
+      "backend": "real_world",
+      "seed": 871091
+    },
+    {
+      "split": "final",
+      "scenario": "ramp_descent",
+      "backend": "real_world",
+      "seed": 871092
+    },
+    {
+      "split": "final",
+      "scenario": "ramp_descent",
+      "backend": "real_world",
+      "seed": 871093
+    },
+    {
+      "split": "final",
+      "scenario": "ramp_descent",
+      "backend": "real_world",
+      "seed": 871094
+    },
+    {
+      "split": "final",
+      "scenario": "ramp_descent",
+      "backend": "real_world",
+      "seed": 871095
+    }
+  ],
+  "ticks": [
+    8,
+    16,
+    24,
+    32,
+    40,
+    48,
+    56
+  ],
+  "actions": [
+    "forward",
+    "slow",
+    "brake",
+    "left",
+    "right"
+  ],
+  "protected_action_ticks": 6,
+  "total_ticks": 48,
+  "controller": "P7.10 sensor-only"
+}

@@ -1,0 +1,18 @@
+{
+  "seed": 882000,
+  "sensor_only": {
+    "goal": true,
+    "collisions": 0,
+    "x_m": 1.0624
+  },
+  "bio_maneuver_c": {
+    "goal": true,
+    "collisions": 0,
+    "x_m": 1.1224,
+    "neural_calls": 23
+  },
+  "executed_action_changes_count": 31,
+  "first_action_change_tick": 37,
+  "bio_p95_ms": 24.057,
+  "bio_missed_deadlines": 0
+}

@@ -1,0 +1,127 @@
+{
+  "seed": 871068,
+  "result": {
+    "scenario": "warehouse_forklift_cross",
+    "seed": 871068,
+    "max_steps": 120,
+    "controllers": {
+      "p710_sensor_only": {
+        "goal": true,
+        "body_collisions": 0,
+        "x_m": 1.5206,
+        "permanent_stall": false,
+        "first_collision_tick": null,
+        "first_ground_visible_tick": 0,
+        "first_track_confirmed_tick": null,
+        "first_t4t5_tick": 6
+      },
+      "p711_motion_confirmed": {
+        "goal": true,
+        "body_collisions": 0,
+        "x_m": 0.8925,
+        "permanent_stall": false,
+        "first_collision_tick": null,
+        "first_ground_visible_tick": 0,
+        "first_track_confirmed_tick": 6,
+        "first_t4t5_tick": 6
+      },
+      "p712_bio_terminal": {
+        "goal": false,
+        "body_collisions": 1,
+        "x_m": 1.1802,
+        "permanent_stall": false,
+        "first_collision_tick": 107,
+        "first_ground_visible_tick": 0,
+        "first_track_confirmed_tick": null,
+        "first_t4t5_tick": 6
+      }
+    },
+    "first_disagreement_intervention": {
+      "disagree_tick": 26,
+      "restoration_verified": true,
+      "restoration_details": {
+        "init_obs_exact": true,
+        "actions_exact": true,
+        "obs_digests_exact": true,
+        "pose_trace_exact": true,
+        "final_obs_sha256_exact": true,
+        "final_state_exact": true
+      },
+      "contact_at_start": false,
+      "sensor_action": "forward",
+      "p712_action": "right",
+      "sensor_reason": "p7_1:lattice(fwd_6,J=0.209,sensor_ok)",
+      "p712_reason": "p7_1:lattice(cautious_right_6_slow8,J=0.213,bio_term_ok)",
+      "protective_override_p712": false,
+      "p712_risk_ranked_first": "brake",
+      "state_type_6_plus_42": "all_contact_free",
+      "p712_r_prot_at_t": {
+        "forward": 0.3411,
+        "slow": 0.0239,
+        "brake": 0.0015,
+        "left": 0.0078,
+        "right": 0.0127
+      },
+      "protected_6_plus_42": {
+        "forward": {
+          "protected_body_contact": false,
+          "ttc_s": null,
+          "progress_m": 0.1058
+        },
+        "slow": {
+          "protected_body_contact": false,
+          "ttc_s": null,
+          "progress_m": 0.0433
+        },
+        "brake": {
+          "protected_body_contact": false,
+          "ttc_s": null,
+          "progress_m": 0.011
+        },
+        "left": {
+          "protected_body_contact": false,
+          "ttc_s": null,
+          "progress_m": 0.0106
+        },
+        "right": {
+          "protected_body_contact": false,
+          "ttc_s": null,
+          "progress_m": 0.0116
+        }
+      },
+      "common_continuation_sensor_policy": {
+        "sensor_action": {
+          "action": "forward",
+          "body_collisions": 0,
+          "first_collision_tick": null,
+          "x_m": 1.5206,
+          "goal_completed": true,
+          "queue_reset": true
+        },
+        "p712_action": {
+          "action": "right",
+          "body_collisions": 1,
+          "first_collision_tick": 105,
+          "x_m": 1.1751,
+          "goal_completed": false,
+          "queue_reset": true
+        }
+      },
+      "native_continuation": {
+        "sensor_only": {
+          "body_collisions": 0,
+          "first_col": null,
+          "x_m": 1.5206,
+          "goal": true
+        },
+        "bio_p712": {
+          "body_collisions": 1,
+          "first_col": 107,
+          "x_m": 1.1802,
+          "goal": false
+        }
+      }
+    }
+  },
+  "elapsed_s": 12.499
+}

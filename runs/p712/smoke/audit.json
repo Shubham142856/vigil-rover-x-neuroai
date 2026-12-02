@@ -1,0 +1,71 @@
+{
+  "scope": "smoke",
+  "splits": {
+    "train": {
+      "episodes": 1,
+      "rows": 15,
+      "contacts": 0,
+      "healthy_camera_end": 15,
+      "proxy_flagged": 0,
+      "proxy_false_positives": 0,
+      "proxy_false_negatives": 0
+    },
+    "val": {
+      "episodes": 1,
+      "rows": 15,
+      "contacts": 0,
+      "healthy_camera_end": 15,
+      "proxy_flagged": 0,
+      "proxy_false_positives": 0,
+      "proxy_false_negatives": 0
+    },
+    "test": {
+      "episodes": 1,
+      "rows": 15,
+      "contacts": 0,
+      "healthy_camera_end": 15,
+      "proxy_flagged": 0,
+      "proxy_false_positives": 0,
+      "proxy_false_negatives": 0
+    }
+  },
+  "overlap": {
+    "val_rows_with_history_in_train": 0,
+    "train_val_shared_episodes": [],
+    "test_rows_with_history_in_train": 0,
+    "train_test_shared_episodes": [],
+    "test_rows_with_history_in_val": 0,
+    "val_test_shared_episodes": []
+  },
+  "actions": [
+    "forward",
+    "slow",
+    "brake",
+    "left",
+    "right"
+  ],
+  "ticks": [
+    8,
+    32,
+    56
+  ],
+  "action_ticks": 6,
+  "total_branch_ticks": 48,
+  "episodes": [
+    {
+      "seed": 70021,
+      "scenario": "warehouse_forklift_cross",
+      "split": "train"
+    },
+    {
+      "seed": 70022,
+      "scenario": "warehouse_forklift_cross",
+      "split": "val"
+    },
+    {
+      "seed": 70020,
+      "scenario": "warehouse_forklift_cross",
+      "split": "test"
+    }
+  ]
+}

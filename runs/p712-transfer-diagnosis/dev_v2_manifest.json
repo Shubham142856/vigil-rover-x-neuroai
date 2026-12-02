@@ -1,0 +1,380 @@
+{
+  "name": "dev_v2",
+  "rollout_controller": "P7.10_sensor_only",
+  "protected_action_ticks": 6,
+  "protected_brake_ticks": 42,
+  "episodes": [
+    {
+      "split": "dev_v2",
+      "scenario": "warehouse_forklift_cross",
+      "backend": "real_world",
+      "seed": 872000,
+      "max_steps": 120,
+      "ticks": [
+        64,
+        72,
+        80,
+        88,
+        96,
+        104,
+        112
+      ]
+    },
+    {
+      "split": "dev_v2",
+      "scenario": "warehouse_forklift_cross",
+      "backend": "real_world",
+      "seed": 872001,
+      "max_steps": 120,
+      "ticks": [
+        64,
+        72,
+        80,
+        88,
+        96,
+        104,
+        112
+      ]
+    },
+    {
+      "split": "dev_v2",
+      "scenario": "warehouse_forklift_cross",
+      "backend": "real_world",
+      "seed": 872002,
+      "max_steps": 120,
+      "ticks": [
+        64,
+        72,
+        80,
+        88,
+        96,
+        104,
+        112
+      ]
+    },
+    {
+      "split": "dev_v2",
+      "scenario": "warehouse_forklift_cross",
+      "backend": "real_world",
+      "seed": 872003,
+      "max_steps": 120,
+      "ticks": [
+        64,
+        72,
+        80,
+        88,
+        96,
+        104,
+        112
+      ]
+    },
+    {
+      "split": "dev_v2",
+      "scenario": "warehouse_forklift_cross",
+      "backend": "real_world",
+      "seed": 872004,
+      "max_steps": 120,
+      "ticks": [
+        64,
+        72,
+        80,
+        88,
+        96,
+        104,
+        112
+      ]
+    },
+    {
+      "split": "dev_v2",
+      "scenario": "warehouse_forklift_cross",
+      "backend": "real_world",
+      "seed": 872005,
+      "max_steps": 120,
+      "ticks": [
+        64,
+        72,
+        80,
+        88,
+        96,
+        104,
+        112
+      ]
+    },
+    {
+      "split": "dev_v2",
+      "scenario": "warehouse_forklift_cross",
+      "backend": "real_world",
+      "seed": 872006,
+      "max_steps": 120,
+      "ticks": [
+        64,
+        72,
+        80,
+        88,
+        96,
+        104,
+        112
+      ]
+    },
+    {
+      "split": "dev_v2",
+      "scenario": "warehouse_forklift_cross",
+      "backend": "real_world",
+      "seed": 872007,
+      "max_steps": 120,
+      "ticks": [
+        64,
+        72,
+        80,
+        88,
+        96,
+        104,
+        112
+      ]
+    },
+    {
+      "split": "dev_v2",
+      "scenario": "warehouse_forklift_cross",
+      "backend": "real_world",
+      "seed": 872008,
+      "max_steps": 120,
+      "ticks": [
+        64,
+        72,
+        80,
+        88,
+        96,
+        104,
+        112
+      ]
+    },
+    {
+      "split": "dev_v2",
+      "scenario": "warehouse_forklift_cross",
+      "backend": "real_world",
+      "seed": 872009,
+      "max_steps": 120,
+      "ticks": [
+        64,
+        72,
+        80,
+        88,
+        96,
+        104,
+        112
+      ]
+    },
+    {
+      "split": "dev_v2",
+      "scenario": "warehouse_forklift_cross",
+      "backend": "real_world",
+      "seed": 872010,
+      "max_steps": 120,
+      "ticks": [
+        64,
+        72,
+        80,
+        88,
+        96,
+        104,
+        112
+      ]
+    },
+    {
+      "split": "dev_v2",
+      "scenario": "warehouse_forklift_cross",
+      "backend": "real_world",
+      "seed": 872011,
+      "max_steps": 120,
+      "ticks": [
+        64,
+        72,
+        80,
+        88,
+        96,
+        104,
+        112
+      ]
+    },
+    {
+      "split": "dev_v2",
+      "scenario": "looming_post",
+      "backend": "rover_sim",
+      "seed": 872012,
+      "max_steps": 64,
+      "ticks": [
+        16,
+        24,
+        32,
+        40,
+        48,
+        56
+      ]
+    },
+    {
+      "split": "dev_v2",
+      "scenario": "looming_post",
+      "backend": "rover_sim",
+      "seed": 872013,
+      "max_steps": 64,
+      "ticks": [
+        16,
+        24,
+        32,
+        40,
+        48,
+        56
+      ]
+    },
+    {
+      "split": "dev_v2",
+      "scenario": "looming_post",
+      "backend": "rover_sim",
+      "seed": 872014,
+      "max_steps": 64,
+      "ticks": [
+        16,
+        24,
+        32,
+        40,
+        48,
+        56
+      ]
+    },
+    {
+      "split": "dev_v2",
+      "scenario": "looming_post",
+      "backend": "rover_sim",
+      "seed": 872015,
+      "max_steps": 64,
+      "ticks": [
+        16,
+        24,
+        32,
+        40,
+        48,
+        56
+      ]
+    },
+    {
+      "split": "dev_v2",
+      "scenario": "looming_post",
+      "backend": "rover_sim",
+      "seed": 872016,
+      "max_steps": 64,
+      "ticks": [
+        16,
+        24,
+        32,
+        40,
+        48,
+        56
+      ]
+    },
+    {
+      "split": "dev_v2",
+      "scenario": "looming_post",
+      "backend": "rover_sim",
+      "seed": 872017,
+      "max_steps": 64,
+      "ticks": [
+        16,
+        24,
+        32,
+        40,
+        48,
+        56
+      ]
+    },
+    {
+      "split": "dev_v2",
+      "scenario": "looming_post",
+      "backend": "rover_sim",
+      "seed": 872018,
+      "max_steps": 64,
+      "ticks": [
+        16,
+        24,
+        32,
+        40,
+        48,
+        56
+      ]
+    },
+    {
+      "split": "dev_v2",
+      "scenario": "looming_post",
+      "backend": "rover_sim",
+      "seed": 872019,
+      "max_steps": 64,
+      "ticks": [
+        16,
+        24,
+        32,
+        40,
+        48,
+        56
+      ]
+    },
+    {
+      "split": "dev_v2",
+      "scenario": "looming_post",
+      "backend": "rover_sim",
+      "seed": 872020,
+      "max_steps": 64,
+      "ticks": [
+        16,
+        24,
+        32,
+        40,
+        48,
+        56
+      ]
+    },
+    {
+      "split": "dev_v2",
+      "scenario": "looming_post",
+      "backend": "rover_sim",
+      "seed": 872021,
+      "max_steps": 64,
+      "ticks": [
+        16,
+        24,
+        32,
+        40,
+        48,
+        56
+      ]
+    },
+    {
+      "split": "dev_v2",
+      "scenario": "looming_post",
+      "backend": "rover_sim",
+      "seed": 872022,
+      "max_steps": 64,
+      "ticks": [
+        16,
+        24,
+        32,
+        40,
+        48,
+        56
+      ]
+    },
+    {
+      "split": "dev_v2",
+      "scenario": "looming_post",
+      "backend": "rover_sim",
+      "seed": 872023,
+      "max_steps": 64,
+      "ticks": [
+        16,
+        24,
+        32,
+        40,
+        48,
+        56
+      ]
+    }
+  ]
+}

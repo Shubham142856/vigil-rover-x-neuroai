@@ -1,0 +1,256 @@
+{
+  "splits": {
+    "train": {
+      "npz_path": "runs\\p712-fallback\\train.npz",
+      "npz_sha256": "00f603dd189aa701b03119790d02a6a8f876e17eb71555ca32665f0638d8209a",
+      "manifest_sha256": "f08448de8f617f8ac4def6bd500d39cca461b50372e6bb4ef499734cae9b9219",
+      "manifest_episode_counts": {
+        "train": 48,
+        "validation": 12,
+        "calibration": 12,
+        "final": 24
+      },
+      "manifest_shared_episodes": {
+        "calibration_final": [],
+        "calibration_train": [],
+        "calibration_validation": [],
+        "final_train": [],
+        "final_validation": [],
+        "train_validation": []
+      },
+      "manifest_shared_families": {
+        "calibration_final": [],
+        "calibration_train": [],
+        "calibration_validation": [],
+        "final_train": [],
+        "final_validation": [],
+        "train_validation": []
+      },
+      "expected_split": "train",
+      "unexpected_episodes_for_split": [],
+      "episodes": 48,
+      "expected_episodes_in_manifest": 48,
+      "scenarios": [
+        "close_occluded_hazard",
+        "close_static",
+        "corridor_pedestrian",
+        "open_healthy"
+      ],
+      "decisions": 336,
+      "rows": 1680,
+      "decision_states": {
+        "all_contact_free": 278,
+        "mixed": 42,
+        "all_contact": 16
+      },
+      "mixed_distinct_episodes": 15,
+      "mixed_episode_ids": [
+        871000,
+        871002,
+        871003,
+        871004,
+        871005,
+        871008,
+        871009,
+        871011,
+        871013,
+        871017,
+        871025,
+        871029,
+        871030,
+        871031,
+        871032
+      ],
+      "all_contact_distinct_episodes": 7,
+      "contact_distinct_episodes": 16,
+      "total_protected_contacts": 132,
+      "contacts_at_start": 5,
+      "contacts_from_clear_start": 127,
+      "history_mismatches_within_decision": 0,
+      "action_order_mismatches": 0,
+      "invalid_ttc_count": 0,
+      "invalid_ttc_samples": [],
+      "feat14_time_s_max_abs": 0.0
+    },
+    "validation": {
+      "npz_path": "runs\\p712-learning-gate\\partitions\\val.npz",
+      "npz_sha256": "676420aa2fef06705e5f2ae7c56df06977521f997ffd7c64f861d684c530fe5f",
+      "manifest_sha256": "f08448de8f617f8ac4def6bd500d39cca461b50372e6bb4ef499734cae9b9219",
+      "manifest_episode_counts": {
+        "train": 48,
+        "validation": 12,
+        "calibration": 12,
+        "final": 24
+      },
+      "manifest_shared_episodes": {
+        "calibration_final": [],
+        "calibration_train": [],
+        "calibration_validation": [],
+        "final_train": [],
+        "final_validation": [],
+        "train_validation": []
+      },
+      "manifest_shared_families": {
+        "calibration_final": [],
+        "calibration_train": [],
+        "calibration_validation": [],
+        "final_train": [],
+        "final_validation": [],
+        "train_validation": []
+      },
+      "expected_split": "validation",
+      "unexpected_episodes_for_split": [],
+      "episodes": 12,
+      "expected_episodes_in_manifest": 12,
+      "scenarios": [
+        "lab_glass_wall"
+      ],
+      "decisions": 84,
+      "rows": 420,
+      "decision_states": {
+        "all_contact_free": 84
+      },
+      "mixed_distinct_episodes": 0,
+      "mixed_episode_ids": [],
+      "all_contact_distinct_episodes": 0,
+      "contact_distinct_episodes": 0,
+      "total_protected_contacts": 0,
+      "contacts_at_start": 0,
+      "contacts_from_clear_start": 0,
+      "history_mismatches_within_decision": 0,
+      "action_order_mismatches": 0,
+      "invalid_ttc_count": 0,
+      "invalid_ttc_samples": [],
+      "feat14_time_s_max_abs": 0.0
+    },
+    "calibration": {
+      "npz_path": "runs\\p712-learning-gate\\partitions\\cal.npz",
+      "npz_sha256": "6885fc0d4b356e6a18fb823e74959587da8ee2ac4a5b6846b9bdf899589b5ca8",
+      "manifest_sha256": "f08448de8f617f8ac4def6bd500d39cca461b50372e6bb4ef499734cae9b9219",
+      "manifest_episode_counts": {
+        "train": 48,
+        "validation": 12,
+        "calibration": 12,
+        "final": 24
+      },
+      "manifest_shared_episodes": {
+        "calibration_final": [],
+        "calibration_train": [],
+        "calibration_validation": [],
+        "final_train": [],
+        "final_validation": [],
+        "train_validation": []
+      },
+      "manifest_shared_families": {
+        "calibration_final": [],
+        "calibration_train": [],
+        "calibration_validation": [],
+        "final_train": [],
+        "final_validation": [],
+        "train_validation": []
+      },
+      "expected_split": "calibration",
+      "unexpected_episodes_for_split": [],
+      "episodes": 12,
+      "expected_episodes_in_manifest": 12,
+      "scenarios": [
+        "warehouse_forklift_cross"
+      ],
+      "decisions": 84,
+      "rows": 420,
+      "decision_states": {
+        "all_contact_free": 84
+      },
+      "mixed_distinct_episodes": 0,
+      "mixed_episode_ids": [],
+      "all_contact_distinct_episodes": 0,
+      "contact_distinct_episodes": 0,
+      "total_protected_contacts": 0,
+      "contacts_at_start": 0,
+      "contacts_from_clear_start": 0,
+      "history_mismatches_within_decision": 0,
+      "action_order_mismatches": 0,
+      "invalid_ttc_count": 0,
+      "invalid_ttc_samples": [],
+      "feat14_time_s_max_abs": 0.0
+    }
+  },
+  "cross_partition_checks": {
+    "train__validation": {
+      "shared_episode_ids": [],
+      "shared_scenarios": [],
+      "validation_rows_with_history_in_train": 0,
+      "train_rows_with_history_in_validation": 0
+    },
+    "train__calibration": {
+      "shared_episode_ids": [],
+      "shared_scenarios": [],
+      "calibration_rows_with_history_in_train": 0,
+      "train_rows_with_history_in_calibration": 0
+    },
+    "validation__calibration": {
+      "shared_episode_ids": [],
+      "shared_scenarios": [],
+      "calibration_rows_with_history_in_validation": 0,
+      "validation_rows_with_history_in_calibration": 0
+    }
+  },
+  "metric_support": {
+    "train": {
+      "supports_row_brier": true,
+      "supports_recall_ap": true,
+      "supports_mixed_decision_selection": true,
+      "supports_episode_clustered_ci": true,
+      "note": "Supported for row & mixed-decision evaluation"
+    },
+    "validation": {
+      "supports_row_brier": true,
+      "supports_recall_ap": false,
+      "supports_mixed_decision_selection": false,
+      "supports_episode_clustered_ci": false,
+      "note": "Zero or sparse informative episodes/contacts; mixed-decision and/or positive metrics unsupported or limited"
+    },
+    "calibration": {
+      "supports_row_brier": true,
+      "supports_recall_ap": false,
+      "supports_mixed_decision_selection": false,
+      "supports_episode_clustered_ci": false,
+      "note": "Zero or sparse informative episodes/contacts; mixed-decision and/or positive metrics unsupported or limited"
+    }
+  },
+  "final_partition_sealed": true,
+  "provenance": {
+    "git_head": "9cf5fddf88c2b2c3d37104d20ae334a25c4baa74",
+    "git_status": [
+      "## main...origin/main",
+      " M VIGIL_NEURO_FINAL/p710_collect_bio_dataset.py",
+      " M VIGIL_NEURO_FINAL/p711_crossing_eval.py",
+      " M VIGIL_NEURO_FINAL/p711_tick_timing.py",
+      " M VIGIL_NEURO_FINAL/pilot_dataset_v3.py",
+      " M docs/development-status.md",
+      "?? VIGIL_NEURO_FINAL/p712_dataset.py",
+      "?? VIGIL_NEURO_FINAL/p712_decision_audit.py",
+      "?? VIGIL_NEURO_FINAL/p712_learning_gate.py",
+      "?? VIGIL_NEURO_FINAL/test_p712_dataset.py",
+      "?? VIGIL_NEURO_FINAL/test_p712_learning_gate.py",
+      "?? runs/p711-new-device/",
+      "?? runs/p712-fallback/",
+      "?? runs/p712-learning-gate/",
+      "?? runs/p712/"
+    ],
+    "python_version": "3.11.18",
+    "platform": "Windows-10-10.0.26200-SP0",
+    "packages": {
+      "numpy": "2.4.6",
+      "scipy": "1.17.1",
+      "pybullet_module": "D:\\rover\\.tools\\rover-env\\Lib\\site-packages\\pybullet.cp311-win_amd64.pyd"
+    },
+    "inputs_sha256": {
+      "runs\\p712-fallback\\train.npz": "00f603dd189aa701b03119790d02a6a8f876e17eb71555ca32665f0638d8209a",
+      "runs\\p712-learning-gate\\partitions\\val.npz": "676420aa2fef06705e5f2ae7c56df06977521f997ffd7c64f861d684c530fe5f",
+      "runs\\p712-learning-gate\\partitions\\cal.npz": "6885fc0d4b356e6a18fb823e74959587da8ee2ac4a5b6846b9bdf899589b5ca8",
+      "runs\\p712-fallback\\manifest.json": "f08448de8f617f8ac4def6bd500d39cca461b50372e6bb4ef499734cae9b9219"
+    }
+  },
+  "elapsed_s": 0.264
+}

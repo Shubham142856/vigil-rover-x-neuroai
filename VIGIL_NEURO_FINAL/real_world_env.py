@@ -447,6 +447,8 @@ class RealWorldEnv:
         self._scene_cfg  = cfg
         self._base_lux   = cfg.get("lighting_lux", 400)
         self._flicker_t  = 0.0
+        self._last_whisker_obs_key = None
+        self._last_whisker_obs = None
         self._tint       = self._rng.uniform(0.85, 1.0)
         self._motor = _MotorModel(
             friction_mu=cfg.get("friction_mu", 0.6),
@@ -610,8 +612,16 @@ class RealWorldEnv:
         capture, image, delivery = self._packet or (None, self._rgb0, None)
         left, right = self.whiskers()
         if self._sensor_model is not None:
-            w = self._sensor_model.whisker(left, right, now)
-            left, right = w["left"], w["right"]
+            # Cache noisy whisker output per (tick, raw_left, raw_right) so repeated
+            # observe() calls at the same snapshot do not consume extra RNG draws.
+            w_key = (self._tick, left, right)
+            if self._last_whisker_obs_key == w_key and self._last_whisker_obs is not None:
+                left, right = self._last_whisker_obs
+            else:
+                w = self._sensor_model.whisker(left, right, now)
+                left, right = w["left"], w["right"]
+                self._last_whisker_obs_key = w_key
+                self._last_whisker_obs = (left, right)
         return dict(
             time_s=now, rgb=image.copy(),
             capture_s=capture, delivery_s=delivery,
@@ -712,6 +722,9 @@ class RealWorldEnv:
             "packet": deepcopy(self._packet),
             "dyn": dyn,
             "sensor": deepcopy(self._sensor_model),
+            "motor": deepcopy(self._motor),
+            "rng_state": deepcopy(self._rng.bit_generator.state),
+            "whisker_cache": (self._last_whisker_obs_key, self._last_whisker_obs),
         }
 
     def restore_state(self, snap):
@@ -723,6 +736,12 @@ class RealWorldEnv:
         self._queue = deepcopy(snap["queue"])
         self._packet = deepcopy(snap["packet"])
         self._sensor_model = deepcopy(snap["sensor"])
+        if "motor" in snap:
+            self._motor = deepcopy(snap["motor"])
+        if "rng_state" in snap:
+            self._rng.bit_generator.state = deepcopy(snap["rng_state"])
+        if "whisker_cache" in snap:
+            self._last_whisker_obs_key, self._last_whisker_obs = deepcopy(snap["whisker_cache"])
         for obj, (kind, val) in zip(self._dynamic_objs, snap["dyn"]):
             if kind == "cart":
                 obj.set_state(val)

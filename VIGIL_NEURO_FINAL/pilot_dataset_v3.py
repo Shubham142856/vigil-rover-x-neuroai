@@ -82,7 +82,8 @@ def extract_features_v3(
     return np.concatenate([base16, extra8], axis=0), next_lstate
 
 
-def rollout_multi_horizon_branches(sim, actions: List[str], initial_belief: FactorizedSpatialBelief) -> Dict[str, dict]:
+def rollout_multi_horizon_branches(sim, actions: List[str], initial_belief: FactorizedSpatialBelief, *,
+                                   sensor_only_heading: bool = False) -> Dict[str, dict]:
     """Evaluate 'continue' (48 steps) & 'protected_brake' (6 steps + brake) from identical restored state."""
     use_snap = hasattr(sim, "snapshot_state") and hasattr(sim, "restore_state")
     if use_snap:
@@ -122,7 +123,9 @@ def rollout_multi_horizon_branches(sim, actions: List[str], initial_belief: Fact
                 cmd = act if step_i <= PROTECTED_EXEC_STEPS else "brake"
                 obs = sim.step(cmd)
                 ev = sim.evaluator()
-                if "imu_gyro_z" in obs:
+                if sensor_only_heading:
+                    b.update(obs, action_cmd=cmd)
+                elif "imu_gyro_z" in obs:
                     b.update(obs)
                 else:
                     b.update(obs, world_yaw_rad=ev["yaw_rad"])

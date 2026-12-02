@@ -1,0 +1,131 @@
+{
+  "pilot_family_overlap": {
+    "train_val": [
+      "blind_alcove_emergence",
+      "blocked_outage",
+      "freeze_outage_clear",
+      "occluded_hazard",
+      "warehouse_forklift_cross"
+    ],
+    "train_test": [
+      "blind_alcove_emergence",
+      "corridor_pedestrian",
+      "freeze_outage_clear",
+      "night_mode",
+      "open_healthy",
+      "warehouse_forklift_cross"
+    ],
+    "val_test": [
+      "blind_alcove_emergence",
+      "freeze_outage_clear",
+      "warehouse_forklift_cross"
+    ]
+  },
+  "pilot_states": {
+    "train": {
+      "all_contact_free": 142,
+      "mixed": 1,
+      "all_contact": 1
+    },
+    "val": {
+      "all_contact_free": 18
+    },
+    "test": {
+      "all_contact_free": 17,
+      "all_contact": 1
+    }
+  },
+  "training_trace": [
+    {
+      "seed": 70036,
+      "tick": 24,
+      "state": "all_contact_free",
+      "contact_free": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "seed": 70036,
+      "tick": 28,
+      "state": "mixed",
+      "contact_free": [
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "seed": 70036,
+      "tick": 32,
+      "state": "mixed",
+      "contact_free": [
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "seed": 70036,
+      "tick": 36,
+      "state": "all_contact",
+      "contact_free": []
+    },
+    {
+      "seed": 70036,
+      "tick": 40,
+      "state": "all_contact",
+      "contact_free": []
+    },
+    {
+      "seed": 70036,
+      "tick": 44,
+      "state": "all_contact",
+      "contact_free": []
+    },
+    {
+      "seed": 70036,
+      "tick": 48,
+      "state": "all_contact",
+      "contact_free": []
+    },
+    {
+      "seed": 70036,
+      "tick": 52,
+      "state": "all_contact",
+      "contact_free": []
+    },
+    {
+      "seed": 70036,
+      "tick": 56,
+      "state": "all_contact",
+      "contact_free": []
+    }
+  ],
+  "blindspot_probe": {
+    "seed": 11,
+    "identical_observations": true,
+    "protected_contacts": {
+      "occluded_clear": {
+        "forward": false,
+        "slow": false,
+        "brake": false,
+        "left": false,
+        "right": false
+      },
+      "occluded_hazard": {
+        "forward": false,
+        "slow": false,
+        "brake": false,
+        "left": false,
+        "right": false
+      }
+    },
+    "differing_contact_actions": [],
+    "demonstrated_risk_ambiguity": false
+  }
+}

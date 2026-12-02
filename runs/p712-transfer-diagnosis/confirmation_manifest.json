@@ -1,0 +1,580 @@
+{
+  "name": "dev_confirm",
+  "selection_rule": "Select Path A (state coverage) because dev_v2 warehouse_forklift_cross showed 95.7% missed contacts (recall@0.50 = 4.29%, AP = 0.428) when trained solely on train.npz (0 forklift episodes, 0 ticks > 56). Collect training-only trajectories from both frozen policies (sensor_only and bio_p712) on disjoint seeds 874000..874023, retrain BioModularCUDA with identical architecture/budget, and evaluate once on fresh frozen confirmation panel dev_confirm.",
+  "sealed_final_seeds": "871072..871095 (untouched)",
+  "metrics": [
+    "collision_free_goal_completion",
+    "body_collisions",
+    "permanent_stall",
+    "mixed_selection",
+    "AP",
+    "recall@0.50",
+    "Brier"
+  ],
+  "episodes": [
+    {
+      "split": "dev_confirm",
+      "scenario": "warehouse_forklift_cross",
+      "backend": "real_world",
+      "seed": 873000,
+      "max_steps": 120,
+      "ticks": [
+        64,
+        72,
+        80,
+        88,
+        96,
+        104,
+        112
+      ]
+    },
+    {
+      "split": "dev_confirm",
+      "scenario": "warehouse_forklift_cross",
+      "backend": "real_world",
+      "seed": 873001,
+      "max_steps": 120,
+      "ticks": [
+        64,
+        72,
+        80,
+        88,
+        96,
+        104,
+        112
+      ]
+    },
+    {
+      "split": "dev_confirm",
+      "scenario": "warehouse_forklift_cross",
+      "backend": "real_world",
+      "seed": 873002,
+      "max_steps": 120,
+      "ticks": [
+        64,
+        72,
+        80,
+        88,
+        96,
+        104,
+        112
+      ]
+    },
+    {
+      "split": "dev_confirm",
+      "scenario": "warehouse_forklift_cross",
+      "backend": "real_world",
+      "seed": 873003,
+      "max_steps": 120,
+      "ticks": [
+        64,
+        72,
+        80,
+        88,
+        96,
+        104,
+        112
+      ]
+    },
+    {
+      "split": "dev_confirm",
+      "scenario": "warehouse_forklift_cross",
+      "backend": "real_world",
+      "seed": 873004,
+      "max_steps": 120,
+      "ticks": [
+        64,
+        72,
+        80,
+        88,
+        96,
+        104,
+        112
+      ]
+    },
+    {
+      "split": "dev_confirm",
+      "scenario": "warehouse_forklift_cross",
+      "backend": "real_world",
+      "seed": 873005,
+      "max_steps": 120,
+      "ticks": [
+        64,
+        72,
+        80,
+        88,
+        96,
+        104,
+        112
+      ]
+    },
+    {
+      "split": "dev_confirm",
+      "scenario": "warehouse_forklift_cross",
+      "backend": "real_world",
+      "seed": 873006,
+      "max_steps": 120,
+      "ticks": [
+        64,
+        72,
+        80,
+        88,
+        96,
+        104,
+        112
+      ]
+    },
+    {
+      "split": "dev_confirm",
+      "scenario": "warehouse_forklift_cross",
+      "backend": "real_world",
+      "seed": 873007,
+      "max_steps": 120,
+      "ticks": [
+        64,
+        72,
+        80,
+        88,
+        96,
+        104,
+        112
+      ]
+    },
+    {
+      "split": "dev_confirm",
+      "scenario": "warehouse_forklift_cross",
+      "backend": "real_world",
+      "seed": 873008,
+      "max_steps": 120,
+      "ticks": [
+        64,
+        72,
+        80,
+        88,
+        96,
+        104,
+        112
+      ]
+    },
+    {
+      "split": "dev_confirm",
+      "scenario": "warehouse_forklift_cross",
+      "backend": "real_world",
+      "seed": 873009,
+      "max_steps": 120,
+      "ticks": [
+        64,
+        72,
+        80,
+        88,
+        96,
+        104,
+        112
+      ]
+    },
+    {
+      "split": "dev_confirm",
+      "scenario": "warehouse_forklift_cross",
+      "backend": "real_world",
+      "seed": 873010,
+      "max_steps": 120,
+      "ticks": [
+        64,
+        72,
+        80,
+        88,
+        96,
+        104,
+        112
+      ]
+    },
+    {
+      "split": "dev_confirm",
+      "scenario": "warehouse_forklift_cross",
+      "backend": "real_world",
+      "seed": 873011,
+      "max_steps": 120,
+      "ticks": [
+        64,
+        72,
+        80,
+        88,
+        96,
+        104,
+        112
+      ]
+    },
+    {
+      "split": "dev_confirm",
+      "scenario": "looming_post",
+      "backend": "rover_sim",
+      "seed": 873012,
+      "max_steps": 64,
+      "ticks": [
+        16,
+        24,
+        32,
+        40,
+        48,
+        56
+      ]
+    },
+    {
+      "split": "dev_confirm",
+      "scenario": "looming_post",
+      "backend": "rover_sim",
+      "seed": 873013,
+      "max_steps": 64,
+      "ticks": [
+        16,
+        24,
+        32,
+        40,
+        48,
+        56
+      ]
+    },
+    {
+      "split": "dev_confirm",
+      "scenario": "looming_post",
+      "backend": "rover_sim",
+      "seed": 873014,
+      "max_steps": 64,
+      "ticks": [
+        16,
+        24,
+        32,
+        40,
+        48,
+        56
+      ]
+    },
+    {
+      "split": "dev_confirm",
+      "scenario": "looming_post",
+      "backend": "rover_sim",
+      "seed": 873015,
+      "max_steps": 64,
+      "ticks": [
+        16,
+        24,
+        32,
+        40,
+        48,
+        56
+      ]
+    },
+    {
+      "split": "dev_confirm",
+      "scenario": "looming_post",
+      "backend": "rover_sim",
+      "seed": 873016,
+      "max_steps": 64,
+      "ticks": [
+        16,
+        24,
+        32,
+        40,
+        48,
+        56
+      ]
+    },
+    {
+      "split": "dev_confirm",
+      "scenario": "looming_post",
+      "backend": "rover_sim",
+      "seed": 873017,
+      "max_steps": 64,
+      "ticks": [
+        16,
+        24,
+        32,
+        40,
+        48,
+        56
+      ]
+    },
+    {
+      "split": "dev_confirm",
+      "scenario": "looming_post",
+      "backend": "rover_sim",
+      "seed": 873018,
+      "max_steps": 64,
+      "ticks": [
+        16,
+        24,
+        32,
+        40,
+        48,
+        56
+      ]
+    },
+    {
+      "split": "dev_confirm",
+      "scenario": "looming_post",
+      "backend": "rover_sim",
+      "seed": 873019,
+      "max_steps": 64,
+      "ticks": [
+        16,
+        24,
+        32,
+        40,
+        48,
+        56
+      ]
+    },
+    {
+      "split": "dev_confirm",
+      "scenario": "looming_post",
+      "backend": "rover_sim",
+      "seed": 873020,
+      "max_steps": 64,
+      "ticks": [
+        16,
+        24,
+        32,
+        40,
+        48,
+        56
+      ]
+    },
+    {
+      "split": "dev_confirm",
+      "scenario": "looming_post",
+      "backend": "rover_sim",
+      "seed": 873021,
+      "max_steps": 64,
+      "ticks": [
+        16,
+        24,
+        32,
+        40,
+        48,
+        56
+      ]
+    },
+    {
+      "split": "dev_confirm",
+      "scenario": "looming_post",
+      "backend": "rover_sim",
+      "seed": 873022,
+      "max_steps": 64,
+      "ticks": [
+        16,
+        24,
+        32,
+        40,
+        48,
+        56
+      ]
+    },
+    {
+      "split": "dev_confirm",
+      "scenario": "looming_post",
+      "backend": "rover_sim",
+      "seed": 873023,
+      "max_steps": 64,
+      "ticks": [
+        16,
+        24,
+        32,
+        40,
+        48,
+        56
+      ]
+    },
+    {
+      "split": "dev_confirm_static",
+      "scenario": "lab_glass_wall",
+      "backend": "real_world",
+      "seed": 873024,
+      "max_steps": 80,
+      "ticks": [
+        8,
+        16,
+        24,
+        32,
+        40,
+        48,
+        56
+      ]
+    },
+    {
+      "split": "dev_confirm_static",
+      "scenario": "lab_glass_wall",
+      "backend": "real_world",
+      "seed": 873025,
+      "max_steps": 80,
+      "ticks": [
+        8,
+        16,
+        24,
+        32,
+        40,
+        48,
+        56
+      ]
+    },
+    {
+      "split": "dev_confirm_static",
+      "scenario": "lab_glass_wall",
+      "backend": "real_world",
+      "seed": 873026,
+      "max_steps": 80,
+      "ticks": [
+        8,
+        16,
+        24,
+        32,
+        40,
+        48,
+        56
+      ]
+    },
+    {
+      "split": "dev_confirm_static",
+      "scenario": "lab_glass_wall",
+      "backend": "real_world",
+      "seed": 873027,
+      "max_steps": 80,
+      "ticks": [
+        8,
+        16,
+        24,
+        32,
+        40,
+        48,
+        56
+      ]
+    },
+    {
+      "split": "dev_confirm_static",
+      "scenario": "lab_glass_wall",
+      "backend": "real_world",
+      "seed": 873028,
+      "max_steps": 80,
+      "ticks": [
+        8,
+        16,
+        24,
+        32,
+        40,
+        48,
+        56
+      ]
+    },
+    {
+      "split": "dev_confirm_static",
+      "scenario": "lab_glass_wall",
+      "backend": "real_world",
+      "seed": 873029,
+      "max_steps": 80,
+      "ticks": [
+        8,
+        16,
+        24,
+        32,
+        40,
+        48,
+        56
+      ]
+    },
+    {
+      "split": "dev_confirm_static",
+      "scenario": "lab_glass_wall",
+      "backend": "real_world",
+      "seed": 873030,
+      "max_steps": 80,
+      "ticks": [
+        8,
+        16,
+        24,
+        32,
+        40,
+        48,
+        56
+      ]
+    },
+    {
+      "split": "dev_confirm_static",
+      "scenario": "lab_glass_wall",
+      "backend": "real_world",
+      "seed": 873031,
+      "max_steps": 80,
+      "ticks": [
+        8,
+        16,
+        24,
+        32,
+        40,
+        48,
+        56
+      ]
+    },
+    {
+      "split": "dev_confirm_static",
+      "scenario": "lab_glass_wall",
+      "backend": "real_world",
+      "seed": 873032,
+      "max_steps": 80,
+      "ticks": [
+        8,
+        16,
+        24,
+        32,
+        40,
+        48,
+        56
+      ]
+    },
+    {
+      "split": "dev_confirm_static",
+      "scenario": "lab_glass_wall",
+      "backend": "real_world",
+      "seed": 873033,
+      "max_steps": 80,
+      "ticks": [
+        8,
+        16,
+        24,
+        32,
+        40,
+        48,
+        56
+      ]
+    },
+    {
+      "split": "dev_confirm_static",
+      "scenario": "lab_glass_wall",
+      "backend": "real_world",
+      "seed": 873034,
+      "max_steps": 80,
+      "ticks": [
+        8,
+        16,
+        24,
+        32,
+        40,
+        48,
+        56
+      ]
+    },
+    {
+      "split": "dev_confirm_static",
+      "scenario": "lab_glass_wall",
+      "backend": "real_world",
+      "seed": 873035,
+      "max_steps": 80,
+      "ticks": [
+        8,
+        16,
+        24,
+        32,
+        40,
+        48,
+        56
+      ]
+    }
+  ]
+}

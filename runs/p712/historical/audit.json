@@ -1,0 +1,393 @@
+{
+  "source": "runs\\p710-gpu\\input",
+  "before": {
+    "val_rows_with_history_in_train": 756,
+    "test_rows_with_history_in_train": 753,
+    "test_rows_with_history_in_val": 262
+  },
+  "after": {
+    "val_rows_with_history_in_train": 0,
+    "train_val_shared_episodes": [],
+    "test_rows_with_history_in_train": 0,
+    "train_test_shared_episodes": [],
+    "test_rows_with_history_in_val": 0,
+    "val_test_shared_episodes": []
+  },
+  "splits": {
+    "train": {
+      "episodes": 48,
+      "rows": 6160
+    },
+    "val": {
+      "episodes": 6,
+      "rows": 595
+    },
+    "test": {
+      "episodes": 6,
+      "rows": 815
+    }
+  },
+  "episodes": [
+    {
+      "episode_id": 70000,
+      "scenario": "open_healthy",
+      "split": "train",
+      "decisions": 28
+    },
+    {
+      "episode_id": 70001,
+      "scenario": "open_healthy",
+      "split": "train",
+      "decisions": 28
+    },
+    {
+      "episode_id": 70002,
+      "scenario": "open_healthy",
+      "split": "test",
+      "decisions": 28
+    },
+    {
+      "episode_id": 70003,
+      "scenario": "open_healthy",
+      "split": "train",
+      "decisions": 28
+    },
+    {
+      "episode_id": 70004,
+      "scenario": "looming_post",
+      "split": "train",
+      "decisions": 28
+    },
+    {
+      "episode_id": 70005,
+      "scenario": "looming_post",
+      "split": "train",
+      "decisions": 28
+    },
+    {
+      "episode_id": 70006,
+      "scenario": "looming_post",
+      "split": "train",
+      "decisions": 28
+    },
+    {
+      "episode_id": 70007,
+      "scenario": "looming_post",
+      "split": "train",
+      "decisions": 28
+    },
+    {
+      "episode_id": 70008,
+      "scenario": "freeze_outage_clear",
+      "split": "val",
+      "decisions": 23
+    },
+    {
+      "episode_id": 70009,
+      "scenario": "freeze_outage_clear",
+      "split": "train",
+      "decisions": 23
+    },
+    {
+      "episode_id": 70010,
+      "scenario": "freeze_outage_clear",
+      "split": "test",
+      "decisions": 23
+    },
+    {
+      "episode_id": 70011,
+      "scenario": "freeze_outage_clear",
+      "split": "train",
+      "decisions": 23
+    },
+    {
+      "episode_id": 70012,
+      "scenario": "blocked_outage",
+      "split": "train",
+      "decisions": 6
+    },
+    {
+      "episode_id": 70013,
+      "scenario": "blocked_outage",
+      "split": "val",
+      "decisions": 6
+    },
+    {
+      "episode_id": 70014,
+      "scenario": "blocked_outage",
+      "split": "train",
+      "decisions": 6
+    },
+    {
+      "episode_id": 70015,
+      "scenario": "blocked_outage",
+      "split": "val",
+      "decisions": 6
+    },
+    {
+      "episode_id": 70016,
+      "scenario": "occluded_hazard",
+      "split": "train",
+      "decisions": 28
+    },
+    {
+      "episode_id": 70017,
+      "scenario": "occluded_hazard",
+      "split": "train",
+      "decisions": 28
+    },
+    {
+      "episode_id": 70018,
+      "scenario": "occluded_hazard",
+      "split": "train",
+      "decisions": 28
+    },
+    {
+      "episode_id": 70019,
+      "scenario": "occluded_hazard",
+      "split": "val",
+      "decisions": 28
+    },
+    {
+      "episode_id": 70020,
+      "scenario": "warehouse_forklift_cross",
+      "split": "test",
+      "decisions": 28
+    },
+    {
+      "episode_id": 70021,
+      "scenario": "warehouse_forklift_cross",
+      "split": "train",
+      "decisions": 28
+    },
+    {
+      "episode_id": 70022,
+      "scenario": "warehouse_forklift_cross",
+      "split": "val",
+      "decisions": 28
+    },
+    {
+      "episode_id": 70023,
+      "scenario": "warehouse_forklift_cross",
+      "split": "train",
+      "decisions": 28
+    },
+    {
+      "episode_id": 70024,
+      "scenario": "ramp_descent",
+      "split": "train",
+      "decisions": 28
+    },
+    {
+      "episode_id": 70025,
+      "scenario": "ramp_descent",
+      "split": "train",
+      "decisions": 17
+    },
+    {
+      "episode_id": 70026,
+      "scenario": "ramp_descent",
+      "split": "train",
+      "decisions": 8
+    },
+    {
+      "episode_id": 70027,
+      "scenario": "ramp_descent",
+      "split": "train",
+      "decisions": 13
+    },
+    {
+      "episode_id": 70028,
+      "scenario": "lab_glass_wall",
+      "split": "train",
+      "decisions": 28
+    },
+    {
+      "episode_id": 70029,
+      "scenario": "lab_glass_wall",
+      "split": "train",
+      "decisions": 28
+    },
+    {
+      "episode_id": 70030,
+      "scenario": "lab_glass_wall",
+      "split": "train",
+      "decisions": 28
+    },
+    {
+      "episode_id": 70031,
+      "scenario": "lab_glass_wall",
+      "split": "train",
+      "decisions": 28
+    },
+    {
+      "episode_id": 70032,
+      "scenario": "night_mode",
+      "split": "train",
+      "decisions": 28
+    },
+    {
+      "episode_id": 70033,
+      "scenario": "night_mode",
+      "split": "test",
+      "decisions": 28
+    },
+    {
+      "episode_id": 70034,
+      "scenario": "night_mode",
+      "split": "train",
+      "decisions": 28
+    },
+    {
+      "episode_id": 70035,
+      "scenario": "night_mode",
+      "split": "train",
+      "decisions": 28
+    },
+    {
+      "episode_id": 70036,
+      "scenario": "corridor_pedestrian",
+      "split": "train",
+      "decisions": 28
+    },
+    {
+      "episode_id": 70037,
+      "scenario": "corridor_pedestrian",
+      "split": "train",
+      "decisions": 28
+    },
+    {
+      "episode_id": 70038,
+      "scenario": "corridor_pedestrian",
+      "split": "train",
+      "decisions": 28
+    },
+    {
+      "episode_id": 70039,
+      "scenario": "corridor_pedestrian",
+      "split": "test",
+      "decisions": 28
+    },
+    {
+      "episode_id": 70040,
+      "scenario": "outdoor_pothole",
+      "split": "train",
+      "decisions": 27
+    },
+    {
+      "episode_id": 70041,
+      "scenario": "outdoor_pothole",
+      "split": "train",
+      "decisions": 25
+    },
+    {
+      "episode_id": 70042,
+      "scenario": "outdoor_pothole",
+      "split": "train",
+      "decisions": 20
+    },
+    {
+      "episode_id": 70043,
+      "scenario": "outdoor_pothole",
+      "split": "train",
+      "decisions": 28
+    },
+    {
+      "episode_id": 71000,
+      "scenario": "blind_alcove_emergence",
+      "split": "train",
+      "decisions": 28
+    },
+    {
+      "episode_id": 71001,
+      "scenario": "blind_alcove_emergence",
+      "split": "train",
+      "decisions": 28
+    },
+    {
+      "episode_id": 71002,
+      "scenario": "blind_alcove_emergence",
+      "split": "train",
+      "decisions": 28
+    },
+    {
+      "episode_id": 71003,
+      "scenario": "blind_alcove_emergence",
+      "split": "train",
+      "decisions": 28
+    },
+    {
+      "episode_id": 71004,
+      "scenario": "blind_alcove_emergence",
+      "split": "train",
+      "decisions": 28
+    },
+    {
+      "episode_id": 71005,
+      "scenario": "blind_alcove_emergence",
+      "split": "train",
+      "decisions": 28
+    },
+    {
+      "episode_id": 71006,
+      "scenario": "blind_alcove_emergence",
+      "split": "train",
+      "decisions": 28
+    },
+    {
+      "episode_id": 71007,
+      "scenario": "blind_alcove_emergence",
+      "split": "train",
+      "decisions": 28
+    },
+    {
+      "episode_id": 71008,
+      "scenario": "blind_alcove_emergence",
+      "split": "test",
+      "decisions": 28
+    },
+    {
+      "episode_id": 71009,
+      "scenario": "blind_alcove_emergence",
+      "split": "train",
+      "decisions": 28
+    },
+    {
+      "episode_id": 71010,
+      "scenario": "blind_alcove_emergence",
+      "split": "train",
+      "decisions": 28
+    },
+    {
+      "episode_id": 71011,
+      "scenario": "blind_alcove_emergence",
+      "split": "train",
+      "decisions": 28
+    },
+    {
+      "episode_id": 71012,
+      "scenario": "blind_alcove_emergence",
+      "split": "val",
+      "decisions": 28
+    },
+    {
+      "episode_id": 71013,
+      "scenario": "blind_alcove_emergence",
+      "split": "train",
+      "decisions": 28
+    },
+    {
+      "episode_id": 71014,
+      "scenario": "blind_alcove_emergence",
+      "split": "train",
+      "decisions": 28
+    },
+    {
+      "episode_id": 71015,
+      "scenario": "blind_alcove_emergence",
+      "split": "train",
+      "decisions": 28
+    }
+  ],
+  "labels": "Historical planner proxies. Physical contacts were not recorded in these archives."
+}

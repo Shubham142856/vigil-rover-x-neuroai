@@ -1,0 +1,1016 @@
+{
+  "states": {
+    "all_contact_free": 84
+  },
+  "episodes_with_mixed_states": [],
+  "decisions": [
+    {
+      "seed": 871048,
+      "tick": 8,
+      "state": "all_contact_free",
+      "contact_free": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "seed": 871048,
+      "tick": 16,
+      "state": "all_contact_free",
+      "contact_free": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "seed": 871048,
+      "tick": 24,
+      "state": "all_contact_free",
+      "contact_free": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "seed": 871048,
+      "tick": 32,
+      "state": "all_contact_free",
+      "contact_free": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "seed": 871048,
+      "tick": 40,
+      "state": "all_contact_free",
+      "contact_free": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "seed": 871048,
+      "tick": 48,
+      "state": "all_contact_free",
+      "contact_free": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "seed": 871048,
+      "tick": 56,
+      "state": "all_contact_free",
+      "contact_free": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "seed": 871049,
+      "tick": 8,
+      "state": "all_contact_free",
+      "contact_free": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "seed": 871049,
+      "tick": 16,
+      "state": "all_contact_free",
+      "contact_free": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "seed": 871049,
+      "tick": 24,
+      "state": "all_contact_free",
+      "contact_free": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "seed": 871049,
+      "tick": 32,
+      "state": "all_contact_free",
+      "contact_free": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "seed": 871049,
+      "tick": 40,
+      "state": "all_contact_free",
+      "contact_free": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "seed": 871049,
+      "tick": 48,
+      "state": "all_contact_free",
+      "contact_free": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "seed": 871049,
+      "tick": 56,
+      "state": "all_contact_free",
+      "contact_free": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "seed": 871050,
+      "tick": 8,
+      "state": "all_contact_free",
+      "contact_free": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "seed": 871050,
+      "tick": 16,
+      "state": "all_contact_free",
+      "contact_free": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "seed": 871050,
+      "tick": 24,
+      "state": "all_contact_free",
+      "contact_free": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "seed": 871050,
+      "tick": 32,
+      "state": "all_contact_free",
+      "contact_free": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "seed": 871050,
+      "tick": 40,
+      "state": "all_contact_free",
+      "contact_free": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "seed": 871050,
+      "tick": 48,
+      "state": "all_contact_free",
+      "contact_free": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "seed": 871050,
+      "tick": 56,
+      "state": "all_contact_free",
+      "contact_free": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "seed": 871051,
+      "tick": 8,
+      "state": "all_contact_free",
+      "contact_free": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "seed": 871051,
+      "tick": 16,
+      "state": "all_contact_free",
+      "contact_free": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "seed": 871051,
+      "tick": 24,
+      "state": "all_contact_free",
+      "contact_free": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "seed": 871051,
+      "tick": 32,
+      "state": "all_contact_free",
+      "contact_free": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "seed": 871051,
+      "tick": 40,
+      "state": "all_contact_free",
+      "contact_free": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "seed": 871051,
+      "tick": 48,
+      "state": "all_contact_free",
+      "contact_free": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "seed": 871051,
+      "tick": 56,
+      "state": "all_contact_free",
+      "contact_free": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "seed": 871052,
+      "tick": 8,
+      "state": "all_contact_free",
+      "contact_free": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "seed": 871052,
+      "tick": 16,
+      "state": "all_contact_free",
+      "contact_free": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "seed": 871052,
+      "tick": 24,
+      "state": "all_contact_free",
+      "contact_free": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "seed": 871052,
+      "tick": 32,
+      "state": "all_contact_free",
+      "contact_free": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "seed": 871052,
+      "tick": 40,
+      "state": "all_contact_free",
+      "contact_free": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "seed": 871052,
+      "tick": 48,
+      "state": "all_contact_free",
+      "contact_free": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "seed": 871052,
+      "tick": 56,
+      "state": "all_contact_free",
+      "contact_free": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "seed": 871053,
+      "tick": 8,
+      "state": "all_contact_free",
+      "contact_free": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "seed": 871053,
+      "tick": 16,
+      "state": "all_contact_free",
+      "contact_free": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "seed": 871053,
+      "tick": 24,
+      "state": "all_contact_free",
+      "contact_free": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "seed": 871053,
+      "tick": 32,
+      "state": "all_contact_free",
+      "contact_free": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "seed": 871053,
+      "tick": 40,
+      "state": "all_contact_free",
+      "contact_free": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "seed": 871053,
+      "tick": 48,
+      "state": "all_contact_free",
+      "contact_free": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "seed": 871053,
+      "tick": 56,
+      "state": "all_contact_free",
+      "contact_free": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "seed": 871054,
+      "tick": 8,
+      "state": "all_contact_free",
+      "contact_free": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "seed": 871054,
+      "tick": 16,
+      "state": "all_contact_free",
+      "contact_free": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "seed": 871054,
+      "tick": 24,
+      "state": "all_contact_free",
+      "contact_free": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "seed": 871054,
+      "tick": 32,
+      "state": "all_contact_free",
+      "contact_free": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "seed": 871054,
+      "tick": 40,
+      "state": "all_contact_free",
+      "contact_free": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "seed": 871054,
+      "tick": 48,
+      "state": "all_contact_free",
+      "contact_free": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "seed": 871054,
+      "tick": 56,
+      "state": "all_contact_free",
+      "contact_free": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "seed": 871055,
+      "tick": 8,
+      "state": "all_contact_free",
+      "contact_free": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "seed": 871055,
+      "tick": 16,
+      "state": "all_contact_free",
+      "contact_free": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "seed": 871055,
+      "tick": 24,
+      "state": "all_contact_free",
+      "contact_free": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "seed": 871055,
+      "tick": 32,
+      "state": "all_contact_free",
+      "contact_free": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "seed": 871055,
+      "tick": 40,
+      "state": "all_contact_free",
+      "contact_free": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "seed": 871055,
+      "tick": 48,
+      "state": "all_contact_free",
+      "contact_free": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "seed": 871055,
+      "tick": 56,
+      "state": "all_contact_free",
+      "contact_free": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "seed": 871056,
+      "tick": 8,
+      "state": "all_contact_free",
+      "contact_free": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "seed": 871056,
+      "tick": 16,
+      "state": "all_contact_free",
+      "contact_free": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "seed": 871056,
+      "tick": 24,
+      "state": "all_contact_free",
+      "contact_free": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "seed": 871056,
+      "tick": 32,
+      "state": "all_contact_free",
+      "contact_free": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "seed": 871056,
+      "tick": 40,
+      "state": "all_contact_free",
+      "contact_free": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "seed": 871056,
+      "tick": 48,
+      "state": "all_contact_free",
+      "contact_free": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "seed": 871056,
+      "tick": 56,
+      "state": "all_contact_free",
+      "contact_free": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "seed": 871057,
+      "tick": 8,
+      "state": "all_contact_free",
+      "contact_free": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "seed": 871057,
+      "tick": 16,
+      "state": "all_contact_free",
+      "contact_free": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "seed": 871057,
+      "tick": 24,
+      "state": "all_contact_free",
+      "contact_free": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "seed": 871057,
+      "tick": 32,
+      "state": "all_contact_free",
+      "contact_free": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "seed": 871057,
+      "tick": 40,
+      "state": "all_contact_free",
+      "contact_free": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "seed": 871057,
+      "tick": 48,
+      "state": "all_contact_free",
+      "contact_free": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "seed": 871057,
+      "tick": 56,
+      "state": "all_contact_free",
+      "contact_free": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "seed": 871058,
+      "tick": 8,
+      "state": "all_contact_free",
+      "contact_free": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "seed": 871058,
+      "tick": 16,
+      "state": "all_contact_free",
+      "contact_free": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "seed": 871058,
+      "tick": 24,
+      "state": "all_contact_free",
+      "contact_free": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "seed": 871058,
+      "tick": 32,
+      "state": "all_contact_free",
+      "contact_free": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "seed": 871058,
+      "tick": 40,
+      "state": "all_contact_free",
+      "contact_free": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "seed": 871058,
+      "tick": 48,
+      "state": "all_contact_free",
+      "contact_free": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "seed": 871058,
+      "tick": 56,
+      "state": "all_contact_free",
+      "contact_free": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "seed": 871059,
+      "tick": 8,
+      "state": "all_contact_free",
+      "contact_free": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "seed": 871059,
+      "tick": 16,
+      "state": "all_contact_free",
+      "contact_free": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "seed": 871059,
+      "tick": 24,
+      "state": "all_contact_free",
+      "contact_free": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "seed": 871059,
+      "tick": 32,
+      "state": "all_contact_free",
+      "contact_free": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "seed": 871059,
+      "tick": 40,
+      "state": "all_contact_free",
+      "contact_free": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "seed": 871059,
+      "tick": 48,
+      "state": "all_contact_free",
+      "contact_free": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    },
+    {
+      "seed": 871059,
+      "tick": 56,
+      "state": "all_contact_free",
+      "contact_free": [
+        "forward",
+        "slow",
+        "brake",
+        "left",
+        "right"
+      ]
+    }
+  ]
+}

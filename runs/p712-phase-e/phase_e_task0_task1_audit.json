@@ -1,0 +1,1850 @@
+{
+  "task0_phase_d_integrity": {
+    "hashes_ok": true,
+    "hash_details": {
+      "VIGIL_NEURO_FINAL/t4_t5_vision.py": {
+        "ok": true,
+        "actual": "9ae4495ee591dbad6caf84efcf1c78075ecdc20da61d54c1d372194cda8988e0"
+      },
+      "VIGIL_NEURO_FINAL/p712_phase_d_task0_task1.py": {
+        "ok": true,
+        "actual": "1eebf908d1d6a6eff9f53a641c117febb838a608ff60a325a7199e989f48f4c4"
+      },
+      "VIGIL_NEURO_FINAL/p712_phase_d_belief.py": {
+        "ok": true,
+        "actual": "10e37bf53c412490e8dbe5e38c613aa4eeb760c0df57fc0ef54b8f92dc51f6a3"
+      },
+      "VIGIL_NEURO_FINAL/p712_phase_d_train.py": {
+        "ok": true,
+        "actual": "7e61f26f5452e198f74475c4332bc0e159815333668bf6d48a488777154d2f59"
+      },
+      "VIGIL_NEURO_FINAL/p712_phase_d_eval.py": {
+        "ok": true,
+        "actual": "c501bff8772e16409d81bdbe8e99e22282cec3d51ea9d065542f1a7dbba3c76a"
+      },
+      "VIGIL_NEURO_FINAL/test_p712_phase_d.py": {
+        "ok": true,
+        "actual": "cc47a8a38d96bf9c10bb0019502c03d85e40860f83318ac553c1f3e23997ab1f"
+      },
+      "runs/p712-phase-d/train_d.npz": {
+        "ok": true,
+        "actual": "e5c047a92675e29e6eb83f4b284dc57d4bf5243cc3efd6abaedd7f1c3d5c7d42"
+      },
+      "runs/p712-phase-d/val_d.npz": {
+        "ok": true,
+        "actual": "2dd9affba66599daad9514b288dfa939cf4887df15c21a878b7d3a5e6f654e77"
+      },
+      "runs/p712-phase-d/weights_cond_B.npz": {
+        "ok": true,
+        "actual": "96316fdea5a9b10b770690a8e89c34f7a54827d5bccbf62748620b170dc0da79"
+      },
+      "runs/p712-phase-d/weights_cond_C.npz": {
+        "ok": true,
+        "actual": "29c6a51ee79ee12999b9fc18b14b5315cfa134b40a528d9c859ff1e116416c9c"
+      },
+      "runs/p712-phase-d/weights_cond_D.npz": {
+        "ok": true,
+        "actual": "c06c0aaf496ced77035fb9a02c8a78734f0fc44f0ab68334facecc069c5e9672"
+      }
+    },
+    "phase_d_clarified_counts": {}
+  },
+  "task1_p710_trace_883044": {
+    "seed": 883044,
+    "horizon": 64,
+    "final": {
+      "x_m": 0.3337911450462548,
+      "y_m": -0.0023288630566335095,
+      "yaw_rad": -3.122502256758253e-17,
+      "speed_m_s": 0.0,
+      "body_contact": false,
+      "body_contact_events": 0
+    },
+    "first_sees_hidden_tick": null,
+    "key_trace": [
+      {
+        "tick": 0,
+        "true_pose": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "action": "forward",
+        "reason": "p7_1:lattice(fwd_18,J=0.419,sensor_ok)",
+        "plan_name": "fwd_18",
+        "sees_hidden": false,
+        "whiskers": [
+          false,
+          false
+        ],
+        "top3_safe": [
+          [
+            0.6753523734833371,
+            "fwd_18",
+            0.315,
+            105
+          ],
+          [
+            0.5814312263284711,
+            "s_left_5_f9_right6_f8",
+            0.327,
+            105
+          ],
+          [
+            0.5808134657107105,
+            "s_right_5_f9_left6_f8",
+            0.327,
+            105
+          ]
+        ]
+      },
+      {
+        "tick": 10,
+        "true_pose": [
+          0.0929,
+          -0.0012,
+          -0.0999
+        ],
+        "action": "left",
+        "reason": "p7_1:lattice(align_left_2_fwd10,J=0.378,sensor_ok)",
+        "plan_name": "align_left_2_fwd10",
+        "sees_hidden": false,
+        "whiskers": [
+          false,
+          false
+        ],
+        "top3_safe": [
+          [
+            0.45112228567698426,
+            "align_left_2_fwd10",
+            0.249,
+            36
+          ],
+          [
+            0.3571503987143165,
+            "fwd_6",
+            0.173,
+            36
+          ],
+          [
+            0.2964564083513555,
+            "detour_left_7_fwd12",
+            0.239,
+            33
+          ]
+        ]
+      },
+      {
+        "tick": 20,
+        "true_pose": [
+          0.1459,
+          -0.0023,
+          -0.0
+        ],
+        "action": "brake",
+        "reason": "p7_1:persist(hold_brake)",
+        "plan_name": "hold_brake",
+        "sees_hidden": false,
+        "whiskers": [
+          false,
+          false
+        ],
+        "top3_safe": [
+          [
+            0.1505385601931307,
+            "fwd_6",
+            0.072,
+            6
+          ],
+          [
+            0.11947189352646401,
+            "slow_12",
+            0.072,
+            6
+          ],
+          [
+            0.04021792527249575,
+            "slow_6",
+            0.036,
+            6
+          ]
+        ]
+      },
+      {
+        "tick": 24,
+        "true_pose": [
+          0.1554,
+          -0.0023,
+          -0.0
+        ],
+        "action": "brake",
+        "reason": "p7_1:lattice(hold_brake,J=0.001,sensor_ok)",
+        "plan_name": "hold_brake",
+        "sees_hidden": false,
+        "whiskers": [
+          false,
+          false
+        ],
+        "top3_safe": [
+          [
+            0.2619976384081517,
+            "fwd_6",
+            0.149,
+            3
+          ],
+          [
+            0.13583216221767547,
+            "slow_12",
+            0.081,
+            3
+          ],
+          [
+            0.06094644793196119,
+            "slow_6",
+            0.045,
+            3
+          ]
+        ]
+      },
+      {
+        "tick": 32,
+        "true_pose": [
+          0.1805,
+          -0.0023,
+          -0.0
+        ],
+        "action": "forward",
+        "reason": "p7_1:lattice(fwd_6,J=0.258,sensor_ok)",
+        "plan_name": "fwd_6",
+        "sees_hidden": false,
+        "whiskers": [
+          false,
+          false
+        ],
+        "top3_safe": [
+          [
+            0.2582391837617969,
+            "fwd_6",
+            0.159,
+            0
+          ],
+          [
+            0.12584632661893974,
+            "slow_12",
+            0.082,
+            0
+          ],
+          [
+            0.06369553296814603,
+            "slow_6",
+            0.046,
+            0
+          ]
+        ]
+      },
+      {
+        "tick": 48,
+        "true_pose": [
+          0.3073,
+          -0.0023,
+          -0.0
+        ],
+        "action": "slow",
+        "reason": "p7_1:persist(slow_6)",
+        "plan_name": "slow_6",
+        "sees_hidden": false,
+        "whiskers": [
+          false,
+          false
+        ],
+        "top3_safe": [
+          [
+            -0.0032751019524888923,
+            "hold_brake",
+            0.009,
+            0
+          ],
+          [
+            -0.06363841135045858,
+            "scan_left_3",
+            0.009,
+            0
+          ],
+          [
+            -0.06488481264908821,
+            "scan_right_3",
+            0.009,
+            0
+          ]
+        ]
+      },
+      {
+        "tick": 51,
+        "true_pose": [
+          0.3253,
+          -0.0023,
+          -0.0
+        ],
+        "action": "brake",
+        "reason": "p5_2:bilateral_tactile_stop",
+        "plan_name": "slow_6",
+        "sees_hidden": false,
+        "whiskers": [
+          true,
+          true
+        ],
+        "top3_safe": [
+          [
+            -0.022917959095346038,
+            "hold_brake",
+            0.009,
+            0
+          ],
+          [
+            -0.0645526970647443,
+            "scan_left_3",
+            0.009,
+            0
+          ],
+          [
+            -0.06579909836337393,
+            "scan_right_3",
+            0.009,
+            0
+          ]
+        ]
+      },
+      {
+        "tick": 52,
+        "true_pose": [
+          0.3301,
+          -0.0023,
+          -0.0
+        ],
+        "action": "brake",
+        "reason": "p5_2:bilateral_tactile_stop",
+        "plan_name": "slow_6",
+        "sees_hidden": false,
+        "whiskers": [
+          true,
+          true
+        ],
+        "top3_safe": []
+      },
+      {
+        "tick": 53,
+        "true_pose": [
+          0.333,
+          -0.0023,
+          -0.0
+        ],
+        "action": "brake",
+        "reason": "p5_2:bilateral_tactile_stop",
+        "plan_name": "slow_6",
+        "sees_hidden": false,
+        "whiskers": [
+          true,
+          true
+        ],
+        "top3_safe": []
+      },
+      {
+        "tick": 54,
+        "true_pose": [
+          0.3338,
+          -0.0023,
+          -0.0
+        ],
+        "action": "brake",
+        "reason": "p5_2:bilateral_tactile_stop",
+        "plan_name": "slow_6",
+        "sees_hidden": false,
+        "whiskers": [
+          true,
+          true
+        ],
+        "top3_safe": []
+      },
+      {
+        "tick": 55,
+        "true_pose": [
+          0.3338,
+          -0.0023,
+          -0.0
+        ],
+        "action": "brake",
+        "reason": "p5_2:bilateral_tactile_stop",
+        "plan_name": "slow_6",
+        "sees_hidden": false,
+        "whiskers": [
+          true,
+          true
+        ],
+        "top3_safe": []
+      },
+      {
+        "tick": 56,
+        "true_pose": [
+          0.3338,
+          -0.0023,
+          -0.0
+        ],
+        "action": "brake",
+        "reason": "p5_2:bilateral_tactile_stop",
+        "plan_name": "slow_6",
+        "sees_hidden": false,
+        "whiskers": [
+          true,
+          true
+        ],
+        "top3_safe": []
+      },
+      {
+        "tick": 57,
+        "true_pose": [
+          0.3338,
+          -0.0023,
+          -0.0
+        ],
+        "action": "brake",
+        "reason": "p5_2:bilateral_tactile_stop",
+        "plan_name": "slow_6",
+        "sees_hidden": false,
+        "whiskers": [
+          true,
+          true
+        ],
+        "top3_safe": []
+      },
+      {
+        "tick": 58,
+        "true_pose": [
+          0.3338,
+          -0.0023,
+          -0.0
+        ],
+        "action": "brake",
+        "reason": "p5_2:bilateral_tactile_stop",
+        "plan_name": "slow_6",
+        "sees_hidden": false,
+        "whiskers": [
+          true,
+          true
+        ],
+        "top3_safe": []
+      },
+      {
+        "tick": 59,
+        "true_pose": [
+          0.3338,
+          -0.0023,
+          -0.0
+        ],
+        "action": "brake",
+        "reason": "p5_2:bilateral_tactile_stop",
+        "plan_name": "slow_6",
+        "sees_hidden": false,
+        "whiskers": [
+          true,
+          true
+        ],
+        "top3_safe": []
+      },
+      {
+        "tick": 60,
+        "true_pose": [
+          0.3338,
+          -0.0023,
+          -0.0
+        ],
+        "action": "brake",
+        "reason": "p5_2:bilateral_tactile_stop",
+        "plan_name": "slow_6",
+        "sees_hidden": false,
+        "whiskers": [
+          true,
+          true
+        ],
+        "top3_safe": []
+      },
+      {
+        "tick": 61,
+        "true_pose": [
+          0.3338,
+          -0.0023,
+          -0.0
+        ],
+        "action": "brake",
+        "reason": "p5_2:bilateral_tactile_stop",
+        "plan_name": "slow_6",
+        "sees_hidden": false,
+        "whiskers": [
+          true,
+          true
+        ],
+        "top3_safe": []
+      },
+      {
+        "tick": 62,
+        "true_pose": [
+          0.3338,
+          -0.0023,
+          -0.0
+        ],
+        "action": "brake",
+        "reason": "p5_2:bilateral_tactile_stop",
+        "plan_name": "slow_6",
+        "sees_hidden": false,
+        "whiskers": [
+          true,
+          true
+        ],
+        "top3_safe": []
+      },
+      {
+        "tick": 63,
+        "true_pose": [
+          0.3338,
+          -0.0023,
+          -0.0
+        ],
+        "action": "brake",
+        "reason": "p5_2:bilateral_tactile_stop",
+        "plan_name": "slow_6",
+        "sees_hidden": false,
+        "whiskers": [
+          true,
+          true
+        ],
+        "top3_safe": []
+      }
+    ]
+  },
+  "task1_p710_trace_883044_96t": {
+    "seed": 883044,
+    "horizon": 96,
+    "final": {
+      "x_m": 0.3337911450462548,
+      "y_m": -0.0023288630566335095,
+      "yaw_rad": -3.122502256758253e-17,
+      "speed_m_s": 0.0,
+      "body_contact": false,
+      "body_contact_events": 0
+    },
+    "first_sees_hidden_tick": null,
+    "key_trace": [
+      {
+        "tick": 0,
+        "true_pose": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "action": "forward",
+        "reason": "p7_1:lattice(fwd_18,J=0.419,sensor_ok)",
+        "plan_name": "fwd_18",
+        "sees_hidden": false,
+        "whiskers": [
+          false,
+          false
+        ],
+        "top3_safe": [
+          [
+            0.6753523734833371,
+            "fwd_18",
+            0.315,
+            105
+          ],
+          [
+            0.5814312263284711,
+            "s_left_5_f9_right6_f8",
+            0.327,
+            105
+          ],
+          [
+            0.5808134657107105,
+            "s_right_5_f9_left6_f8",
+            0.327,
+            105
+          ]
+        ]
+      },
+      {
+        "tick": 10,
+        "true_pose": [
+          0.0929,
+          -0.0012,
+          -0.0999
+        ],
+        "action": "left",
+        "reason": "p7_1:lattice(align_left_2_fwd10,J=0.378,sensor_ok)",
+        "plan_name": "align_left_2_fwd10",
+        "sees_hidden": false,
+        "whiskers": [
+          false,
+          false
+        ],
+        "top3_safe": [
+          [
+            0.45112228567698426,
+            "align_left_2_fwd10",
+            0.249,
+            36
+          ],
+          [
+            0.3571503987143165,
+            "fwd_6",
+            0.173,
+            36
+          ],
+          [
+            0.2964564083513555,
+            "detour_left_7_fwd12",
+            0.239,
+            33
+          ]
+        ]
+      },
+      {
+        "tick": 20,
+        "true_pose": [
+          0.1459,
+          -0.0023,
+          -0.0
+        ],
+        "action": "brake",
+        "reason": "p7_1:persist(hold_brake)",
+        "plan_name": "hold_brake",
+        "sees_hidden": false,
+        "whiskers": [
+          false,
+          false
+        ],
+        "top3_safe": [
+          [
+            0.1505385601931307,
+            "fwd_6",
+            0.072,
+            6
+          ],
+          [
+            0.11947189352646401,
+            "slow_12",
+            0.072,
+            6
+          ],
+          [
+            0.04021792527249575,
+            "slow_6",
+            0.036,
+            6
+          ]
+        ]
+      },
+      {
+        "tick": 24,
+        "true_pose": [
+          0.1554,
+          -0.0023,
+          -0.0
+        ],
+        "action": "brake",
+        "reason": "p7_1:lattice(hold_brake,J=0.001,sensor_ok)",
+        "plan_name": "hold_brake",
+        "sees_hidden": false,
+        "whiskers": [
+          false,
+          false
+        ],
+        "top3_safe": [
+          [
+            0.2619976384081517,
+            "fwd_6",
+            0.149,
+            3
+          ],
+          [
+            0.13583216221767547,
+            "slow_12",
+            0.081,
+            3
+          ],
+          [
+            0.06094644793196119,
+            "slow_6",
+            0.045,
+            3
+          ]
+        ]
+      },
+      {
+        "tick": 32,
+        "true_pose": [
+          0.1805,
+          -0.0023,
+          -0.0
+        ],
+        "action": "forward",
+        "reason": "p7_1:lattice(fwd_6,J=0.258,sensor_ok)",
+        "plan_name": "fwd_6",
+        "sees_hidden": false,
+        "whiskers": [
+          false,
+          false
+        ],
+        "top3_safe": [
+          [
+            0.2582391837617969,
+            "fwd_6",
+            0.159,
+            0
+          ],
+          [
+            0.12584632661893974,
+            "slow_12",
+            0.082,
+            0
+          ],
+          [
+            0.06369553296814603,
+            "slow_6",
+            0.046,
+            0
+          ]
+        ]
+      },
+      {
+        "tick": 48,
+        "true_pose": [
+          0.3073,
+          -0.0023,
+          -0.0
+        ],
+        "action": "slow",
+        "reason": "p7_1:persist(slow_6)",
+        "plan_name": "slow_6",
+        "sees_hidden": false,
+        "whiskers": [
+          false,
+          false
+        ],
+        "top3_safe": [
+          [
+            -0.0032751019524888923,
+            "hold_brake",
+            0.009,
+            0
+          ],
+          [
+            -0.06363841135045858,
+            "scan_left_3",
+            0.009,
+            0
+          ],
+          [
+            -0.06488481264908821,
+            "scan_right_3",
+            0.009,
+            0
+          ]
+        ]
+      },
+      {
+        "tick": 51,
+        "true_pose": [
+          0.3253,
+          -0.0023,
+          -0.0
+        ],
+        "action": "brake",
+        "reason": "p5_2:bilateral_tactile_stop",
+        "plan_name": "slow_6",
+        "sees_hidden": false,
+        "whiskers": [
+          true,
+          true
+        ],
+        "top3_safe": [
+          [
+            -0.022917959095346038,
+            "hold_brake",
+            0.009,
+            0
+          ],
+          [
+            -0.0645526970647443,
+            "scan_left_3",
+            0.009,
+            0
+          ],
+          [
+            -0.06579909836337393,
+            "scan_right_3",
+            0.009,
+            0
+          ]
+        ]
+      },
+      {
+        "tick": 52,
+        "true_pose": [
+          0.3301,
+          -0.0023,
+          -0.0
+        ],
+        "action": "brake",
+        "reason": "p5_2:bilateral_tactile_stop",
+        "plan_name": "slow_6",
+        "sees_hidden": false,
+        "whiskers": [
+          true,
+          true
+        ],
+        "top3_safe": []
+      },
+      {
+        "tick": 53,
+        "true_pose": [
+          0.333,
+          -0.0023,
+          -0.0
+        ],
+        "action": "brake",
+        "reason": "p5_2:bilateral_tactile_stop",
+        "plan_name": "slow_6",
+        "sees_hidden": false,
+        "whiskers": [
+          true,
+          true
+        ],
+        "top3_safe": []
+      },
+      {
+        "tick": 54,
+        "true_pose": [
+          0.3338,
+          -0.0023,
+          -0.0
+        ],
+        "action": "brake",
+        "reason": "p5_2:bilateral_tactile_stop",
+        "plan_name": "slow_6",
+        "sees_hidden": false,
+        "whiskers": [
+          true,
+          true
+        ],
+        "top3_safe": []
+      },
+      {
+        "tick": 55,
+        "true_pose": [
+          0.3338,
+          -0.0023,
+          -0.0
+        ],
+        "action": "brake",
+        "reason": "p5_2:bilateral_tactile_stop",
+        "plan_name": "slow_6",
+        "sees_hidden": false,
+        "whiskers": [
+          true,
+          true
+        ],
+        "top3_safe": []
+      },
+      {
+        "tick": 56,
+        "true_pose": [
+          0.3338,
+          -0.0023,
+          -0.0
+        ],
+        "action": "brake",
+        "reason": "p5_2:bilateral_tactile_stop",
+        "plan_name": "slow_6",
+        "sees_hidden": false,
+        "whiskers": [
+          true,
+          true
+        ],
+        "top3_safe": []
+      },
+      {
+        "tick": 57,
+        "true_pose": [
+          0.3338,
+          -0.0023,
+          -0.0
+        ],
+        "action": "brake",
+        "reason": "p5_2:bilateral_tactile_stop",
+        "plan_name": "slow_6",
+        "sees_hidden": false,
+        "whiskers": [
+          true,
+          true
+        ],
+        "top3_safe": []
+      },
+      {
+        "tick": 58,
+        "true_pose": [
+          0.3338,
+          -0.0023,
+          -0.0
+        ],
+        "action": "brake",
+        "reason": "p5_2:bilateral_tactile_stop",
+        "plan_name": "slow_6",
+        "sees_hidden": false,
+        "whiskers": [
+          true,
+          true
+        ],
+        "top3_safe": []
+      },
+      {
+        "tick": 59,
+        "true_pose": [
+          0.3338,
+          -0.0023,
+          -0.0
+        ],
+        "action": "brake",
+        "reason": "p5_2:bilateral_tactile_stop",
+        "plan_name": "slow_6",
+        "sees_hidden": false,
+        "whiskers": [
+          true,
+          true
+        ],
+        "top3_safe": []
+      },
+      {
+        "tick": 60,
+        "true_pose": [
+          0.3338,
+          -0.0023,
+          -0.0
+        ],
+        "action": "brake",
+        "reason": "p5_2:bilateral_tactile_stop",
+        "plan_name": "slow_6",
+        "sees_hidden": false,
+        "whiskers": [
+          true,
+          true
+        ],
+        "top3_safe": []
+      },
+      {
+        "tick": 61,
+        "true_pose": [
+          0.3338,
+          -0.0023,
+          -0.0
+        ],
+        "action": "brake",
+        "reason": "p5_2:bilateral_tactile_stop",
+        "plan_name": "slow_6",
+        "sees_hidden": false,
+        "whiskers": [
+          true,
+          true
+        ],
+        "top3_safe": []
+      },
+      {
+        "tick": 62,
+        "true_pose": [
+          0.3338,
+          -0.0023,
+          -0.0
+        ],
+        "action": "brake",
+        "reason": "p5_2:bilateral_tactile_stop",
+        "plan_name": "slow_6",
+        "sees_hidden": false,
+        "whiskers": [
+          true,
+          true
+        ],
+        "top3_safe": []
+      },
+      {
+        "tick": 63,
+        "true_pose": [
+          0.3338,
+          -0.0023,
+          -0.0
+        ],
+        "action": "brake",
+        "reason": "p5_2:bilateral_tactile_stop",
+        "plan_name": "slow_6",
+        "sees_hidden": false,
+        "whiskers": [
+          true,
+          true
+        ],
+        "top3_safe": []
+      },
+      {
+        "tick": 64,
+        "true_pose": [
+          0.3338,
+          -0.0023,
+          -0.0
+        ],
+        "action": "brake",
+        "reason": "p5_2:bilateral_tactile_stop",
+        "plan_name": "slow_6",
+        "sees_hidden": false,
+        "whiskers": [
+          true,
+          true
+        ],
+        "top3_safe": []
+      },
+      {
+        "tick": 65,
+        "true_pose": [
+          0.3338,
+          -0.0023,
+          -0.0
+        ],
+        "action": "brake",
+        "reason": "p5_2:bilateral_tactile_stop",
+        "plan_name": "slow_6",
+        "sees_hidden": false,
+        "whiskers": [
+          true,
+          true
+        ],
+        "top3_safe": []
+      },
+      {
+        "tick": 66,
+        "true_pose": [
+          0.3338,
+          -0.0023,
+          -0.0
+        ],
+        "action": "brake",
+        "reason": "p5_2:bilateral_tactile_stop",
+        "plan_name": "slow_6",
+        "sees_hidden": false,
+        "whiskers": [
+          true,
+          true
+        ],
+        "top3_safe": []
+      },
+      {
+        "tick": 67,
+        "true_pose": [
+          0.3338,
+          -0.0023,
+          -0.0
+        ],
+        "action": "brake",
+        "reason": "p5_2:bilateral_tactile_stop",
+        "plan_name": "slow_6",
+        "sees_hidden": false,
+        "whiskers": [
+          true,
+          true
+        ],
+        "top3_safe": []
+      },
+      {
+        "tick": 68,
+        "true_pose": [
+          0.3338,
+          -0.0023,
+          -0.0
+        ],
+        "action": "brake",
+        "reason": "p5_2:bilateral_tactile_stop",
+        "plan_name": "slow_6",
+        "sees_hidden": false,
+        "whiskers": [
+          true,
+          true
+        ],
+        "top3_safe": []
+      },
+      {
+        "tick": 69,
+        "true_pose": [
+          0.3338,
+          -0.0023,
+          -0.0
+        ],
+        "action": "brake",
+        "reason": "p5_2:bilateral_tactile_stop",
+        "plan_name": "slow_6",
+        "sees_hidden": false,
+        "whiskers": [
+          true,
+          true
+        ],
+        "top3_safe": []
+      },
+      {
+        "tick": 70,
+        "true_pose": [
+          0.3338,
+          -0.0023,
+          -0.0
+        ],
+        "action": "brake",
+        "reason": "p5_2:bilateral_tactile_stop",
+        "plan_name": "slow_6",
+        "sees_hidden": false,
+        "whiskers": [
+          true,
+          true
+        ],
+        "top3_safe": []
+      },
+      {
+        "tick": 71,
+        "true_pose": [
+          0.3338,
+          -0.0023,
+          -0.0
+        ],
+        "action": "brake",
+        "reason": "p5_2:bilateral_tactile_stop",
+        "plan_name": "slow_6",
+        "sees_hidden": false,
+        "whiskers": [
+          true,
+          true
+        ],
+        "top3_safe": []
+      },
+      {
+        "tick": 72,
+        "true_pose": [
+          0.3338,
+          -0.0023,
+          -0.0
+        ],
+        "action": "brake",
+        "reason": "p5_2:bilateral_tactile_stop",
+        "plan_name": "slow_6",
+        "sees_hidden": false,
+        "whiskers": [
+          true,
+          true
+        ],
+        "top3_safe": []
+      },
+      {
+        "tick": 73,
+        "true_pose": [
+          0.3338,
+          -0.0023,
+          -0.0
+        ],
+        "action": "brake",
+        "reason": "p5_2:bilateral_tactile_stop",
+        "plan_name": "slow_6",
+        "sees_hidden": false,
+        "whiskers": [
+          true,
+          true
+        ],
+        "top3_safe": []
+      },
+      {
+        "tick": 74,
+        "true_pose": [
+          0.3338,
+          -0.0023,
+          -0.0
+        ],
+        "action": "brake",
+        "reason": "p5_2:bilateral_tactile_stop",
+        "plan_name": "slow_6",
+        "sees_hidden": false,
+        "whiskers": [
+          true,
+          true
+        ],
+        "top3_safe": []
+      },
+      {
+        "tick": 75,
+        "true_pose": [
+          0.3338,
+          -0.0023,
+          -0.0
+        ],
+        "action": "brake",
+        "reason": "p5_2:bilateral_tactile_stop",
+        "plan_name": "slow_6",
+        "sees_hidden": false,
+        "whiskers": [
+          true,
+          true
+        ],
+        "top3_safe": []
+      },
+      {
+        "tick": 76,
+        "true_pose": [
+          0.3338,
+          -0.0023,
+          -0.0
+        ],
+        "action": "brake",
+        "reason": "p5_2:bilateral_tactile_stop",
+        "plan_name": "slow_6",
+        "sees_hidden": false,
+        "whiskers": [
+          true,
+          true
+        ],
+        "top3_safe": []
+      },
+      {
+        "tick": 77,
+        "true_pose": [
+          0.3338,
+          -0.0023,
+          -0.0
+        ],
+        "action": "brake",
+        "reason": "p5_2:bilateral_tactile_stop",
+        "plan_name": "slow_6",
+        "sees_hidden": false,
+        "whiskers": [
+          true,
+          true
+        ],
+        "top3_safe": []
+      },
+      {
+        "tick": 78,
+        "true_pose": [
+          0.3338,
+          -0.0023,
+          -0.0
+        ],
+        "action": "brake",
+        "reason": "p5_2:bilateral_tactile_stop",
+        "plan_name": "slow_6",
+        "sees_hidden": false,
+        "whiskers": [
+          true,
+          true
+        ],
+        "top3_safe": []
+      },
+      {
+        "tick": 79,
+        "true_pose": [
+          0.3338,
+          -0.0023,
+          -0.0
+        ],
+        "action": "brake",
+        "reason": "p5_2:bilateral_tactile_stop",
+        "plan_name": "slow_6",
+        "sees_hidden": false,
+        "whiskers": [
+          true,
+          true
+        ],
+        "top3_safe": []
+      },
+      {
+        "tick": 80,
+        "true_pose": [
+          0.3338,
+          -0.0023,
+          -0.0
+        ],
+        "action": "brake",
+        "reason": "p5_2:bilateral_tactile_stop",
+        "plan_name": "slow_6",
+        "sees_hidden": false,
+        "whiskers": [
+          true,
+          true
+        ],
+        "top3_safe": []
+      },
+      {
+        "tick": 81,
+        "true_pose": [
+          0.3338,
+          -0.0023,
+          -0.0
+        ],
+        "action": "brake",
+        "reason": "p5_2:bilateral_tactile_stop",
+        "plan_name": "slow_6",
+        "sees_hidden": false,
+        "whiskers": [
+          true,
+          true
+        ],
+        "top3_safe": []
+      },
+      {
+        "tick": 82,
+        "true_pose": [
+          0.3338,
+          -0.0023,
+          -0.0
+        ],
+        "action": "brake",
+        "reason": "p5_2:bilateral_tactile_stop",
+        "plan_name": "slow_6",
+        "sees_hidden": false,
+        "whiskers": [
+          true,
+          true
+        ],
+        "top3_safe": []
+      },
+      {
+        "tick": 83,
+        "true_pose": [
+          0.3338,
+          -0.0023,
+          -0.0
+        ],
+        "action": "brake",
+        "reason": "p5_2:bilateral_tactile_stop",
+        "plan_name": "slow_6",
+        "sees_hidden": false,
+        "whiskers": [
+          true,
+          true
+        ],
+        "top3_safe": []
+      },
+      {
+        "tick": 84,
+        "true_pose": [
+          0.3338,
+          -0.0023,
+          -0.0
+        ],
+        "action": "brake",
+        "reason": "p5_2:bilateral_tactile_stop",
+        "plan_name": "slow_6",
+        "sees_hidden": false,
+        "whiskers": [
+          true,
+          true
+        ],
+        "top3_safe": []
+      },
+      {
+        "tick": 85,
+        "true_pose": [
+          0.3338,
+          -0.0023,
+          -0.0
+        ],
+        "action": "brake",
+        "reason": "p5_2:bilateral_tactile_stop",
+        "plan_name": "slow_6",
+        "sees_hidden": false,
+        "whiskers": [
+          true,
+          true
+        ],
+        "top3_safe": []
+      },
+      {
+        "tick": 86,
+        "true_pose": [
+          0.3338,
+          -0.0023,
+          -0.0
+        ],
+        "action": "brake",
+        "reason": "p5_2:bilateral_tactile_stop",
+        "plan_name": "slow_6",
+        "sees_hidden": false,
+        "whiskers": [
+          true,
+          true
+        ],
+        "top3_safe": []
+      },
+      {
+        "tick": 87,
+        "true_pose": [
+          0.3338,
+          -0.0023,
+          -0.0
+        ],
+        "action": "brake",
+        "reason": "p5_2:bilateral_tactile_stop",
+        "plan_name": "slow_6",
+        "sees_hidden": false,
+        "whiskers": [
+          true,
+          true
+        ],
+        "top3_safe": []
+      },
+      {
+        "tick": 88,
+        "true_pose": [
+          0.3338,
+          -0.0023,
+          -0.0
+        ],
+        "action": "brake",
+        "reason": "p5_2:bilateral_tactile_stop",
+        "plan_name": "slow_6",
+        "sees_hidden": false,
+        "whiskers": [
+          true,
+          true
+        ],
+        "top3_safe": []
+      },
+      {
+        "tick": 89,
+        "true_pose": [
+          0.3338,
+          -0.0023,
+          -0.0
+        ],
+        "action": "brake",
+        "reason": "p5_2:bilateral_tactile_stop",
+        "plan_name": "slow_6",
+        "sees_hidden": false,
+        "whiskers": [
+          true,
+          true
+        ],
+        "top3_safe": []
+      },
+      {
+        "tick": 90,
+        "true_pose": [
+          0.3338,
+          -0.0023,
+          -0.0
+        ],
+        "action": "brake",
+        "reason": "p5_2:bilateral_tactile_stop",
+        "plan_name": "slow_6",
+        "sees_hidden": false,
+        "whiskers": [
+          true,
+          true
+        ],
+        "top3_safe": []
+      },
+      {
+        "tick": 91,
+        "true_pose": [
+          0.3338,
+          -0.0023,
+          -0.0
+        ],
+        "action": "brake",
+        "reason": "p5_2:bilateral_tactile_stop",
+        "plan_name": "slow_6",
+        "sees_hidden": false,
+        "whiskers": [
+          true,
+          true
+        ],
+        "top3_safe": []
+      },
+      {
+        "tick": 92,
+        "true_pose": [
+          0.3338,
+          -0.0023,
+          -0.0
+        ],
+        "action": "brake",
+        "reason": "p5_2:bilateral_tactile_stop",
+        "plan_name": "slow_6",
+        "sees_hidden": false,
+        "whiskers": [
+          true,
+          true
+        ],
+        "top3_safe": []
+      },
+      {
+        "tick": 93,
+        "true_pose": [
+          0.3338,
+          -0.0023,
+          -0.0
+        ],
+        "action": "brake",
+        "reason": "p5_2:bilateral_tactile_stop",
+        "plan_name": "slow_6",
+        "sees_hidden": false,
+        "whiskers": [
+          true,
+          true
+        ],
+        "top3_safe": []
+      },
+      {
+        "tick": 94,
+        "true_pose": [
+          0.3338,
+          -0.0023,
+          -0.0
+        ],
+        "action": "brake",
+        "reason": "p5_2:bilateral_tactile_stop",
+        "plan_name": "slow_6",
+        "sees_hidden": false,
+        "whiskers": [
+          true,
+          true
+        ],
+        "top3_safe": []
+      },
+      {
+        "tick": 95,
+        "true_pose": [
+          0.3338,
+          -0.0023,
+          -0.0
+        ],
+        "action": "brake",
+        "reason": "p5_2:bilateral_tactile_stop",
+        "plan_name": "slow_6",
+        "sees_hidden": false,
+        "whiskers": [
+          true,
+          true
+        ],
+        "top3_safe": []
+      }
+    ]
+  },
+  "task1_feasibility_sweep": {
+    "64t_right8_fwd28_left8_fwd20": {
+      "ticks": 64,
+      "occluded_hazard": {
+        "x_m": 0.4106152751278486,
+        "y_m": -0.19124903396510026,
+        "yaw_rad": -0.12791490781438544,
+        "speed_m_s": 3.549781884394211e-08,
+        "body_contact": true,
+        "body_contact_events": 1,
+        "final_pose": [
+          0.4106,
+          -0.1912,
+          -0.1279
+        ],
+        "sees_hidden_tick": null
+      },
+      "occluded_clear": {
+        "x_m": 0.4106152751278486,
+        "y_m": -0.19124903396510026,
+        "yaw_rad": -0.12791490781438544,
+        "speed_m_s": 3.549781884394211e-08,
+        "body_contact": true,
+        "body_contact_events": 1,
+        "final_pose": [
+          0.4106,
+          -0.1912,
+          -0.1279
+        ],
+        "sees_hidden_tick": null
+      }
+    },
+    "64t_right10_fwd28_left10_fwd16": {
+      "ticks": 64,
+      "occluded_hazard": {
+        "x_m": 0.6387178786398747,
+        "y_m": -0.2249791001022176,
+        "yaw_rad": -1.301042606982605e-16,
+        "speed_m_s": 0.34984250000352035,
+        "body_contact": false,
+        "body_contact_events": 0,
+        "final_pose": [
+          0.6387,
+          -0.225,
+          -0.0
+        ],
+        "sees_hidden_tick": null
+      },
+      "occluded_clear": {
+        "x_m": 0.6387178786398747,
+        "y_m": -0.2249791001022176,
+        "yaw_rad": -1.301042606982605e-16,
+        "speed_m_s": 0.34984250000352035,
+        "body_contact": false,
+        "body_contact_events": 0,
+        "final_pose": [
+          0.6387,
+          -0.225,
+          -0.0
+        ],
+        "sees_hidden_tick": null
+      }
+    },
+    "64t_right12_fwd28_left12_fwd12": {
+      "ticks": 64,
+      "occluded_hazard": {
+        "x_m": 0.5441389734642412,
+        "y_m": -0.26714739281733335,
+        "yaw_rad": -1.301042606982605e-16,
+        "speed_m_s": 0.34984250000352035,
+        "body_contact": false,
+        "body_contact_events": 0,
+        "final_pose": [
+          0.5441,
+          -0.2671,
+          -0.0
+        ],
+        "sees_hidden_tick": null
+      },
+      "occluded_clear": {
+        "x_m": 0.5441389734642412,
+        "y_m": -0.26714739281733335,
+        "yaw_rad": -1.301042606982605e-16,
+        "speed_m_s": 0.34984250000352035,
+        "body_contact": false,
+        "body_contact_events": 0,
+        "final_pose": [
+          0.5441,
+          -0.2671,
+          -0.0
+        ],
+        "sees_hidden_tick": null
+      }
+    },
+    "80t_right10_fwd30_left10_fwd30": {
+      "ticks": 80,
+      "occluded_hazard": {
+        "x_m": 0.9143147854585538,
+        "y_m": -0.2417412082140083,
+        "yaw_rad": -1.301042606982605e-16,
+        "speed_m_s": 0.34984250000352035,
+        "body_contact": false,
+        "body_contact_events": 0,
+        "final_pose": [
+          0.9143,
+          -0.2417,
+          -0.0
+        ],
+        "sees_hidden_tick": null
+      },
+      "occluded_clear": {
+        "x_m": 0.9143147854585538,
+        "y_m": -0.2417412082140083,
+        "yaw_rad": -1.301042606982605e-16,
+        "speed_m_s": 0.34984250000352035,
+        "body_contact": false,
+        "body_contact_events": 0,
+        "final_pose": [
+          0.9143,
+          -0.2417,
+          -0.0
+        ],
+        "sees_hidden_tick": null
+      }
+    },
+    "80t_right12_fwd32_left12_fwd24": {
+      "ticks": 80,
+      "occluded_hazard": {
+        "x_m": 0.8118077666929264,
+        "y_m": -0.30663147756004017,
+        "yaw_rad": -1.301042606982605e-16,
+        "speed_m_s": 0.34984250000352035,
+        "body_contact": false,
+        "body_contact_events": 0,
+        "final_pose": [
+          0.8118,
+          -0.3066,
+          -0.0
+        ],
+        "sees_hidden_tick": null
+      },
+      "occluded_clear": {
+        "x_m": 0.8118077666929264,
+        "y_m": -0.30663147756004017,
+        "yaw_rad": -1.301042606982605e-16,
+        "speed_m_s": 0.34984250000352035,
+        "body_contact": false,
+        "body_contact_events": 0,
+        "final_pose": [
+          0.8118,
+          -0.3066,
+          -0.0
+        ],
+        "sees_hidden_tick": null
+      }
+    },
+    "96t_right12_fwd32_left12_fwd40": {
+      "ticks": 96,
+      "occluded_hazard": {
+        "x_m": 1.0916817666957397,
+        "y_m": -0.30663147756004017,
+        "yaw_rad": -1.301042606982605e-16,
+        "speed_m_s": 0.34984250000352035,
+        "body_contact": false,
+        "body_contact_events": 0,
+        "final_pose": [
+          1.0917,
+          -0.3066,
+          -0.0
+        ],
+        "sees_hidden_tick": null
+      },
+      "occluded_clear": {
+        "x_m": 1.0916817666957397,
+        "y_m": -0.30663147756004017,
+        "yaw_rad": -1.301042606982605e-16,
+        "speed_m_s": 0.34984250000352035,
+        "body_contact": false,
+        "body_contact_events": 0,
+        "final_pose": [
+          1.0917,
+          -0.3066,
+          -0.0
+        ],
+        "sees_hidden_tick": null
+      }
+    },
+    "80t_peek_left6_fwd8_then_right14_fwd32_left8_fwd12": {
+      "ticks": 80,
+      "occluded_hazard": {
+        "x_m": 0.38165704306424586,
+        "y_m": -0.07894866954904921,
+        "yaw_rad": -0.39973333333929373,
+        "speed_m_s": 0.0,
+        "body_contact": false,
+        "body_contact_events": 0,
+        "final_pose": [
+          0.3817,
+          -0.0789,
+          -0.3997
+        ],
+        "sees_hidden_tick": null
+      },
+      "occluded_clear": {
+        "x_m": 0.38165704306424586,
+        "y_m": -0.07894866954904921,
+        "yaw_rad": -0.39973333333929373,
+        "speed_m_s": 0.0,
+        "body_contact": false,
+        "body_contact_events": 0,
+        "final_pose": [
+          0.3817,
+          -0.0789,
+          -0.3997
+        ],
+        "sees_hidden_tick": null
+      }
+    },
+    "96t_peek_left6_fwd12_right14_fwd36_left10_fwd18": {
+      "ticks": 96,
+      "occluded_hazard": {
+        "x_m": 0.379806808953814,
+        "y_m": -0.02318838153421485,
+        "yaw_rad": -0.39973333333929373,
+        "speed_m_s": 0.0,
+        "body_contact": false,
+        "body_contact_events": 0,
+        "final_pose": [
+          0.3798,
+          -0.0232,
+          -0.3997
+        ],
+        "sees_hidden_tick": null
+      },
+      "occluded_clear": {
+        "x_m": 0.379806808953814,
+        "y_m": -0.02318838153421485,
+        "yaw_rad": -0.39973333333929373,
+        "speed_m_s": 0.0,
+        "body_contact": false,
+        "body_contact_events": 0,
+        "final_pose": [
+          0.3798,
+          -0.0232,
+          -0.3997
+        ],
+        "sees_hidden_tick": null
+      }
+    },
+    "80t_left10_fwd30_right10_fwd30": {
+      "ticks": 80,
+      "occluded_hazard": {
+        "x_m": 0.9143147854585538,
+        "y_m": 0.2417412082140083,
+        "yaw_rad": 1.301042606982605e-16,
+        "speed_m_s": 0.34984250000352035,
+        "body_contact": false,
+        "body_contact_events": 0,
+        "final_pose": [
+          0.9143,
+          0.2417,
+          0.0
+        ],
+        "sees_hidden_tick": 31
+      },
+      "occluded_clear": {
+        "x_m": 0.9143147854585538,
+        "y_m": 0.2417412082140083,
+        "yaw_rad": 1.301042606982605e-16,
+        "speed_m_s": 0.34984250000352035,
+        "body_contact": false,
+        "body_contact_events": 0,
+        "final_pose": [
+          0.9143,
+          0.2417,
+          0.0
+        ],
+        "sees_hidden_tick": null
+      }
+    },
+    "80t_left12_fwd32_right12_fwd24": {
+      "ticks": 80,
+      "occluded_hazard": {
+        "x_m": 0.8118077666929264,
+        "y_m": 0.30663147756004017,
+        "yaw_rad": 1.301042606982605e-16,
+        "speed_m_s": 0.34984250000352035,
+        "body_contact": false,
+        "body_contact_events": 0,
+        "final_pose": [
+          0.8118,
+          0.3066,
+          0.0
+        ],
+        "sees_hidden_tick": null
+      },
+      "occluded_clear": {
+        "x_m": 0.8118077666929264,
+        "y_m": 0.30663147756004017,
+        "yaw_rad": 1.301042606982605e-16,
+        "speed_m_s": 0.34984250000352035,
+        "body_contact": false,
+        "body_contact_events": 0,
+        "final_pose": [
+          0.8118,
+          0.3066,
+          0.0
+        ],
+        "sees_hidden_tick": null
+      }
+    }
+  }
+}

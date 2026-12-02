@@ -1,0 +1,174 @@
+{
+  "mode": "formal_local_cuda",
+  "device": "cuda",
+  "cuda_device_name": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "torch_version": "2.5.1+cu121",
+  "epochs": 45,
+  "seeds": [
+    7,
+    17,
+    27
+  ],
+  "optimizer": {
+    "name": "AdamW",
+    "core_lr": 0.0003,
+    "head_lr": 0.0015,
+    "weight_decay": 0.0001,
+    "batch_size": 128
+  },
+  "checkpoint_selection_rule": "Minimum internal episode-disjoint train-dev loss (validation, calibration, final strictly untouched)",
+  "inputs_sha256": {
+    "runs\\p712-transfer-diagnosis\\train_repair_v2.npz": "58a18b887ed16270a8107d93d85d9ae96fe5bc0ae6a4008da8b1e4a94c528b2b",
+    "D:\\rover\\runs\\p710-gpu\\p710_weights.npz": "615e13970a95036ff38569f34d1a85d6797fc9d01f170c12d09c28118f0a9305"
+  },
+  "checkpoint_path": "runs\\p712-transfer-diagnosis\\repair_train\\p712_weights.npz",
+  "checkpoint_sha256": "edb99e8fe841335bb7bdb5c66cc7d84baf43d8e6dce729c682356e55eafdeabb",
+  "oof_predictions_path": "runs\\p712-transfer-diagnosis\\repair_train\\train_oof_neuro.npz",
+  "parameter_audit": {
+    "total_trainable_params": 142816,
+    "trainable_params": {
+      "theta": {
+        "shape": [
+          316,
+          316
+        ],
+        "numel": 99856,
+        "grad_norm": 0.405281
+      },
+      "tau_logit": {
+        "shape": [
+          316
+        ],
+        "numel": 316,
+        "grad_norm": 0.323294
+      },
+      "enc_w": {
+        "shape": [
+          316,
+          24
+        ],
+        "numel": 7584,
+        "grad_norm": 4.318717
+      },
+      "enc_b": {
+        "shape": [
+          316
+        ],
+        "numel": 316,
+        "grad_norm": 1.804752
+      },
+      "act_emb": {
+        "shape": [
+          5,
+          16
+        ],
+        "numel": 80,
+        "grad_norm": 0.70706
+      },
+      "hr0_w": {
+        "shape": [
+          48,
+          356
+        ],
+        "numel": 17088,
+        "grad_norm": 5.972912
+      },
+      "hr0_b": {
+        "shape": [
+          48
+        ],
+        "numel": 48,
+        "grad_norm": 0.654412
+      },
+      "hr2_w": {
+        "shape": [
+          6,
+          48
+        ],
+        "numel": 288,
+        "grad_norm": 15.073246
+      },
+      "hr2_b": {
+        "shape": [
+          6
+        ],
+        "numel": 6,
+        "grad_norm": 0.554316
+      },
+      "hu0_w": {
+        "shape": [
+          48,
+          356
+        ],
+        "numel": 17088,
+        "grad_norm": 1.437172
+      },
+      "hu0_b": {
+        "shape": [
+          48
+        ],
+        "numel": 48,
+        "grad_norm": 0.139489
+      },
+      "hu2_w": {
+        "shape": [
+          2,
+          48
+        ],
+        "numel": 96,
+        "grad_norm": 3.731506
+      },
+      "hu2_b": {
+        "shape": [
+          2
+        ],
+        "numel": 2,
+        "grad_norm": 0.700503
+      }
+    },
+    "buffers": {
+      "adj": {
+        "shape": [
+          316,
+          316
+        ],
+        "numel": 99856
+      },
+      "sign": {
+        "shape": [
+          316,
+          316
+        ],
+        "numel": 99856
+      }
+    },
+    "raw_nonedge_theta_grad_max": 0.0,
+    "masked_nonedge_theta_grad_max": 0.0,
+    "target_mapping": {
+      "out_r[:, :5]": "continue_risk_bins (48-tick continuation hazards)",
+      "out_r[:, 5]": "protected_body_contact (6+42 tick protected brake contact)",
+      "out_u[:, 0]": "protected_progress_m",
+      "out_u[:, 1]": "signed_info_gain",
+      "future_maneuver_availability": "pending (no multi-step subsequent-branch labels in train.npz)"
+    }
+  },
+  "cv_folds": [],
+  "final_seed_metrics": {
+    "s7": {
+      "best_internal_dev_loss": 0.652,
+      "best_epoch": 20,
+      "epochs": 45
+    },
+    "s17": {
+      "best_internal_dev_loss": 0.738,
+      "best_epoch": 13,
+      "epochs": 45
+    },
+    "s27": {
+      "best_internal_dev_loss": 0.73301,
+      "best_epoch": 12,
+      "epochs": 45
+    }
+  },
+  "elapsed_s": 83.824
+}

@@ -1,0 +1,1127 @@
+{
+  "phase": "Phase D: Spatial Biological Motion & Probabilistic Dynamic Belief",
+  "promotion_decision": "Retain Cond_D_Bio_53 and P711_plus_Cond_D_Bio as experimental configurations; do NOT promote operationally yet; sealed final 871072..871095 untouched. Next justified step: Phase E causal active sensing for occluded hazards.",
+  "task0_task1": {
+    "hashes_ok": true,
+    "stub_parity": {
+      "checked_branches": 16,
+      "mismatches": 0,
+      "exact_parity": true
+    },
+    "confirm_c_excl_882000": {
+      "seed_882000": {
+        "P710_sensor_only": {
+          "goal": true,
+          "col": 0,
+          "x_m": 1.0624
+        },
+        "P711_motion_confirmed": {
+          "goal": false,
+          "col": 0,
+          "x_m": 0.1029
+        },
+        "ProtActionControl_R1": {
+          "goal": false,
+          "col": 1,
+          "x_m": 0.9142
+        },
+        "ConvManeuverMLP": {
+          "goal": false,
+          "col": 1,
+          "x_m": 1.0515
+        },
+        "BioManeuverC": {
+          "goal": true,
+          "col": 0,
+          "x_m": 1.1224
+        },
+        "P711_plus_BioManeuverC": {
+          "goal": false,
+          "col": 0,
+          "x_m": 0.1029
+        }
+      },
+      "excluding_882000": {
+        "P710_sensor_only": {
+          "overall_55_excl_882000": "33/55",
+          "collisions_55": 6,
+          "forklift_11_excl_882000": "5/11",
+          "forklift_col_11": 6
+        },
+        "P711_motion_confirmed": {
+          "overall_55_excl_882000": "34/55",
+          "collisions_55": 5,
+          "forklift_11_excl_882000": "6/11",
+          "forklift_col_11": 5
+        },
+        "ProtActionControl_R1": {
+          "overall_55_excl_882000": "31/55",
+          "collisions_55": 8,
+          "forklift_11_excl_882000": "3/11",
+          "forklift_col_11": 8
+        },
+        "ConvManeuverMLP": {
+          "overall_55_excl_882000": "35/55",
+          "collisions_55": 4,
+          "forklift_11_excl_882000": "7/11",
+          "forklift_col_11": 4
+        },
+        "BioManeuverC": {
+          "overall_55_excl_882000": "34/55",
+          "collisions_55": 5,
+          "forklift_11_excl_882000": "6/11",
+          "forklift_col_11": 5
+        },
+        "P711_plus_BioManeuverC": {
+          "overall_55_excl_882000": "36/55",
+          "collisions_55": 3,
+          "forklift_11_excl_882000": "8/11",
+          "forklift_col_11": 3
+        }
+      }
+    },
+    "p711_plus_biomaneuver_1760": {
+      "episodes": 20,
+      "total_ticks": 1760,
+      "missed_50ms_deadlines": 0,
+      "worst_episode_p95_ms": 21.326,
+      "worst_episode_seed": 74007,
+      "max_latency_ms": 29.0
+    }
+  },
+  "feature_audit": {
+    "train_d": {
+      "split": "train_d",
+      "npz": "runs\\p712-phase-d\\train_d.npz",
+      "sha256": "e5c047a92675e29e6eb83f4b284dc57d4bf5243cc3efd6abaedd7f1c3d5c7d42",
+      "rows": 10104,
+      "x24_parity_verified": true,
+      "elapsed_s": 13.966
+    },
+    "val_d": {
+      "split": "val_d",
+      "npz": "runs\\p712-phase-d\\val_d.npz",
+      "sha256": "2dd9affba66599daad9514b288dfa939cf4887df15c21a878b7d3a5e6f654e77",
+      "rows": 3177,
+      "x24_parity_verified": true,
+      "elapsed_s": 5.329
+    }
+  },
+  "offline_ablation": {
+    "Cond_A_Bio_24": {
+      "valid_disjoint_rows": 3018,
+      "excluded_duplicate_hist_rows": 159,
+      "new_contact_prevalence": 0.2313,
+      "horizon_24s_ap": 0.8128,
+      "horizon_24s_roc": 0.9245,
+      "horizon_24s_brier": 0.1,
+      "horizon_24s_bss": 0.4377,
+      "horizon_03s_protected_ap": 0.6395,
+      "prog_mae_m": 0.0399,
+      "cumulative_risk_monotonic_all": true,
+      "mixed_new_contact_safe_first": "24/26",
+      "mixed_expected_random": 0.683
+    },
+    "Cond_A_Conv_24": {
+      "valid_disjoint_rows": 3018,
+      "excluded_duplicate_hist_rows": 159,
+      "new_contact_prevalence": 0.2313,
+      "horizon_24s_ap": 0.6078,
+      "horizon_24s_roc": 0.798,
+      "horizon_24s_brier": 0.1626,
+      "horizon_24s_bss": 0.0852,
+      "horizon_03s_protected_ap": 0.5021,
+      "prog_mae_m": 0.0551,
+      "cumulative_risk_monotonic_all": true,
+      "mixed_new_contact_safe_first": "23/26",
+      "mixed_expected_random": 0.683
+    },
+    "Cond_B_Bio_37": {
+      "valid_disjoint_rows": 3018,
+      "excluded_duplicate_hist_rows": 0,
+      "new_contact_prevalence": 0.2313,
+      "horizon_24s_ap": 0.79,
+      "horizon_24s_roc": 0.9024,
+      "horizon_24s_brier": 0.1036,
+      "horizon_24s_bss": 0.4172,
+      "horizon_03s_protected_ap": 0.5223,
+      "prog_mae_m": 0.0367,
+      "cumulative_risk_monotonic_all": true,
+      "mixed_new_contact_safe_first": "24/26",
+      "mixed_expected_random": 0.683
+    },
+    "Cond_C_Bio_40": {
+      "valid_disjoint_rows": 3018,
+      "excluded_duplicate_hist_rows": 0,
+      "new_contact_prevalence": 0.2313,
+      "horizon_24s_ap": 0.8485,
+      "horizon_24s_roc": 0.9428,
+      "horizon_24s_brier": 0.0863,
+      "horizon_24s_bss": 0.5149,
+      "horizon_03s_protected_ap": 0.4667,
+      "prog_mae_m": 0.0395,
+      "cumulative_risk_monotonic_all": true,
+      "mixed_new_contact_safe_first": "24/26",
+      "mixed_expected_random": 0.683
+    },
+    "Cond_D_Bio_53": {
+      "valid_disjoint_rows": 3018,
+      "excluded_duplicate_hist_rows": 0,
+      "new_contact_prevalence": 0.2313,
+      "horizon_24s_ap": 0.8213,
+      "horizon_24s_roc": 0.9229,
+      "horizon_24s_brier": 0.0962,
+      "horizon_24s_bss": 0.4591,
+      "horizon_03s_protected_ap": 0.5026,
+      "prog_mae_m": 0.0392,
+      "cumulative_risk_monotonic_all": true,
+      "mixed_new_contact_safe_first": "24/26",
+      "mixed_expected_random": 0.683
+    },
+    "Cond_D_Conv_53": {
+      "valid_disjoint_rows": 3018,
+      "excluded_duplicate_hist_rows": 0,
+      "new_contact_prevalence": 0.2313,
+      "horizon_24s_ap": 0.6714,
+      "horizon_24s_roc": 0.8601,
+      "horizon_24s_brier": 0.1446,
+      "horizon_24s_bss": 0.1867,
+      "horizon_03s_protected_ap": 0.438,
+      "prog_mae_m": 0.0468,
+      "cumulative_risk_monotonic_all": true,
+      "mixed_new_contact_safe_first": "24/26",
+      "mixed_expected_random": 0.683
+    }
+  },
+  "confirm_d": {
+    "P710_sensor_only": {
+      "overall": {
+        "episodes": 64,
+        "goals": 33,
+        "collisions": 13,
+        "stalls": 0,
+        "paired_vs_p710": {
+          "gains": 0,
+          "losses": 0,
+          "ties": 64
+        },
+        "paired_vs_p711": {
+          "gains": 5,
+          "losses": 1,
+          "ties": 58
+        },
+        "paired_vs_cond_a_24": {
+          "gains": 1,
+          "losses": 3,
+          "ties": 60
+        },
+        "mean_action_changes_vs_p710": 0.0
+      },
+      "by_scenario": {
+        "chicane_slalom": {
+          "episodes": 4,
+          "goals": 4,
+          "collisions": 0,
+          "stalls": 0,
+          "mean_x_m": 1.1861,
+          "mean_brake_ticks": 0.0
+        },
+        "corridor_pedestrian": {
+          "episodes": 8,
+          "goals": 0,
+          "collisions": 7,
+          "stalls": 0,
+          "mean_x_m": 0.6941,
+          "mean_brake_ticks": 9.25
+        },
+        "freeze_outage_clear": {
+          "episodes": 4,
+          "goals": 4,
+          "collisions": 0,
+          "stalls": 0,
+          "mean_x_m": 0.8562,
+          "mean_brake_ticks": 0.0
+        },
+        "lab_glass_wall": {
+          "episodes": 6,
+          "goals": 4,
+          "collisions": 0,
+          "stalls": 0,
+          "mean_x_m": 0.4452,
+          "mean_brake_ticks": 31.67
+        },
+        "looming_post": {
+          "episodes": 8,
+          "goals": 7,
+          "collisions": 0,
+          "stalls": 0,
+          "mean_x_m": 0.9362,
+          "mean_brake_ticks": 6.0
+        },
+        "looming_post_64": {
+          "episodes": 8,
+          "goals": 0,
+          "collisions": 0,
+          "stalls": 0,
+          "mean_x_m": 0.7773,
+          "mean_brake_ticks": 0.0
+        },
+        "night_mode": {
+          "episodes": 8,
+          "goals": 8,
+          "collisions": 0,
+          "stalls": 0,
+          "mean_x_m": 1.2092,
+          "mean_brake_ticks": 0.0
+        },
+        "occluded_hazard": {
+          "episodes": 6,
+          "goals": 0,
+          "collisions": 0,
+          "stalls": 0,
+          "mean_x_m": 0.3338,
+          "mean_brake_ticks": 25.0
+        },
+        "warehouse_forklift_cross": {
+          "episodes": 12,
+          "goals": 6,
+          "collisions": 6,
+          "stalls": 0,
+          "mean_x_m": 1.108,
+          "mean_brake_ticks": 1.0
+        }
+      }
+    },
+    "P711_motion_confirmed": {
+      "overall": {
+        "episodes": 64,
+        "goals": 29,
+        "collisions": 11,
+        "stalls": 0,
+        "paired_vs_p710": {
+          "gains": 1,
+          "losses": 5,
+          "ties": 58
+        },
+        "paired_vs_p711": {
+          "gains": 0,
+          "losses": 0,
+          "ties": 64
+        },
+        "paired_vs_cond_a_24": {
+          "gains": 1,
+          "losses": 7,
+          "ties": 56
+        },
+        "mean_action_changes_vs_p710": 22.55
+      },
+      "by_scenario": {
+        "chicane_slalom": {
+          "episodes": 4,
+          "goals": 4,
+          "collisions": 0,
+          "stalls": 0,
+          "mean_x_m": 1.1861,
+          "mean_brake_ticks": 0.0
+        },
+        "corridor_pedestrian": {
+          "episodes": 8,
+          "goals": 0,
+          "collisions": 0,
+          "stalls": 0,
+          "mean_x_m": 0.4008,
+          "mean_brake_ticks": 53.0
+        },
+        "freeze_outage_clear": {
+          "episodes": 4,
+          "goals": 4,
+          "collisions": 0,
+          "stalls": 0,
+          "mean_x_m": 0.8562,
+          "mean_brake_ticks": 0.0
+        },
+        "lab_glass_wall": {
+          "episodes": 6,
+          "goals": 5,
+          "collisions": 0,
+          "stalls": 0,
+          "mean_x_m": 0.4494,
+          "mean_brake_ticks": 32.67
+        },
+        "looming_post": {
+          "episodes": 8,
+          "goals": 7,
+          "collisions": 0,
+          "stalls": 0,
+          "mean_x_m": 0.9362,
+          "mean_brake_ticks": 6.0
+        },
+        "looming_post_64": {
+          "episodes": 8,
+          "goals": 0,
+          "collisions": 0,
+          "stalls": 0,
+          "mean_x_m": 0.7773,
+          "mean_brake_ticks": 0.0
+        },
+        "night_mode": {
+          "episodes": 8,
+          "goals": 8,
+          "collisions": 0,
+          "stalls": 0,
+          "mean_x_m": 1.0707,
+          "mean_brake_ticks": 12.12
+        },
+        "occluded_hazard": {
+          "episodes": 6,
+          "goals": 0,
+          "collisions": 0,
+          "stalls": 0,
+          "mean_x_m": 0.3338,
+          "mean_brake_ticks": 25.0
+        },
+        "warehouse_forklift_cross": {
+          "episodes": 12,
+          "goals": 1,
+          "collisions": 11,
+          "stalls": 0,
+          "mean_x_m": 1.0652,
+          "mean_brake_ticks": 22.5
+        }
+      }
+    },
+    "Cond_A_Bio_24": {
+      "overall": {
+        "episodes": 64,
+        "goals": 35,
+        "collisions": 12,
+        "stalls": 0,
+        "paired_vs_p710": {
+          "gains": 3,
+          "losses": 1,
+          "ties": 60
+        },
+        "paired_vs_p711": {
+          "gains": 7,
+          "losses": 1,
+          "ties": 56
+        },
+        "paired_vs_cond_a_24": {
+          "gains": 0,
+          "losses": 0,
+          "ties": 64
+        },
+        "mean_action_changes_vs_p710": 12.97
+      },
+      "by_scenario": {
+        "chicane_slalom": {
+          "episodes": 4,
+          "goals": 4,
+          "collisions": 0,
+          "stalls": 0,
+          "mean_x_m": 1.1861,
+          "mean_brake_ticks": 0.0
+        },
+        "corridor_pedestrian": {
+          "episodes": 8,
+          "goals": 0,
+          "collisions": 7,
+          "stalls": 0,
+          "mean_x_m": 0.5513,
+          "mean_brake_ticks": 13.25
+        },
+        "freeze_outage_clear": {
+          "episodes": 4,
+          "goals": 4,
+          "collisions": 0,
+          "stalls": 0,
+          "mean_x_m": 0.8562,
+          "mean_brake_ticks": 0.0
+        },
+        "lab_glass_wall": {
+          "episodes": 6,
+          "goals": 5,
+          "collisions": 0,
+          "stalls": 0,
+          "mean_x_m": 0.4463,
+          "mean_brake_ticks": 35.83
+        },
+        "looming_post": {
+          "episodes": 8,
+          "goals": 7,
+          "collisions": 0,
+          "stalls": 0,
+          "mean_x_m": 0.9282,
+          "mean_brake_ticks": 6.0
+        },
+        "looming_post_64": {
+          "episodes": 8,
+          "goals": 0,
+          "collisions": 0,
+          "stalls": 0,
+          "mean_x_m": 0.7666,
+          "mean_brake_ticks": 0.0
+        },
+        "night_mode": {
+          "episodes": 8,
+          "goals": 8,
+          "collisions": 0,
+          "stalls": 0,
+          "mean_x_m": 1.2057,
+          "mean_brake_ticks": 0.0
+        },
+        "occluded_hazard": {
+          "episodes": 6,
+          "goals": 0,
+          "collisions": 0,
+          "stalls": 0,
+          "mean_x_m": 0.3338,
+          "mean_brake_ticks": 25.0
+        },
+        "warehouse_forklift_cross": {
+          "episodes": 12,
+          "goals": 7,
+          "collisions": 5,
+          "stalls": 0,
+          "mean_x_m": 0.986,
+          "mean_brake_ticks": 2.33
+        }
+      }
+    },
+    "Cond_B_Bio_37": {
+      "overall": {
+        "episodes": 64,
+        "goals": 40,
+        "collisions": 12,
+        "stalls": 0,
+        "paired_vs_p710": {
+          "gains": 7,
+          "losses": 0,
+          "ties": 57
+        },
+        "paired_vs_p711": {
+          "gains": 12,
+          "losses": 1,
+          "ties": 51
+        },
+        "paired_vs_cond_a_24": {
+          "gains": 7,
+          "losses": 2,
+          "ties": 55
+        },
+        "mean_action_changes_vs_p710": 20.44
+      },
+      "by_scenario": {
+        "chicane_slalom": {
+          "episodes": 4,
+          "goals": 4,
+          "collisions": 0,
+          "stalls": 0,
+          "mean_x_m": 1.0783,
+          "mean_brake_ticks": 0.0
+        },
+        "corridor_pedestrian": {
+          "episodes": 8,
+          "goals": 0,
+          "collisions": 7,
+          "stalls": 0,
+          "mean_x_m": 0.6531,
+          "mean_brake_ticks": 4.75
+        },
+        "freeze_outage_clear": {
+          "episodes": 4,
+          "goals": 4,
+          "collisions": 0,
+          "stalls": 0,
+          "mean_x_m": 0.8562,
+          "mean_brake_ticks": 0.0
+        },
+        "lab_glass_wall": {
+          "episodes": 6,
+          "goals": 4,
+          "collisions": 0,
+          "stalls": 0,
+          "mean_x_m": 0.4454,
+          "mean_brake_ticks": 32.5
+        },
+        "looming_post": {
+          "episodes": 8,
+          "goals": 8,
+          "collisions": 0,
+          "stalls": 0,
+          "mean_x_m": 1.0907,
+          "mean_brake_ticks": 0.0
+        },
+        "looming_post_64": {
+          "episodes": 8,
+          "goals": 5,
+          "collisions": 0,
+          "stalls": 0,
+          "mean_x_m": 0.8908,
+          "mean_brake_ticks": 0.0
+        },
+        "night_mode": {
+          "episodes": 8,
+          "goals": 8,
+          "collisions": 0,
+          "stalls": 0,
+          "mean_x_m": 1.1955,
+          "mean_brake_ticks": 0.0
+        },
+        "occluded_hazard": {
+          "episodes": 6,
+          "goals": 0,
+          "collisions": 0,
+          "stalls": 0,
+          "mean_x_m": 0.3338,
+          "mean_brake_ticks": 25.0
+        },
+        "warehouse_forklift_cross": {
+          "episodes": 12,
+          "goals": 7,
+          "collisions": 5,
+          "stalls": 0,
+          "mean_x_m": 1.0606,
+          "mean_brake_ticks": 2.67
+        }
+      }
+    },
+    "Cond_C_Bio_40": {
+      "overall": {
+        "episodes": 64,
+        "goals": 35,
+        "collisions": 11,
+        "stalls": 0,
+        "paired_vs_p710": {
+          "gains": 2,
+          "losses": 0,
+          "ties": 62
+        },
+        "paired_vs_p711": {
+          "gains": 7,
+          "losses": 1,
+          "ties": 56
+        },
+        "paired_vs_cond_a_24": {
+          "gains": 2,
+          "losses": 2,
+          "ties": 60
+        },
+        "mean_action_changes_vs_p710": 15.3
+      },
+      "by_scenario": {
+        "chicane_slalom": {
+          "episodes": 4,
+          "goals": 4,
+          "collisions": 0,
+          "stalls": 0,
+          "mean_x_m": 1.1946,
+          "mean_brake_ticks": 0.0
+        },
+        "corridor_pedestrian": {
+          "episodes": 8,
+          "goals": 0,
+          "collisions": 6,
+          "stalls": 0,
+          "mean_x_m": 0.6332,
+          "mean_brake_ticks": 11.12
+        },
+        "freeze_outage_clear": {
+          "episodes": 4,
+          "goals": 4,
+          "collisions": 0,
+          "stalls": 0,
+          "mean_x_m": 0.8562,
+          "mean_brake_ticks": 0.0
+        },
+        "lab_glass_wall": {
+          "episodes": 6,
+          "goals": 4,
+          "collisions": 0,
+          "stalls": 0,
+          "mean_x_m": 0.444,
+          "mean_brake_ticks": 32.83
+        },
+        "looming_post": {
+          "episodes": 8,
+          "goals": 8,
+          "collisions": 0,
+          "stalls": 0,
+          "mean_x_m": 0.9967,
+          "mean_brake_ticks": 0.0
+        },
+        "looming_post_64": {
+          "episodes": 8,
+          "goals": 0,
+          "collisions": 0,
+          "stalls": 0,
+          "mean_x_m": 0.7676,
+          "mean_brake_ticks": 0.0
+        },
+        "night_mode": {
+          "episodes": 8,
+          "goals": 8,
+          "collisions": 0,
+          "stalls": 0,
+          "mean_x_m": 1.154,
+          "mean_brake_ticks": 0.0
+        },
+        "occluded_hazard": {
+          "episodes": 6,
+          "goals": 0,
+          "collisions": 0,
+          "stalls": 0,
+          "mean_x_m": 0.3338,
+          "mean_brake_ticks": 25.0
+        },
+        "warehouse_forklift_cross": {
+          "episodes": 12,
+          "goals": 7,
+          "collisions": 5,
+          "stalls": 0,
+          "mean_x_m": 1.0475,
+          "mean_brake_ticks": 1.0
+        }
+      }
+    },
+    "Cond_D_Bio_53": {
+      "overall": {
+        "episodes": 64,
+        "goals": 40,
+        "collisions": 11,
+        "stalls": 0,
+        "paired_vs_p710": {
+          "gains": 8,
+          "losses": 1,
+          "ties": 55
+        },
+        "paired_vs_p711": {
+          "gains": 11,
+          "losses": 0,
+          "ties": 53
+        },
+        "paired_vs_cond_a_24": {
+          "gains": 6,
+          "losses": 1,
+          "ties": 57
+        },
+        "mean_action_changes_vs_p710": 18.19
+      },
+      "by_scenario": {
+        "chicane_slalom": {
+          "episodes": 4,
+          "goals": 4,
+          "collisions": 0,
+          "stalls": 0,
+          "mean_x_m": 1.1445,
+          "mean_brake_ticks": 0.0
+        },
+        "corridor_pedestrian": {
+          "episodes": 8,
+          "goals": 0,
+          "collisions": 7,
+          "stalls": 0,
+          "mean_x_m": 0.5965,
+          "mean_brake_ticks": 13.62
+        },
+        "freeze_outage_clear": {
+          "episodes": 4,
+          "goals": 4,
+          "collisions": 0,
+          "stalls": 0,
+          "mean_x_m": 0.8562,
+          "mean_brake_ticks": 0.0
+        },
+        "lab_glass_wall": {
+          "episodes": 6,
+          "goals": 6,
+          "collisions": 0,
+          "stalls": 0,
+          "mean_x_m": 0.4631,
+          "mean_brake_ticks": 27.0
+        },
+        "looming_post": {
+          "episodes": 8,
+          "goals": 8,
+          "collisions": 0,
+          "stalls": 0,
+          "mean_x_m": 1.0493,
+          "mean_brake_ticks": 0.0
+        },
+        "looming_post_64": {
+          "episodes": 8,
+          "goals": 2,
+          "collisions": 0,
+          "stalls": 0,
+          "mean_x_m": 0.8118,
+          "mean_brake_ticks": 0.0
+        },
+        "night_mode": {
+          "episodes": 8,
+          "goals": 8,
+          "collisions": 0,
+          "stalls": 0,
+          "mean_x_m": 1.1294,
+          "mean_brake_ticks": 0.0
+        },
+        "occluded_hazard": {
+          "episodes": 6,
+          "goals": 0,
+          "collisions": 0,
+          "stalls": 0,
+          "mean_x_m": 0.3338,
+          "mean_brake_ticks": 25.0
+        },
+        "warehouse_forklift_cross": {
+          "episodes": 12,
+          "goals": 8,
+          "collisions": 4,
+          "stalls": 0,
+          "mean_x_m": 1.0359,
+          "mean_brake_ticks": 1.33
+        }
+      }
+    },
+    "Cond_D_Conv_53": {
+      "overall": {
+        "episodes": 64,
+        "goals": 36,
+        "collisions": 10,
+        "stalls": 0,
+        "paired_vs_p710": {
+          "gains": 5,
+          "losses": 2,
+          "ties": 57
+        },
+        "paired_vs_p711": {
+          "gains": 8,
+          "losses": 1,
+          "ties": 55
+        },
+        "paired_vs_cond_a_24": {
+          "gains": 5,
+          "losses": 4,
+          "ties": 55
+        },
+        "mean_action_changes_vs_p710": 15.72
+      },
+      "by_scenario": {
+        "chicane_slalom": {
+          "episodes": 4,
+          "goals": 4,
+          "collisions": 0,
+          "stalls": 0,
+          "mean_x_m": 1.2135,
+          "mean_brake_ticks": 0.0
+        },
+        "corridor_pedestrian": {
+          "episodes": 8,
+          "goals": 0,
+          "collisions": 5,
+          "stalls": 0,
+          "mean_x_m": 0.5346,
+          "mean_brake_ticks": 9.0
+        },
+        "freeze_outage_clear": {
+          "episodes": 4,
+          "goals": 4,
+          "collisions": 0,
+          "stalls": 0,
+          "mean_x_m": 0.8562,
+          "mean_brake_ticks": 0.0
+        },
+        "lab_glass_wall": {
+          "episodes": 6,
+          "goals": 5,
+          "collisions": 0,
+          "stalls": 0,
+          "mean_x_m": 0.4296,
+          "mean_brake_ticks": 34.17
+        },
+        "looming_post": {
+          "episodes": 8,
+          "goals": 8,
+          "collisions": 0,
+          "stalls": 0,
+          "mean_x_m": 0.9967,
+          "mean_brake_ticks": 0.0
+        },
+        "looming_post_64": {
+          "episodes": 8,
+          "goals": 0,
+          "collisions": 0,
+          "stalls": 0,
+          "mean_x_m": 0.7676,
+          "mean_brake_ticks": 0.0
+        },
+        "night_mode": {
+          "episodes": 8,
+          "goals": 8,
+          "collisions": 0,
+          "stalls": 0,
+          "mean_x_m": 1.1689,
+          "mean_brake_ticks": 0.0
+        },
+        "occluded_hazard": {
+          "episodes": 6,
+          "goals": 0,
+          "collisions": 0,
+          "stalls": 0,
+          "mean_x_m": 0.3338,
+          "mean_brake_ticks": 25.0
+        },
+        "warehouse_forklift_cross": {
+          "episodes": 12,
+          "goals": 7,
+          "collisions": 5,
+          "stalls": 0,
+          "mean_x_m": 0.9899,
+          "mean_brake_ticks": 1.92
+        }
+      }
+    },
+    "P711_plus_Cond_C_Bio": {
+      "overall": {
+        "episodes": 64,
+        "goals": 33,
+        "collisions": 6,
+        "stalls": 0,
+        "paired_vs_p710": {
+          "gains": 3,
+          "losses": 3,
+          "ties": 58
+        },
+        "paired_vs_p711": {
+          "gains": 4,
+          "losses": 0,
+          "ties": 60
+        },
+        "paired_vs_cond_a_24": {
+          "gains": 2,
+          "losses": 4,
+          "ties": 58
+        },
+        "mean_action_changes_vs_p710": 28.22
+      },
+      "by_scenario": {
+        "chicane_slalom": {
+          "episodes": 4,
+          "goals": 4,
+          "collisions": 0,
+          "stalls": 0,
+          "mean_x_m": 1.1946,
+          "mean_brake_ticks": 0.0
+        },
+        "corridor_pedestrian": {
+          "episodes": 8,
+          "goals": 0,
+          "collisions": 0,
+          "stalls": 0,
+          "mean_x_m": 0.3913,
+          "mean_brake_ticks": 52.12
+        },
+        "freeze_outage_clear": {
+          "episodes": 4,
+          "goals": 4,
+          "collisions": 0,
+          "stalls": 0,
+          "mean_x_m": 0.8562,
+          "mean_brake_ticks": 0.0
+        },
+        "lab_glass_wall": {
+          "episodes": 6,
+          "goals": 5,
+          "collisions": 0,
+          "stalls": 0,
+          "mean_x_m": 0.4482,
+          "mean_brake_ticks": 33.83
+        },
+        "looming_post": {
+          "episodes": 8,
+          "goals": 8,
+          "collisions": 0,
+          "stalls": 0,
+          "mean_x_m": 0.9967,
+          "mean_brake_ticks": 0.0
+        },
+        "looming_post_64": {
+          "episodes": 8,
+          "goals": 0,
+          "collisions": 0,
+          "stalls": 0,
+          "mean_x_m": 0.7676,
+          "mean_brake_ticks": 0.0
+        },
+        "night_mode": {
+          "episodes": 8,
+          "goals": 8,
+          "collisions": 0,
+          "stalls": 0,
+          "mean_x_m": 1.0463,
+          "mean_brake_ticks": 12.12
+        },
+        "occluded_hazard": {
+          "episodes": 6,
+          "goals": 0,
+          "collisions": 0,
+          "stalls": 0,
+          "mean_x_m": 0.3338,
+          "mean_brake_ticks": 25.0
+        },
+        "warehouse_forklift_cross": {
+          "episodes": 12,
+          "goals": 4,
+          "collisions": 6,
+          "stalls": 0,
+          "mean_x_m": 0.9265,
+          "mean_brake_ticks": 20.75
+        }
+      }
+    },
+    "P711_plus_Cond_D_Bio": {
+      "overall": {
+        "episodes": 64,
+        "goals": 38,
+        "collisions": 4,
+        "stalls": 0,
+        "paired_vs_p710": {
+          "gains": 7,
+          "losses": 2,
+          "ties": 55
+        },
+        "paired_vs_p711": {
+          "gains": 10,
+          "losses": 1,
+          "ties": 53
+        },
+        "paired_vs_cond_a_24": {
+          "gains": 6,
+          "losses": 3,
+          "ties": 55
+        },
+        "mean_action_changes_vs_p710": 28.81
+      },
+      "by_scenario": {
+        "chicane_slalom": {
+          "episodes": 4,
+          "goals": 4,
+          "collisions": 0,
+          "stalls": 0,
+          "mean_x_m": 1.1445,
+          "mean_brake_ticks": 0.0
+        },
+        "corridor_pedestrian": {
+          "episodes": 8,
+          "goals": 0,
+          "collisions": 0,
+          "stalls": 0,
+          "mean_x_m": 0.4037,
+          "mean_brake_ticks": 51.12
+        },
+        "freeze_outage_clear": {
+          "episodes": 4,
+          "goals": 4,
+          "collisions": 0,
+          "stalls": 0,
+          "mean_x_m": 0.8562,
+          "mean_brake_ticks": 0.0
+        },
+        "lab_glass_wall": {
+          "episodes": 6,
+          "goals": 6,
+          "collisions": 0,
+          "stalls": 0,
+          "mean_x_m": 0.4633,
+          "mean_brake_ticks": 31.5
+        },
+        "looming_post": {
+          "episodes": 8,
+          "goals": 8,
+          "collisions": 0,
+          "stalls": 0,
+          "mean_x_m": 1.0493,
+          "mean_brake_ticks": 0.0
+        },
+        "looming_post_64": {
+          "episodes": 8,
+          "goals": 2,
+          "collisions": 0,
+          "stalls": 0,
+          "mean_x_m": 0.8118,
+          "mean_brake_ticks": 0.0
+        },
+        "night_mode": {
+          "episodes": 8,
+          "goals": 7,
+          "collisions": 0,
+          "stalls": 0,
+          "mean_x_m": 1.0154,
+          "mean_brake_ticks": 11.88
+        },
+        "occluded_hazard": {
+          "episodes": 6,
+          "goals": 0,
+          "collisions": 0,
+          "stalls": 0,
+          "mean_x_m": 0.3338,
+          "mean_brake_ticks": 25.0
+        },
+        "warehouse_forklift_cross": {
+          "episodes": 12,
+          "goals": 7,
+          "collisions": 4,
+          "stalls": 0,
+          "mean_x_m": 0.9585,
+          "mean_brake_ticks": 20.0
+        }
+      }
+    }
+  },
+  "serial_timing_1760": {
+    "Cond_C_Bio_40": {
+      "episodes": 20,
+      "total_ticks": 1760,
+      "missed_50ms_deadlines": 0,
+      "worst_episode_p95_ms": 26.94,
+      "worst_episode_seed": 78009,
+      "max_latency_ms": 29.048
+    },
+    "P711_plus_Cond_C_Bio": {
+      "episodes": 20,
+      "total_ticks": 1760,
+      "missed_50ms_deadlines": 0,
+      "worst_episode_p95_ms": 23.932,
+      "worst_episode_seed": 78008,
+      "max_latency_ms": 30.363
+    },
+    "Cond_D_Bio_53": {
+      "episodes": 20,
+      "total_ticks": 1760,
+      "missed_50ms_deadlines": 0,
+      "worst_episode_p95_ms": 25.948,
+      "worst_episode_seed": 75000,
+      "max_latency_ms": 28.793
+    },
+    "P711_plus_Cond_D_Bio": {
+      "episodes": 20,
+      "total_ticks": 1760,
+      "missed_50ms_deadlines": 0,
+      "worst_episode_p95_ms": 26.787,
+      "worst_episode_seed": 75000,
+      "max_latency_ms": 30.392
+    }
+  },
+  "artifact_sha256": {
+    "VIGIL_NEURO_FINAL/t4_t5_vision.py": "9ae4495ee591dbad6caf84efcf1c78075ecdc20da61d54c1d372194cda8988e0",
+    "VIGIL_NEURO_FINAL/p712_phase_d_task0_task1.py": "1eebf908d1d6a6eff9f53a641c117febb838a608ff60a325a7199e989f48f4c4",
+    "VIGIL_NEURO_FINAL/p712_phase_d_belief.py": "10e37bf53c412490e8dbe5e38c613aa4eeb760c0df57fc0ef54b8f92dc51f6a3",
+    "VIGIL_NEURO_FINAL/p712_phase_d_train.py": "7e61f26f5452e198f74475c4332bc0e159815333668bf6d48a488777154d2f59",
+    "VIGIL_NEURO_FINAL/p712_phase_d_eval.py": "c501bff8772e16409d81bdbe8e99e22282cec3d51ea9d065542f1a7dbba3c76a",
+    "VIGIL_NEURO_FINAL/test_p712_phase_d.py": "cc47a8a38d96bf9c10bb0019502c03d85e40860f83318ac553c1f3e23997ab1f",
+    "runs/p712-phase-d/train_d.npz": "e5c047a92675e29e6eb83f4b284dc57d4bf5243cc3efd6abaedd7f1c3d5c7d42",
+    "runs/p712-phase-d/val_d.npz": "2dd9affba66599daad9514b288dfa939cf4887df15c21a878b7d3a5e6f654e77",
+    "runs/p712-phase-d/weights_cond_B.npz": "96316fdea5a9b10b770690a8e89c34f7a54827d5bccbf62748620b170dc0da79",
+    "runs/p712-phase-d/weights_cond_C.npz": "29c6a51ee79ee12999b9fc18b14b5315cfa134b40a528d9c859ff1e116416c9c",
+    "runs/p712-phase-d/weights_cond_D.npz": "c06c0aaf496ced77035fb9a02c8a78734f0fc44f0ab68334facecc069c5e9672"
+  }
+}

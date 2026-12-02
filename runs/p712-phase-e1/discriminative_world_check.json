@@ -1,0 +1,12 @@
+{
+  "checked_pairs": 3,
+  "max_pixel_diff": 0,
+  "max_scalar_diff": 0.0,
+  "strict_indistinguishable": true,
+  "blind_bypass_results": {
+    "blind_right_pass": 3,
+    "blind_left_pass": 3,
+    "total": 6
+  },
+  "blind_max_pass_rate": 0.5
+}

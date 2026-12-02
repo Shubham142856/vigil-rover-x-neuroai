@@ -1,0 +1,130 @@
+[
+  {
+    "scenario": "ambiguous_flank_gate",
+    "backend": "gate",
+    "variant": "left_open_right_blocked",
+    "hidden_side": -1,
+    "horizon": 200,
+    "seed": 895100
+  },
+  {
+    "scenario": "ambiguous_flank_gate",
+    "backend": "gate",
+    "variant": "right_open_left_blocked",
+    "hidden_side": 1,
+    "horizon": 200,
+    "seed": 895110
+  },
+  {
+    "scenario": "ambiguous_flank_gate",
+    "backend": "gate",
+    "variant": "left_open_right_blocked",
+    "hidden_side": -1,
+    "horizon": 200,
+    "seed": 895101
+  },
+  {
+    "scenario": "ambiguous_flank_gate",
+    "backend": "gate",
+    "variant": "right_open_left_blocked",
+    "hidden_side": 1,
+    "horizon": 200,
+    "seed": 895111
+  },
+  {
+    "scenario": "ambiguous_flank_gate",
+    "backend": "gate",
+    "variant": "left_open_right_blocked",
+    "hidden_side": -1,
+    "horizon": 200,
+    "seed": 895102
+  },
+  {
+    "scenario": "ambiguous_flank_gate",
+    "backend": "gate",
+    "variant": "right_open_left_blocked",
+    "hidden_side": 1,
+    "horizon": 200,
+    "seed": 895112
+  },
+  {
+    "scenario": "ambiguous_flank_gate",
+    "backend": "gate",
+    "variant": "left_open_right_blocked",
+    "hidden_side": -1,
+    "horizon": 200,
+    "seed": 895103
+  },
+  {
+    "scenario": "ambiguous_flank_gate",
+    "backend": "gate",
+    "variant": "right_open_left_blocked",
+    "hidden_side": 1,
+    "horizon": 200,
+    "seed": 895113
+  },
+  {
+    "scenario": "ambiguous_flank_gate",
+    "backend": "gate",
+    "variant": "left_open_right_blocked",
+    "hidden_side": -1,
+    "horizon": 200,
+    "seed": 895104
+  },
+  {
+    "scenario": "ambiguous_flank_gate",
+    "backend": "gate",
+    "variant": "right_open_left_blocked",
+    "hidden_side": 1,
+    "horizon": 200,
+    "seed": 895114
+  },
+  {
+    "scenario": "ambiguous_flank_gate",
+    "backend": "gate",
+    "variant": "left_open_right_blocked",
+    "hidden_side": -1,
+    "horizon": 200,
+    "seed": 895105
+  },
+  {
+    "scenario": "ambiguous_flank_gate",
+    "backend": "gate",
+    "variant": "right_open_left_blocked",
+    "hidden_side": 1,
+    "horizon": 200,
+    "seed": 895115
+  },
+  {
+    "scenario": "ambiguous_flank_gate",
+    "backend": "gate",
+    "variant": "left_open_right_blocked",
+    "hidden_side": -1,
+    "horizon": 200,
+    "seed": 895106
+  },
+  {
+    "scenario": "ambiguous_flank_gate",
+    "backend": "gate",
+    "variant": "right_open_left_blocked",
+    "hidden_side": 1,
+    "horizon": 200,
+    "seed": 895116
+  },
+  {
+    "scenario": "ambiguous_flank_gate",
+    "backend": "gate",
+    "variant": "left_open_right_blocked",
+    "hidden_side": -1,
+    "horizon": 200,
+    "seed": 895107
+  },
+  {
+    "scenario": "ambiguous_flank_gate",
+    "backend": "gate",
+    "variant": "right_open_left_blocked",
+    "hidden_side": 1,
+    "horizon": 200,
+    "seed": 895117
+  }
+]

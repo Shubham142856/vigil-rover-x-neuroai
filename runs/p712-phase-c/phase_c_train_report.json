@@ -1,0 +1,85 @@
+{
+  "device": "cuda",
+  "epochs": 45,
+  "weights": "runs\\p712-phase-c\\phase_c_weights.npz",
+  "weights_sha256": "c5cc37db5dedd28af51f46a6f398e2e779b3ee7614794598abb5333ade8c4bd5",
+  "prot_control_weights": "runs\\p712-phase-c\\phase_c_protected_control_weights.npz",
+  "prot_control_weights_sha256": "bf4fb5111fd69a49c11e177ed2f94d8ef4536604a88fb868bbe65120e86f65b1",
+  "train_rows": 10104,
+  "val_rows": 3177,
+  "train_logs": {
+    "bio_maneuver_c": [
+      {
+        "seed": 7,
+        "train_loss": 0.08246
+      },
+      {
+        "seed": 17,
+        "train_loss": 0.08758
+      },
+      {
+        "seed": 27,
+        "train_loss": 0.08503
+      }
+    ],
+    "conv_maneuver_mlp": [
+      {
+        "seed": 7,
+        "train_loss": 0.11454
+      },
+      {
+        "seed": 17,
+        "train_loss": 0.11414
+      },
+      {
+        "seed": 27,
+        "train_loss": 0.10144
+      }
+    ],
+    "prot_action_control": [
+      {
+        "seed": 7,
+        "train_loss": 0.23002
+      },
+      {
+        "seed": 17,
+        "train_loss": 0.22078
+      },
+      {
+        "seed": 27,
+        "train_loss": 0.19263
+      }
+    ]
+  },
+  "val_metrics": {
+    "BioManeuverC": {
+      "valid_disjoint_rows": 3018,
+      "excluded_duplicate_hist_rows": 159,
+      "new_contact_prevalence": 0.2313,
+      "horizon_24s_ap": 0.8128,
+      "horizon_24s_roc": 0.9245,
+      "horizon_24s_brier": 0.1,
+      "horizon_24s_bss": 0.4377,
+      "horizon_03s_protected_ap": 0.6395,
+      "prog_mae_m": 0.0399,
+      "cumulative_risk_monotonic_all": true,
+      "mixed_new_contact_safe_first": "24/26",
+      "mixed_expected_random": 0.683
+    },
+    "ConvManeuverMLP": {
+      "valid_disjoint_rows": 3018,
+      "excluded_duplicate_hist_rows": 159,
+      "new_contact_prevalence": 0.2313,
+      "horizon_24s_ap": 0.6078,
+      "horizon_24s_roc": 0.798,
+      "horizon_24s_brier": 0.1626,
+      "horizon_24s_bss": 0.0852,
+      "horizon_03s_protected_ap": 0.5021,
+      "prog_mae_m": 0.0551,
+      "cumulative_risk_monotonic_all": true,
+      "mixed_new_contact_safe_first": "23/26",
+      "mixed_expected_random": 0.683
+    }
+  },
+  "elapsed_s": 365.383
+}

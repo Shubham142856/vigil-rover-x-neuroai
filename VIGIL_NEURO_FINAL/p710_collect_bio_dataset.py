@@ -28,7 +28,7 @@ from spatial_belief_v2 import FactorizedSpatialBelief
 from t4_t5_vision import DualPathwayT4T5Vision
 
 
-def _collect_episode(task: Tuple[str, int, str, int]) -> Tuple[List[np.ndarray], List[int], List[np.ndarray], List[float], List[float], List[float]]:
+def _collect_episode(task: Tuple[str, int, str, int], *, branch_observer=None, decision_steps=None) -> Tuple[List[np.ndarray], List[int], List[np.ndarray], List[float], List[float], List[float]]:
     scenario, seed, env_mode, max_steps = task
     bel1 = SectorBelief(max_age_s=0.45)
     bel2 = FactorizedSpatialBelief(max_age_s=0.60)
@@ -46,7 +46,10 @@ def _collect_episode(task: Tuple[str, int, str, int]) -> Tuple[List[np.ndarray],
     ipm_out = {"obstacle_detected": False, "estimated_clearance_m": 4.0, "ipm_reliable": False}
 
     Xs, acts, y_haz, y_prot, y_prog, y_du = [], [], [], [], [], []
-    ctx = build_p69_world(scenario, seed) if scenario == "blind_alcove_emergence" else build_scenario(scenario, seed, env_mode=env_mode)
+    if env_mode == "p69" or scenario == "blind_alcove_emergence":
+        ctx = build_p69_world(scenario, seed)
+    else:
+        ctx = build_scenario(scenario, seed, env_mode=env_mode)
     with ctx as sim:
         obs = sim.observe()
         for step in range(max_steps):
@@ -77,7 +80,9 @@ def _collect_episode(task: Tuple[str, int, str, int]) -> Tuple[List[np.ndarray],
             hist.append(f_v3)
             occ.update(obs, prev_action, s2, rep, compute_metrics=False)
 
-            if step >= 8 and step % 2 == 0 and rep.camera_healthy:
+            sample = (step >= 8 and step % 2 == 0 and rep.camera_healthy
+                      if decision_steps is None else step in decision_steps)
+            if sample:
                 seq = np.zeros((24, 24), dtype=np.float32)
                 recent = hist[-24:]
                 seq[-len(recent):] = np.stack(recent)
@@ -118,6 +123,8 @@ def _collect_episode(task: Tuple[str, int, str, int]) -> Tuple[List[np.ndarray],
                     y_prot.append(prot)
                     y_prog.append(prog)
                     y_du.append(du)
+                if branch_observer is not None:
+                    branch_observer(step, sim, bel2)
 
             action, _ = pl.step(obs, occ, s2, rep, vis_out, prev_action=prev_action, ipm_out=ipm_out)
             prev_action = action
@@ -125,8 +132,7 @@ def _collect_episode(task: Tuple[str, int, str, int]) -> Tuple[List[np.ndarray],
     return Xs, acts, y_haz, y_prot, y_prog, y_du
 
 
-def build_training_dataset(out_dir: Path, weights_in: Path, workers: int = 4) -> dict:
-    out_dir.mkdir(parents=True, exist_ok=True)
+def episode_tasks():
     # Strictly NON-chicane scenarios & disjoint training seeds (< 72000)
     tasks = []
     seed = 70000
@@ -143,6 +149,12 @@ def build_training_dataset(out_dir: Path, weights_in: Path, workers: int = 4) ->
     for k in range(16):
         tasks.append(("blind_alcove_emergence", 71000 + k, "untouched", 64))
 
+    return tasks
+
+
+def build_training_dataset(out_dir: Path, weights_in: Path, workers: int = 4) -> dict:
+    out_dir.mkdir(parents=True, exist_ok=True)
+    tasks = episode_tasks()
     with ProcessPoolExecutor(max_workers=workers) as ex:
         parts = list(ex.map(_collect_episode, tasks))
 

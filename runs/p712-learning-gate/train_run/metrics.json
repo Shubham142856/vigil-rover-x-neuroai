@@ -1,0 +1,225 @@
+{
+  "mode": "formal_local_cuda",
+  "device": "cuda",
+  "cuda_device_name": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "torch_version": "2.5.1+cu121",
+  "epochs": 45,
+  "seeds": [
+    7,
+    17,
+    27
+  ],
+  "optimizer": {
+    "name": "AdamW",
+    "core_lr": 0.0003,
+    "head_lr": 0.0015,
+    "weight_decay": 0.0001,
+    "batch_size": 128
+  },
+  "checkpoint_selection_rule": "Minimum internal episode-disjoint train-dev loss (validation, calibration, final strictly untouched)",
+  "inputs_sha256": {
+    "runs\\p712-fallback\\train.npz": "00f603dd189aa701b03119790d02a6a8f876e17eb71555ca32665f0638d8209a",
+    "runs\\p710-gpu\\p710_weights.npz": "615e13970a95036ff38569f34d1a85d6797fc9d01f170c12d09c28118f0a9305"
+  },
+  "checkpoint_path": "runs\\p712-learning-gate\\train_run\\p712_weights.npz",
+  "checkpoint_sha256": "3af451989c6e7bfc7e517d7fe3d9e471cd040d62cda15af4783128a2e6bfdb50",
+  "oof_predictions_path": "runs\\p712-learning-gate\\train_run\\train_oof_neuro.npz",
+  "parameter_audit": {
+    "total_trainable_params": 142816,
+    "trainable_params": {
+      "theta": {
+        "shape": [
+          316,
+          316
+        ],
+        "numel": 99856,
+        "grad_norm": 0.382273
+      },
+      "tau_logit": {
+        "shape": [
+          316
+        ],
+        "numel": 316,
+        "grad_norm": 0.271217
+      },
+      "enc_w": {
+        "shape": [
+          316,
+          24
+        ],
+        "numel": 7584,
+        "grad_norm": 4.580396
+      },
+      "enc_b": {
+        "shape": [
+          316
+        ],
+        "numel": 316,
+        "grad_norm": 1.461308
+      },
+      "act_emb": {
+        "shape": [
+          5,
+          16
+        ],
+        "numel": 80,
+        "grad_norm": 0.722049
+      },
+      "hr0_w": {
+        "shape": [
+          48,
+          356
+        ],
+        "numel": 17088,
+        "grad_norm": 7.728036
+      },
+      "hr0_b": {
+        "shape": [
+          48
+        ],
+        "numel": 48,
+        "grad_norm": 0.758782
+      },
+      "hr2_w": {
+        "shape": [
+          6,
+          48
+        ],
+        "numel": 288,
+        "grad_norm": 21.287237
+      },
+      "hr2_b": {
+        "shape": [
+          6
+        ],
+        "numel": 6,
+        "grad_norm": 0.61235
+      },
+      "hu0_w": {
+        "shape": [
+          48,
+          356
+        ],
+        "numel": 17088,
+        "grad_norm": 1.340403
+      },
+      "hu0_b": {
+        "shape": [
+          48
+        ],
+        "numel": 48,
+        "grad_norm": 0.13381
+      },
+      "hu2_w": {
+        "shape": [
+          2,
+          48
+        ],
+        "numel": 96,
+        "grad_norm": 4.415739
+      },
+      "hu2_b": {
+        "shape": [
+          2
+        ],
+        "numel": 2,
+        "grad_norm": 1.19858
+      }
+    },
+    "buffers": {
+      "adj": {
+        "shape": [
+          316,
+          316
+        ],
+        "numel": 99856
+      },
+      "sign": {
+        "shape": [
+          316,
+          316
+        ],
+        "numel": 99856
+      }
+    },
+    "raw_nonedge_theta_grad_max": 0.0,
+    "masked_nonedge_theta_grad_max": 0.0,
+    "target_mapping": {
+      "out_r[:, :5]": "continue_risk_bins (48-tick continuation hazards)",
+      "out_r[:, 5]": "protected_body_contact (6+42 tick protected brake contact)",
+      "out_u[:, 0]": "protected_progress_m",
+      "out_u[:, 1]": "signed_info_gain",
+      "future_maneuver_availability": "pending (no multi-step subsequent-branch labels in train.npz)"
+    }
+  },
+  "cv_folds": [
+    {
+      "fold": 0,
+      "n_val": 350,
+      "pos_val": 37,
+      "last_seed_info": {
+        "best_internal_dev_loss": 0.49109,
+        "best_epoch": 23,
+        "epochs": 45
+      }
+    },
+    {
+      "fold": 1,
+      "n_val": 350,
+      "pos_val": 28,
+      "last_seed_info": {
+        "best_internal_dev_loss": 0.21983,
+        "best_epoch": 41,
+        "epochs": 45
+      }
+    },
+    {
+      "fold": 2,
+      "n_val": 350,
+      "pos_val": 24,
+      "last_seed_info": {
+        "best_internal_dev_loss": 0.19736,
+        "best_epoch": 41,
+        "epochs": 45
+      }
+    },
+    {
+      "fold": 3,
+      "n_val": 315,
+      "pos_val": 23,
+      "last_seed_info": {
+        "best_internal_dev_loss": 0.23895,
+        "best_epoch": 24,
+        "epochs": 45
+      }
+    },
+    {
+      "fold": 4,
+      "n_val": 315,
+      "pos_val": 20,
+      "last_seed_info": {
+        "best_internal_dev_loss": 0.35595,
+        "best_epoch": 6,
+        "epochs": 45
+      }
+    }
+  ],
+  "final_seed_metrics": {
+    "s7": {
+      "best_internal_dev_loss": 0.60099,
+      "best_epoch": 5,
+      "epochs": 45
+    },
+    "s17": {
+      "best_internal_dev_loss": 0.36328,
+      "best_epoch": 9,
+      "epochs": 45
+    },
+    "s27": {
+      "best_internal_dev_loss": 0.41047,
+      "best_epoch": 8,
+      "epochs": 45
+    }
+  },
+  "elapsed_s": 281.514
+}

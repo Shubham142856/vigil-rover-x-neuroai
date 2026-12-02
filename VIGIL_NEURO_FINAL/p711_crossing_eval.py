@@ -103,13 +103,20 @@ if __name__ == "__main__":
     parser.add_argument("--workers", type=int, default=os.cpu_count() or 1)
     parser.add_argument("--fresh-check", action="store_true",
                         help="Compare a new confirmed-controller timing run with saved paired trajectories")
+    parser.add_argument("--timing-output-dir", type=Path,
+                        help="Write serial deadline reports here and read references from runs/p711-safety")
     args = parser.parse_args()
+    if args.timing_output_dir and args.panel != "deadlines":
+        parser.error("--timing-output-dir requires the deadlines panel")
+    timing_dir = args.timing_output_dir or ROOT
+    if args.panel == "deadlines":
+        timing_dir.mkdir(parents=True, exist_ok=True)
     if args.workers < 1:
         parser.error("--workers must be positive")
     if args.fresh_check:
         if args.panel != "deadlines" or args.mode != "confirmed":
             parser.error("--fresh-check requires deadlines --mode confirmed")
-        output = ROOT / "MotionConfirmedPlanner-cache-check.json"
+        output = timing_dir / "MotionConfirmedPlanner-cache-check.json"
         measure_deadlines(MotionConfirmedPlanner, output)
         rows = json.loads(output.read_text())
         refs = {}
@@ -129,6 +136,7 @@ if __name__ == "__main__":
     if args.panel == "deadlines":
         if args.mode == "all":
             parser.error("Select one controller for a serial timing run")
-        measure_deadlines(modes[args.mode])
+        planner = modes[args.mode]
+        measure_deadlines(planner, timing_dir / f"{planner.__name__}-deadlines.json")
     else:
         run(args.panel, list(modes.values()) if args.mode == "all" else [modes[args.mode]], args.workers)

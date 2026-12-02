@@ -1,0 +1,34 @@
+{
+  "E1_Context_Gated_VOI": {
+    "episodes": 20,
+    "total_ticks": 1760,
+    "missed_50ms_deadlines": 0,
+    "worst_episode_p95_ms": 24.854,
+    "worst_episode_seed": 893010,
+    "max_latency_ms": 39.888
+  },
+  "E1_Context_Gated_Learned": {
+    "episodes": 20,
+    "total_ticks": 1760,
+    "missed_50ms_deadlines": 1,
+    "worst_episode_p95_ms": 25.775,
+    "worst_episode_seed": 893010,
+    "max_latency_ms": 58.461
+  },
+  "E1_Context_Gated_Protected": {
+    "episodes": 20,
+    "total_ticks": 1760,
+    "missed_50ms_deadlines": 0,
+    "worst_episode_p95_ms": 25.233,
+    "worst_episode_seed": 893010,
+    "max_latency_ms": 40.785
+  },
+  "deadline_0ms_fallback_check": {
+    "seed": 893000,
+    "scenario": "recoverable_blindspot_obs",
+    "body_collisions": 0,
+    "x_m": 0.3274,
+    "p95_latency_ms": 13.364,
+    "completed_cleanly": true
+  }
+}

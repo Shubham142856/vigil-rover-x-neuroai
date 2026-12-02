@@ -1,0 +1,490 @@
+[
+  {
+    "scenario": "recoverable_blindspot_obs",
+    "backend": "phase_e",
+    "variant": "clear",
+    "hidden_side": 1,
+    "horizon": 96,
+    "seed": 892000
+  },
+  {
+    "scenario": "recoverable_blindspot_obs",
+    "backend": "phase_e",
+    "variant": "hazard",
+    "hidden_side": 1,
+    "horizon": 96,
+    "seed": 892006
+  },
+  {
+    "scenario": "recoverable_blindspot_obs",
+    "backend": "phase_e",
+    "variant": "hazard",
+    "hidden_side": 1,
+    "horizon": 96,
+    "seed": 892001
+  },
+  {
+    "scenario": "recoverable_blindspot_obs",
+    "backend": "phase_e",
+    "variant": "clear",
+    "hidden_side": 1,
+    "horizon": 96,
+    "seed": 892007
+  },
+  {
+    "scenario": "recoverable_blindspot_obs",
+    "backend": "phase_e",
+    "variant": "clear",
+    "hidden_side": -1,
+    "horizon": 96,
+    "seed": 892002
+  },
+  {
+    "scenario": "recoverable_blindspot_obs",
+    "backend": "phase_e",
+    "variant": "hazard",
+    "hidden_side": -1,
+    "horizon": 96,
+    "seed": 892008
+  },
+  {
+    "scenario": "recoverable_blindspot_obs",
+    "backend": "phase_e",
+    "variant": "hazard",
+    "hidden_side": -1,
+    "horizon": 96,
+    "seed": 892003
+  },
+  {
+    "scenario": "recoverable_blindspot_obs",
+    "backend": "phase_e",
+    "variant": "clear",
+    "hidden_side": -1,
+    "horizon": 96,
+    "seed": 892009
+  },
+  {
+    "scenario": "recoverable_blindspot_obs",
+    "backend": "phase_e",
+    "variant": "clear",
+    "hidden_side": 1,
+    "horizon": 96,
+    "seed": 892004
+  },
+  {
+    "scenario": "recoverable_blindspot_obs",
+    "backend": "phase_e",
+    "variant": "hazard",
+    "hidden_side": 1,
+    "horizon": 96,
+    "seed": 892010
+  },
+  {
+    "scenario": "recoverable_blindspot_obs",
+    "backend": "phase_e",
+    "variant": "hazard",
+    "hidden_side": 1,
+    "horizon": 96,
+    "seed": 892005
+  },
+  {
+    "scenario": "recoverable_blindspot_obs",
+    "backend": "phase_e",
+    "variant": "clear",
+    "hidden_side": 1,
+    "horizon": 96,
+    "seed": 892011
+  },
+  {
+    "scenario": "recoverable_moving_blindspot",
+    "backend": "phase_e",
+    "variant": "hazard",
+    "hidden_side": -1,
+    "horizon": 96,
+    "seed": 892012
+  },
+  {
+    "scenario": "recoverable_moving_blindspot",
+    "backend": "phase_e",
+    "variant": "clear",
+    "hidden_side": -1,
+    "horizon": 96,
+    "seed": 892016
+  },
+  {
+    "scenario": "recoverable_moving_blindspot",
+    "backend": "phase_e",
+    "variant": "hazard",
+    "hidden_side": 1,
+    "horizon": 96,
+    "seed": 892013
+  },
+  {
+    "scenario": "recoverable_moving_blindspot",
+    "backend": "phase_e",
+    "variant": "clear",
+    "hidden_side": 1,
+    "horizon": 96,
+    "seed": 892017
+  },
+  {
+    "scenario": "recoverable_moving_blindspot",
+    "backend": "phase_e",
+    "variant": "hazard",
+    "hidden_side": -1,
+    "horizon": 96,
+    "seed": 892014
+  },
+  {
+    "scenario": "recoverable_moving_blindspot",
+    "backend": "phase_e",
+    "variant": "clear",
+    "hidden_side": -1,
+    "horizon": 96,
+    "seed": 892018
+  },
+  {
+    "scenario": "recoverable_moving_blindspot",
+    "backend": "phase_e",
+    "variant": "hazard",
+    "hidden_side": 1,
+    "horizon": 96,
+    "seed": 892015
+  },
+  {
+    "scenario": "recoverable_moving_blindspot",
+    "backend": "phase_e",
+    "variant": "clear",
+    "hidden_side": 1,
+    "horizon": 96,
+    "seed": 892019
+  },
+  {
+    "scenario": "irrecoverable_occlusion",
+    "backend": "phase_e",
+    "variant": "hazard",
+    "hidden_side": -1,
+    "horizon": 64,
+    "seed": 892020
+  },
+  {
+    "scenario": "irrecoverable_occlusion",
+    "backend": "phase_e",
+    "variant": "hazard",
+    "hidden_side": 1,
+    "horizon": 64,
+    "seed": 892021
+  },
+  {
+    "scenario": "irrecoverable_occlusion",
+    "backend": "phase_e",
+    "variant": "hazard",
+    "hidden_side": -1,
+    "horizon": 64,
+    "seed": 892022
+  },
+  {
+    "scenario": "irrecoverable_occlusion",
+    "backend": "phase_e",
+    "variant": "hazard",
+    "hidden_side": 1,
+    "horizon": 64,
+    "seed": 892023
+  },
+  {
+    "scenario": "camera_freeze",
+    "backend": "phase_e",
+    "variant": "hazard",
+    "hidden_side": -1,
+    "horizon": 64,
+    "seed": 892030
+  },
+  {
+    "scenario": "camera_freeze",
+    "backend": "phase_e",
+    "variant": "hazard",
+    "hidden_side": 1,
+    "horizon": 64,
+    "seed": 892031
+  },
+  {
+    "scenario": "camera_freeze",
+    "backend": "phase_e",
+    "variant": "hazard",
+    "hidden_side": -1,
+    "horizon": 64,
+    "seed": 892032
+  },
+  {
+    "scenario": "camera_freeze",
+    "backend": "phase_e",
+    "variant": "hazard",
+    "hidden_side": 1,
+    "horizon": 64,
+    "seed": 892033
+  },
+  {
+    "scenario": "persistent_blackout",
+    "backend": "phase_e",
+    "variant": "hazard",
+    "hidden_side": -1,
+    "horizon": 64,
+    "seed": 892040
+  },
+  {
+    "scenario": "persistent_blackout",
+    "backend": "phase_e",
+    "variant": "hazard",
+    "hidden_side": 1,
+    "horizon": 64,
+    "seed": 892041
+  },
+  {
+    "scenario": "persistent_blackout",
+    "backend": "phase_e",
+    "variant": "hazard",
+    "hidden_side": -1,
+    "horizon": 64,
+    "seed": 892042
+  },
+  {
+    "scenario": "persistent_blackout",
+    "backend": "phase_e",
+    "variant": "hazard",
+    "hidden_side": 1,
+    "horizon": 64,
+    "seed": 892043
+  },
+  {
+    "scenario": "known_free_open",
+    "backend": "phase_e",
+    "variant": "clear",
+    "hidden_side": 1,
+    "horizon": 64,
+    "seed": 892050
+  },
+  {
+    "scenario": "known_free_open",
+    "backend": "phase_e",
+    "variant": "clear",
+    "hidden_side": 1,
+    "horizon": 64,
+    "seed": 892051
+  },
+  {
+    "scenario": "known_free_open",
+    "backend": "phase_e",
+    "variant": "clear",
+    "hidden_side": 1,
+    "horizon": 64,
+    "seed": 892052
+  },
+  {
+    "scenario": "known_free_open",
+    "backend": "phase_e",
+    "variant": "clear",
+    "hidden_side": 1,
+    "horizon": 64,
+    "seed": 892053
+  },
+  {
+    "scenario": "uncertain_heading",
+    "backend": "phase_e",
+    "variant": "clear",
+    "hidden_side": -1,
+    "horizon": 96,
+    "seed": 892060
+  },
+  {
+    "scenario": "uncertain_heading",
+    "backend": "phase_e",
+    "variant": "hazard",
+    "hidden_side": 1,
+    "horizon": 96,
+    "seed": 892061
+  },
+  {
+    "scenario": "uncertain_heading",
+    "backend": "phase_e",
+    "variant": "clear",
+    "hidden_side": -1,
+    "horizon": 96,
+    "seed": 892062
+  },
+  {
+    "scenario": "uncertain_heading",
+    "backend": "phase_e",
+    "variant": "hazard",
+    "hidden_side": 1,
+    "horizon": 96,
+    "seed": 892063
+  },
+  {
+    "scenario": "forklift",
+    "backend": "real_world",
+    "horizon": 96,
+    "seed": 892100
+  },
+  {
+    "scenario": "forklift",
+    "backend": "real_world",
+    "horizon": 96,
+    "seed": 892101
+  },
+  {
+    "scenario": "forklift",
+    "backend": "real_world",
+    "horizon": 96,
+    "seed": 892102
+  },
+  {
+    "scenario": "forklift",
+    "backend": "real_world",
+    "horizon": 96,
+    "seed": 892103
+  },
+  {
+    "scenario": "forklift",
+    "backend": "real_world",
+    "horizon": 96,
+    "seed": 892104
+  },
+  {
+    "scenario": "forklift",
+    "backend": "real_world",
+    "horizon": 96,
+    "seed": 892105
+  },
+  {
+    "scenario": "forklift",
+    "backend": "real_world",
+    "horizon": 96,
+    "seed": 892106
+  },
+  {
+    "scenario": "forklift",
+    "backend": "real_world",
+    "horizon": 96,
+    "seed": 892107
+  },
+  {
+    "scenario": "forklift",
+    "backend": "real_world",
+    "horizon": 96,
+    "seed": 892108
+  },
+  {
+    "scenario": "forklift",
+    "backend": "real_world",
+    "horizon": 96,
+    "seed": 892109
+  },
+  {
+    "scenario": "forklift",
+    "backend": "real_world",
+    "horizon": 96,
+    "seed": 892110
+  },
+  {
+    "scenario": "forklift",
+    "backend": "real_world",
+    "horizon": 96,
+    "seed": 892111
+  },
+  {
+    "scenario": "looming_post",
+    "backend": "rover_sim",
+    "horizon": 80,
+    "seed": 892120
+  },
+  {
+    "scenario": "looming_post",
+    "backend": "rover_sim",
+    "horizon": 80,
+    "seed": 892121
+  },
+  {
+    "scenario": "looming_post",
+    "backend": "rover_sim",
+    "horizon": 80,
+    "seed": 892122
+  },
+  {
+    "scenario": "looming_post",
+    "backend": "rover_sim",
+    "horizon": 80,
+    "seed": 892123
+  },
+  {
+    "scenario": "looming_post",
+    "backend": "rover_sim",
+    "horizon": 80,
+    "seed": 892124
+  },
+  {
+    "scenario": "looming_post",
+    "backend": "rover_sim",
+    "horizon": 80,
+    "seed": 892125
+  },
+  {
+    "scenario": "corridor_pedestrian",
+    "backend": "real_world",
+    "horizon": 96,
+    "seed": 892130
+  },
+  {
+    "scenario": "corridor_pedestrian",
+    "backend": "real_world",
+    "horizon": 96,
+    "seed": 892131
+  },
+  {
+    "scenario": "corridor_pedestrian",
+    "backend": "real_world",
+    "horizon": 96,
+    "seed": 892132
+  },
+  {
+    "scenario": "corridor_pedestrian",
+    "backend": "real_world",
+    "horizon": 96,
+    "seed": 892133
+  },
+  {
+    "scenario": "corridor_pedestrian",
+    "backend": "real_world",
+    "horizon": 96,
+    "seed": 892134
+  },
+  {
+    "scenario": "corridor_pedestrian",
+    "backend": "real_world",
+    "horizon": 96,
+    "seed": 892135
+  },
+  {
+    "scenario": "lab_glass_wall",
+    "backend": "real_world",
+    "horizon": 80,
+    "seed": 892140
+  },
+  {
+    "scenario": "lab_glass_wall",
+    "backend": "real_world",
+    "horizon": 80,
+    "seed": 892141
+  },
+  {
+    "scenario": "lab_glass_wall",
+    "backend": "real_world",
+    "horizon": 80,
+    "seed": 892142
+  },
+  {
+    "scenario": "lab_glass_wall",
+    "backend": "real_world",
+    "horizon": 80,
+    "seed": 892143
+  }
+]

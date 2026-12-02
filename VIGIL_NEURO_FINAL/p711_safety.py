@@ -14,7 +14,7 @@ class EmergencyBrakePlanner(MotionLatticePlanner):
         self.braking_to_rest = False
 
     def step(self, obs, occ_map, belief_snap, integrity, vis_out, m4_preds=None,
-             m8_preds=None, trace_out=None, prev_action="brake", ipm_out=None):
+             m8_preds=None, trace_out=None, prev_action="brake", ipm_out=None, **kwargs):
         emergency, _, reason = self._dynamic_threat_check(
             obs, belief_snap, integrity, vis_out, occ_map.speed, prev_action, ipm_out
         )
@@ -27,4 +27,4 @@ class EmergencyBrakePlanner(MotionLatticePlanner):
             return "brake", "p711:" + (reason if emergency else "braking_to_rest")
         self.braking_to_rest = False
         return super().step(obs, occ_map, belief_snap, integrity, vis_out, m4_preds,
-                            m8_preds, trace_out, prev_action, ipm_out)
+                            m8_preds, trace_out, prev_action, ipm_out, **kwargs)

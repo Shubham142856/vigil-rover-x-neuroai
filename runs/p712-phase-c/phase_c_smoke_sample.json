@@ -1,0 +1,719 @@
+{
+  "episode": 880000,
+  "tick": 72,
+  "n_candidates": 22,
+  "X_shape": [
+    24,
+    24
+  ],
+  "M_shape": [
+    27
+  ],
+  "new_contacts_found": 6,
+  "candidates": [
+    {
+      "maneuver": "prim6_forward",
+      "a0": "forward",
+      "duration_s": 0.30000001192092896,
+      "contact_at_start": false,
+      "new_body_contact": false,
+      "tactile_contact": false,
+      "first_contact_tick_rel": -1,
+      "cum_new_contact_bins": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "surv_target_q": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "surv_mask": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "progress_m": 0.1073,
+      "is_protected_6t": true
+    },
+    {
+      "maneuver": "prim6_slow",
+      "a0": "slow",
+      "duration_s": 0.30000001192092896,
+      "contact_at_start": false,
+      "new_body_contact": false,
+      "tactile_contact": false,
+      "first_contact_tick_rel": -1,
+      "cum_new_contact_bins": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "surv_target_q": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "surv_mask": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "progress_m": 0.045,
+      "is_protected_6t": true
+    },
+    {
+      "maneuver": "prim6_brake",
+      "a0": "brake",
+      "duration_s": 0.30000001192092896,
+      "contact_at_start": false,
+      "new_body_contact": false,
+      "tactile_contact": false,
+      "first_contact_tick_rel": -1,
+      "cum_new_contact_bins": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "surv_target_q": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "surv_mask": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "progress_m": 0.0116,
+      "is_protected_6t": true
+    },
+    {
+      "maneuver": "prim6_left",
+      "a0": "left",
+      "duration_s": 0.30000001192092896,
+      "contact_at_start": false,
+      "new_body_contact": false,
+      "tactile_contact": false,
+      "first_contact_tick_rel": -1,
+      "cum_new_contact_bins": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "surv_target_q": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "surv_mask": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "progress_m": 0.0122,
+      "is_protected_6t": true
+    },
+    {
+      "maneuver": "prim6_right",
+      "a0": "right",
+      "duration_s": 0.30000001192092896,
+      "contact_at_start": false,
+      "new_body_contact": false,
+      "tactile_contact": true,
+      "first_contact_tick_rel": -1,
+      "cum_new_contact_bins": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "surv_target_q": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "surv_mask": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "progress_m": 0.0123,
+      "is_protected_6t": true
+    },
+    {
+      "maneuver": "fwd_12",
+      "a0": "forward",
+      "duration_s": 0.6000000238418579,
+      "contact_at_start": false,
+      "new_body_contact": false,
+      "tactile_contact": false,
+      "first_contact_tick_rel": -1,
+      "cum_new_contact_bins": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "surv_target_q": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "surv_mask": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "progress_m": 0.2063,
+      "is_protected_6t": false
+    },
+    {
+      "maneuver": "fwd_18",
+      "a0": "forward",
+      "duration_s": 0.8999999761581421,
+      "contact_at_start": false,
+      "new_body_contact": false,
+      "tactile_contact": false,
+      "first_contact_tick_rel": -1,
+      "cum_new_contact_bins": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "surv_target_q": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "surv_mask": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "progress_m": 0.2989,
+      "is_protected_6t": false
+    },
+    {
+      "maneuver": "fwd_24",
+      "a0": "forward",
+      "duration_s": 1.2000000476837158,
+      "contact_at_start": false,
+      "new_body_contact": false,
+      "tactile_contact": false,
+      "first_contact_tick_rel": -1,
+      "cum_new_contact_bins": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "surv_target_q": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "surv_mask": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "progress_m": 0.397,
+      "is_protected_6t": false
+    },
+    {
+      "maneuver": "slow_12",
+      "a0": "slow",
+      "duration_s": 0.6000000238418579,
+      "contact_at_start": false,
+      "new_body_contact": false,
+      "tactile_contact": false,
+      "first_contact_tick_rel": -1,
+      "cum_new_contact_bins": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "surv_target_q": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "surv_mask": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "progress_m": 0.0778,
+      "is_protected_6t": false
+    },
+    {
+      "maneuver": "detour_left_4_fwd12",
+      "a0": "left",
+      "duration_s": 0.800000011920929,
+      "contact_at_start": false,
+      "new_body_contact": false,
+      "tactile_contact": false,
+      "first_contact_tick_rel": -1,
+      "cum_new_contact_bins": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "surv_target_q": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "surv_mask": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "progress_m": 0.1424,
+      "is_protected_6t": false
+    },
+    {
+      "maneuver": "detour_right_4_fwd12",
+      "a0": "right",
+      "duration_s": 0.800000011920929,
+      "contact_at_start": false,
+      "new_body_contact": true,
+      "tactile_contact": false,
+      "first_contact_tick_rel": 48,
+      "cum_new_contact_bins": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "surv_target_q": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "surv_mask": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "progress_m": 0.2154,
+      "is_protected_6t": false
+    },
+    {
+      "maneuver": "detour_left_7_fwd12",
+      "a0": "left",
+      "duration_s": 0.949999988079071,
+      "contact_at_start": false,
+      "new_body_contact": false,
+      "tactile_contact": false,
+      "first_contact_tick_rel": -1,
+      "cum_new_contact_bins": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "surv_target_q": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "surv_mask": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "progress_m": 0.1739,
+      "is_protected_6t": false
+    },
+    {
+      "maneuver": "detour_right_7_fwd12",
+      "a0": "right",
+      "duration_s": 0.949999988079071,
+      "contact_at_start": false,
+      "new_body_contact": true,
+      "tactile_contact": false,
+      "first_contact_tick_rel": 48,
+      "cum_new_contact_bins": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "surv_target_q": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "surv_mask": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "progress_m": 0.2188,
+      "is_protected_6t": false
+    },
+    {
+      "maneuver": "cautious_left_6_slow8",
+      "a0": "left",
+      "duration_s": 0.699999988079071,
+      "contact_at_start": false,
+      "new_body_contact": false,
+      "tactile_contact": false,
+      "first_contact_tick_rel": -1,
+      "cum_new_contact_bins": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "surv_target_q": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "surv_mask": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "progress_m": 0.0496,
+      "is_protected_6t": false
+    },
+    {
+      "maneuver": "cautious_right_6_slow8",
+      "a0": "right",
+      "duration_s": 0.699999988079071,
+      "contact_at_start": false,
+      "new_body_contact": true,
+      "tactile_contact": false,
+      "first_contact_tick_rel": 48,
+      "cum_new_contact_bins": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "surv_target_q": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "surv_mask": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "progress_m": 0.0581,
+      "is_protected_6t": false
+    },
+    {
+      "maneuver": "s_left_8_f9_right6_f8",
+      "a0": "left",
+      "duration_s": 1.5499999523162842,
+      "contact_at_start": false,
+      "new_body_contact": false,
+      "tactile_contact": false,
+      "first_contact_tick_rel": -1,
+      "cum_new_contact_bins": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "surv_target_q": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "surv_mask": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "progress_m": 0.2535,
+      "is_protected_6t": false
+    },
+    {
+      "maneuver": "s_right_8_f9_left6_f8",
+      "a0": "right",
+      "duration_s": 1.5499999523162842,
+      "contact_at_start": false,
+      "new_body_contact": true,
+      "tactile_contact": false,
+      "first_contact_tick_rel": 48,
+      "cum_new_contact_bins": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "surv_target_q": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "surv_mask": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "progress_m": 0.3,
+      "is_protected_6t": false
+    },
+    {
+      "maneuver": "app3_left_7_f10",
+      "a0": "forward",
+      "duration_s": 1.0,
+      "contact_at_start": false,
+      "new_body_contact": false,
+      "tactile_contact": false,
+      "first_contact_tick_rel": -1,
+      "cum_new_contact_bins": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "surv_target_q": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "surv_mask": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "progress_m": 0.1958,
+      "is_protected_6t": false
+    },
+    {
+      "maneuver": "app3_right_7_f10",
+      "a0": "forward",
+      "duration_s": 1.0,
+      "contact_at_start": false,
+      "new_body_contact": true,
+      "tactile_contact": false,
+      "first_contact_tick_rel": 48,
+      "cum_new_contact_bins": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "surv_target_q": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "surv_mask": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "progress_m": 0.2329,
+      "is_protected_6t": false
+    },
+    {
+      "maneuver": "scan_left_5",
+      "a0": "left",
+      "duration_s": 0.3499999940395355,
+      "contact_at_start": false,
+      "new_body_contact": false,
+      "tactile_contact": false,
+      "first_contact_tick_rel": -1,
+      "cum_new_contact_bins": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "surv_target_q": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "surv_mask": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "progress_m": 0.0131,
+      "is_protected_6t": false
+    },
+    {
+      "maneuver": "scan_right_5",
+      "a0": "right",
+      "duration_s": 0.3499999940395355,
+      "contact_at_start": false,
+      "new_body_contact": true,
+      "tactile_contact": true,
+      "first_contact_tick_rel": 48,
+      "cum_new_contact_bins": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "surv_target_q": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "surv_mask": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "progress_m": 0.0123,
+      "is_protected_6t": false
+    },
+    {
+      "maneuver": "hold_brake",
+      "a0": "brake",
+      "duration_s": 0.20000000298023224,
+      "contact_at_start": false,
+      "new_body_contact": false,
+      "tactile_contact": false,
+      "first_contact_tick_rel": -1,
+      "cum_new_contact_bins": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "surv_target_q": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "surv_mask": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "progress_m": 0.0116,
+      "is_protected_6t": false
+    }
+  ]
+}

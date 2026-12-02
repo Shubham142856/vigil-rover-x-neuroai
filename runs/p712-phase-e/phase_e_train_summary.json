@@ -1,0 +1,10 @@
+{
+  "device": "cuda",
+  "epochs": 35,
+  "train_rows": 7260,
+  "val_rows": 4316,
+  "val_rec_ap": 0.9908,
+  "val_du_mae": 0.0087,
+  "val_du_corr": 0.942,
+  "weights_sha256": "4ff94a769cf7c3cd0b023484b22a6de2c38aab67a1f8b4f18ca9ded8372f96f7"
+}
