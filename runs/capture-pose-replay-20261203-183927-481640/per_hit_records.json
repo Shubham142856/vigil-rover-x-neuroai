@@ -1,0 +1,3238 @@
+{
+  "all_52_actor_cells": [
+    {
+      "name": "va_funnel_cross__approach_conflict__gray__mL",
+      "veto_tick": 40,
+      "proc_tick": 28,
+      "proc_time_s": 1.4,
+      "capture_time_s": 1.4,
+      "delivery_delay_s": 0.0,
+      "pixel": [
+        29,
+        73
+      ],
+      "original_cell_index": [
+        40,
+        36
+      ],
+      "point_orig_cell": [
+        40,
+        36
+      ],
+      "point_capture_cell": [
+        40,
+        36
+      ],
+      "rover_translation_m": 0.0,
+      "rover_rotation_rad": 0.0,
+      "moved_to_different_cell": false,
+      "orig_point_dist_to_actor_surface_m": 0.033368,
+      "capture_point_dist_to_actor_surface_m": 0.033368,
+      "orig_cell_dist_to_actor_surface_m": 0.019274,
+      "capture_cell_dist_to_actor_surface_m": 0.019274,
+      "moved_closer_to_actor_surface": false
+    },
+    {
+      "name": "va_funnel_cross__approach_conflict__high_vis_red__mL",
+      "veto_tick": 48,
+      "proc_tick": 34,
+      "proc_time_s": 1.7,
+      "capture_time_s": 1.7,
+      "delivery_delay_s": 0.0,
+      "pixel": [
+        121,
+        75
+      ],
+      "original_cell_index": [
+        38,
+        28
+      ],
+      "point_orig_cell": [
+        38,
+        28
+      ],
+      "point_capture_cell": [
+        38,
+        28
+      ],
+      "rover_translation_m": 0.0,
+      "rover_rotation_rad": 0.0,
+      "moved_to_different_cell": false,
+      "orig_point_dist_to_actor_surface_m": 0.076031,
+      "capture_point_dist_to_actor_surface_m": 0.076031,
+      "orig_cell_dist_to_actor_surface_m": 0.070271,
+      "capture_cell_dist_to_actor_surface_m": 0.070271,
+      "moved_closer_to_actor_surface": false
+    },
+    {
+      "name": "va_funnel_cross__approach_conflict__high_vis_red__mL",
+      "veto_tick": 48,
+      "proc_tick": 34,
+      "proc_time_s": 1.7,
+      "capture_time_s": 1.7,
+      "delivery_delay_s": 0.0,
+      "pixel": [
+        113,
+        74
+      ],
+      "original_cell_index": [
+        38,
+        29
+      ],
+      "point_orig_cell": [
+        38,
+        29
+      ],
+      "point_capture_cell": [
+        38,
+        29
+      ],
+      "rover_translation_m": 0.0,
+      "rover_rotation_rad": 0.0,
+      "moved_to_different_cell": false,
+      "orig_point_dist_to_actor_surface_m": 0.063279,
+      "capture_point_dist_to_actor_surface_m": 0.063279,
+      "orig_cell_dist_to_actor_surface_m": 0.070242,
+      "capture_cell_dist_to_actor_surface_m": 0.070242,
+      "moved_closer_to_actor_surface": false
+    },
+    {
+      "name": "va_funnel_cross__approach_conflict__high_vis_red__mL",
+      "veto_tick": 48,
+      "proc_tick": 48,
+      "proc_time_s": 2.4,
+      "capture_time_s": 2.4,
+      "delivery_delay_s": 0.0,
+      "pixel": [
+        66,
+        80
+      ],
+      "original_cell_index": [
+        39,
+        31
+      ],
+      "point_orig_cell": [
+        39,
+        31
+      ],
+      "point_capture_cell": [
+        39,
+        31
+      ],
+      "rover_translation_m": 0.0,
+      "rover_rotation_rad": 0.0,
+      "moved_to_different_cell": false,
+      "orig_point_dist_to_actor_surface_m": 0.028337,
+      "capture_point_dist_to_actor_surface_m": 0.028337,
+      "orig_cell_dist_to_actor_surface_m": 0.044691,
+      "capture_cell_dist_to_actor_surface_m": 0.044691,
+      "moved_closer_to_actor_surface": false
+    },
+    {
+      "name": "va_funnel_cross__approach_conflict__high_vis_red__mR",
+      "veto_tick": 45,
+      "proc_tick": 32,
+      "proc_time_s": 1.6,
+      "capture_time_s": 1.6,
+      "delivery_delay_s": 0.0,
+      "pixel": [
+        83,
+        70
+      ],
+      "original_cell_index": [
+        40,
+        42
+      ],
+      "point_orig_cell": [
+        40,
+        42
+      ],
+      "point_capture_cell": [
+        40,
+        42
+      ],
+      "rover_translation_m": 0.0,
+      "rover_rotation_rad": 0.0,
+      "moved_to_different_cell": false,
+      "orig_point_dist_to_actor_surface_m": 0.019934,
+      "capture_point_dist_to_actor_surface_m": 0.019934,
+      "orig_cell_dist_to_actor_surface_m": 0.028603,
+      "capture_cell_dist_to_actor_surface_m": 0.028603,
+      "moved_closer_to_actor_surface": false
+    },
+    {
+      "name": "va_funnel_cross__approach_conflict__high_vis_red__mR",
+      "veto_tick": 45,
+      "proc_tick": 32,
+      "proc_time_s": 1.6,
+      "capture_time_s": 1.6,
+      "delivery_delay_s": 0.0,
+      "pixel": [
+        81,
+        69
+      ],
+      "original_cell_index": [
+        40,
+        43
+      ],
+      "point_orig_cell": [
+        40,
+        43
+      ],
+      "point_capture_cell": [
+        40,
+        43
+      ],
+      "rover_translation_m": 0.0,
+      "rover_rotation_rad": 0.0,
+      "moved_to_different_cell": false,
+      "orig_point_dist_to_actor_surface_m": 0.005733,
+      "capture_point_dist_to_actor_surface_m": 0.005733,
+      "orig_cell_dist_to_actor_surface_m": 0.018572,
+      "capture_cell_dist_to_actor_surface_m": 0.018572,
+      "moved_closer_to_actor_surface": false
+    },
+    {
+      "name": "va_funnel_cross__approach_mid__gray__mR",
+      "veto_tick": 68,
+      "proc_tick": 48,
+      "proc_time_s": 2.4,
+      "capture_time_s": 2.4,
+      "delivery_delay_s": 0.0,
+      "pixel": [
+        44,
+        74
+      ],
+      "original_cell_index": [
+        41,
+        48
+      ],
+      "point_orig_cell": [
+        41,
+        47
+      ],
+      "point_capture_cell": [
+        41,
+        47
+      ],
+      "rover_translation_m": 0.0,
+      "rover_rotation_rad": 0.0,
+      "moved_to_different_cell": false,
+      "orig_point_dist_to_actor_surface_m": 0.035816,
+      "capture_point_dist_to_actor_surface_m": 0.035816,
+      "orig_cell_dist_to_actor_surface_m": 0.02812,
+      "capture_cell_dist_to_actor_surface_m": 0.028142,
+      "moved_closer_to_actor_surface": false
+    },
+    {
+      "name": "va_funnel_cross__approach_mid__gray__mR",
+      "veto_tick": 68,
+      "proc_tick": 48,
+      "proc_time_s": 2.4,
+      "capture_time_s": 2.4,
+      "delivery_delay_s": 0.0,
+      "pixel": [
+        38,
+        73
+      ],
+      "original_cell_index": [
+        41,
+        49
+      ],
+      "point_orig_cell": [
+        41,
+        49
+      ],
+      "point_capture_cell": [
+        41,
+        49
+      ],
+      "rover_translation_m": 0.0,
+      "rover_rotation_rad": 0.0,
+      "moved_to_different_cell": false,
+      "orig_point_dist_to_actor_surface_m": 0.029304,
+      "capture_point_dist_to_actor_surface_m": 0.029304,
+      "orig_cell_dist_to_actor_surface_m": 0.028099,
+      "capture_cell_dist_to_actor_surface_m": 0.028099,
+      "moved_closer_to_actor_surface": false
+    },
+    {
+      "name": "va_funnel_cross__approach_mid__high_vis_red__mR",
+      "veto_tick": 69,
+      "proc_tick": 60,
+      "proc_time_s": 3.0,
+      "capture_time_s": 3.0,
+      "delivery_delay_s": 0.0,
+      "pixel": [
+        111,
+        87
+      ],
+      "original_cell_index": [
+        40,
+        41
+      ],
+      "point_orig_cell": [
+        40,
+        41
+      ],
+      "point_capture_cell": [
+        40,
+        41
+      ],
+      "rover_translation_m": 0.0,
+      "rover_rotation_rad": 0.0,
+      "moved_to_different_cell": false,
+      "orig_point_dist_to_actor_surface_m": 0.056451,
+      "capture_point_dist_to_actor_surface_m": 0.056451,
+      "orig_cell_dist_to_actor_surface_m": 0.055668,
+      "capture_cell_dist_to_actor_surface_m": 0.055668,
+      "moved_closer_to_actor_surface": false
+    },
+    {
+      "name": "va_funnel_cross__approach_mid__high_vis_red__mR",
+      "veto_tick": 69,
+      "proc_tick": 58,
+      "proc_time_s": 2.9,
+      "capture_time_s": 2.9,
+      "delivery_delay_s": 0.0,
+      "pixel": [
+        112,
+        88
+      ],
+      "original_cell_index": [
+        40,
+        42
+      ],
+      "point_orig_cell": [
+        40,
+        42
+      ],
+      "point_capture_cell": [
+        40,
+        42
+      ],
+      "rover_translation_m": 0.0,
+      "rover_rotation_rad": 0.0,
+      "moved_to_different_cell": false,
+      "orig_point_dist_to_actor_surface_m": 0.051097,
+      "capture_point_dist_to_actor_surface_m": 0.051097,
+      "orig_cell_dist_to_actor_surface_m": 0.055526,
+      "capture_cell_dist_to_actor_surface_m": 0.055526,
+      "moved_closer_to_actor_surface": false
+    },
+    {
+      "name": "va_funnel_cross__approach_mid__high_vis_red__mR",
+      "veto_tick": 69,
+      "proc_tick": 56,
+      "proc_time_s": 2.8,
+      "capture_time_s": 2.8,
+      "delivery_delay_s": 0.0,
+      "pixel": [
+        114,
+        90
+      ],
+      "original_cell_index": [
+        40,
+        43
+      ],
+      "point_orig_cell": [
+        40,
+        43
+      ],
+      "point_capture_cell": [
+        40,
+        43
+      ],
+      "rover_translation_m": 0.0,
+      "rover_rotation_rad": 0.0,
+      "moved_to_different_cell": false,
+      "orig_point_dist_to_actor_surface_m": 0.056749,
+      "capture_point_dist_to_actor_surface_m": 0.056749,
+      "orig_cell_dist_to_actor_surface_m": 0.05525,
+      "capture_cell_dist_to_actor_surface_m": 0.05525,
+      "moved_closer_to_actor_surface": false
+    },
+    {
+      "name": "va_funnel_cross__approach_mid__high_vis_red__mR",
+      "veto_tick": 69,
+      "proc_tick": 56,
+      "proc_time_s": 2.8,
+      "capture_time_s": 2.8,
+      "delivery_delay_s": 0.0,
+      "pixel": [
+        103,
+        87
+      ],
+      "original_cell_index": [
+        40,
+        44
+      ],
+      "point_orig_cell": [
+        40,
+        44
+      ],
+      "point_capture_cell": [
+        40,
+        44
+      ],
+      "rover_translation_m": 0.0,
+      "rover_rotation_rad": 0.0,
+      "moved_to_different_cell": false,
+      "orig_point_dist_to_actor_surface_m": 0.049121,
+      "capture_point_dist_to_actor_surface_m": 0.049121,
+      "orig_cell_dist_to_actor_surface_m": 0.05523,
+      "capture_cell_dist_to_actor_surface_m": 0.05523,
+      "moved_closer_to_actor_surface": false
+    },
+    {
+      "name": "va_funnel_cross__approach_mid__high_vis_red__mR",
+      "veto_tick": 69,
+      "proc_tick": 54,
+      "proc_time_s": 2.7,
+      "capture_time_s": 2.7,
+      "delivery_delay_s": 0.0,
+      "pixel": [
+        103,
+        87
+      ],
+      "original_cell_index": [
+        40,
+        45
+      ],
+      "point_orig_cell": [
+        40,
+        45
+      ],
+      "point_capture_cell": [
+        40,
+        45
+      ],
+      "rover_translation_m": 0.0,
+      "rover_rotation_rad": 0.0,
+      "moved_to_different_cell": false,
+      "orig_point_dist_to_actor_surface_m": 0.049071,
+      "capture_point_dist_to_actor_surface_m": 0.049071,
+      "orig_cell_dist_to_actor_surface_m": 0.054464,
+      "capture_cell_dist_to_actor_surface_m": 0.054464,
+      "moved_closer_to_actor_surface": false
+    },
+    {
+      "name": "va_funnel_cross__depart_clear__gray__mL",
+      "veto_tick": 57,
+      "proc_tick": 38,
+      "proc_time_s": 1.9,
+      "capture_time_s": 1.9,
+      "delivery_delay_s": 0.0,
+      "pixel": [
+        80,
+        77
+      ],
+      "original_cell_index": [
+        41,
+        39
+      ],
+      "point_orig_cell": [
+        41,
+        39
+      ],
+      "point_capture_cell": [
+        41,
+        39
+      ],
+      "rover_translation_m": 0.0,
+      "rover_rotation_rad": 0.0,
+      "moved_to_different_cell": false,
+      "orig_point_dist_to_actor_surface_m": 0.023206,
+      "capture_point_dist_to_actor_surface_m": 0.023206,
+      "orig_cell_dist_to_actor_surface_m": 0.032831,
+      "capture_cell_dist_to_actor_surface_m": 0.032831,
+      "moved_closer_to_actor_surface": false
+    },
+    {
+      "name": "va_funnel_cross__depart_clear__gray__mL",
+      "veto_tick": 57,
+      "proc_tick": 54,
+      "proc_time_s": 2.7,
+      "capture_time_s": 2.7,
+      "delivery_delay_s": 0.0,
+      "pixel": [
+        43,
+        86
+      ],
+      "original_cell_index": [
+        41,
+        43
+      ],
+      "point_orig_cell": [
+        41,
+        43
+      ],
+      "point_capture_cell": [
+        41,
+        43
+      ],
+      "rover_translation_m": 0.0,
+      "rover_rotation_rad": 0.0,
+      "moved_to_different_cell": false,
+      "orig_point_dist_to_actor_surface_m": 0.032596,
+      "capture_point_dist_to_actor_surface_m": 0.032596,
+      "orig_cell_dist_to_actor_surface_m": 0.041827,
+      "capture_cell_dist_to_actor_surface_m": 0.041827,
+      "moved_closer_to_actor_surface": false
+    },
+    {
+      "name": "va_funnel_cross__depart_clear__gray__mL",
+      "veto_tick": 57,
+      "proc_tick": 56,
+      "proc_time_s": 2.8,
+      "capture_time_s": 2.8,
+      "delivery_delay_s": 0.0,
+      "pixel": [
+        29,
+        88
+      ],
+      "original_cell_index": [
+        41,
+        44
+      ],
+      "point_orig_cell": [
+        41,
+        44
+      ],
+      "point_capture_cell": [
+        41,
+        44
+      ],
+      "rover_translation_m": 0.0,
+      "rover_rotation_rad": 0.0,
+      "moved_to_different_cell": false,
+      "orig_point_dist_to_actor_surface_m": 0.033446,
+      "capture_point_dist_to_actor_surface_m": 0.033446,
+      "orig_cell_dist_to_actor_surface_m": 0.043603,
+      "capture_cell_dist_to_actor_surface_m": 0.043603,
+      "moved_closer_to_actor_surface": false
+    },
+    {
+      "name": "va_funnel_cross__depart_clear__gray__mR",
+      "veto_tick": 59,
+      "proc_tick": 38,
+      "proc_time_s": 1.9,
+      "capture_time_s": 1.9,
+      "delivery_delay_s": 0.0,
+      "pixel": [
+        5,
+        76
+      ],
+      "original_cell_index": [
+        38,
+        42
+      ],
+      "point_orig_cell": [
+        38,
+        42
+      ],
+      "point_capture_cell": [
+        38,
+        42
+      ],
+      "rover_translation_m": 0.0,
+      "rover_rotation_rad": 0.0,
+      "moved_to_different_cell": false,
+      "orig_point_dist_to_actor_surface_m": 0.067488,
+      "capture_point_dist_to_actor_surface_m": 0.067488,
+      "orig_cell_dist_to_actor_surface_m": 0.076611,
+      "capture_cell_dist_to_actor_surface_m": 0.076611,
+      "moved_closer_to_actor_surface": false
+    },
+    {
+      "name": "va_funnel_cross__depart_clear__gray__mR",
+      "veto_tick": 59,
+      "proc_tick": 42,
+      "proc_time_s": 2.1,
+      "capture_time_s": 2.1,
+      "delivery_delay_s": 0.0,
+      "pixel": [
+        46,
+        75
+      ],
+      "original_cell_index": [
+        39,
+        36
+      ],
+      "point_orig_cell": [
+        39,
+        36
+      ],
+      "point_capture_cell": [
+        39,
+        36
+      ],
+      "rover_translation_m": 0.0,
+      "rover_rotation_rad": 0.0,
+      "moved_to_different_cell": false,
+      "orig_point_dist_to_actor_surface_m": 0.058331,
+      "capture_point_dist_to_actor_surface_m": 0.058331,
+      "orig_cell_dist_to_actor_surface_m": 0.070562,
+      "capture_cell_dist_to_actor_surface_m": 0.070562,
+      "moved_closer_to_actor_surface": false
+    },
+    {
+      "name": "va_funnel_cross__depart_clear__gray__mR",
+      "veto_tick": 59,
+      "proc_tick": 42,
+      "proc_time_s": 2.1,
+      "capture_time_s": 2.1,
+      "delivery_delay_s": 0.0,
+      "pixel": [
+        31,
+        76
+      ],
+      "original_cell_index": [
+        39,
+        38
+      ],
+      "point_orig_cell": [
+        39,
+        38
+      ],
+      "point_capture_cell": [
+        39,
+        38
+      ],
+      "rover_translation_m": 0.0,
+      "rover_rotation_rad": 0.0,
+      "moved_to_different_cell": false,
+      "orig_point_dist_to_actor_surface_m": 0.06175,
+      "capture_point_dist_to_actor_surface_m": 0.06175,
+      "orig_cell_dist_to_actor_surface_m": 0.07054,
+      "capture_cell_dist_to_actor_surface_m": 0.07054,
+      "moved_closer_to_actor_surface": false
+    },
+    {
+      "name": "va_funnel_cross__depart_clear__gray__mR",
+      "veto_tick": 59,
+      "proc_tick": 42,
+      "proc_time_s": 2.1,
+      "capture_time_s": 2.1,
+      "delivery_delay_s": 0.0,
+      "pixel": [
+        17,
+        79
+      ],
+      "original_cell_index": [
+        39,
+        39
+      ],
+      "point_orig_cell": [
+        39,
+        39
+      ],
+      "point_capture_cell": [
+        39,
+        39
+      ],
+      "rover_translation_m": 0.0,
+      "rover_rotation_rad": 0.0,
+      "moved_to_different_cell": false,
+      "orig_point_dist_to_actor_surface_m": 0.082824,
+      "capture_point_dist_to_actor_surface_m": 0.082824,
+      "orig_cell_dist_to_actor_surface_m": 0.070528,
+      "capture_cell_dist_to_actor_surface_m": 0.070528,
+      "moved_closer_to_actor_surface": false
+    },
+    {
+      "name": "va_funnel_cross__depart_clear__gray__mR",
+      "veto_tick": 59,
+      "proc_tick": 42,
+      "proc_time_s": 2.1,
+      "capture_time_s": 2.1,
+      "delivery_delay_s": 0.0,
+      "pixel": [
+        47,
+        75
+      ],
+      "original_cell_index": [
+        40,
+        36
+      ],
+      "point_orig_cell": [
+        39,
+        35
+      ],
+      "point_capture_cell": [
+        39,
+        35
+      ],
+      "rover_translation_m": 0.0,
+      "rover_rotation_rad": 0.0,
+      "moved_to_different_cell": false,
+      "orig_point_dist_to_actor_surface_m": 0.058763,
+      "capture_point_dist_to_actor_surface_m": 0.058763,
+      "orig_cell_dist_to_actor_surface_m": 0.040562,
+      "capture_cell_dist_to_actor_surface_m": 0.070573,
+      "moved_closer_to_actor_surface": false
+    },
+    {
+      "name": "va_funnel_cross__depart_clear__gray__mR",
+      "veto_tick": 59,
+      "proc_tick": 42,
+      "proc_time_s": 2.1,
+      "capture_time_s": 2.1,
+      "delivery_delay_s": 0.0,
+      "pixel": [
+        40,
+        75
+      ],
+      "original_cell_index": [
+        40,
+        37
+      ],
+      "point_orig_cell": [
+        39,
+        36
+      ],
+      "point_capture_cell": [
+        39,
+        36
+      ],
+      "rover_translation_m": 0.0,
+      "rover_rotation_rad": 0.0,
+      "moved_to_different_cell": false,
+      "orig_point_dist_to_actor_surface_m": 0.055741,
+      "capture_point_dist_to_actor_surface_m": 0.055741,
+      "orig_cell_dist_to_actor_surface_m": 0.040551,
+      "capture_cell_dist_to_actor_surface_m": 0.070562,
+      "moved_closer_to_actor_surface": false
+    },
+    {
+      "name": "va_funnel_cross__depart_clear__gray__mR",
+      "veto_tick": 59,
+      "proc_tick": 48,
+      "proc_time_s": 2.4,
+      "capture_time_s": 2.4,
+      "delivery_delay_s": 0.0,
+      "pixel": [
+        62,
+        81
+      ],
+      "original_cell_index": [
+        41,
+        36
+      ],
+      "point_orig_cell": [
+        41,
+        36
+      ],
+      "point_capture_cell": [
+        41,
+        36
+      ],
+      "rover_translation_m": 0.0,
+      "rover_rotation_rad": 0.0,
+      "moved_to_different_cell": false,
+      "orig_point_dist_to_actor_surface_m": 0.020253,
+      "capture_point_dist_to_actor_surface_m": 0.020253,
+      "orig_cell_dist_to_actor_surface_m": 0.033917,
+      "capture_cell_dist_to_actor_surface_m": 0.033917,
+      "moved_closer_to_actor_surface": false
+    },
+    {
+      "name": "va_funnel_cross__depart_clear__high_vis_red__mR",
+      "veto_tick": 58,
+      "proc_tick": 54,
+      "proc_time_s": 2.7,
+      "capture_time_s": 2.7,
+      "delivery_delay_s": 0.0,
+      "pixel": [
+        99,
+        90
+      ],
+      "original_cell_index": [
+        39,
+        31
+      ],
+      "point_orig_cell": [
+        39,
+        31
+      ],
+      "point_capture_cell": [
+        39,
+        31
+      ],
+      "rover_translation_m": 0.0,
+      "rover_rotation_rad": 0.0,
+      "moved_to_different_cell": false,
+      "orig_point_dist_to_actor_surface_m": 0.042004,
+      "capture_point_dist_to_actor_surface_m": 0.042004,
+      "orig_cell_dist_to_actor_surface_m": 0.044762,
+      "capture_cell_dist_to_actor_surface_m": 0.044762,
+      "moved_closer_to_actor_surface": false
+    },
+    {
+      "name": "va_funnel_cross__depart_clear__high_vis_red__mR",
+      "veto_tick": 58,
+      "proc_tick": 56,
+      "proc_time_s": 2.8,
+      "capture_time_s": 2.8,
+      "delivery_delay_s": 0.0,
+      "pixel": [
+        85,
+        92
+      ],
+      "original_cell_index": [
+        39,
+        32
+      ],
+      "point_orig_cell": [
+        39,
+        32
+      ],
+      "point_capture_cell": [
+        39,
+        32
+      ],
+      "rover_translation_m": 0.0,
+      "rover_rotation_rad": 0.0,
+      "moved_to_different_cell": false,
+      "orig_point_dist_to_actor_surface_m": 0.034877,
+      "capture_point_dist_to_actor_surface_m": 0.034877,
+      "orig_cell_dist_to_actor_surface_m": 0.045985,
+      "capture_cell_dist_to_actor_surface_m": 0.045985,
+      "moved_closer_to_actor_surface": false
+    },
+    {
+      "name": "va_funnel_cross__depart_clear__high_vis_red__mR",
+      "veto_tick": 58,
+      "proc_tick": 54,
+      "proc_time_s": 2.7,
+      "capture_time_s": 2.7,
+      "delivery_delay_s": 0.0,
+      "pixel": [
+        79,
+        89
+      ],
+      "original_cell_index": [
+        39,
+        33
+      ],
+      "point_orig_cell": [
+        39,
+        33
+      ],
+      "point_capture_cell": [
+        39,
+        33
+      ],
+      "rover_translation_m": 0.0,
+      "rover_rotation_rad": 0.0,
+      "moved_to_different_cell": false,
+      "orig_point_dist_to_actor_surface_m": 0.031456,
+      "capture_point_dist_to_actor_surface_m": 0.031456,
+      "orig_cell_dist_to_actor_surface_m": 0.044847,
+      "capture_cell_dist_to_actor_surface_m": 0.044847,
+      "moved_closer_to_actor_surface": false
+    },
+    {
+      "name": "va_funnel_cross__depart_clear__high_vis_red__mR",
+      "veto_tick": 58,
+      "proc_tick": 54,
+      "proc_time_s": 2.7,
+      "capture_time_s": 2.7,
+      "delivery_delay_s": 0.0,
+      "pixel": [
+        69,
+        90
+      ],
+      "original_cell_index": [
+        39,
+        34
+      ],
+      "point_orig_cell": [
+        39,
+        34
+      ],
+      "point_capture_cell": [
+        39,
+        34
+      ],
+      "rover_translation_m": 0.0,
+      "rover_rotation_rad": 0.0,
+      "moved_to_different_cell": false,
+      "orig_point_dist_to_actor_surface_m": 0.033696,
+      "capture_point_dist_to_actor_surface_m": 0.033696,
+      "orig_cell_dist_to_actor_surface_m": 0.047042,
+      "capture_cell_dist_to_actor_surface_m": 0.047042,
+      "moved_closer_to_actor_surface": false
+    },
+    {
+      "name": "va_funnel_cross__depart_clear__high_vis_red__mR",
+      "veto_tick": 58,
+      "proc_tick": 52,
+      "proc_time_s": 2.6,
+      "capture_time_s": 2.6,
+      "delivery_delay_s": 0.0,
+      "pixel": [
+        59,
+        86
+      ],
+      "original_cell_index": [
+        39,
+        35
+      ],
+      "point_orig_cell": [
+        39,
+        35
+      ],
+      "point_capture_cell": [
+        39,
+        35
+      ],
+      "rover_translation_m": 0.0,
+      "rover_rotation_rad": 0.0,
+      "moved_to_different_cell": false,
+      "orig_point_dist_to_actor_surface_m": 0.024994,
+      "capture_point_dist_to_actor_surface_m": 0.024994,
+      "orig_cell_dist_to_actor_surface_m": 0.039916,
+      "capture_cell_dist_to_actor_surface_m": 0.039916,
+      "moved_closer_to_actor_surface": false
+    },
+    {
+      "name": "va_funnel_cross__depart_clear__high_vis_red__mR",
+      "veto_tick": 58,
+      "proc_tick": 58,
+      "proc_time_s": 2.9,
+      "capture_time_s": 2.9,
+      "delivery_delay_s": 0.0,
+      "pixel": [
+        99,
+        91
+      ],
+      "original_cell_index": [
+        40,
+        31
+      ],
+      "point_orig_cell": [
+        40,
+        31
+      ],
+      "point_capture_cell": [
+        40,
+        31
+      ],
+      "rover_translation_m": 0.0,
+      "rover_rotation_rad": 0.0,
+      "moved_to_different_cell": false,
+      "orig_point_dist_to_actor_surface_m": 0.020434,
+      "capture_point_dist_to_actor_surface_m": 0.020434,
+      "orig_cell_dist_to_actor_surface_m": 0.020096,
+      "capture_cell_dist_to_actor_surface_m": 0.020096,
+      "moved_closer_to_actor_surface": false
+    },
+    {
+      "name": "va_funnel_cross__depart_clear__high_vis_red__mR",
+      "veto_tick": 58,
+      "proc_tick": 56,
+      "proc_time_s": 2.8,
+      "capture_time_s": 2.8,
+      "delivery_delay_s": 0.0,
+      "pixel": [
+        85,
+        92
+      ],
+      "original_cell_index": [
+        40,
+        32
+      ],
+      "point_orig_cell": [
+        39,
+        32
+      ],
+      "point_capture_cell": [
+        39,
+        32
+      ],
+      "rover_translation_m": 0.0,
+      "rover_rotation_rad": 0.0,
+      "moved_to_different_cell": false,
+      "orig_point_dist_to_actor_surface_m": 0.034877,
+      "capture_point_dist_to_actor_surface_m": 0.034877,
+      "orig_cell_dist_to_actor_surface_m": 0.015985,
+      "capture_cell_dist_to_actor_surface_m": 0.045985,
+      "moved_closer_to_actor_surface": false
+    },
+    {
+      "name": "va_funnel_cross__depart_clear__high_vis_red__mR",
+      "veto_tick": 58,
+      "proc_tick": 54,
+      "proc_time_s": 2.7,
+      "capture_time_s": 2.7,
+      "delivery_delay_s": 0.0,
+      "pixel": [
+        76,
+        89
+      ],
+      "original_cell_index": [
+        40,
+        33
+      ],
+      "point_orig_cell": [
+        39,
+        33
+      ],
+      "point_capture_cell": [
+        39,
+        33
+      ],
+      "rover_translation_m": 0.0,
+      "rover_rotation_rad": 0.0,
+      "moved_to_different_cell": false,
+      "orig_point_dist_to_actor_surface_m": 0.030605,
+      "capture_point_dist_to_actor_surface_m": 0.030605,
+      "orig_cell_dist_to_actor_surface_m": 0.014847,
+      "capture_cell_dist_to_actor_surface_m": 0.044847,
+      "moved_closer_to_actor_surface": false
+    },
+    {
+      "name": "va_funnel_cross__depart_clear__high_vis_red__mR",
+      "veto_tick": 58,
+      "proc_tick": 54,
+      "proc_time_s": 2.7,
+      "capture_time_s": 2.7,
+      "delivery_delay_s": 0.0,
+      "pixel": [
+        68,
+        88
+      ],
+      "original_cell_index": [
+        40,
+        34
+      ],
+      "point_orig_cell": [
+        40,
+        34
+      ],
+      "point_capture_cell": [
+        40,
+        34
+      ],
+      "rover_translation_m": 0.0,
+      "rover_rotation_rad": 0.0,
+      "moved_to_different_cell": false,
+      "orig_point_dist_to_actor_surface_m": 0.023139,
+      "capture_point_dist_to_actor_surface_m": 0.023139,
+      "orig_cell_dist_to_actor_surface_m": 0.020514,
+      "capture_cell_dist_to_actor_surface_m": 0.020514,
+      "moved_closer_to_actor_surface": false
+    },
+    {
+      "name": "va_funnel_cross__depart_clear__high_vis_red__mR",
+      "veto_tick": 58,
+      "proc_tick": 52,
+      "proc_time_s": 2.6,
+      "capture_time_s": 2.6,
+      "delivery_delay_s": 0.0,
+      "pixel": [
+        59,
+        86
+      ],
+      "original_cell_index": [
+        40,
+        35
+      ],
+      "point_orig_cell": [
+        39,
+        35
+      ],
+      "point_capture_cell": [
+        39,
+        35
+      ],
+      "rover_translation_m": 0.0,
+      "rover_rotation_rad": 0.0,
+      "moved_to_different_cell": false,
+      "orig_point_dist_to_actor_surface_m": 0.024994,
+      "capture_point_dist_to_actor_surface_m": 0.024994,
+      "orig_cell_dist_to_actor_surface_m": 0.009916,
+      "capture_cell_dist_to_actor_surface_m": 0.039916,
+      "moved_closer_to_actor_surface": false
+    },
+    {
+      "name": "va_funnel_cross__depart_clear__high_vis_red__mR",
+      "veto_tick": 58,
+      "proc_tick": 50,
+      "proc_time_s": 2.5,
+      "capture_time_s": 2.5,
+      "delivery_delay_s": 0.0,
+      "pixel": [
+        52,
+        81
+      ],
+      "original_cell_index": [
+        40,
+        36
+      ],
+      "point_orig_cell": [
+        40,
+        36
+      ],
+      "point_capture_cell": [
+        40,
+        36
+      ],
+      "rover_translation_m": 0.0,
+      "rover_rotation_rad": 0.0,
+      "moved_to_different_cell": false,
+      "orig_point_dist_to_actor_surface_m": 0.023829,
+      "capture_point_dist_to_actor_surface_m": 0.023829,
+      "orig_cell_dist_to_actor_surface_m": 0.009595,
+      "capture_cell_dist_to_actor_surface_m": 0.009595,
+      "moved_closer_to_actor_surface": false
+    },
+    {
+      "name": "va_funnel_cross__depart_clear__high_vis_red__mR",
+      "veto_tick": 58,
+      "proc_tick": 48,
+      "proc_time_s": 2.4,
+      "capture_time_s": 2.4,
+      "delivery_delay_s": 0.0,
+      "pixel": [
+        47,
+        77
+      ],
+      "original_cell_index": [
+        40,
+        37
+      ],
+      "point_orig_cell": [
+        40,
+        36
+      ],
+      "point_capture_cell": [
+        40,
+        36
+      ],
+      "rover_translation_m": 0.0,
+      "rover_rotation_rad": 0.0,
+      "moved_to_different_cell": false,
+      "orig_point_dist_to_actor_surface_m": 0.020186,
+      "capture_point_dist_to_actor_surface_m": 0.020186,
+      "orig_cell_dist_to_actor_surface_m": 0.0094,
+      "capture_cell_dist_to_actor_surface_m": 0.009349,
+      "moved_closer_to_actor_surface": false
+    },
+    {
+      "name": "va_funnel_cross__depart_clear__high_vis_red__mR",
+      "veto_tick": 58,
+      "proc_tick": 50,
+      "proc_time_s": 2.5,
+      "capture_time_s": 2.5,
+      "delivery_delay_s": 0.0,
+      "pixel": [
+        60,
+        80
+      ],
+      "original_cell_index": [
+        41,
+        35
+      ],
+      "point_orig_cell": [
+        40,
+        35
+      ],
+      "point_capture_cell": [
+        40,
+        35
+      ],
+      "rover_translation_m": 0.0,
+      "rover_rotation_rad": 0.0,
+      "moved_to_different_cell": false,
+      "orig_point_dist_to_actor_surface_m": 0.018485,
+      "capture_point_dist_to_actor_surface_m": 0.018485,
+      "orig_cell_dist_to_actor_surface_m": 0.0,
+      "capture_cell_dist_to_actor_surface_m": 0.009533,
+      "moved_closer_to_actor_surface": false
+    },
+    {
+      "name": "va_funnel_cross__depart_clear__high_vis_red__mR",
+      "veto_tick": 58,
+      "proc_tick": 46,
+      "proc_time_s": 2.3,
+      "capture_time_s": 2.3,
+      "delivery_delay_s": 0.0,
+      "pixel": [
+        54,
+        73
+      ],
+      "original_cell_index": [
+        41,
+        36
+      ],
+      "point_orig_cell": [
+        40,
+        36
+      ],
+      "point_capture_cell": [
+        40,
+        36
+      ],
+      "rover_translation_m": 0.0,
+      "rover_rotation_rad": 0.0,
+      "moved_to_different_cell": false,
+      "orig_point_dist_to_actor_surface_m": 0.009919,
+      "capture_point_dist_to_actor_surface_m": 0.009919,
+      "orig_cell_dist_to_actor_surface_m": 0.0,
+      "capture_cell_dist_to_actor_surface_m": 0.010361,
+      "moved_closer_to_actor_surface": false
+    },
+    {
+      "name": "va_funnel_cross__depart_clear__high_vis_red__mR",
+      "veto_tick": 58,
+      "proc_tick": 48,
+      "proc_time_s": 2.4,
+      "capture_time_s": 2.4,
+      "delivery_delay_s": 0.0,
+      "pixel": [
+        43,
+        77
+      ],
+      "original_cell_index": [
+        41,
+        37
+      ],
+      "point_orig_cell": [
+        40,
+        37
+      ],
+      "point_capture_cell": [
+        40,
+        37
+      ],
+      "rover_translation_m": 0.0,
+      "rover_rotation_rad": 0.0,
+      "moved_to_different_cell": false,
+      "orig_point_dist_to_actor_surface_m": 0.018652,
+      "capture_point_dist_to_actor_surface_m": 0.018652,
+      "orig_cell_dist_to_actor_surface_m": 0.0,
+      "capture_cell_dist_to_actor_surface_m": 0.0094,
+      "moved_closer_to_actor_surface": false
+    },
+    {
+      "name": "va_funnel_cross__depart_flank__gray__mR",
+      "veto_tick": 54,
+      "proc_tick": 38,
+      "proc_time_s": 1.9,
+      "capture_time_s": 1.9,
+      "delivery_delay_s": 0.0,
+      "pixel": [
+        27,
+        90
+      ],
+      "original_cell_index": [
+        39,
+        38
+      ],
+      "point_orig_cell": [
+        39,
+        38
+      ],
+      "point_capture_cell": [
+        39,
+        38
+      ],
+      "rover_translation_m": 0.0,
+      "rover_rotation_rad": 0.0,
+      "moved_to_different_cell": false,
+      "orig_point_dist_to_actor_surface_m": 0.044287,
+      "capture_point_dist_to_actor_surface_m": 0.044287,
+      "orig_cell_dist_to_actor_surface_m": 0.058512,
+      "capture_cell_dist_to_actor_surface_m": 0.058512,
+      "moved_closer_to_actor_surface": false
+    },
+    {
+      "name": "va_funnel_cross__depart_flank__gray__mR",
+      "veto_tick": 54,
+      "proc_tick": 38,
+      "proc_time_s": 1.9,
+      "capture_time_s": 1.9,
+      "delivery_delay_s": 0.0,
+      "pixel": [
+        21,
+        91
+      ],
+      "original_cell_index": [
+        39,
+        39
+      ],
+      "point_orig_cell": [
+        39,
+        39
+      ],
+      "point_capture_cell": [
+        39,
+        39
+      ],
+      "rover_translation_m": 0.0,
+      "rover_rotation_rad": 0.0,
+      "moved_to_different_cell": false,
+      "orig_point_dist_to_actor_surface_m": 0.044585,
+      "capture_point_dist_to_actor_surface_m": 0.044585,
+      "orig_cell_dist_to_actor_surface_m": 0.0586,
+      "capture_cell_dist_to_actor_surface_m": 0.0586,
+      "moved_closer_to_actor_surface": false
+    },
+    {
+      "name": "va_funnel_cross__depart_flank__gray__mR",
+      "veto_tick": 54,
+      "proc_tick": 46,
+      "proc_time_s": 2.3,
+      "capture_time_s": 2.3,
+      "delivery_delay_s": 0.0,
+      "pixel": [
+        98,
+        88
+      ],
+      "original_cell_index": [
+        40,
+        35
+      ],
+      "point_orig_cell": [
+        40,
+        35
+      ],
+      "point_capture_cell": [
+        40,
+        35
+      ],
+      "rover_translation_m": 0.0,
+      "rover_rotation_rad": 0.0,
+      "moved_to_different_cell": false,
+      "orig_point_dist_to_actor_surface_m": 0.035565,
+      "capture_point_dist_to_actor_surface_m": 0.035565,
+      "orig_cell_dist_to_actor_surface_m": 0.035139,
+      "capture_cell_dist_to_actor_surface_m": 0.035139,
+      "moved_closer_to_actor_surface": false
+    },
+    {
+      "name": "va_funnel_cross__depart_flank__gray__mR",
+      "veto_tick": 54,
+      "proc_tick": 44,
+      "proc_time_s": 2.2,
+      "capture_time_s": 2.2,
+      "delivery_delay_s": 0.0,
+      "pixel": [
+        78,
+        85
+      ],
+      "original_cell_index": [
+        40,
+        36
+      ],
+      "point_orig_cell": [
+        40,
+        36
+      ],
+      "point_capture_cell": [
+        40,
+        36
+      ],
+      "rover_translation_m": 0.0,
+      "rover_rotation_rad": 0.0,
+      "moved_to_different_cell": false,
+      "orig_point_dist_to_actor_surface_m": 0.025307,
+      "capture_point_dist_to_actor_surface_m": 0.025307,
+      "orig_cell_dist_to_actor_surface_m": 0.0352,
+      "capture_cell_dist_to_actor_surface_m": 0.0352,
+      "moved_closer_to_actor_surface": false
+    },
+    {
+      "name": "va_funnel_cross__depart_flank__gray__mR",
+      "veto_tick": 54,
+      "proc_tick": 44,
+      "proc_time_s": 2.2,
+      "capture_time_s": 2.2,
+      "delivery_delay_s": 0.0,
+      "pixel": [
+        69,
+        85
+      ],
+      "original_cell_index": [
+        40,
+        37
+      ],
+      "point_orig_cell": [
+        40,
+        37
+      ],
+      "point_capture_cell": [
+        40,
+        37
+      ],
+      "rover_translation_m": 0.0,
+      "rover_rotation_rad": 0.0,
+      "moved_to_different_cell": false,
+      "orig_point_dist_to_actor_surface_m": 0.025315,
+      "capture_point_dist_to_actor_surface_m": 0.025315,
+      "orig_cell_dist_to_actor_surface_m": 0.035314,
+      "capture_cell_dist_to_actor_surface_m": 0.035314,
+      "moved_closer_to_actor_surface": false
+    },
+    {
+      "name": "va_funnel_cross__depart_flank__gray__mR",
+      "veto_tick": 54,
+      "proc_tick": 40,
+      "proc_time_s": 2.0,
+      "capture_time_s": 2.0,
+      "delivery_delay_s": 0.0,
+      "pixel": [
+        25,
+        92
+      ],
+      "original_cell_index": [
+        40,
+        39
+      ],
+      "point_orig_cell": [
+        40,
+        39
+      ],
+      "point_capture_cell": [
+        40,
+        39
+      ],
+      "rover_translation_m": 0.0,
+      "rover_rotation_rad": 0.0,
+      "moved_to_different_cell": false,
+      "orig_point_dist_to_actor_surface_m": 0.047089,
+      "capture_point_dist_to_actor_surface_m": 0.047089,
+      "orig_cell_dist_to_actor_surface_m": 0.033932,
+      "capture_cell_dist_to_actor_surface_m": 0.033932,
+      "moved_closer_to_actor_surface": false
+    },
+    {
+      "name": "va_funnel_cross__depart_flank__gray__mR",
+      "veto_tick": 54,
+      "proc_tick": 40,
+      "proc_time_s": 2.0,
+      "capture_time_s": 2.0,
+      "delivery_delay_s": 0.0,
+      "pixel": [
+        22,
+        92
+      ],
+      "original_cell_index": [
+        40,
+        40
+      ],
+      "point_orig_cell": [
+        40,
+        39
+      ],
+      "point_capture_cell": [
+        40,
+        39
+      ],
+      "rover_translation_m": 0.0,
+      "rover_rotation_rad": 0.0,
+      "moved_to_different_cell": false,
+      "orig_point_dist_to_actor_surface_m": 0.045394,
+      "capture_point_dist_to_actor_surface_m": 0.045394,
+      "orig_cell_dist_to_actor_surface_m": 0.034062,
+      "capture_cell_dist_to_actor_surface_m": 0.033932,
+      "moved_closer_to_actor_surface": false
+    },
+    {
+      "name": "va_funnel_cross__depart_flank__gray__mR",
+      "veto_tick": 54,
+      "proc_tick": 46,
+      "proc_time_s": 2.3,
+      "capture_time_s": 2.3,
+      "delivery_delay_s": 0.0,
+      "pixel": [
+        96,
+        88
+      ],
+      "original_cell_index": [
+        41,
+        35
+      ],
+      "point_orig_cell": [
+        40,
+        35
+      ],
+      "point_capture_cell": [
+        40,
+        35
+      ],
+      "rover_translation_m": 0.0,
+      "rover_rotation_rad": 0.0,
+      "moved_to_different_cell": false,
+      "orig_point_dist_to_actor_surface_m": 0.036174,
+      "capture_point_dist_to_actor_surface_m": 0.036174,
+      "orig_cell_dist_to_actor_surface_m": 0.005139,
+      "capture_cell_dist_to_actor_surface_m": 0.035139,
+      "moved_closer_to_actor_surface": false
+    },
+    {
+      "name": "va_funnel_cross__depart_flank__gray__mR",
+      "veto_tick": 54,
+      "proc_tick": 44,
+      "proc_time_s": 2.2,
+      "capture_time_s": 2.2,
+      "delivery_delay_s": 0.0,
+      "pixel": [
+        77,
+        85
+      ],
+      "original_cell_index": [
+        41,
+        36
+      ],
+      "point_orig_cell": [
+        40,
+        36
+      ],
+      "point_capture_cell": [
+        40,
+        36
+      ],
+      "rover_translation_m": 0.0,
+      "rover_rotation_rad": 0.0,
+      "moved_to_different_cell": false,
+      "orig_point_dist_to_actor_surface_m": 0.025308,
+      "capture_point_dist_to_actor_surface_m": 0.025308,
+      "orig_cell_dist_to_actor_surface_m": 0.0052,
+      "capture_cell_dist_to_actor_surface_m": 0.0352,
+      "moved_closer_to_actor_surface": false
+    },
+    {
+      "name": "va_funnel_cross__depart_flank__gray__mR",
+      "veto_tick": 54,
+      "proc_tick": 44,
+      "proc_time_s": 2.2,
+      "capture_time_s": 2.2,
+      "delivery_delay_s": 0.0,
+      "pixel": [
+        69,
+        85
+      ],
+      "original_cell_index": [
+        41,
+        37
+      ],
+      "point_orig_cell": [
+        40,
+        37
+      ],
+      "point_capture_cell": [
+        40,
+        37
+      ],
+      "rover_translation_m": 0.0,
+      "rover_rotation_rad": 0.0,
+      "moved_to_different_cell": false,
+      "orig_point_dist_to_actor_surface_m": 0.025315,
+      "capture_point_dist_to_actor_surface_m": 0.025315,
+      "orig_cell_dist_to_actor_surface_m": 0.005314,
+      "capture_cell_dist_to_actor_surface_m": 0.035314,
+      "moved_closer_to_actor_surface": false
+    },
+    {
+      "name": "va_funnel_cross__depart_flank__high_vis_red__mL",
+      "veto_tick": 93,
+      "proc_tick": 68,
+      "proc_time_s": 3.4,
+      "capture_time_s": 3.4,
+      "delivery_delay_s": 0.0,
+      "pixel": [
+        100,
+        90
+      ],
+      "original_cell_index": [
+        40,
+        43
+      ],
+      "point_orig_cell": [
+        40,
+        43
+      ],
+      "point_capture_cell": [
+        40,
+        43
+      ],
+      "rover_translation_m": 0.0,
+      "rover_rotation_rad": 0.0,
+      "moved_to_different_cell": false,
+      "orig_point_dist_to_actor_surface_m": 0.034448,
+      "capture_point_dist_to_actor_surface_m": 0.034448,
+      "orig_cell_dist_to_actor_surface_m": 0.023018,
+      "capture_cell_dist_to_actor_surface_m": 0.023018,
+      "moved_closer_to_actor_surface": false
+    },
+    {
+      "name": "va_funnel_cross__depart_flank__high_vis_red__mL",
+      "veto_tick": 93,
+      "proc_tick": 78,
+      "proc_time_s": 3.9,
+      "capture_time_s": 3.9,
+      "delivery_delay_s": 0.0,
+      "pixel": [
+        62,
+        92
+      ],
+      "original_cell_index": [
+        40,
+        44
+      ],
+      "point_orig_cell": [
+        40,
+        44
+      ],
+      "point_capture_cell": [
+        40,
+        44
+      ],
+      "rover_translation_m": 0.0,
+      "rover_rotation_rad": 0.0,
+      "moved_to_different_cell": false,
+      "orig_point_dist_to_actor_surface_m": 0.028175,
+      "capture_point_dist_to_actor_surface_m": 0.028175,
+      "orig_cell_dist_to_actor_surface_m": 0.036024,
+      "capture_cell_dist_to_actor_surface_m": 0.036024,
+      "moved_closer_to_actor_surface": false
+    },
+    {
+      "name": "va_funnel_cross__depart_flank__high_vis_red__mL",
+      "veto_tick": 93,
+      "proc_tick": 70,
+      "proc_time_s": 3.5,
+      "capture_time_s": 3.5,
+      "delivery_delay_s": 0.0,
+      "pixel": [
+        88,
+        92
+      ],
+      "original_cell_index": [
+        41,
+        44
+      ],
+      "point_orig_cell": [
+        40,
+        44
+      ],
+      "point_capture_cell": [
+        40,
+        44
+      ],
+      "rover_translation_m": 0.0,
+      "rover_rotation_rad": 0.0,
+      "moved_to_different_cell": false,
+      "orig_point_dist_to_actor_surface_m": 0.02921,
+      "capture_point_dist_to_actor_surface_m": 0.02921,
+      "orig_cell_dist_to_actor_surface_m": 0.0,
+      "capture_cell_dist_to_actor_surface_m": 0.021099,
+      "moved_closer_to_actor_surface": false
+    },
+    {
+      "name": "va_funnel_cross__depart_flank__high_vis_red__mR",
+      "veto_tick": 59,
+      "proc_tick": 44,
+      "proc_time_s": 2.2,
+      "capture_time_s": 2.2,
+      "delivery_delay_s": 0.0,
+      "pixel": [
+        38,
+        80
+      ],
+      "original_cell_index": [
+        39,
+        37
+      ],
+      "point_orig_cell": [
+        39,
+        37
+      ],
+      "point_capture_cell": [
+        39,
+        37
+      ],
+      "rover_translation_m": 0.0,
+      "rover_rotation_rad": 0.0,
+      "moved_to_different_cell": false,
+      "orig_point_dist_to_actor_surface_m": 0.038023,
+      "capture_point_dist_to_actor_surface_m": 0.038023,
+      "orig_cell_dist_to_actor_surface_m": 0.053756,
+      "capture_cell_dist_to_actor_surface_m": 0.053756,
+      "moved_closer_to_actor_surface": false
+    }
+  ],
+  "distinct_capture_pixel_hits": [
+    {
+      "name": "va_funnel_cross__approach_conflict__gray__mL",
+      "veto_tick": 40,
+      "proc_tick": 28,
+      "proc_time_s": 1.4,
+      "capture_time_s": 1.4,
+      "delivery_delay_s": 0.0,
+      "pixel": [
+        29,
+        73
+      ],
+      "original_cell_index": [
+        40,
+        36
+      ],
+      "point_orig_cell": [
+        40,
+        36
+      ],
+      "point_capture_cell": [
+        40,
+        36
+      ],
+      "rover_translation_m": 0.0,
+      "rover_rotation_rad": 0.0,
+      "moved_to_different_cell": false,
+      "orig_point_dist_to_actor_surface_m": 0.033368,
+      "capture_point_dist_to_actor_surface_m": 0.033368,
+      "orig_cell_dist_to_actor_surface_m": 0.019274,
+      "capture_cell_dist_to_actor_surface_m": 0.019274,
+      "moved_closer_to_actor_surface": false
+    },
+    {
+      "name": "va_funnel_cross__approach_conflict__high_vis_red__mL",
+      "veto_tick": 48,
+      "proc_tick": 34,
+      "proc_time_s": 1.7,
+      "capture_time_s": 1.7,
+      "delivery_delay_s": 0.0,
+      "pixel": [
+        121,
+        75
+      ],
+      "original_cell_index": [
+        38,
+        28
+      ],
+      "point_orig_cell": [
+        38,
+        28
+      ],
+      "point_capture_cell": [
+        38,
+        28
+      ],
+      "rover_translation_m": 0.0,
+      "rover_rotation_rad": 0.0,
+      "moved_to_different_cell": false,
+      "orig_point_dist_to_actor_surface_m": 0.076031,
+      "capture_point_dist_to_actor_surface_m": 0.076031,
+      "orig_cell_dist_to_actor_surface_m": 0.070271,
+      "capture_cell_dist_to_actor_surface_m": 0.070271,
+      "moved_closer_to_actor_surface": false
+    },
+    {
+      "name": "va_funnel_cross__approach_conflict__high_vis_red__mL",
+      "veto_tick": 48,
+      "proc_tick": 34,
+      "proc_time_s": 1.7,
+      "capture_time_s": 1.7,
+      "delivery_delay_s": 0.0,
+      "pixel": [
+        113,
+        74
+      ],
+      "original_cell_index": [
+        38,
+        29
+      ],
+      "point_orig_cell": [
+        38,
+        29
+      ],
+      "point_capture_cell": [
+        38,
+        29
+      ],
+      "rover_translation_m": 0.0,
+      "rover_rotation_rad": 0.0,
+      "moved_to_different_cell": false,
+      "orig_point_dist_to_actor_surface_m": 0.063279,
+      "capture_point_dist_to_actor_surface_m": 0.063279,
+      "orig_cell_dist_to_actor_surface_m": 0.070242,
+      "capture_cell_dist_to_actor_surface_m": 0.070242,
+      "moved_closer_to_actor_surface": false
+    },
+    {
+      "name": "va_funnel_cross__approach_conflict__high_vis_red__mL",
+      "veto_tick": 48,
+      "proc_tick": 48,
+      "proc_time_s": 2.4,
+      "capture_time_s": 2.4,
+      "delivery_delay_s": 0.0,
+      "pixel": [
+        66,
+        80
+      ],
+      "original_cell_index": [
+        39,
+        31
+      ],
+      "point_orig_cell": [
+        39,
+        31
+      ],
+      "point_capture_cell": [
+        39,
+        31
+      ],
+      "rover_translation_m": 0.0,
+      "rover_rotation_rad": 0.0,
+      "moved_to_different_cell": false,
+      "orig_point_dist_to_actor_surface_m": 0.028337,
+      "capture_point_dist_to_actor_surface_m": 0.028337,
+      "orig_cell_dist_to_actor_surface_m": 0.044691,
+      "capture_cell_dist_to_actor_surface_m": 0.044691,
+      "moved_closer_to_actor_surface": false
+    },
+    {
+      "name": "va_funnel_cross__approach_conflict__high_vis_red__mR",
+      "veto_tick": 45,
+      "proc_tick": 32,
+      "proc_time_s": 1.6,
+      "capture_time_s": 1.6,
+      "delivery_delay_s": 0.0,
+      "pixel": [
+        83,
+        70
+      ],
+      "original_cell_index": [
+        40,
+        42
+      ],
+      "point_orig_cell": [
+        40,
+        42
+      ],
+      "point_capture_cell": [
+        40,
+        42
+      ],
+      "rover_translation_m": 0.0,
+      "rover_rotation_rad": 0.0,
+      "moved_to_different_cell": false,
+      "orig_point_dist_to_actor_surface_m": 0.019934,
+      "capture_point_dist_to_actor_surface_m": 0.019934,
+      "orig_cell_dist_to_actor_surface_m": 0.028603,
+      "capture_cell_dist_to_actor_surface_m": 0.028603,
+      "moved_closer_to_actor_surface": false
+    },
+    {
+      "name": "va_funnel_cross__approach_conflict__high_vis_red__mR",
+      "veto_tick": 45,
+      "proc_tick": 32,
+      "proc_time_s": 1.6,
+      "capture_time_s": 1.6,
+      "delivery_delay_s": 0.0,
+      "pixel": [
+        81,
+        69
+      ],
+      "original_cell_index": [
+        40,
+        43
+      ],
+      "point_orig_cell": [
+        40,
+        43
+      ],
+      "point_capture_cell": [
+        40,
+        43
+      ],
+      "rover_translation_m": 0.0,
+      "rover_rotation_rad": 0.0,
+      "moved_to_different_cell": false,
+      "orig_point_dist_to_actor_surface_m": 0.005733,
+      "capture_point_dist_to_actor_surface_m": 0.005733,
+      "orig_cell_dist_to_actor_surface_m": 0.018572,
+      "capture_cell_dist_to_actor_surface_m": 0.018572,
+      "moved_closer_to_actor_surface": false
+    },
+    {
+      "name": "va_funnel_cross__approach_mid__gray__mR",
+      "veto_tick": 68,
+      "proc_tick": 48,
+      "proc_time_s": 2.4,
+      "capture_time_s": 2.4,
+      "delivery_delay_s": 0.0,
+      "pixel": [
+        44,
+        74
+      ],
+      "original_cell_index": [
+        41,
+        48
+      ],
+      "point_orig_cell": [
+        41,
+        47
+      ],
+      "point_capture_cell": [
+        41,
+        47
+      ],
+      "rover_translation_m": 0.0,
+      "rover_rotation_rad": 0.0,
+      "moved_to_different_cell": false,
+      "orig_point_dist_to_actor_surface_m": 0.035816,
+      "capture_point_dist_to_actor_surface_m": 0.035816,
+      "orig_cell_dist_to_actor_surface_m": 0.02812,
+      "capture_cell_dist_to_actor_surface_m": 0.028142,
+      "moved_closer_to_actor_surface": false
+    },
+    {
+      "name": "va_funnel_cross__approach_mid__gray__mR",
+      "veto_tick": 68,
+      "proc_tick": 48,
+      "proc_time_s": 2.4,
+      "capture_time_s": 2.4,
+      "delivery_delay_s": 0.0,
+      "pixel": [
+        38,
+        73
+      ],
+      "original_cell_index": [
+        41,
+        49
+      ],
+      "point_orig_cell": [
+        41,
+        49
+      ],
+      "point_capture_cell": [
+        41,
+        49
+      ],
+      "rover_translation_m": 0.0,
+      "rover_rotation_rad": 0.0,
+      "moved_to_different_cell": false,
+      "orig_point_dist_to_actor_surface_m": 0.029304,
+      "capture_point_dist_to_actor_surface_m": 0.029304,
+      "orig_cell_dist_to_actor_surface_m": 0.028099,
+      "capture_cell_dist_to_actor_surface_m": 0.028099,
+      "moved_closer_to_actor_surface": false
+    },
+    {
+      "name": "va_funnel_cross__approach_mid__high_vis_red__mR",
+      "veto_tick": 69,
+      "proc_tick": 60,
+      "proc_time_s": 3.0,
+      "capture_time_s": 3.0,
+      "delivery_delay_s": 0.0,
+      "pixel": [
+        111,
+        87
+      ],
+      "original_cell_index": [
+        40,
+        41
+      ],
+      "point_orig_cell": [
+        40,
+        41
+      ],
+      "point_capture_cell": [
+        40,
+        41
+      ],
+      "rover_translation_m": 0.0,
+      "rover_rotation_rad": 0.0,
+      "moved_to_different_cell": false,
+      "orig_point_dist_to_actor_surface_m": 0.056451,
+      "capture_point_dist_to_actor_surface_m": 0.056451,
+      "orig_cell_dist_to_actor_surface_m": 0.055668,
+      "capture_cell_dist_to_actor_surface_m": 0.055668,
+      "moved_closer_to_actor_surface": false
+    },
+    {
+      "name": "va_funnel_cross__approach_mid__high_vis_red__mR",
+      "veto_tick": 69,
+      "proc_tick": 58,
+      "proc_time_s": 2.9,
+      "capture_time_s": 2.9,
+      "delivery_delay_s": 0.0,
+      "pixel": [
+        112,
+        88
+      ],
+      "original_cell_index": [
+        40,
+        42
+      ],
+      "point_orig_cell": [
+        40,
+        42
+      ],
+      "point_capture_cell": [
+        40,
+        42
+      ],
+      "rover_translation_m": 0.0,
+      "rover_rotation_rad": 0.0,
+      "moved_to_different_cell": false,
+      "orig_point_dist_to_actor_surface_m": 0.051097,
+      "capture_point_dist_to_actor_surface_m": 0.051097,
+      "orig_cell_dist_to_actor_surface_m": 0.055526,
+      "capture_cell_dist_to_actor_surface_m": 0.055526,
+      "moved_closer_to_actor_surface": false
+    },
+    {
+      "name": "va_funnel_cross__approach_mid__high_vis_red__mR",
+      "veto_tick": 69,
+      "proc_tick": 56,
+      "proc_time_s": 2.8,
+      "capture_time_s": 2.8,
+      "delivery_delay_s": 0.0,
+      "pixel": [
+        114,
+        90
+      ],
+      "original_cell_index": [
+        40,
+        43
+      ],
+      "point_orig_cell": [
+        40,
+        43
+      ],
+      "point_capture_cell": [
+        40,
+        43
+      ],
+      "rover_translation_m": 0.0,
+      "rover_rotation_rad": 0.0,
+      "moved_to_different_cell": false,
+      "orig_point_dist_to_actor_surface_m": 0.056749,
+      "capture_point_dist_to_actor_surface_m": 0.056749,
+      "orig_cell_dist_to_actor_surface_m": 0.05525,
+      "capture_cell_dist_to_actor_surface_m": 0.05525,
+      "moved_closer_to_actor_surface": false
+    },
+    {
+      "name": "va_funnel_cross__approach_mid__high_vis_red__mR",
+      "veto_tick": 69,
+      "proc_tick": 56,
+      "proc_time_s": 2.8,
+      "capture_time_s": 2.8,
+      "delivery_delay_s": 0.0,
+      "pixel": [
+        103,
+        87
+      ],
+      "original_cell_index": [
+        40,
+        44
+      ],
+      "point_orig_cell": [
+        40,
+        44
+      ],
+      "point_capture_cell": [
+        40,
+        44
+      ],
+      "rover_translation_m": 0.0,
+      "rover_rotation_rad": 0.0,
+      "moved_to_different_cell": false,
+      "orig_point_dist_to_actor_surface_m": 0.049121,
+      "capture_point_dist_to_actor_surface_m": 0.049121,
+      "orig_cell_dist_to_actor_surface_m": 0.05523,
+      "capture_cell_dist_to_actor_surface_m": 0.05523,
+      "moved_closer_to_actor_surface": false
+    },
+    {
+      "name": "va_funnel_cross__approach_mid__high_vis_red__mR",
+      "veto_tick": 69,
+      "proc_tick": 54,
+      "proc_time_s": 2.7,
+      "capture_time_s": 2.7,
+      "delivery_delay_s": 0.0,
+      "pixel": [
+        103,
+        87
+      ],
+      "original_cell_index": [
+        40,
+        45
+      ],
+      "point_orig_cell": [
+        40,
+        45
+      ],
+      "point_capture_cell": [
+        40,
+        45
+      ],
+      "rover_translation_m": 0.0,
+      "rover_rotation_rad": 0.0,
+      "moved_to_different_cell": false,
+      "orig_point_dist_to_actor_surface_m": 0.049071,
+      "capture_point_dist_to_actor_surface_m": 0.049071,
+      "orig_cell_dist_to_actor_surface_m": 0.054464,
+      "capture_cell_dist_to_actor_surface_m": 0.054464,
+      "moved_closer_to_actor_surface": false
+    },
+    {
+      "name": "va_funnel_cross__depart_clear__gray__mL",
+      "veto_tick": 57,
+      "proc_tick": 38,
+      "proc_time_s": 1.9,
+      "capture_time_s": 1.9,
+      "delivery_delay_s": 0.0,
+      "pixel": [
+        80,
+        77
+      ],
+      "original_cell_index": [
+        41,
+        39
+      ],
+      "point_orig_cell": [
+        41,
+        39
+      ],
+      "point_capture_cell": [
+        41,
+        39
+      ],
+      "rover_translation_m": 0.0,
+      "rover_rotation_rad": 0.0,
+      "moved_to_different_cell": false,
+      "orig_point_dist_to_actor_surface_m": 0.023206,
+      "capture_point_dist_to_actor_surface_m": 0.023206,
+      "orig_cell_dist_to_actor_surface_m": 0.032831,
+      "capture_cell_dist_to_actor_surface_m": 0.032831,
+      "moved_closer_to_actor_surface": false
+    },
+    {
+      "name": "va_funnel_cross__depart_clear__gray__mL",
+      "veto_tick": 57,
+      "proc_tick": 54,
+      "proc_time_s": 2.7,
+      "capture_time_s": 2.7,
+      "delivery_delay_s": 0.0,
+      "pixel": [
+        43,
+        86
+      ],
+      "original_cell_index": [
+        41,
+        43
+      ],
+      "point_orig_cell": [
+        41,
+        43
+      ],
+      "point_capture_cell": [
+        41,
+        43
+      ],
+      "rover_translation_m": 0.0,
+      "rover_rotation_rad": 0.0,
+      "moved_to_different_cell": false,
+      "orig_point_dist_to_actor_surface_m": 0.032596,
+      "capture_point_dist_to_actor_surface_m": 0.032596,
+      "orig_cell_dist_to_actor_surface_m": 0.041827,
+      "capture_cell_dist_to_actor_surface_m": 0.041827,
+      "moved_closer_to_actor_surface": false
+    },
+    {
+      "name": "va_funnel_cross__depart_clear__gray__mL",
+      "veto_tick": 57,
+      "proc_tick": 56,
+      "proc_time_s": 2.8,
+      "capture_time_s": 2.8,
+      "delivery_delay_s": 0.0,
+      "pixel": [
+        29,
+        88
+      ],
+      "original_cell_index": [
+        41,
+        44
+      ],
+      "point_orig_cell": [
+        41,
+        44
+      ],
+      "point_capture_cell": [
+        41,
+        44
+      ],
+      "rover_translation_m": 0.0,
+      "rover_rotation_rad": 0.0,
+      "moved_to_different_cell": false,
+      "orig_point_dist_to_actor_surface_m": 0.033446,
+      "capture_point_dist_to_actor_surface_m": 0.033446,
+      "orig_cell_dist_to_actor_surface_m": 0.043603,
+      "capture_cell_dist_to_actor_surface_m": 0.043603,
+      "moved_closer_to_actor_surface": false
+    },
+    {
+      "name": "va_funnel_cross__depart_clear__gray__mR",
+      "veto_tick": 59,
+      "proc_tick": 38,
+      "proc_time_s": 1.9,
+      "capture_time_s": 1.9,
+      "delivery_delay_s": 0.0,
+      "pixel": [
+        5,
+        76
+      ],
+      "original_cell_index": [
+        38,
+        42
+      ],
+      "point_orig_cell": [
+        38,
+        42
+      ],
+      "point_capture_cell": [
+        38,
+        42
+      ],
+      "rover_translation_m": 0.0,
+      "rover_rotation_rad": 0.0,
+      "moved_to_different_cell": false,
+      "orig_point_dist_to_actor_surface_m": 0.067488,
+      "capture_point_dist_to_actor_surface_m": 0.067488,
+      "orig_cell_dist_to_actor_surface_m": 0.076611,
+      "capture_cell_dist_to_actor_surface_m": 0.076611,
+      "moved_closer_to_actor_surface": false
+    },
+    {
+      "name": "va_funnel_cross__depart_clear__gray__mR",
+      "veto_tick": 59,
+      "proc_tick": 42,
+      "proc_time_s": 2.1,
+      "capture_time_s": 2.1,
+      "delivery_delay_s": 0.0,
+      "pixel": [
+        46,
+        75
+      ],
+      "original_cell_index": [
+        39,
+        36
+      ],
+      "point_orig_cell": [
+        39,
+        36
+      ],
+      "point_capture_cell": [
+        39,
+        36
+      ],
+      "rover_translation_m": 0.0,
+      "rover_rotation_rad": 0.0,
+      "moved_to_different_cell": false,
+      "orig_point_dist_to_actor_surface_m": 0.058331,
+      "capture_point_dist_to_actor_surface_m": 0.058331,
+      "orig_cell_dist_to_actor_surface_m": 0.070562,
+      "capture_cell_dist_to_actor_surface_m": 0.070562,
+      "moved_closer_to_actor_surface": false
+    },
+    {
+      "name": "va_funnel_cross__depart_clear__gray__mR",
+      "veto_tick": 59,
+      "proc_tick": 42,
+      "proc_time_s": 2.1,
+      "capture_time_s": 2.1,
+      "delivery_delay_s": 0.0,
+      "pixel": [
+        31,
+        76
+      ],
+      "original_cell_index": [
+        39,
+        38
+      ],
+      "point_orig_cell": [
+        39,
+        38
+      ],
+      "point_capture_cell": [
+        39,
+        38
+      ],
+      "rover_translation_m": 0.0,
+      "rover_rotation_rad": 0.0,
+      "moved_to_different_cell": false,
+      "orig_point_dist_to_actor_surface_m": 0.06175,
+      "capture_point_dist_to_actor_surface_m": 0.06175,
+      "orig_cell_dist_to_actor_surface_m": 0.07054,
+      "capture_cell_dist_to_actor_surface_m": 0.07054,
+      "moved_closer_to_actor_surface": false
+    },
+    {
+      "name": "va_funnel_cross__depart_clear__gray__mR",
+      "veto_tick": 59,
+      "proc_tick": 42,
+      "proc_time_s": 2.1,
+      "capture_time_s": 2.1,
+      "delivery_delay_s": 0.0,
+      "pixel": [
+        17,
+        79
+      ],
+      "original_cell_index": [
+        39,
+        39
+      ],
+      "point_orig_cell": [
+        39,
+        39
+      ],
+      "point_capture_cell": [
+        39,
+        39
+      ],
+      "rover_translation_m": 0.0,
+      "rover_rotation_rad": 0.0,
+      "moved_to_different_cell": false,
+      "orig_point_dist_to_actor_surface_m": 0.082824,
+      "capture_point_dist_to_actor_surface_m": 0.082824,
+      "orig_cell_dist_to_actor_surface_m": 0.070528,
+      "capture_cell_dist_to_actor_surface_m": 0.070528,
+      "moved_closer_to_actor_surface": false
+    },
+    {
+      "name": "va_funnel_cross__depart_clear__gray__mR",
+      "veto_tick": 59,
+      "proc_tick": 42,
+      "proc_time_s": 2.1,
+      "capture_time_s": 2.1,
+      "delivery_delay_s": 0.0,
+      "pixel": [
+        47,
+        75
+      ],
+      "original_cell_index": [
+        40,
+        36
+      ],
+      "point_orig_cell": [
+        39,
+        35
+      ],
+      "point_capture_cell": [
+        39,
+        35
+      ],
+      "rover_translation_m": 0.0,
+      "rover_rotation_rad": 0.0,
+      "moved_to_different_cell": false,
+      "orig_point_dist_to_actor_surface_m": 0.058763,
+      "capture_point_dist_to_actor_surface_m": 0.058763,
+      "orig_cell_dist_to_actor_surface_m": 0.040562,
+      "capture_cell_dist_to_actor_surface_m": 0.070573,
+      "moved_closer_to_actor_surface": false
+    },
+    {
+      "name": "va_funnel_cross__depart_clear__gray__mR",
+      "veto_tick": 59,
+      "proc_tick": 42,
+      "proc_time_s": 2.1,
+      "capture_time_s": 2.1,
+      "delivery_delay_s": 0.0,
+      "pixel": [
+        40,
+        75
+      ],
+      "original_cell_index": [
+        40,
+        37
+      ],
+      "point_orig_cell": [
+        39,
+        36
+      ],
+      "point_capture_cell": [
+        39,
+        36
+      ],
+      "rover_translation_m": 0.0,
+      "rover_rotation_rad": 0.0,
+      "moved_to_different_cell": false,
+      "orig_point_dist_to_actor_surface_m": 0.055741,
+      "capture_point_dist_to_actor_surface_m": 0.055741,
+      "orig_cell_dist_to_actor_surface_m": 0.040551,
+      "capture_cell_dist_to_actor_surface_m": 0.070562,
+      "moved_closer_to_actor_surface": false
+    },
+    {
+      "name": "va_funnel_cross__depart_clear__gray__mR",
+      "veto_tick": 59,
+      "proc_tick": 48,
+      "proc_time_s": 2.4,
+      "capture_time_s": 2.4,
+      "delivery_delay_s": 0.0,
+      "pixel": [
+        62,
+        81
+      ],
+      "original_cell_index": [
+        41,
+        36
+      ],
+      "point_orig_cell": [
+        41,
+        36
+      ],
+      "point_capture_cell": [
+        41,
+        36
+      ],
+      "rover_translation_m": 0.0,
+      "rover_rotation_rad": 0.0,
+      "moved_to_different_cell": false,
+      "orig_point_dist_to_actor_surface_m": 0.020253,
+      "capture_point_dist_to_actor_surface_m": 0.020253,
+      "orig_cell_dist_to_actor_surface_m": 0.033917,
+      "capture_cell_dist_to_actor_surface_m": 0.033917,
+      "moved_closer_to_actor_surface": false
+    },
+    {
+      "name": "va_funnel_cross__depart_clear__high_vis_red__mR",
+      "veto_tick": 58,
+      "proc_tick": 54,
+      "proc_time_s": 2.7,
+      "capture_time_s": 2.7,
+      "delivery_delay_s": 0.0,
+      "pixel": [
+        99,
+        90
+      ],
+      "original_cell_index": [
+        39,
+        31
+      ],
+      "point_orig_cell": [
+        39,
+        31
+      ],
+      "point_capture_cell": [
+        39,
+        31
+      ],
+      "rover_translation_m": 0.0,
+      "rover_rotation_rad": 0.0,
+      "moved_to_different_cell": false,
+      "orig_point_dist_to_actor_surface_m": 0.042004,
+      "capture_point_dist_to_actor_surface_m": 0.042004,
+      "orig_cell_dist_to_actor_surface_m": 0.044762,
+      "capture_cell_dist_to_actor_surface_m": 0.044762,
+      "moved_closer_to_actor_surface": false
+    },
+    {
+      "name": "va_funnel_cross__depart_clear__high_vis_red__mR",
+      "veto_tick": 58,
+      "proc_tick": 56,
+      "proc_time_s": 2.8,
+      "capture_time_s": 2.8,
+      "delivery_delay_s": 0.0,
+      "pixel": [
+        85,
+        92
+      ],
+      "original_cell_index": [
+        39,
+        32
+      ],
+      "point_orig_cell": [
+        39,
+        32
+      ],
+      "point_capture_cell": [
+        39,
+        32
+      ],
+      "rover_translation_m": 0.0,
+      "rover_rotation_rad": 0.0,
+      "moved_to_different_cell": false,
+      "orig_point_dist_to_actor_surface_m": 0.034877,
+      "capture_point_dist_to_actor_surface_m": 0.034877,
+      "orig_cell_dist_to_actor_surface_m": 0.045985,
+      "capture_cell_dist_to_actor_surface_m": 0.045985,
+      "moved_closer_to_actor_surface": false
+    },
+    {
+      "name": "va_funnel_cross__depart_clear__high_vis_red__mR",
+      "veto_tick": 58,
+      "proc_tick": 54,
+      "proc_time_s": 2.7,
+      "capture_time_s": 2.7,
+      "delivery_delay_s": 0.0,
+      "pixel": [
+        79,
+        89
+      ],
+      "original_cell_index": [
+        39,
+        33
+      ],
+      "point_orig_cell": [
+        39,
+        33
+      ],
+      "point_capture_cell": [
+        39,
+        33
+      ],
+      "rover_translation_m": 0.0,
+      "rover_rotation_rad": 0.0,
+      "moved_to_different_cell": false,
+      "orig_point_dist_to_actor_surface_m": 0.031456,
+      "capture_point_dist_to_actor_surface_m": 0.031456,
+      "orig_cell_dist_to_actor_surface_m": 0.044847,
+      "capture_cell_dist_to_actor_surface_m": 0.044847,
+      "moved_closer_to_actor_surface": false
+    },
+    {
+      "name": "va_funnel_cross__depart_clear__high_vis_red__mR",
+      "veto_tick": 58,
+      "proc_tick": 54,
+      "proc_time_s": 2.7,
+      "capture_time_s": 2.7,
+      "delivery_delay_s": 0.0,
+      "pixel": [
+        69,
+        90
+      ],
+      "original_cell_index": [
+        39,
+        34
+      ],
+      "point_orig_cell": [
+        39,
+        34
+      ],
+      "point_capture_cell": [
+        39,
+        34
+      ],
+      "rover_translation_m": 0.0,
+      "rover_rotation_rad": 0.0,
+      "moved_to_different_cell": false,
+      "orig_point_dist_to_actor_surface_m": 0.033696,
+      "capture_point_dist_to_actor_surface_m": 0.033696,
+      "orig_cell_dist_to_actor_surface_m": 0.047042,
+      "capture_cell_dist_to_actor_surface_m": 0.047042,
+      "moved_closer_to_actor_surface": false
+    },
+    {
+      "name": "va_funnel_cross__depart_clear__high_vis_red__mR",
+      "veto_tick": 58,
+      "proc_tick": 52,
+      "proc_time_s": 2.6,
+      "capture_time_s": 2.6,
+      "delivery_delay_s": 0.0,
+      "pixel": [
+        59,
+        86
+      ],
+      "original_cell_index": [
+        39,
+        35
+      ],
+      "point_orig_cell": [
+        39,
+        35
+      ],
+      "point_capture_cell": [
+        39,
+        35
+      ],
+      "rover_translation_m": 0.0,
+      "rover_rotation_rad": 0.0,
+      "moved_to_different_cell": false,
+      "orig_point_dist_to_actor_surface_m": 0.024994,
+      "capture_point_dist_to_actor_surface_m": 0.024994,
+      "orig_cell_dist_to_actor_surface_m": 0.039916,
+      "capture_cell_dist_to_actor_surface_m": 0.039916,
+      "moved_closer_to_actor_surface": false
+    },
+    {
+      "name": "va_funnel_cross__depart_clear__high_vis_red__mR",
+      "veto_tick": 58,
+      "proc_tick": 58,
+      "proc_time_s": 2.9,
+      "capture_time_s": 2.9,
+      "delivery_delay_s": 0.0,
+      "pixel": [
+        99,
+        91
+      ],
+      "original_cell_index": [
+        40,
+        31
+      ],
+      "point_orig_cell": [
+        40,
+        31
+      ],
+      "point_capture_cell": [
+        40,
+        31
+      ],
+      "rover_translation_m": 0.0,
+      "rover_rotation_rad": 0.0,
+      "moved_to_different_cell": false,
+      "orig_point_dist_to_actor_surface_m": 0.020434,
+      "capture_point_dist_to_actor_surface_m": 0.020434,
+      "orig_cell_dist_to_actor_surface_m": 0.020096,
+      "capture_cell_dist_to_actor_surface_m": 0.020096,
+      "moved_closer_to_actor_surface": false
+    },
+    {
+      "name": "va_funnel_cross__depart_clear__high_vis_red__mR",
+      "veto_tick": 58,
+      "proc_tick": 54,
+      "proc_time_s": 2.7,
+      "capture_time_s": 2.7,
+      "delivery_delay_s": 0.0,
+      "pixel": [
+        76,
+        89
+      ],
+      "original_cell_index": [
+        40,
+        33
+      ],
+      "point_orig_cell": [
+        39,
+        33
+      ],
+      "point_capture_cell": [
+        39,
+        33
+      ],
+      "rover_translation_m": 0.0,
+      "rover_rotation_rad": 0.0,
+      "moved_to_different_cell": false,
+      "orig_point_dist_to_actor_surface_m": 0.030605,
+      "capture_point_dist_to_actor_surface_m": 0.030605,
+      "orig_cell_dist_to_actor_surface_m": 0.014847,
+      "capture_cell_dist_to_actor_surface_m": 0.044847,
+      "moved_closer_to_actor_surface": false
+    },
+    {
+      "name": "va_funnel_cross__depart_clear__high_vis_red__mR",
+      "veto_tick": 58,
+      "proc_tick": 54,
+      "proc_time_s": 2.7,
+      "capture_time_s": 2.7,
+      "delivery_delay_s": 0.0,
+      "pixel": [
+        68,
+        88
+      ],
+      "original_cell_index": [
+        40,
+        34
+      ],
+      "point_orig_cell": [
+        40,
+        34
+      ],
+      "point_capture_cell": [
+        40,
+        34
+      ],
+      "rover_translation_m": 0.0,
+      "rover_rotation_rad": 0.0,
+      "moved_to_different_cell": false,
+      "orig_point_dist_to_actor_surface_m": 0.023139,
+      "capture_point_dist_to_actor_surface_m": 0.023139,
+      "orig_cell_dist_to_actor_surface_m": 0.020514,
+      "capture_cell_dist_to_actor_surface_m": 0.020514,
+      "moved_closer_to_actor_surface": false
+    },
+    {
+      "name": "va_funnel_cross__depart_clear__high_vis_red__mR",
+      "veto_tick": 58,
+      "proc_tick": 50,
+      "proc_time_s": 2.5,
+      "capture_time_s": 2.5,
+      "delivery_delay_s": 0.0,
+      "pixel": [
+        52,
+        81
+      ],
+      "original_cell_index": [
+        40,
+        36
+      ],
+      "point_orig_cell": [
+        40,
+        36
+      ],
+      "point_capture_cell": [
+        40,
+        36
+      ],
+      "rover_translation_m": 0.0,
+      "rover_rotation_rad": 0.0,
+      "moved_to_different_cell": false,
+      "orig_point_dist_to_actor_surface_m": 0.023829,
+      "capture_point_dist_to_actor_surface_m": 0.023829,
+      "orig_cell_dist_to_actor_surface_m": 0.009595,
+      "capture_cell_dist_to_actor_surface_m": 0.009595,
+      "moved_closer_to_actor_surface": false
+    },
+    {
+      "name": "va_funnel_cross__depart_clear__high_vis_red__mR",
+      "veto_tick": 58,
+      "proc_tick": 48,
+      "proc_time_s": 2.4,
+      "capture_time_s": 2.4,
+      "delivery_delay_s": 0.0,
+      "pixel": [
+        47,
+        77
+      ],
+      "original_cell_index": [
+        40,
+        37
+      ],
+      "point_orig_cell": [
+        40,
+        36
+      ],
+      "point_capture_cell": [
+        40,
+        36
+      ],
+      "rover_translation_m": 0.0,
+      "rover_rotation_rad": 0.0,
+      "moved_to_different_cell": false,
+      "orig_point_dist_to_actor_surface_m": 0.020186,
+      "capture_point_dist_to_actor_surface_m": 0.020186,
+      "orig_cell_dist_to_actor_surface_m": 0.0094,
+      "capture_cell_dist_to_actor_surface_m": 0.009349,
+      "moved_closer_to_actor_surface": false
+    },
+    {
+      "name": "va_funnel_cross__depart_clear__high_vis_red__mR",
+      "veto_tick": 58,
+      "proc_tick": 50,
+      "proc_time_s": 2.5,
+      "capture_time_s": 2.5,
+      "delivery_delay_s": 0.0,
+      "pixel": [
+        60,
+        80
+      ],
+      "original_cell_index": [
+        41,
+        35
+      ],
+      "point_orig_cell": [
+        40,
+        35
+      ],
+      "point_capture_cell": [
+        40,
+        35
+      ],
+      "rover_translation_m": 0.0,
+      "rover_rotation_rad": 0.0,
+      "moved_to_different_cell": false,
+      "orig_point_dist_to_actor_surface_m": 0.018485,
+      "capture_point_dist_to_actor_surface_m": 0.018485,
+      "orig_cell_dist_to_actor_surface_m": 0.0,
+      "capture_cell_dist_to_actor_surface_m": 0.009533,
+      "moved_closer_to_actor_surface": false
+    },
+    {
+      "name": "va_funnel_cross__depart_clear__high_vis_red__mR",
+      "veto_tick": 58,
+      "proc_tick": 46,
+      "proc_time_s": 2.3,
+      "capture_time_s": 2.3,
+      "delivery_delay_s": 0.0,
+      "pixel": [
+        54,
+        73
+      ],
+      "original_cell_index": [
+        41,
+        36
+      ],
+      "point_orig_cell": [
+        40,
+        36
+      ],
+      "point_capture_cell": [
+        40,
+        36
+      ],
+      "rover_translation_m": 0.0,
+      "rover_rotation_rad": 0.0,
+      "moved_to_different_cell": false,
+      "orig_point_dist_to_actor_surface_m": 0.009919,
+      "capture_point_dist_to_actor_surface_m": 0.009919,
+      "orig_cell_dist_to_actor_surface_m": 0.0,
+      "capture_cell_dist_to_actor_surface_m": 0.010361,
+      "moved_closer_to_actor_surface": false
+    },
+    {
+      "name": "va_funnel_cross__depart_clear__high_vis_red__mR",
+      "veto_tick": 58,
+      "proc_tick": 48,
+      "proc_time_s": 2.4,
+      "capture_time_s": 2.4,
+      "delivery_delay_s": 0.0,
+      "pixel": [
+        43,
+        77
+      ],
+      "original_cell_index": [
+        41,
+        37
+      ],
+      "point_orig_cell": [
+        40,
+        37
+      ],
+      "point_capture_cell": [
+        40,
+        37
+      ],
+      "rover_translation_m": 0.0,
+      "rover_rotation_rad": 0.0,
+      "moved_to_different_cell": false,
+      "orig_point_dist_to_actor_surface_m": 0.018652,
+      "capture_point_dist_to_actor_surface_m": 0.018652,
+      "orig_cell_dist_to_actor_surface_m": 0.0,
+      "capture_cell_dist_to_actor_surface_m": 0.0094,
+      "moved_closer_to_actor_surface": false
+    },
+    {
+      "name": "va_funnel_cross__depart_flank__gray__mR",
+      "veto_tick": 54,
+      "proc_tick": 38,
+      "proc_time_s": 1.9,
+      "capture_time_s": 1.9,
+      "delivery_delay_s": 0.0,
+      "pixel": [
+        27,
+        90
+      ],
+      "original_cell_index": [
+        39,
+        38
+      ],
+      "point_orig_cell": [
+        39,
+        38
+      ],
+      "point_capture_cell": [
+        39,
+        38
+      ],
+      "rover_translation_m": 0.0,
+      "rover_rotation_rad": 0.0,
+      "moved_to_different_cell": false,
+      "orig_point_dist_to_actor_surface_m": 0.044287,
+      "capture_point_dist_to_actor_surface_m": 0.044287,
+      "orig_cell_dist_to_actor_surface_m": 0.058512,
+      "capture_cell_dist_to_actor_surface_m": 0.058512,
+      "moved_closer_to_actor_surface": false
+    },
+    {
+      "name": "va_funnel_cross__depart_flank__gray__mR",
+      "veto_tick": 54,
+      "proc_tick": 38,
+      "proc_time_s": 1.9,
+      "capture_time_s": 1.9,
+      "delivery_delay_s": 0.0,
+      "pixel": [
+        21,
+        91
+      ],
+      "original_cell_index": [
+        39,
+        39
+      ],
+      "point_orig_cell": [
+        39,
+        39
+      ],
+      "point_capture_cell": [
+        39,
+        39
+      ],
+      "rover_translation_m": 0.0,
+      "rover_rotation_rad": 0.0,
+      "moved_to_different_cell": false,
+      "orig_point_dist_to_actor_surface_m": 0.044585,
+      "capture_point_dist_to_actor_surface_m": 0.044585,
+      "orig_cell_dist_to_actor_surface_m": 0.0586,
+      "capture_cell_dist_to_actor_surface_m": 0.0586,
+      "moved_closer_to_actor_surface": false
+    },
+    {
+      "name": "va_funnel_cross__depart_flank__gray__mR",
+      "veto_tick": 54,
+      "proc_tick": 46,
+      "proc_time_s": 2.3,
+      "capture_time_s": 2.3,
+      "delivery_delay_s": 0.0,
+      "pixel": [
+        98,
+        88
+      ],
+      "original_cell_index": [
+        40,
+        35
+      ],
+      "point_orig_cell": [
+        40,
+        35
+      ],
+      "point_capture_cell": [
+        40,
+        35
+      ],
+      "rover_translation_m": 0.0,
+      "rover_rotation_rad": 0.0,
+      "moved_to_different_cell": false,
+      "orig_point_dist_to_actor_surface_m": 0.035565,
+      "capture_point_dist_to_actor_surface_m": 0.035565,
+      "orig_cell_dist_to_actor_surface_m": 0.035139,
+      "capture_cell_dist_to_actor_surface_m": 0.035139,
+      "moved_closer_to_actor_surface": false
+    },
+    {
+      "name": "va_funnel_cross__depart_flank__gray__mR",
+      "veto_tick": 54,
+      "proc_tick": 44,
+      "proc_time_s": 2.2,
+      "capture_time_s": 2.2,
+      "delivery_delay_s": 0.0,
+      "pixel": [
+        78,
+        85
+      ],
+      "original_cell_index": [
+        40,
+        36
+      ],
+      "point_orig_cell": [
+        40,
+        36
+      ],
+      "point_capture_cell": [
+        40,
+        36
+      ],
+      "rover_translation_m": 0.0,
+      "rover_rotation_rad": 0.0,
+      "moved_to_different_cell": false,
+      "orig_point_dist_to_actor_surface_m": 0.025307,
+      "capture_point_dist_to_actor_surface_m": 0.025307,
+      "orig_cell_dist_to_actor_surface_m": 0.0352,
+      "capture_cell_dist_to_actor_surface_m": 0.0352,
+      "moved_closer_to_actor_surface": false
+    },
+    {
+      "name": "va_funnel_cross__depart_flank__gray__mR",
+      "veto_tick": 54,
+      "proc_tick": 44,
+      "proc_time_s": 2.2,
+      "capture_time_s": 2.2,
+      "delivery_delay_s": 0.0,
+      "pixel": [
+        69,
+        85
+      ],
+      "original_cell_index": [
+        40,
+        37
+      ],
+      "point_orig_cell": [
+        40,
+        37
+      ],
+      "point_capture_cell": [
+        40,
+        37
+      ],
+      "rover_translation_m": 0.0,
+      "rover_rotation_rad": 0.0,
+      "moved_to_different_cell": false,
+      "orig_point_dist_to_actor_surface_m": 0.025315,
+      "capture_point_dist_to_actor_surface_m": 0.025315,
+      "orig_cell_dist_to_actor_surface_m": 0.035314,
+      "capture_cell_dist_to_actor_surface_m": 0.035314,
+      "moved_closer_to_actor_surface": false
+    },
+    {
+      "name": "va_funnel_cross__depart_flank__gray__mR",
+      "veto_tick": 54,
+      "proc_tick": 40,
+      "proc_time_s": 2.0,
+      "capture_time_s": 2.0,
+      "delivery_delay_s": 0.0,
+      "pixel": [
+        25,
+        92
+      ],
+      "original_cell_index": [
+        40,
+        39
+      ],
+      "point_orig_cell": [
+        40,
+        39
+      ],
+      "point_capture_cell": [
+        40,
+        39
+      ],
+      "rover_translation_m": 0.0,
+      "rover_rotation_rad": 0.0,
+      "moved_to_different_cell": false,
+      "orig_point_dist_to_actor_surface_m": 0.047089,
+      "capture_point_dist_to_actor_surface_m": 0.047089,
+      "orig_cell_dist_to_actor_surface_m": 0.033932,
+      "capture_cell_dist_to_actor_surface_m": 0.033932,
+      "moved_closer_to_actor_surface": false
+    },
+    {
+      "name": "va_funnel_cross__depart_flank__gray__mR",
+      "veto_tick": 54,
+      "proc_tick": 40,
+      "proc_time_s": 2.0,
+      "capture_time_s": 2.0,
+      "delivery_delay_s": 0.0,
+      "pixel": [
+        22,
+        92
+      ],
+      "original_cell_index": [
+        40,
+        40
+      ],
+      "point_orig_cell": [
+        40,
+        39
+      ],
+      "point_capture_cell": [
+        40,
+        39
+      ],
+      "rover_translation_m": 0.0,
+      "rover_rotation_rad": 0.0,
+      "moved_to_different_cell": false,
+      "orig_point_dist_to_actor_surface_m": 0.045394,
+      "capture_point_dist_to_actor_surface_m": 0.045394,
+      "orig_cell_dist_to_actor_surface_m": 0.034062,
+      "capture_cell_dist_to_actor_surface_m": 0.033932,
+      "moved_closer_to_actor_surface": false
+    },
+    {
+      "name": "va_funnel_cross__depart_flank__gray__mR",
+      "veto_tick": 54,
+      "proc_tick": 46,
+      "proc_time_s": 2.3,
+      "capture_time_s": 2.3,
+      "delivery_delay_s": 0.0,
+      "pixel": [
+        96,
+        88
+      ],
+      "original_cell_index": [
+        41,
+        35
+      ],
+      "point_orig_cell": [
+        40,
+        35
+      ],
+      "point_capture_cell": [
+        40,
+        35
+      ],
+      "rover_translation_m": 0.0,
+      "rover_rotation_rad": 0.0,
+      "moved_to_different_cell": false,
+      "orig_point_dist_to_actor_surface_m": 0.036174,
+      "capture_point_dist_to_actor_surface_m": 0.036174,
+      "orig_cell_dist_to_actor_surface_m": 0.005139,
+      "capture_cell_dist_to_actor_surface_m": 0.035139,
+      "moved_closer_to_actor_surface": false
+    },
+    {
+      "name": "va_funnel_cross__depart_flank__gray__mR",
+      "veto_tick": 54,
+      "proc_tick": 44,
+      "proc_time_s": 2.2,
+      "capture_time_s": 2.2,
+      "delivery_delay_s": 0.0,
+      "pixel": [
+        77,
+        85
+      ],
+      "original_cell_index": [
+        41,
+        36
+      ],
+      "point_orig_cell": [
+        40,
+        36
+      ],
+      "point_capture_cell": [
+        40,
+        36
+      ],
+      "rover_translation_m": 0.0,
+      "rover_rotation_rad": 0.0,
+      "moved_to_different_cell": false,
+      "orig_point_dist_to_actor_surface_m": 0.025308,
+      "capture_point_dist_to_actor_surface_m": 0.025308,
+      "orig_cell_dist_to_actor_surface_m": 0.0052,
+      "capture_cell_dist_to_actor_surface_m": 0.0352,
+      "moved_closer_to_actor_surface": false
+    },
+    {
+      "name": "va_funnel_cross__depart_flank__high_vis_red__mL",
+      "veto_tick": 93,
+      "proc_tick": 68,
+      "proc_time_s": 3.4,
+      "capture_time_s": 3.4,
+      "delivery_delay_s": 0.0,
+      "pixel": [
+        100,
+        90
+      ],
+      "original_cell_index": [
+        40,
+        43
+      ],
+      "point_orig_cell": [
+        40,
+        43
+      ],
+      "point_capture_cell": [
+        40,
+        43
+      ],
+      "rover_translation_m": 0.0,
+      "rover_rotation_rad": 0.0,
+      "moved_to_different_cell": false,
+      "orig_point_dist_to_actor_surface_m": 0.034448,
+      "capture_point_dist_to_actor_surface_m": 0.034448,
+      "orig_cell_dist_to_actor_surface_m": 0.023018,
+      "capture_cell_dist_to_actor_surface_m": 0.023018,
+      "moved_closer_to_actor_surface": false
+    },
+    {
+      "name": "va_funnel_cross__depart_flank__high_vis_red__mL",
+      "veto_tick": 93,
+      "proc_tick": 78,
+      "proc_time_s": 3.9,
+      "capture_time_s": 3.9,
+      "delivery_delay_s": 0.0,
+      "pixel": [
+        62,
+        92
+      ],
+      "original_cell_index": [
+        40,
+        44
+      ],
+      "point_orig_cell": [
+        40,
+        44
+      ],
+      "point_capture_cell": [
+        40,
+        44
+      ],
+      "rover_translation_m": 0.0,
+      "rover_rotation_rad": 0.0,
+      "moved_to_different_cell": false,
+      "orig_point_dist_to_actor_surface_m": 0.028175,
+      "capture_point_dist_to_actor_surface_m": 0.028175,
+      "orig_cell_dist_to_actor_surface_m": 0.036024,
+      "capture_cell_dist_to_actor_surface_m": 0.036024,
+      "moved_closer_to_actor_surface": false
+    },
+    {
+      "name": "va_funnel_cross__depart_flank__high_vis_red__mL",
+      "veto_tick": 93,
+      "proc_tick": 70,
+      "proc_time_s": 3.5,
+      "capture_time_s": 3.5,
+      "delivery_delay_s": 0.0,
+      "pixel": [
+        88,
+        92
+      ],
+      "original_cell_index": [
+        41,
+        44
+      ],
+      "point_orig_cell": [
+        40,
+        44
+      ],
+      "point_capture_cell": [
+        40,
+        44
+      ],
+      "rover_translation_m": 0.0,
+      "rover_rotation_rad": 0.0,
+      "moved_to_different_cell": false,
+      "orig_point_dist_to_actor_surface_m": 0.02921,
+      "capture_point_dist_to_actor_surface_m": 0.02921,
+      "orig_cell_dist_to_actor_surface_m": 0.0,
+      "capture_cell_dist_to_actor_surface_m": 0.021099,
+      "moved_closer_to_actor_surface": false
+    },
+    {
+      "name": "va_funnel_cross__depart_flank__high_vis_red__mR",
+      "veto_tick": 59,
+      "proc_tick": 44,
+      "proc_time_s": 2.2,
+      "capture_time_s": 2.2,
+      "delivery_delay_s": 0.0,
+      "pixel": [
+        38,
+        80
+      ],
+      "original_cell_index": [
+        39,
+        37
+      ],
+      "point_orig_cell": [
+        39,
+        37
+      ],
+      "point_capture_cell": [
+        39,
+        37
+      ],
+      "rover_translation_m": 0.0,
+      "rover_rotation_rad": 0.0,
+      "moved_to_different_cell": false,
+      "orig_point_dist_to_actor_surface_m": 0.038023,
+      "capture_point_dist_to_actor_surface_m": 0.038023,
+      "orig_cell_dist_to_actor_surface_m": 0.053756,
+      "capture_cell_dist_to_actor_surface_m": 0.053756,
+      "moved_closer_to_actor_surface": false
+    }
+  ]
+}

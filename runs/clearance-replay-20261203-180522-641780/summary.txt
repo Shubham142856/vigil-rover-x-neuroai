@@ -1,0 +1,1 @@
+va_funnel_cross__approach_conflict__gray__mL first_feasible=34 intervention=40 action_change=None baseline_goal=False baseline_contacts=2 branch_goal=False branch_contacts=2

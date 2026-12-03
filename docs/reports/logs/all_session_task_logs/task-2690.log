@@ -1,0 +1,206 @@
+warning: in the working copy of 'docs/reports/GITIGNORE_AND_LAPTOP_SYNC_NOTES.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'docs/reports/gitignored_research_archive/dot_cache_tmp/e2_edits.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'docs/reports/gitignored_research_archive/dot_cache_tmp/p712_check_contacts.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'docs/reports/gitignored_research_archive/dot_cache_tmp/p712_learning_check.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'docs/reports/gitignored_research_archive/session_scratch/archive_gitignored.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'docs/reports/gitignored_research_archive/session_scratch/audit_real_env.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'docs/reports/gitignored_research_archive/session_scratch/compare_tree.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'docs/reports/gitignored_research_archive/session_scratch/export_session_archive.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'docs/reports/gitignored_research_archive/session_scratch/probe_baseline.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'docs/reports/gitignored_research_archive/session_scratch/push_tools_batches.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'docs/reports/gitignored_research_archive/session_scratch/run_step2_3.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'docs/reports/gitignored_research_archive/session_scratch/test_novel_envs.py', LF will be replaced by CRLF the next time Git touches it
+[main 0db7cae] Archive gitignored .cache/tmp research files, all 149 task logs, and laptop fetch conflict guide
+ 183 files changed, 89288 insertions(+)
+ create mode 100644 docs/reports/GITIGNORE_AND_LAPTOP_SYNC_NOTES.md
+ create mode 100644 docs/reports/gitignored_research_archive/dot_cache_tmp/e2-smoke/engineered-897100-left_open_right_blocked-actual.json.gz
+ create mode 100644 docs/reports/gitignored_research_archive/dot_cache_tmp/e2-smoke/engineered-897100-left_open_right_blocked-actual.npz
+ create mode 100644 docs/reports/gitignored_research_archive/dot_cache_tmp/e2-smoke/engineered-897100-left_open_right_blocked-delayed.json.gz
+ create mode 100644 docs/reports/gitignored_research_archive/dot_cache_tmp/e2-smoke/engineered-897100-left_open_right_blocked-delayed.npz
+ create mode 100644 docs/reports/gitignored_research_archive/dot_cache_tmp/e2-smoke/engineered-897100-left_open_right_blocked-repeat.json.gz
+ create mode 100644 docs/reports/gitignored_research_archive/dot_cache_tmp/e2-smoke/engineered-897100-left_open_right_blocked-repeat.npz
+ create mode 100644 docs/reports/gitignored_research_archive/dot_cache_tmp/e2-smoke/engineered-897100-left_open_right_blocked-sham.json.gz
+ create mode 100644 docs/reports/gitignored_research_archive/dot_cache_tmp/e2-smoke/engineered-897100-left_open_right_blocked-sham.npz
+ create mode 100644 docs/reports/gitignored_research_archive/dot_cache_tmp/e2-smoke/engineered-897100-left_open_right_blocked-withheld.json.gz
+ create mode 100644 docs/reports/gitignored_research_archive/dot_cache_tmp/e2-smoke/engineered-897100-left_open_right_blocked-withheld.npz
+ create mode 100644 docs/reports/gitignored_research_archive/dot_cache_tmp/e2-smoke/engineered-897100-right_open_left_blocked-actual.json.gz
+ create mode 100644 docs/reports/gitignored_research_archive/dot_cache_tmp/e2-smoke/engineered-897100-right_open_left_blocked-actual.npz
+ create mode 100644 docs/reports/gitignored_research_archive/dot_cache_tmp/e2-smoke/engineered-897100-right_open_left_blocked-delayed.json.gz
+ create mode 100644 docs/reports/gitignored_research_archive/dot_cache_tmp/e2-smoke/engineered-897100-right_open_left_blocked-delayed.npz
+ create mode 100644 docs/reports/gitignored_research_archive/dot_cache_tmp/e2-smoke/engineered-897100-right_open_left_blocked-repeat.json.gz
+ create mode 100644 docs/reports/gitignored_research_archive/dot_cache_tmp/e2-smoke/engineered-897100-right_open_left_blocked-repeat.npz
+ create mode 100644 docs/reports/gitignored_research_archive/dot_cache_tmp/e2-smoke/engineered-897100-right_open_left_blocked-sham.json.gz
+ create mode 100644 docs/reports/gitignored_research_archive/dot_cache_tmp/e2-smoke/engineered-897100-right_open_left_blocked-sham.npz
+ create mode 100644 docs/reports/gitignored_research_archive/dot_cache_tmp/e2-smoke/engineered-897100-right_open_left_blocked-withheld.json.gz
+ create mode 100644 docs/reports/gitignored_research_archive/dot_cache_tmp/e2-smoke/engineered-897100-right_open_left_blocked-withheld.npz
+ create mode 100644 docs/reports/gitignored_research_archive/dot_cache_tmp/e2-smoke/interventions.json
+ create mode 100644 docs/reports/gitignored_research_archive/dot_cache_tmp/e2-smoke/manifest.json
+ create mode 100644 docs/reports/gitignored_research_archive/dot_cache_tmp/e2_edits.py
+ create mode 100644 docs/reports/gitignored_research_archive/dot_cache_tmp/p712_check_contacts.py
+ create mode 100644 docs/reports/gitignored_research_archive/dot_cache_tmp/p712_learning_check.py
+ create mode 100644 docs/reports/gitignored_research_archive/session_scratch/archive_gitignored.py
+ create mode 100644 docs/reports/gitignored_research_archive/session_scratch/audit_real_env.py
+ create mode 100644 docs/reports/gitignored_research_archive/session_scratch/compare_tree.py
+ create mode 100644 docs/reports/gitignored_research_archive/session_scratch/export_session_archive.py
+ create mode 100644 docs/reports/gitignored_research_archive/session_scratch/probe_baseline.py
+ create mode 100644 docs/reports/gitignored_research_archive/session_scratch/push_tools_batches.py
+ create mode 100644 docs/reports/gitignored_research_archive/session_scratch/run_step2_3.py
+ create mode 100644 docs/reports/gitignored_research_archive/session_scratch/test_novel_envs.py
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-1027.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-103.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-1041.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-1047.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-1090.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-1099.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-1101.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-1112.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-1119.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-114.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-1140.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-1150.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-1153.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-1162.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-1186.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-119.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-1208.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-1210.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-1214.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-1222.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-1228.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-1232.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-1249.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-1299.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-1312.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-1324.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-1338.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-1348.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-1366.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-1373.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-1382.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-139.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-1393.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-1402.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-1406.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-1414.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-1427.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-1455.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-1463.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-1472.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-148.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-1489.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-1506.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-1547.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-1559.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-1596.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-16.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-1603.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-1629.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-1634.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-1640.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-1663.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-1667.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-1673.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-1679.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-1690.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-1701.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-1726.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-1745.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-1752.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-1783.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-181.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-1818.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-1824.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-1832.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-1857.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-1874.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-1889.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-1897.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-1907.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-1921.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-1932.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-1940.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-1945.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-1960.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-1961.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-1967.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-198.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-20.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-2016.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-2064.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-2084.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-2105.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-2119.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-2125.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-2149.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-2165.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-2226.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-2233.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-2268.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-2283.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-2298.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-2328.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-2358.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-2364.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-2381.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-2431.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-2520.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-2533.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-2543.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-2548.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-2560.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-2571.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-2613.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-2630.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-2653.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-281.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-285.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-312.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-33.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-330.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-335.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-35.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-389.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-398.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-410.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-427.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-469.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-491.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-502.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-510.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-537.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-541.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-545.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-550.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-558.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-613.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-63.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-651.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-661.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-674.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-678.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-708.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-718.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-734.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-771.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-780.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-796.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-8.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-837.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-849.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-856.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-869.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-884.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-91.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-911.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-923.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-947.log
+ create mode 100644 docs/reports/logs/all_session_task_logs/task-956.log
+git : To https://github.com/Shubham142856/vigil-rover-x-neuroai.git
+At line:1 char:281
++ ... , and laptop fetch conflict guide"; git push origin main 2>&1; Write- ...
++                                         ~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (To https://gith...r-x-neuroai.git:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+   55b7406..0db7cae  main -> main
+PUSH2_EXIT=0

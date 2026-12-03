@@ -1,0 +1,7 @@
+{
+  "runs/map-divergence-trace-20261203-185336-961942/command.txt": "dc42026160edaa5dff219347bee76b429de1f5f814989389e585124778410dc5",
+  "runs/map-divergence-trace-20261203-185336-961942/head.txt": "5a5dc836a9ae8453e704ed13df45d2a3c41e59f6144ffe40e9e332650110bdd2",
+  "runs/map-divergence-trace-20261203-185336-961942/per_case_divergence.json": "c4e047a21d06d22a590034c2d3ef78ebc4459c33611a1c94e1aca9fa4011d029",
+  "runs/map-divergence-trace-20261203-185336-961942/source_diff.patch": "98f4babdda73121bcef5cf1a6c8d4b1231973db340503487ac01ec5585dd52db",
+  "runs/map-divergence-trace-20261203-185336-961942/summary.txt": "db372785e3ff910220cf8bef10316799918dfd203a8233328447b17013185071"
+}

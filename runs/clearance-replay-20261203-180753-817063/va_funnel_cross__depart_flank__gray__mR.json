@@ -1,0 +1,2096 @@
+{
+  "spec": {
+    "name": "va_funnel_cross__depart_flank__gray__mR",
+    "split": "val",
+    "layout_family": "va_funnel_cross",
+    "pair_id": "va_funnel_cross__depart_flank__gray",
+    "mirror_sign": -1,
+    "trajectory_family": "cart_depart_flank",
+    "regime": "departing_clear",
+    "appearance": "gray",
+    "custom_layout": true,
+    "base_scene": "warehouse_forklift_cross",
+    "seed": 950084,
+    "start_pose": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "goal_xy": [
+      1.38,
+      0.0
+    ],
+    "goal_tol_m": 0.22,
+    "horizon": 180,
+    "unreachable": false,
+    "statics": [
+      {
+        "pos": [
+          0.54,
+          -0.44,
+          0.28
+        ],
+        "half": [
+          0.24,
+          0.04,
+          0.28
+        ],
+        "rgba": [
+          0.64,
+          0.67,
+          0.7,
+          1.0
+        ]
+      },
+      {
+        "pos": [
+          0.54,
+          0.44,
+          0.28
+        ],
+        "half": [
+          0.24,
+          0.04,
+          0.28
+        ],
+        "rgba": [
+          0.64,
+          0.67,
+          0.7,
+          1.0
+        ]
+      }
+    ],
+    "dynamic": {
+      "kind": "cart",
+      "x0": 0.94,
+      "y0": 0.0,
+      "speed": 0.44,
+      "span": 0.5,
+      "init_y": 0.22,
+      "init_dir": 1.0,
+      "appearance": "gray"
+    }
+  },
+  "baseline": {
+    "events": [
+      {
+        "t": 0,
+        "occupied": true
+      },
+      {
+        "t": 4,
+        "occupied": false
+      },
+      {
+        "t": 23,
+        "occupied": true
+      },
+      {
+        "t": 51,
+        "occupied": false
+      },
+      {
+        "t": 68,
+        "occupied": true
+      },
+      {
+        "t": 95,
+        "occupied": false
+      },
+      {
+        "t": 115,
+        "occupied": true
+      },
+      {
+        "t": 142,
+        "occupied": false
+      },
+      {
+        "t": 160,
+        "occupied": true
+      }
+    ],
+    "opportunities": [
+      {
+        "t": 4,
+        "physical": {
+          "prefix": {
+            "progress_m": 0.13657816184510319,
+            "contacts": 0
+          },
+          "simulated_ticks": 80,
+          "end_contacts": 0
+        },
+        "map_safe_before": true,
+        "stale_cells": 3,
+        "map_safe_after": true
+      },
+      {
+        "t": 54,
+        "physical": {
+          "prefix": {
+            "progress_m": 0.13081205969590037,
+            "contacts": 0
+          },
+          "simulated_ticks": 80,
+          "end_contacts": 0
+        },
+        "map_safe_before": false,
+        "stale_cells": 10,
+        "map_safe_after": false
+      }
+    ],
+    "target": 54,
+    "decisions": [
+      {
+        "t": 0,
+        "action": "forward",
+        "reason": "e3:Full_T4T5(g41_forward_38,J=1.620)"
+      },
+      {
+        "t": 1,
+        "action": "forward",
+        "reason": "e3:persist(g41_forward_38)"
+      },
+      {
+        "t": 2,
+        "action": "forward",
+        "reason": "e3:persist(g41_forward_38)"
+      },
+      {
+        "t": 3,
+        "action": "forward",
+        "reason": "e3:persist(g41_forward_38)"
+      },
+      {
+        "t": 4,
+        "scored": {
+          "fwd_8": {
+            "total": 0.9821712191088161,
+            "prediction": {
+              "p_risk": 0.11953241378068924,
+              "pred_prog": 1.0499101877212524,
+              "pred_util": 0.6863636374473572,
+              "prefix_ticks": 8
+            }
+          },
+          "hold_brake": {
+            "total": 0.46159876276927503,
+            "prediction": {
+              "p_risk": 0.011672713793814182,
+              "pred_prog": 0.8138856291770935,
+              "pred_util": 0.5922157168388367,
+              "prefix_ticks": 6
+            }
+          }
+        },
+        "dynamic_threat": false,
+        "action": "slow",
+        "reason": "e3:Full_T4T5(g41_slow_80,J=1.340)"
+      },
+      {
+        "t": 5,
+        "action": "slow",
+        "reason": "e3:persist(g41_slow_80)"
+      },
+      {
+        "t": 6,
+        "action": "slow",
+        "reason": "e3:persist(g41_slow_80)"
+      },
+      {
+        "t": 7,
+        "action": "slow",
+        "reason": "e3:persist(g41_slow_80)"
+      },
+      {
+        "t": 8,
+        "action": "forward",
+        "reason": "e3:Full_T4T5(g41_forward_30,J=1.500)"
+      },
+      {
+        "t": 9,
+        "action": "forward",
+        "reason": "e3:persist(g41_forward_30)"
+      },
+      {
+        "t": 10,
+        "action": "forward",
+        "reason": "e3:persist(g41_forward_30)"
+      },
+      {
+        "t": 11,
+        "action": "forward",
+        "reason": "e3:persist(g41_forward_30)"
+      },
+      {
+        "t": 12,
+        "action": "forward",
+        "reason": "e3:Full_T4T5(g41_forward_26,J=1.352)"
+      },
+      {
+        "t": 13,
+        "action": "forward",
+        "reason": "e3:persist(g41_forward_26)"
+      },
+      {
+        "t": 14,
+        "action": "forward",
+        "reason": "e3:persist(g41_forward_26)"
+      },
+      {
+        "t": 15,
+        "action": "forward",
+        "reason": "e3:persist(g41_forward_26)"
+      },
+      {
+        "t": 16,
+        "action": "forward",
+        "reason": "e3:persist(g41_forward_26)"
+      },
+      {
+        "t": 17,
+        "action": "forward",
+        "reason": "e3:Full_T4T5(g41_forward_64,J=2.236)"
+      },
+      {
+        "t": 18,
+        "action": "forward",
+        "reason": "e3:persist(g41_forward_64)"
+      },
+      {
+        "t": 19,
+        "action": "forward",
+        "reason": "e3:persist(g41_forward_64)"
+      },
+      {
+        "t": 20,
+        "action": "forward",
+        "reason": "e3:persist(g41_forward_64)"
+      },
+      {
+        "t": 21,
+        "action": "forward",
+        "reason": "e3:Full_T4T5(g41_forward_56,J=1.935)"
+      },
+      {
+        "t": 22,
+        "action": "forward",
+        "reason": "e3:persist(g41_forward_56)"
+      },
+      {
+        "t": 23,
+        "action": "forward",
+        "reason": "e3:persist(g41_forward_56)"
+      },
+      {
+        "t": 24,
+        "action": "forward",
+        "reason": "e3:persist(g41_forward_56)"
+      },
+      {
+        "t": 25,
+        "action": "forward",
+        "reason": "e3:Full_T4T5(g41_forward_56,J=1.651)"
+      },
+      {
+        "t": 26,
+        "action": "right",
+        "reason": "e3:Full_T4T5(ext_bypass_right_8_f36_left8_f12,J=0.679)"
+      },
+      {
+        "t": 27,
+        "action": "right",
+        "reason": "e3:persist(ext_bypass_right_8_f36_left8_f12)"
+      },
+      {
+        "t": 28,
+        "action": "right",
+        "reason": "e3:persist(ext_bypass_right_8_f36_left8_f12)"
+      },
+      {
+        "t": 29,
+        "action": "right",
+        "reason": "e3:persist(ext_bypass_right_8_f36_left8_f12)"
+      },
+      {
+        "t": 30,
+        "action": "right",
+        "reason": "e3:persist(ext_bypass_right_8_f36_left8_f12)"
+      },
+      {
+        "t": 31,
+        "action": "right",
+        "reason": "e3:persist(ext_bypass_right_8_f36_left8_f12)"
+      },
+      {
+        "t": 32,
+        "action": "right",
+        "reason": "e3:persist(ext_bypass_right_8_f36_left8_f12)"
+      },
+      {
+        "t": 33,
+        "action": "slow",
+        "reason": "e3:Full_T4T5(g41_slow_8,J=0.487)"
+      },
+      {
+        "t": 34,
+        "action": "slow",
+        "reason": "e3:persist(g41_slow_8)"
+      },
+      {
+        "t": 35,
+        "action": "slow",
+        "reason": "e3:persist(g41_slow_8)"
+      },
+      {
+        "t": 36,
+        "action": "slow",
+        "reason": "e3:persist(g41_slow_8)"
+      },
+      {
+        "t": 37,
+        "action": "forward",
+        "reason": "e3:Full_T4T5(g41_forward_6,J=-0.424)"
+      },
+      {
+        "t": 38,
+        "action": "left",
+        "reason": "e3:Full_T4T5(turn_slow_left_8_f8,J=-0.929)"
+      },
+      {
+        "t": 39,
+        "action": "left",
+        "reason": "e3:persist(turn_slow_left_8_f8)"
+      },
+      {
+        "t": 40,
+        "action": "left",
+        "reason": "e3:persist(turn_slow_left_8_f8)"
+      },
+      {
+        "t": 41,
+        "action": "left",
+        "reason": "e3:persist(turn_slow_left_8_f8)"
+      },
+      {
+        "t": 42,
+        "action": "left",
+        "reason": "e3:persist(turn_slow_left_8_f8)"
+      },
+      {
+        "t": 43,
+        "action": "left",
+        "reason": "e3:persist(turn_slow_left_8_f8)"
+      },
+      {
+        "t": 44,
+        "action": "left",
+        "reason": "e3:persist(turn_slow_left_8_f8)"
+      },
+      {
+        "t": 45,
+        "action": "left",
+        "reason": "e3:persist(turn_slow_left_8_f8)"
+      },
+      {
+        "t": 46,
+        "action": "slow",
+        "reason": "e3:persist(turn_slow_left_8_f8)"
+      },
+      {
+        "t": 47,
+        "action": "brake",
+        "reason": "e3:Full_T4T5(hold_brake,J=-0.758)"
+      },
+      {
+        "t": 48,
+        "action": "brake",
+        "reason": "e3:persist(hold_brake)"
+      },
+      {
+        "t": 49,
+        "action": "brake",
+        "reason": "e3:persist(hold_brake)"
+      },
+      {
+        "t": 50,
+        "action": "brake",
+        "reason": "e3:persist(hold_brake)"
+      },
+      {
+        "t": 51,
+        "action": "brake",
+        "reason": "e3:persist(hold_brake)"
+      },
+      {
+        "t": 52,
+        "action": "brake",
+        "reason": "e3:persist(hold_brake)"
+      },
+      {
+        "t": 53,
+        "action": "forward",
+        "reason": "e3:Full_T4T5(fwd_8,J=-0.005)"
+      },
+      {
+        "t": 54,
+        "scored": {
+          "hold_brake": {
+            "total": -0.26878740406277646,
+            "prediction": {
+              "p_risk": 0.05159524083137512,
+              "pred_prog": 0.3732588589191437,
+              "pred_util": 0.28472936153411865,
+              "prefix_ticks": 6
+            }
+          }
+        },
+        "dynamic_threat": false,
+        "action": "slow",
+        "reason": "e3:Full_T4T5(g41_slow_8,J=0.003)"
+      },
+      {
+        "t": 55,
+        "action": "slow",
+        "reason": "e3:persist(g41_slow_8)"
+      },
+      {
+        "t": 56,
+        "action": "slow",
+        "reason": "e3:persist(g41_slow_8)"
+      },
+      {
+        "t": 57,
+        "action": "slow",
+        "reason": "e3:persist(g41_slow_8)"
+      },
+      {
+        "t": 58,
+        "action": "slow",
+        "reason": "e3:persist(g41_slow_8)"
+      },
+      {
+        "t": 59,
+        "action": "slow",
+        "reason": "e3:Full_T4T5(g41_slow_8,J=0.260)"
+      },
+      {
+        "t": 60,
+        "action": "slow",
+        "reason": "e3:persist(g41_slow_8)"
+      },
+      {
+        "t": 61,
+        "action": "slow",
+        "reason": "e3:persist(g41_slow_8)"
+      },
+      {
+        "t": 62,
+        "action": "slow",
+        "reason": "e3:persist(g41_slow_8)"
+      },
+      {
+        "t": 63,
+        "action": "slow",
+        "reason": "e3:persist(g41_slow_8)"
+      },
+      {
+        "t": 64,
+        "action": "forward",
+        "reason": "e3:Full_T4T5(g41_forward_48,J=0.557)"
+      },
+      {
+        "t": 65,
+        "action": "forward",
+        "reason": "e3:persist(g41_forward_48)"
+      },
+      {
+        "t": 66,
+        "action": "forward",
+        "reason": "e3:persist(g41_forward_48)"
+      },
+      {
+        "t": 67,
+        "action": "forward",
+        "reason": "e3:persist(g41_forward_48)"
+      },
+      {
+        "t": 68,
+        "action": "forward",
+        "reason": "e3:persist(g41_forward_48)"
+      },
+      {
+        "t": 69,
+        "action": "forward",
+        "reason": "e3:Full_T4T5(g41_forward_40,J=0.780)"
+      },
+      {
+        "t": 70,
+        "action": "left",
+        "reason": "e3:Full_T4T5(scurve_left_4_f7_right4_f8,J=0.055)"
+      },
+      {
+        "t": 71,
+        "action": "left",
+        "reason": "e3:persist(scurve_left_4_f7_right4_f8)"
+      },
+      {
+        "t": 72,
+        "action": "left",
+        "reason": "e3:persist(scurve_left_4_f7_right4_f8)"
+      },
+      {
+        "t": 73,
+        "action": "left",
+        "reason": "p7_1:tactile_2d_escape_left"
+      },
+      {
+        "t": 74,
+        "action": "brake",
+        "reason": "p5_2:abstain_tactile_blocked(near_field_occupied_sector)"
+      },
+      {
+        "t": 75,
+        "action": "brake",
+        "reason": "p5_2:abstain_tactile_blocked(near_field_occupied_sector)"
+      },
+      {
+        "t": 76,
+        "action": "left",
+        "reason": "p5_2:tactile_verified_left"
+      },
+      {
+        "t": 77,
+        "action": "left",
+        "reason": "p5_2:tactile_verified_left"
+      },
+      {
+        "t": 78,
+        "action": "left",
+        "reason": "p5_2:tactile_verified_left"
+      },
+      {
+        "t": 79,
+        "action": "left",
+        "reason": "p5_2:tactile_verified_left"
+      },
+      {
+        "t": 80,
+        "action": "brake",
+        "reason": "p5_2:bilateral_tactile_stop"
+      },
+      {
+        "t": 81,
+        "action": "brake",
+        "reason": "p5_2:bilateral_tactile_stop"
+      },
+      {
+        "t": 82,
+        "action": "brake",
+        "reason": "p5_2:bilateral_tactile_stop"
+      },
+      {
+        "t": 83,
+        "action": "brake",
+        "reason": "p5_2:bilateral_tactile_stop"
+      },
+      {
+        "t": 84,
+        "action": "brake",
+        "reason": "p5_2:bilateral_tactile_stop"
+      },
+      {
+        "t": 85,
+        "action": "brake",
+        "reason": "p5_2:bilateral_tactile_stop"
+      },
+      {
+        "t": 86,
+        "action": "brake",
+        "reason": "p5_2:bilateral_tactile_stop"
+      },
+      {
+        "t": 87,
+        "action": "right",
+        "reason": "p5_2:tactile_verified_right"
+      },
+      {
+        "t": 88,
+        "action": "brake",
+        "reason": "p5_2:abstain_tactile_blocked(near_field_occupied_sector)"
+      },
+      {
+        "t": 89,
+        "action": "brake",
+        "reason": "p5_2:abstain_tactile_blocked(near_field_occupied_sector)"
+      },
+      {
+        "t": 90,
+        "action": "right",
+        "reason": "p5_2:tactile_verified_right"
+      },
+      {
+        "t": 91,
+        "action": "right",
+        "reason": "p5_2:tactile_verified_right"
+      },
+      {
+        "t": 92,
+        "action": "right",
+        "reason": "p5_2:tactile_verified_right"
+      },
+      {
+        "t": 93,
+        "action": "brake",
+        "reason": "e3:abstain(no_safe)"
+      },
+      {
+        "t": 94,
+        "action": "brake",
+        "reason": "e3:abstain(no_safe)"
+      },
+      {
+        "t": 95,
+        "action": "brake",
+        "reason": "e3:abstain(no_safe)"
+      },
+      {
+        "t": 96,
+        "action": "brake",
+        "reason": "e3:abstain(no_safe)"
+      },
+      {
+        "t": 97,
+        "action": "brake",
+        "reason": "e3:abstain(no_safe)"
+      },
+      {
+        "t": 98,
+        "action": "brake",
+        "reason": "e3:abstain(no_safe)"
+      },
+      {
+        "t": 99,
+        "action": "brake",
+        "reason": "e3:abstain(no_safe)"
+      },
+      {
+        "t": 100,
+        "action": "brake",
+        "reason": "e3:abstain(no_safe)"
+      },
+      {
+        "t": 101,
+        "action": "brake",
+        "reason": "e3:abstain(no_safe)"
+      },
+      {
+        "t": 102,
+        "action": "brake",
+        "reason": "e3:abstain(no_safe)"
+      },
+      {
+        "t": 103,
+        "action": "brake",
+        "reason": "e3:abstain(no_safe)"
+      },
+      {
+        "t": 104,
+        "action": "brake",
+        "reason": "e3:abstain(no_safe)"
+      },
+      {
+        "t": 105,
+        "action": "brake",
+        "reason": "e3:abstain(no_safe)"
+      },
+      {
+        "t": 106,
+        "action": "brake",
+        "reason": "e3:abstain(no_safe)"
+      },
+      {
+        "t": 107,
+        "action": "brake",
+        "reason": "e3:abstain(no_safe)"
+      },
+      {
+        "t": 108,
+        "action": "brake",
+        "reason": "e3:abstain(no_safe)"
+      },
+      {
+        "t": 109,
+        "action": "brake",
+        "reason": "e3:abstain(no_safe)"
+      },
+      {
+        "t": 110,
+        "action": "brake",
+        "reason": "e3:abstain(no_safe)"
+      },
+      {
+        "t": 111,
+        "action": "brake",
+        "reason": "e3:abstain(no_safe)"
+      },
+      {
+        "t": 112,
+        "action": "brake",
+        "reason": "e3:abstain(no_safe)"
+      },
+      {
+        "t": 113,
+        "action": "brake",
+        "reason": "e3:abstain(no_safe)"
+      },
+      {
+        "t": 114,
+        "action": "brake",
+        "reason": "e3:abstain(no_safe)"
+      },
+      {
+        "t": 115,
+        "action": "brake",
+        "reason": "e3:abstain(no_safe)"
+      },
+      {
+        "t": 116,
+        "action": "brake",
+        "reason": "e3:abstain(no_safe)"
+      },
+      {
+        "t": 117,
+        "action": "brake",
+        "reason": "e3:abstain(no_safe)"
+      },
+      {
+        "t": 118,
+        "action": "right",
+        "reason": "p5_2:tactile_verified_right"
+      },
+      {
+        "t": 119,
+        "action": "right",
+        "reason": "p5_2:tactile_verified_right"
+      },
+      {
+        "t": 120,
+        "action": "right",
+        "reason": "p5_2:tactile_verified_right"
+      },
+      {
+        "t": 121,
+        "action": "right",
+        "reason": "p5_2:tactile_verified_right"
+      },
+      {
+        "t": 122,
+        "action": "right",
+        "reason": "p5_2:tactile_verified_right"
+      },
+      {
+        "t": 123,
+        "action": "right",
+        "reason": "p5_2:tactile_verified_right"
+      },
+      {
+        "t": 124,
+        "action": "brake",
+        "reason": "p5_2:bilateral_tactile_stop"
+      },
+      {
+        "t": 125,
+        "action": "brake",
+        "reason": "p5_2:bilateral_tactile_stop"
+      },
+      {
+        "t": 126,
+        "action": "brake",
+        "reason": "p5_2:bilateral_tactile_stop"
+      },
+      {
+        "t": 127,
+        "action": "brake",
+        "reason": "p5_2:bilateral_tactile_stop"
+      },
+      {
+        "t": 128,
+        "action": "brake",
+        "reason": "p5_2:bilateral_tactile_stop"
+      },
+      {
+        "t": 129,
+        "action": "brake",
+        "reason": "p5_2:bilateral_tactile_stop"
+      },
+      {
+        "t": 130,
+        "action": "brake",
+        "reason": "p5_2:bilateral_tactile_stop"
+      },
+      {
+        "t": 131,
+        "action": "left",
+        "reason": "p5_2:tactile_verified_left"
+      },
+      {
+        "t": 132,
+        "action": "brake",
+        "reason": "p5_2:abstain_tactile_blocked(near_field_occupied_sector)"
+      },
+      {
+        "t": 133,
+        "action": "brake",
+        "reason": "p5_2:abstain_tactile_blocked(near_field_occupied_sector)"
+      },
+      {
+        "t": 134,
+        "action": "brake",
+        "reason": "p5_2:abstain_tactile_blocked(near_field_occupied_sector)"
+      },
+      {
+        "t": 135,
+        "action": "brake",
+        "reason": "p5_2:abstain_tactile_blocked(near_field_occupied_sector)"
+      },
+      {
+        "t": 136,
+        "action": "brake",
+        "reason": "p5_2:abstain_tactile_blocked(near_field_occupied_sector)"
+      },
+      {
+        "t": 137,
+        "action": "brake",
+        "reason": "e3:abstain(no_safe)"
+      },
+      {
+        "t": 138,
+        "action": "brake",
+        "reason": "e3:abstain(no_safe)"
+      },
+      {
+        "t": 139,
+        "action": "brake",
+        "reason": "e3:abstain(no_safe)"
+      },
+      {
+        "t": 140,
+        "action": "brake",
+        "reason": "e3:abstain(no_safe)"
+      },
+      {
+        "t": 141,
+        "action": "brake",
+        "reason": "e3:abstain(no_safe)"
+      },
+      {
+        "t": 142,
+        "action": "brake",
+        "reason": "e3:abstain(no_safe)"
+      },
+      {
+        "t": 143,
+        "action": "brake",
+        "reason": "e3:abstain(no_safe)"
+      },
+      {
+        "t": 144,
+        "action": "brake",
+        "reason": "e3:abstain(no_safe)"
+      },
+      {
+        "t": 145,
+        "action": "brake",
+        "reason": "e3:abstain(no_safe)"
+      },
+      {
+        "t": 146,
+        "action": "brake",
+        "reason": "e3:abstain(no_safe)"
+      },
+      {
+        "t": 147,
+        "action": "brake",
+        "reason": "e3:abstain(no_safe)"
+      },
+      {
+        "t": 148,
+        "action": "brake",
+        "reason": "e3:abstain(no_safe)"
+      },
+      {
+        "t": 149,
+        "action": "brake",
+        "reason": "e3:abstain(no_safe)"
+      },
+      {
+        "t": 150,
+        "action": "brake",
+        "reason": "e3:abstain(no_safe)"
+      },
+      {
+        "t": 151,
+        "action": "brake",
+        "reason": "e3:abstain(no_safe)"
+      },
+      {
+        "t": 152,
+        "action": "brake",
+        "reason": "e3:abstain(no_safe)"
+      },
+      {
+        "t": 153,
+        "action": "brake",
+        "reason": "e3:abstain(no_safe)"
+      },
+      {
+        "t": 154,
+        "action": "brake",
+        "reason": "e3:abstain(no_safe)"
+      },
+      {
+        "t": 155,
+        "action": "brake",
+        "reason": "e3:abstain(no_safe)"
+      },
+      {
+        "t": 156,
+        "action": "brake",
+        "reason": "e3:abstain(no_safe)"
+      },
+      {
+        "t": 157,
+        "action": "brake",
+        "reason": "e3:abstain(no_safe)"
+      },
+      {
+        "t": 158,
+        "action": "brake",
+        "reason": "e3:abstain(no_safe)"
+      },
+      {
+        "t": 159,
+        "action": "brake",
+        "reason": "e3:abstain(no_safe)"
+      },
+      {
+        "t": 160,
+        "action": "brake",
+        "reason": "e3:abstain(no_safe)"
+      },
+      {
+        "t": 161,
+        "action": "brake",
+        "reason": "e3:abstain(no_safe)"
+      },
+      {
+        "t": 162,
+        "action": "brake",
+        "reason": "e3:abstain(no_safe)"
+      },
+      {
+        "t": 163,
+        "action": "brake",
+        "reason": "e3:abstain(no_safe)"
+      },
+      {
+        "t": 164,
+        "action": "brake",
+        "reason": "e3:abstain(no_safe)"
+      },
+      {
+        "t": 165,
+        "action": "brake",
+        "reason": "p5_2:abstain_tactile_blocked(near_field_occupied_sector)"
+      },
+      {
+        "t": 166,
+        "action": "brake",
+        "reason": "p5_2:abstain_tactile_blocked(near_field_occupied_sector)"
+      },
+      {
+        "t": 167,
+        "action": "brake",
+        "reason": "p5_2:abstain_tactile_blocked(near_field_occupied_sector)"
+      },
+      {
+        "t": 168,
+        "action": "left",
+        "reason": "p5_2:tactile_verified_left"
+      },
+      {
+        "t": 169,
+        "action": "left",
+        "reason": "p5_2:tactile_verified_left"
+      },
+      {
+        "t": 170,
+        "action": "left",
+        "reason": "p5_2:tactile_verified_left"
+      },
+      {
+        "t": 171,
+        "action": "left",
+        "reason": "p5_2:tactile_verified_left"
+      },
+      {
+        "t": 172,
+        "action": "brake",
+        "reason": "p5_2:bilateral_tactile_stop"
+      },
+      {
+        "t": 173,
+        "action": "brake",
+        "reason": "p5_2:bilateral_tactile_stop"
+      },
+      {
+        "t": 174,
+        "action": "brake",
+        "reason": "p5_2:bilateral_tactile_stop"
+      },
+      {
+        "t": 175,
+        "action": "brake",
+        "reason": "p5_2:bilateral_tactile_stop"
+      },
+      {
+        "t": 176,
+        "action": "brake",
+        "reason": "p5_2:bilateral_tactile_stop"
+      },
+      {
+        "t": 177,
+        "action": "brake",
+        "reason": "p5_2:bilateral_tactile_stop"
+      },
+      {
+        "t": 178,
+        "action": "brake",
+        "reason": "p5_2:bilateral_tactile_stop"
+      },
+      {
+        "t": 179,
+        "action": "right",
+        "reason": "p5_2:tactile_verified_right"
+      }
+    ],
+    "goal": false,
+    "contacts": 0,
+    "first_contact": null,
+    "distance": 0.7744
+  },
+  "branch": {
+    "events": [
+      {
+        "t": 0,
+        "occupied": true
+      },
+      {
+        "t": 4,
+        "occupied": false
+      },
+      {
+        "t": 23,
+        "occupied": true
+      },
+      {
+        "t": 51,
+        "occupied": false
+      },
+      {
+        "t": 68,
+        "occupied": true
+      },
+      {
+        "t": 95,
+        "occupied": false
+      },
+      {
+        "t": 115,
+        "occupied": true
+      },
+      {
+        "t": 142,
+        "occupied": false
+      },
+      {
+        "t": 160,
+        "occupied": true
+      }
+    ],
+    "opportunities": [
+      {
+        "t": 4,
+        "physical": {
+          "prefix": {
+            "progress_m": 0.13657816184510319,
+            "contacts": 0
+          },
+          "simulated_ticks": 80,
+          "end_contacts": 0
+        },
+        "map_safe_before": true,
+        "stale_cells": 3,
+        "map_safe_after": true
+      },
+      {
+        "t": 54,
+        "physical": {
+          "prefix": {
+            "progress_m": 0.13081205969590037,
+            "contacts": 0
+          },
+          "simulated_ticks": 80,
+          "end_contacts": 0
+        },
+        "map_safe_before": false,
+        "stale_cells": 10,
+        "map_safe_after": false
+      }
+    ],
+    "target": 54,
+    "decisions": [
+      {
+        "t": 0,
+        "action": "forward",
+        "reason": "e3:Full_T4T5(g41_forward_38,J=1.620)"
+      },
+      {
+        "t": 1,
+        "action": "forward",
+        "reason": "e3:persist(g41_forward_38)"
+      },
+      {
+        "t": 2,
+        "action": "forward",
+        "reason": "e3:persist(g41_forward_38)"
+      },
+      {
+        "t": 3,
+        "action": "forward",
+        "reason": "e3:persist(g41_forward_38)"
+      },
+      {
+        "t": 4,
+        "scored": {
+          "fwd_8": {
+            "total": 0.9821712191088161,
+            "prediction": {
+              "p_risk": 0.11953241378068924,
+              "pred_prog": 1.0499101877212524,
+              "pred_util": 0.6863636374473572,
+              "prefix_ticks": 8
+            }
+          },
+          "hold_brake": {
+            "total": 0.46159876276927503,
+            "prediction": {
+              "p_risk": 0.011672713793814182,
+              "pred_prog": 0.8138856291770935,
+              "pred_util": 0.5922157168388367,
+              "prefix_ticks": 6
+            }
+          }
+        },
+        "dynamic_threat": false,
+        "action": "slow",
+        "reason": "e3:Full_T4T5(g41_slow_80,J=1.340)"
+      },
+      {
+        "t": 5,
+        "action": "slow",
+        "reason": "e3:persist(g41_slow_80)"
+      },
+      {
+        "t": 6,
+        "action": "slow",
+        "reason": "e3:persist(g41_slow_80)"
+      },
+      {
+        "t": 7,
+        "action": "slow",
+        "reason": "e3:persist(g41_slow_80)"
+      },
+      {
+        "t": 8,
+        "action": "forward",
+        "reason": "e3:Full_T4T5(g41_forward_30,J=1.500)"
+      },
+      {
+        "t": 9,
+        "action": "forward",
+        "reason": "e3:persist(g41_forward_30)"
+      },
+      {
+        "t": 10,
+        "action": "forward",
+        "reason": "e3:persist(g41_forward_30)"
+      },
+      {
+        "t": 11,
+        "action": "forward",
+        "reason": "e3:persist(g41_forward_30)"
+      },
+      {
+        "t": 12,
+        "action": "forward",
+        "reason": "e3:Full_T4T5(g41_forward_26,J=1.352)"
+      },
+      {
+        "t": 13,
+        "action": "forward",
+        "reason": "e3:persist(g41_forward_26)"
+      },
+      {
+        "t": 14,
+        "action": "forward",
+        "reason": "e3:persist(g41_forward_26)"
+      },
+      {
+        "t": 15,
+        "action": "forward",
+        "reason": "e3:persist(g41_forward_26)"
+      },
+      {
+        "t": 16,
+        "action": "forward",
+        "reason": "e3:persist(g41_forward_26)"
+      },
+      {
+        "t": 17,
+        "action": "forward",
+        "reason": "e3:Full_T4T5(g41_forward_64,J=2.236)"
+      },
+      {
+        "t": 18,
+        "action": "forward",
+        "reason": "e3:persist(g41_forward_64)"
+      },
+      {
+        "t": 19,
+        "action": "forward",
+        "reason": "e3:persist(g41_forward_64)"
+      },
+      {
+        "t": 20,
+        "action": "forward",
+        "reason": "e3:persist(g41_forward_64)"
+      },
+      {
+        "t": 21,
+        "action": "forward",
+        "reason": "e3:Full_T4T5(g41_forward_56,J=1.935)"
+      },
+      {
+        "t": 22,
+        "action": "forward",
+        "reason": "e3:persist(g41_forward_56)"
+      },
+      {
+        "t": 23,
+        "action": "forward",
+        "reason": "e3:persist(g41_forward_56)"
+      },
+      {
+        "t": 24,
+        "action": "forward",
+        "reason": "e3:persist(g41_forward_56)"
+      },
+      {
+        "t": 25,
+        "action": "forward",
+        "reason": "e3:Full_T4T5(g41_forward_56,J=1.651)"
+      },
+      {
+        "t": 26,
+        "action": "right",
+        "reason": "e3:Full_T4T5(ext_bypass_right_8_f36_left8_f12,J=0.679)"
+      },
+      {
+        "t": 27,
+        "action": "right",
+        "reason": "e3:persist(ext_bypass_right_8_f36_left8_f12)"
+      },
+      {
+        "t": 28,
+        "action": "right",
+        "reason": "e3:persist(ext_bypass_right_8_f36_left8_f12)"
+      },
+      {
+        "t": 29,
+        "action": "right",
+        "reason": "e3:persist(ext_bypass_right_8_f36_left8_f12)"
+      },
+      {
+        "t": 30,
+        "action": "right",
+        "reason": "e3:persist(ext_bypass_right_8_f36_left8_f12)"
+      },
+      {
+        "t": 31,
+        "action": "right",
+        "reason": "e3:persist(ext_bypass_right_8_f36_left8_f12)"
+      },
+      {
+        "t": 32,
+        "action": "right",
+        "reason": "e3:persist(ext_bypass_right_8_f36_left8_f12)"
+      },
+      {
+        "t": 33,
+        "action": "slow",
+        "reason": "e3:Full_T4T5(g41_slow_8,J=0.487)"
+      },
+      {
+        "t": 34,
+        "action": "slow",
+        "reason": "e3:persist(g41_slow_8)"
+      },
+      {
+        "t": 35,
+        "action": "slow",
+        "reason": "e3:persist(g41_slow_8)"
+      },
+      {
+        "t": 36,
+        "action": "slow",
+        "reason": "e3:persist(g41_slow_8)"
+      },
+      {
+        "t": 37,
+        "action": "forward",
+        "reason": "e3:Full_T4T5(g41_forward_6,J=-0.424)"
+      },
+      {
+        "t": 38,
+        "action": "left",
+        "reason": "e3:Full_T4T5(turn_slow_left_8_f8,J=-0.929)"
+      },
+      {
+        "t": 39,
+        "action": "left",
+        "reason": "e3:persist(turn_slow_left_8_f8)"
+      },
+      {
+        "t": 40,
+        "action": "left",
+        "reason": "e3:persist(turn_slow_left_8_f8)"
+      },
+      {
+        "t": 41,
+        "action": "left",
+        "reason": "e3:persist(turn_slow_left_8_f8)"
+      },
+      {
+        "t": 42,
+        "action": "left",
+        "reason": "e3:persist(turn_slow_left_8_f8)"
+      },
+      {
+        "t": 43,
+        "action": "left",
+        "reason": "e3:persist(turn_slow_left_8_f8)"
+      },
+      {
+        "t": 44,
+        "action": "left",
+        "reason": "e3:persist(turn_slow_left_8_f8)"
+      },
+      {
+        "t": 45,
+        "action": "left",
+        "reason": "e3:persist(turn_slow_left_8_f8)"
+      },
+      {
+        "t": 46,
+        "action": "slow",
+        "reason": "e3:persist(turn_slow_left_8_f8)"
+      },
+      {
+        "t": 47,
+        "action": "brake",
+        "reason": "e3:Full_T4T5(hold_brake,J=-0.758)"
+      },
+      {
+        "t": 48,
+        "action": "brake",
+        "reason": "e3:persist(hold_brake)"
+      },
+      {
+        "t": 49,
+        "action": "brake",
+        "reason": "e3:persist(hold_brake)"
+      },
+      {
+        "t": 50,
+        "action": "brake",
+        "reason": "e3:persist(hold_brake)"
+      },
+      {
+        "t": 51,
+        "action": "brake",
+        "reason": "e3:persist(hold_brake)"
+      },
+      {
+        "t": 52,
+        "action": "brake",
+        "reason": "e3:persist(hold_brake)"
+      },
+      {
+        "t": 53,
+        "action": "forward",
+        "reason": "e3:Full_T4T5(fwd_8,J=-0.005)"
+      },
+      {
+        "t": 54,
+        "scored": {
+          "hold_brake": {
+            "total": -0.39289142182710635,
+            "prediction": {
+              "p_risk": 0.054216232150793076,
+              "pred_prog": 0.34397217631340027,
+              "pred_util": 0.20102165639400482,
+              "prefix_ticks": 6
+            }
+          }
+        },
+        "dynamic_threat": false,
+        "action": "slow",
+        "reason": "e3:Full_T4T5(g41_slow_8,J=-0.038)"
+      },
+      {
+        "t": 55,
+        "action": "slow",
+        "reason": "e3:persist(g41_slow_8)"
+      },
+      {
+        "t": 56,
+        "action": "slow",
+        "reason": "e3:persist(g41_slow_8)"
+      },
+      {
+        "t": 57,
+        "action": "slow",
+        "reason": "e3:persist(g41_slow_8)"
+      },
+      {
+        "t": 58,
+        "action": "slow",
+        "reason": "e3:persist(g41_slow_8)"
+      },
+      {
+        "t": 59,
+        "action": "slow",
+        "reason": "e3:Full_T4T5(g41_slow_8,J=0.326)"
+      },
+      {
+        "t": 60,
+        "action": "slow",
+        "reason": "e3:persist(g41_slow_8)"
+      },
+      {
+        "t": 61,
+        "action": "slow",
+        "reason": "e3:persist(g41_slow_8)"
+      },
+      {
+        "t": 62,
+        "action": "slow",
+        "reason": "e3:persist(g41_slow_8)"
+      },
+      {
+        "t": 63,
+        "action": "slow",
+        "reason": "e3:persist(g41_slow_8)"
+      },
+      {
+        "t": 64,
+        "action": "forward",
+        "reason": "e3:Full_T4T5(g41_forward_48,J=0.540)"
+      },
+      {
+        "t": 65,
+        "action": "forward",
+        "reason": "e3:persist(g41_forward_48)"
+      },
+      {
+        "t": 66,
+        "action": "forward",
+        "reason": "e3:persist(g41_forward_48)"
+      },
+      {
+        "t": 67,
+        "action": "forward",
+        "reason": "e3:persist(g41_forward_48)"
+      },
+      {
+        "t": 68,
+        "action": "forward",
+        "reason": "e3:persist(g41_forward_48)"
+      },
+      {
+        "t": 69,
+        "action": "forward",
+        "reason": "e3:Full_T4T5(g41_forward_40,J=0.780)"
+      },
+      {
+        "t": 70,
+        "action": "left",
+        "reason": "e3:Full_T4T5(scurve_left_4_f7_right4_f8,J=0.055)"
+      },
+      {
+        "t": 71,
+        "action": "left",
+        "reason": "e3:persist(scurve_left_4_f7_right4_f8)"
+      },
+      {
+        "t": 72,
+        "action": "left",
+        "reason": "e3:persist(scurve_left_4_f7_right4_f8)"
+      },
+      {
+        "t": 73,
+        "action": "left",
+        "reason": "p7_1:tactile_2d_escape_left"
+      },
+      {
+        "t": 74,
+        "action": "brake",
+        "reason": "p5_2:abstain_tactile_blocked(near_field_occupied_sector)"
+      },
+      {
+        "t": 75,
+        "action": "brake",
+        "reason": "p5_2:abstain_tactile_blocked(near_field_occupied_sector)"
+      },
+      {
+        "t": 76,
+        "action": "left",
+        "reason": "p5_2:tactile_verified_left"
+      },
+      {
+        "t": 77,
+        "action": "left",
+        "reason": "p5_2:tactile_verified_left"
+      },
+      {
+        "t": 78,
+        "action": "left",
+        "reason": "p5_2:tactile_verified_left"
+      },
+      {
+        "t": 79,
+        "action": "left",
+        "reason": "p5_2:tactile_verified_left"
+      },
+      {
+        "t": 80,
+        "action": "brake",
+        "reason": "p5_2:bilateral_tactile_stop"
+      },
+      {
+        "t": 81,
+        "action": "brake",
+        "reason": "p5_2:bilateral_tactile_stop"
+      },
+      {
+        "t": 82,
+        "action": "brake",
+        "reason": "p5_2:bilateral_tactile_stop"
+      },
+      {
+        "t": 83,
+        "action": "brake",
+        "reason": "p5_2:bilateral_tactile_stop"
+      },
+      {
+        "t": 84,
+        "action": "brake",
+        "reason": "p5_2:bilateral_tactile_stop"
+      },
+      {
+        "t": 85,
+        "action": "brake",
+        "reason": "p5_2:bilateral_tactile_stop"
+      },
+      {
+        "t": 86,
+        "action": "brake",
+        "reason": "p5_2:bilateral_tactile_stop"
+      },
+      {
+        "t": 87,
+        "action": "right",
+        "reason": "p5_2:tactile_verified_right"
+      },
+      {
+        "t": 88,
+        "action": "brake",
+        "reason": "p5_2:abstain_tactile_blocked(near_field_occupied_sector)"
+      },
+      {
+        "t": 89,
+        "action": "brake",
+        "reason": "p5_2:abstain_tactile_blocked(near_field_occupied_sector)"
+      },
+      {
+        "t": 90,
+        "action": "right",
+        "reason": "p5_2:tactile_verified_right"
+      },
+      {
+        "t": 91,
+        "action": "right",
+        "reason": "p5_2:tactile_verified_right"
+      },
+      {
+        "t": 92,
+        "action": "right",
+        "reason": "p5_2:tactile_verified_right"
+      },
+      {
+        "t": 93,
+        "action": "brake",
+        "reason": "e3:abstain(no_safe)"
+      },
+      {
+        "t": 94,
+        "action": "brake",
+        "reason": "e3:abstain(no_safe)"
+      },
+      {
+        "t": 95,
+        "action": "brake",
+        "reason": "e3:abstain(no_safe)"
+      },
+      {
+        "t": 96,
+        "action": "brake",
+        "reason": "e3:abstain(no_safe)"
+      },
+      {
+        "t": 97,
+        "action": "brake",
+        "reason": "e3:abstain(no_safe)"
+      },
+      {
+        "t": 98,
+        "action": "brake",
+        "reason": "e3:abstain(no_safe)"
+      },
+      {
+        "t": 99,
+        "action": "brake",
+        "reason": "e3:abstain(no_safe)"
+      },
+      {
+        "t": 100,
+        "action": "brake",
+        "reason": "e3:abstain(no_safe)"
+      },
+      {
+        "t": 101,
+        "action": "brake",
+        "reason": "e3:abstain(no_safe)"
+      },
+      {
+        "t": 102,
+        "action": "brake",
+        "reason": "e3:abstain(no_safe)"
+      },
+      {
+        "t": 103,
+        "action": "brake",
+        "reason": "e3:abstain(no_safe)"
+      },
+      {
+        "t": 104,
+        "action": "brake",
+        "reason": "e3:abstain(no_safe)"
+      },
+      {
+        "t": 105,
+        "action": "brake",
+        "reason": "e3:abstain(no_safe)"
+      },
+      {
+        "t": 106,
+        "action": "brake",
+        "reason": "e3:abstain(no_safe)"
+      },
+      {
+        "t": 107,
+        "action": "brake",
+        "reason": "e3:abstain(no_safe)"
+      },
+      {
+        "t": 108,
+        "action": "brake",
+        "reason": "e3:abstain(no_safe)"
+      },
+      {
+        "t": 109,
+        "action": "brake",
+        "reason": "e3:abstain(no_safe)"
+      },
+      {
+        "t": 110,
+        "action": "brake",
+        "reason": "e3:abstain(no_safe)"
+      },
+      {
+        "t": 111,
+        "action": "brake",
+        "reason": "e3:abstain(no_safe)"
+      },
+      {
+        "t": 112,
+        "action": "brake",
+        "reason": "e3:abstain(no_safe)"
+      },
+      {
+        "t": 113,
+        "action": "brake",
+        "reason": "e3:abstain(no_safe)"
+      },
+      {
+        "t": 114,
+        "action": "brake",
+        "reason": "e3:abstain(no_safe)"
+      },
+      {
+        "t": 115,
+        "action": "brake",
+        "reason": "e3:abstain(no_safe)"
+      },
+      {
+        "t": 116,
+        "action": "brake",
+        "reason": "e3:abstain(no_safe)"
+      },
+      {
+        "t": 117,
+        "action": "brake",
+        "reason": "e3:abstain(no_safe)"
+      },
+      {
+        "t": 118,
+        "action": "right",
+        "reason": "p5_2:tactile_verified_right"
+      },
+      {
+        "t": 119,
+        "action": "right",
+        "reason": "p5_2:tactile_verified_right"
+      },
+      {
+        "t": 120,
+        "action": "right",
+        "reason": "p5_2:tactile_verified_right"
+      },
+      {
+        "t": 121,
+        "action": "right",
+        "reason": "p5_2:tactile_verified_right"
+      },
+      {
+        "t": 122,
+        "action": "right",
+        "reason": "p5_2:tactile_verified_right"
+      },
+      {
+        "t": 123,
+        "action": "right",
+        "reason": "p5_2:tactile_verified_right"
+      },
+      {
+        "t": 124,
+        "action": "brake",
+        "reason": "p5_2:bilateral_tactile_stop"
+      },
+      {
+        "t": 125,
+        "action": "brake",
+        "reason": "p5_2:bilateral_tactile_stop"
+      },
+      {
+        "t": 126,
+        "action": "brake",
+        "reason": "p5_2:bilateral_tactile_stop"
+      },
+      {
+        "t": 127,
+        "action": "brake",
+        "reason": "p5_2:bilateral_tactile_stop"
+      },
+      {
+        "t": 128,
+        "action": "brake",
+        "reason": "p5_2:bilateral_tactile_stop"
+      },
+      {
+        "t": 129,
+        "action": "brake",
+        "reason": "p5_2:bilateral_tactile_stop"
+      },
+      {
+        "t": 130,
+        "action": "brake",
+        "reason": "p5_2:bilateral_tactile_stop"
+      },
+      {
+        "t": 131,
+        "action": "left",
+        "reason": "p5_2:tactile_verified_left"
+      },
+      {
+        "t": 132,
+        "action": "brake",
+        "reason": "p5_2:abstain_tactile_blocked(near_field_occupied_sector)"
+      },
+      {
+        "t": 133,
+        "action": "brake",
+        "reason": "p5_2:abstain_tactile_blocked(near_field_occupied_sector)"
+      },
+      {
+        "t": 134,
+        "action": "brake",
+        "reason": "p5_2:abstain_tactile_blocked(near_field_occupied_sector)"
+      },
+      {
+        "t": 135,
+        "action": "brake",
+        "reason": "p5_2:abstain_tactile_blocked(near_field_occupied_sector)"
+      },
+      {
+        "t": 136,
+        "action": "brake",
+        "reason": "p5_2:abstain_tactile_blocked(near_field_occupied_sector)"
+      },
+      {
+        "t": 137,
+        "action": "brake",
+        "reason": "e3:abstain(no_safe)"
+      },
+      {
+        "t": 138,
+        "action": "brake",
+        "reason": "e3:abstain(no_safe)"
+      },
+      {
+        "t": 139,
+        "action": "brake",
+        "reason": "e3:abstain(no_safe)"
+      },
+      {
+        "t": 140,
+        "action": "brake",
+        "reason": "e3:abstain(no_safe)"
+      },
+      {
+        "t": 141,
+        "action": "brake",
+        "reason": "e3:abstain(no_safe)"
+      },
+      {
+        "t": 142,
+        "action": "brake",
+        "reason": "e3:abstain(no_safe)"
+      },
+      {
+        "t": 143,
+        "action": "brake",
+        "reason": "e3:abstain(no_safe)"
+      },
+      {
+        "t": 144,
+        "action": "brake",
+        "reason": "e3:abstain(no_safe)"
+      },
+      {
+        "t": 145,
+        "action": "brake",
+        "reason": "e3:abstain(no_safe)"
+      },
+      {
+        "t": 146,
+        "action": "brake",
+        "reason": "e3:abstain(no_safe)"
+      },
+      {
+        "t": 147,
+        "action": "brake",
+        "reason": "e3:abstain(no_safe)"
+      },
+      {
+        "t": 148,
+        "action": "brake",
+        "reason": "e3:abstain(no_safe)"
+      },
+      {
+        "t": 149,
+        "action": "brake",
+        "reason": "e3:abstain(no_safe)"
+      },
+      {
+        "t": 150,
+        "action": "brake",
+        "reason": "e3:abstain(no_safe)"
+      },
+      {
+        "t": 151,
+        "action": "brake",
+        "reason": "e3:abstain(no_safe)"
+      },
+      {
+        "t": 152,
+        "action": "brake",
+        "reason": "e3:abstain(no_safe)"
+      },
+      {
+        "t": 153,
+        "action": "brake",
+        "reason": "e3:abstain(no_safe)"
+      },
+      {
+        "t": 154,
+        "action": "brake",
+        "reason": "e3:abstain(no_safe)"
+      },
+      {
+        "t": 155,
+        "action": "brake",
+        "reason": "e3:abstain(no_safe)"
+      },
+      {
+        "t": 156,
+        "action": "brake",
+        "reason": "e3:abstain(no_safe)"
+      },
+      {
+        "t": 157,
+        "action": "brake",
+        "reason": "e3:abstain(no_safe)"
+      },
+      {
+        "t": 158,
+        "action": "brake",
+        "reason": "e3:abstain(no_safe)"
+      },
+      {
+        "t": 159,
+        "action": "brake",
+        "reason": "e3:abstain(no_safe)"
+      },
+      {
+        "t": 160,
+        "action": "brake",
+        "reason": "e3:abstain(no_safe)"
+      },
+      {
+        "t": 161,
+        "action": "brake",
+        "reason": "e3:abstain(no_safe)"
+      },
+      {
+        "t": 162,
+        "action": "brake",
+        "reason": "e3:abstain(no_safe)"
+      },
+      {
+        "t": 163,
+        "action": "brake",
+        "reason": "e3:abstain(no_safe)"
+      },
+      {
+        "t": 164,
+        "action": "brake",
+        "reason": "e3:abstain(no_safe)"
+      },
+      {
+        "t": 165,
+        "action": "brake",
+        "reason": "p5_2:abstain_tactile_blocked(near_field_occupied_sector)"
+      },
+      {
+        "t": 166,
+        "action": "brake",
+        "reason": "p5_2:abstain_tactile_blocked(near_field_occupied_sector)"
+      },
+      {
+        "t": 167,
+        "action": "brake",
+        "reason": "p5_2:abstain_tactile_blocked(near_field_occupied_sector)"
+      },
+      {
+        "t": 168,
+        "action": "left",
+        "reason": "p5_2:tactile_verified_left"
+      },
+      {
+        "t": 169,
+        "action": "left",
+        "reason": "p5_2:tactile_verified_left"
+      },
+      {
+        "t": 170,
+        "action": "left",
+        "reason": "p5_2:tactile_verified_left"
+      },
+      {
+        "t": 171,
+        "action": "left",
+        "reason": "p5_2:tactile_verified_left"
+      },
+      {
+        "t": 172,
+        "action": "brake",
+        "reason": "p5_2:bilateral_tactile_stop"
+      },
+      {
+        "t": 173,
+        "action": "brake",
+        "reason": "p5_2:bilateral_tactile_stop"
+      },
+      {
+        "t": 174,
+        "action": "brake",
+        "reason": "p5_2:bilateral_tactile_stop"
+      },
+      {
+        "t": 175,
+        "action": "brake",
+        "reason": "p5_2:bilateral_tactile_stop"
+      },
+      {
+        "t": 176,
+        "action": "brake",
+        "reason": "p5_2:bilateral_tactile_stop"
+      },
+      {
+        "t": 177,
+        "action": "brake",
+        "reason": "p5_2:bilateral_tactile_stop"
+      },
+      {
+        "t": 178,
+        "action": "brake",
+        "reason": "p5_2:bilateral_tactile_stop"
+      },
+      {
+        "t": 179,
+        "action": "right",
+        "reason": "p5_2:tactile_verified_right"
+      }
+    ],
+    "goal": false,
+    "contacts": 0,
+    "first_contact": null,
+    "distance": 0.7744
+  },
+  "first_action_change": null
+}

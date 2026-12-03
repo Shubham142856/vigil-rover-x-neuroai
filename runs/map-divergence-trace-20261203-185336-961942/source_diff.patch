@@ -1,0 +1,1753 @@
+diff --git a/VIGIL_NEURO_FINAL/e4_crossing_capture_pose_replay.py b/VIGIL_NEURO_FINAL/e4_crossing_capture_pose_replay.py
+new file mode 100644
+index 0000000..2c4b46e
+--- /dev/null
++++ b/VIGIL_NEURO_FINAL/e4_crossing_capture_pose_replay.py
+@@ -0,0 +1,598 @@
++"""Capture-Time Pose Replay Experiment for the 16 Recorded Funnel Vetoes.
++
++Reproduces the 16 baseline funnel vetoes (77 blocking cell occurrences, 52 actor-
++attributed hits) from runs/clearance-replay-20261203-180753-817063/veto_pixels.json,
++replays each delivered frame using the rover's estimated pose at camera capture
++time, measures placement shift and error against capture-time actor AABBs (deduped
++once per distinct capture and source pixel), checks whether any forward veto clears,
++and conditionally evaluates the full 32 validation + static control suite only if
++a verified false veto clears.
++"""
++from __future__ import annotations
++
++import argparse
++from concurrent.futures import ProcessPoolExecutor
++from datetime import datetime
++import hashlib
++import json
++import math
++from pathlib import Path
++import shlex
++import sys
++from typing import Dict, List, Optional, Tuple
++from unittest.mock import patch
++
++import numpy as np
++import pybullet as pb
++
++PKG = Path(__file__).resolve().parent
++if str(PKG) not in sys.path:
++    sys.path.insert(0, str(PKG))
++
++import e4_bio_crossing_eval as ev
++from e4_bio_crossing_worlds import SEALED_SEEDS, build_crossing_env
++from e4_crossing_clearance_replay import SCORED, SOURCE, mask_box, physical_rollout
++from e4_crossing_veto_cells import diagnose, trace_pixels
++from e4_g41_evidence import archive_source
++from ground_range_estimator import CAM_OFFSET_X_M
++from p710_audit_observability import detect_column_ground_points
++from real_world_env import RealWorldEnv
++from sensor_occupancy_map import SensorLocalOccupancyMap, _wrap
++from t4_t5_vision import DEFAULT_CX, DEFAULT_FX
++
++BASELINE_RUN = ev.ROOT / "runs" / "clearance-replay-20261203-180753-817063"
++CKPT_PATH = SOURCE / "checkpoints" / "weights_Full_T4T5_rep0.npz"
++
++
++def _aabb_distance_2d(px: float, py: float, aabb: Tuple[Tuple[float, ...], Tuple[float, ...]]) -> float:
++    """Shortest 2D Euclidean distance from point (px, py) to simulator AABB (0 if inside)."""
++    lo, hi = aabb
++    dx = max(float(lo[0]) - px, 0.0, px - float(hi[0]))
++    dy = max(float(lo[1]) - py, 0.0, py - float(hi[1]))
++    return float(math.hypot(dx, dy))
++
++
++def _odom_to_world_at_pose(
++    ox_pt: float,
++    oy_pt: float,
++    est_pose: Tuple[float, float, float],
++    true_pose: Tuple[float, float, float],
++) -> Tuple[float, float]:
++    """Map an odometric grid/ray coordinate into simulator world XY at the matched instant."""
++    ex, ey, eyaw = est_pose
++    rx, ry, ryaw = true_pose
++    c = math.cos(ryaw - eyaw)
++    s = math.sin(ryaw - eyaw)
++    dx = ox_pt - ex
++    dy = oy_pt - ey
++    return float(rx + c * dx - s * dy), float(ry + s * dx + c * dy)
++
++
++class CapturePoseOccupancyMap(SensorLocalOccupancyMap):
++    """Exact SensorLocalOccupancyMap variant projecting camera detections at capture-time pose."""
++
++    def __init__(self, *args, use_capture_pose: bool = True, **kwargs):
++        super().__init__(*args, **kwargs)
++        self.use_capture_pose = bool(use_capture_pose)
++        self.est_pose_by_time: Dict[float, Tuple[float, float, float, float]] = {}
++        self.hit_events_by_cap: Dict[float, dict] = {}
++        self._last_pose_log_tick_time: Optional[float] = None
++
++    def update(self, obs: dict, prev_action: str, belief_snap: dict, integrity, compute_metrics: bool = True) -> dict:
++        now = float(obs["time_s"])
++        now_key = round(now, 6)
++        dt = 0.05 if self.last_time_s is None else max(0.0, now - self.last_time_s)
++        self.last_time_s = now
++
++        # Exact copy of baseline odometry, decay, and tactile injection (sensor_occupancy_map.py:187-249)
++        spd_cmd = {"forward": 0.35, "slow": 0.12}.get(prev_action, 0.0)
++        yaw_cmd = {"left": 1.0, "right": -1.0}.get(prev_action, 0.0)
++        if self.was_touching:
++            spd_cmd = yaw_cmd = 0.0
++        w_left = bool(obs.get("whisker_left"))
++        w_right = bool(obs.get("whisker_right"))
++        self.was_touching = bool(w_left or w_right)
++
++        old_speed = self.speed
++        measured = obs.get("encoder_speed_m_s")
++        if measured is not None and np.isfinite(measured):
++            self.speed = float(measured)
++        else:
++            self.speed = float(old_speed + np.clip(spd_cmd - old_speed, -0.8 * dt, 0.8 * dt))
++
++        old_yaw = float(self.pose[2])
++        snap_yaw = belief_snap.get("yaw_est_rad")
++        if snap_yaw is not None and np.isfinite(snap_yaw):
++            new_yaw = float(_wrap(float(snap_yaw)))
++        else:
++            gz = getattr(integrity, "imu_gyro_z", None)
++            dyaw = float(gz) * dt if (getattr(integrity, "imu_available", False) and gz is not None) else yaw_cmd * dt
++            new_yaw = float(_wrap(old_yaw + dyaw))
++        mid_yaw = old_yaw + 0.5 * _wrap(new_yaw - old_yaw)
++        step_dist = 0.5 * (old_speed + self.speed) * dt
++        self.pose[0] += step_dist * math.cos(mid_yaw)
++        self.pose[1] += step_dist * math.sin(mid_yaw)
++        self.pose[2] = new_yaw
++        self.heading_unc_rad = float(belief_snap.get("heading_uncertainty_rad", 0.03))
++
++        if getattr(integrity, "imu_available", False):
++            gy = float(getattr(integrity, "imu_gyro_y", 0.0))
++            self.pitch_rad = float(np.clip(0.90 * self.pitch_rad + gy * dt, -0.18, 0.18))
++        else:
++            self.pitch_rad *= math.exp(-dt / 0.5)
++
++        self.est_pose_by_time[now_key] = (
++            float(self.pose[0]),
++            float(self.pose[1]),
++            float(self.pose[2]),
++            float(self.pitch_rad),
++        )
++
++        if dt > 0.0:
++            self.log_odds *= float(math.exp(-dt / self.decay_tau_s))
++
++        cy, sy = math.cos(new_yaw), math.sin(new_yaw)
++        for is_hit, lat_off in ((w_left, +0.07), (w_right, -0.07)):
++            if is_hit:
++                for rx_off in (0.125, 0.165):
++                    wx = self.pose[0] + rx_off * cy - lat_off * sy
++                    wy = self.pose[1] + rx_off * sy + lat_off * cy
++                    ix, iy, ok = self._to_idx(np.array([wx]), np.array([wy]))
++                    if ok[0]:
++                        self.log_odds[ix[0], iy[0]] = min(5.0, self.log_odds[ix[0], iy[0]] + 3.0)
++                        self.last_obs_s[ix[0], iy[0]] = now
++
++        cap_val = obs.get("capture_s")
++        cam_ok = bool(
++            getattr(integrity, "camera_healthy", False)
++            and cap_val is not None
++            and abs(float(cap_val) - now) <= 0.055
++            and cap_val != self.last_capture_s
++            and abs(float(getattr(integrity, "imu_gyro_y", 0.0))) <= 0.25
++        )
++        self.camera_healthy = bool(getattr(integrity, "camera_healthy", False))
++        if not cam_ok:
++            return self.representation_metrics(now) if compute_metrics else {}
++
++        self.last_capture_s = float(cap_val)
++        cap_key = round(self.last_capture_s, 6)
++        proc_pose = (float(self.pose[0]), float(self.pose[1]), float(new_yaw), float(self.pitch_rad))
++        cap_pose = self.est_pose_by_time.get(cap_key, proc_pose)
++        proj_x, proj_y, proj_yaw, proj_pitch = cap_pose if self.use_capture_pose else proc_pose
++
++        py_c, py_s = math.cos(proj_yaw), math.sin(proj_yaw)
++        det = detect_column_ground_points(obs, pose_xyy=(proj_x, proj_y, proj_yaw), pitch_rad=proj_pitch)
++
++        cam_x = proj_x + CAM_OFFSET_X_M * py_c
++        cam_y = proj_y + CAM_OFFSET_X_M * py_s
++
++        free_cols = det["free_cols"]
++        hit_cols = det["hit_cols"]
++        clipped_cols = det.get("clipped_cols")
++        n_clip = 0 if clipped_cols is None else len(clipped_cols)
++        if len(free_cols) and n_clip < 35:
++            blocked_cols = np.zeros(128, dtype=bool)
++            for c_arr in (hit_cols, clipped_cols):
++                if c_arr is not None and len(c_arr):
++                    for col_idx in c_arr:
++                        blocked_cols[max(0, int(col_idx) - 3) : min(128, int(col_idx) + 4)] = True
++            fc_safe = [u for u in free_cols[::3] if not blocked_cols[int(u)]]
++            if fc_safe:
++                fc = np.asarray(fc_safe, dtype=np.float64)
++                angs = proj_yaw - np.arctan((fc - DEFAULT_CX) / DEFAULT_FX)
++                self._mark_rays_free_batch(cam_x, cam_y, cam_x + 1.05 * np.cos(angs), cam_y + 1.05 * np.sin(angs), now, log_delta=-0.50)
++
++        pts = det["points_xy"]
++        depths = det["hit_depth_m"]
++        if len(pts):
++            dx = pts[:, 0] - cam_x
++            dy = pts[:, 1] - cam_y
++            dist = np.hypot(dx, dy)
++            ok_d = dist > 0.06
++            if np.any(ok_d):
++                ux = dx[ok_d] / dist[ok_d]
++                uy = dy[ok_d] / dist[ok_d]
++                free_end = np.maximum(0.0, dist[ok_d] - 0.10)
++                has_free = free_end > 0.03
++                if np.any(has_free):
++                    self._mark_rays_free_batch(
++                        cam_x,
++                        cam_y,
++                        cam_x + free_end[has_free] * ux[has_free],
++                        cam_y + free_end[has_free] * uy[has_free],
++                        now,
++                        log_delta=-0.45,
++                    )
++                pts_ok = pts[ok_d]
++                d_ok = depths[ok_d]
++                w_hit = np.where(d_ok <= 0.90, 1.8, 1.1).astype(np.float32)
++                for step_d in (0.0, 0.025):
++                    hx = pts_ok[:, 0] + step_d * ux
++                    hy = pts_ok[:, 1] + step_d * uy
++                    ix, iy, ok_h = self._to_idx(hx, hy)
++                    if np.any(ok_h):
++                        ix_h, iy_h, wh = ix[ok_h], iy[ok_h], w_hit[ok_h]
++                        np.add.at(self.log_odds, (ix_h, iy_h), wh)
++                        np.clip(self.log_odds, -4.0, 4.5, out=self.log_odds)
++                        self.last_obs_s[ix_h, iy_h] = now
++
++        if clipped_cols is not None and len(clipped_cols):
++            cc = np.asarray(clipped_cols, dtype=np.float64)[::2]
++            if len(cc):
++                angs_c = proj_yaw - np.arctan((cc - DEFAULT_CX) / DEFAULT_FX)
++                r_steps = np.array([0.12, 0.18, 0.24, 0.30], dtype=np.float64)
++                cx_r = cam_x + np.cos(angs_c)[:, None] * r_steps[None, :]
++                cy_r = cam_y + np.sin(angs_c)[:, None] * r_steps[None, :]
++                ix_c, iy_c, ok_c = self._to_idx(cx_r.ravel(), cy_r.ravel())
++                if np.any(ok_c):
++                    ix_c, iy_c = ix_c[ok_c], iy_c[ok_c]
++                    already_occ = self.log_odds[ix_c, iy_c] >= 0.40
++                    if np.any(already_occ):
++                        uo_x, uo_y = ix_c[already_occ], iy_c[already_occ]
++                        self.log_odds[uo_x, uo_y] = np.minimum(4.5, self.log_odds[uo_x, uo_y] + 0.35)
++                        self.last_obs_s[uo_x, uo_y] = now
++
++        if not self.was_touching:
++            fx = self.pose[0] + self._fp_x * cy - self._fp_y * sy
++            fy = self.pose[1] + self._fp_x * sy + self._fp_y * cy
++            ix, iy, ok = self._to_idx(fx, fy)
++            if np.any(ok):
++                ix, iy = ix[ok], iy[ok]
++                non_obs = self.log_odds[ix, iy] < 0.25
++                self.log_odds[ix[non_obs], iy[non_obs]] = np.maximum(
++                    -4.0, self.log_odds[ix[non_obs], iy[non_obs]] - 0.45
++                )
++                self.last_obs_s[ix[non_obs], iy[non_obs]] = now
++
++        return self.representation_metrics(now) if compute_metrics else {}
++
++
++def _verify_archived_baseline(veto_pixels: List[dict], reports_by_name: Dict[str, dict]) -> dict:
++    """Reproduce baseline diagnose + trace_pixels and verify exact 16 vetoes, 77 cells, 52 actor hits."""
++    jobs = [(reports_by_name[r["name"]], {tuple(c["index"]) for c in r["cells"]}) for r in veto_pixels]
++    with ProcessPoolExecutor(max_workers=4) as pool:
++        reproduced = list(pool.map(trace_pixels, jobs))
++
++    assert len(reproduced) == 16, f"Expected 16 vetoes, got {len(reproduced)}"
++    total_cells = 0
++    actor_cells = 0
++    for arch, rep in zip(veto_pixels, reproduced, strict=True):
++        assert arch["name"] == rep["name"]
++        assert int(arch["tick"]) == int(rep["tick"])
++        assert len(arch["cells"]) == len(rep["cells"])
++        for ca, cr in zip(arch["cells"], rep["cells"], strict=True):
++            total_cells += 1
++            assert ca["index"] == cr["index"]
++            assert ca["samples"] == cr["samples"]
++            la = ca.get("last_direct_hit") or {}
++            lr = cr.get("last_direct_hit") or {}
++            assert la.get("t") == lr.get("t")
++            assert la.get("kind") == lr.get("kind")
++            assert la.get("pixel") == lr.get("pixel")
++            if lr.get("kind") == "actor":
++                actor_cells += 1
++    assert total_cells == 77, f"Expected 77 blocking cell occurrences, got {total_cells}"
++    assert actor_cells == 52, f"Expected 52 actor-attributed hits, got {actor_cells}"
++    return {"veto_count": len(reproduced), "total_blocking_cells": total_cells, "actor_attributed_hits": actor_cells}
++
++
++def _evaluate_one_case_capture_pose(args: Tuple[dict, dict]) -> dict:
++    """Replay one of the 16 funnel veto episodes under capture-pose projection up to baseline target tick."""
++    report, veto_rec = args
++    spec = report["spec"]
++    if int(spec["seed"]) in SEALED_SEEDS:
++        raise RuntimeError("Sealed seed must never enter capture-pose experiment")
++    baseline = report["baseline"]
++    target_tick = int(baseline["target"])
++
++    # Verify CapturePoseOccupancyMap(use_capture_pose=False) matches SensorLocalOccupancyMap bit-for-bit first
++    occ_ref = SensorLocalOccupancyMap(x_min=-0.45, x_max=2.05, y_min=-1.15, y_max=1.15, res_m=0.03)
++    occ_ctl = CapturePoseOccupancyMap(x_min=-0.45, x_max=2.05, y_min=-1.15, y_max=1.15, res_m=0.03, use_capture_pose=False)
++    occ_cap = CapturePoseOccupancyMap(x_min=-0.45, x_max=2.05, y_min=-1.15, y_max=1.15, res_m=0.03, use_capture_pose=True)
++
++    # First run exact reference replay recording capture-time ground truth rover pose & actor AABB + exact obs sequence
++    sb_ref = ev.FactorizedSpatialBelief(max_age_s=0.6)
++    mon_ref = ev.ObservationIntegrityMonitor()
++    sb_ctl = ev.FactorizedSpatialBelief(max_age_s=0.6)
++    mon_ctl = ev.ObservationIntegrityMonitor()
++    sb_cap = ev.FactorizedSpatialBelief(max_age_s=0.6)
++    mon_cap = ev.ObservationIntegrityMonitor()
++
++    est_pose_by_cap: Dict[float, Tuple[float, float, float, float]] = {}
++    est_pose_at_proc: Dict[int, Tuple[float, float, float, float]] = {}
++    true_pose_by_tick: Dict[float, Tuple[float, float, float]] = {}
++    actor_aabb_by_tick: Dict[float, Tuple[Tuple[float, ...], Tuple[float, ...]]] = {}
++    cap_time_by_proc_tick: Dict[int, float] = {}
++    obs_by_proc_tick: Dict[int, dict] = {}
++    cam_applied_ticks: set = set()
++
++    render_orig = RealWorldEnv.render
++
++    def stamped_render(sim):
++        (rx, ry, _), ryaw = sim.pose()
++        t_key = round(sim._tick / sim.CTRL_HZ, 6)
++        true_pose_by_tick[t_key] = (float(rx), float(ry), float(ryaw))
++        if sim._dynamic_objs:
++            actor_aabb_by_tick[t_key] = pb.getAABB(sim._dynamic_objs[0].body_id, physicsClientId=sim.client)
++        return render_orig(sim)
++
++    prev = "brake"
++    with patch.object(RealWorldEnv, "render", stamped_render), build_crossing_env(spec) as sim:
++        for t in range(target_tick + 1):
++            obs = sim.observe()
++            obs_by_proc_tick[t] = {"time_s": obs["time_s"], "capture_s": obs.get("capture_s"), "rgb": obs["rgb"]}
++            ir_ref = mon_ref.step(obs, imu_enabled=True)
++            bs_ref = sb_ref.update(obs, delta_yaw_rad=ir_ref.delta_yaw_rad, heading_unc_delta_rad=ir_ref.heading_uncertainty_delta_rad, action_cmd=prev)
++            last_cap_before = occ_ref.last_capture_s
++            occ_ref.update(obs, prev, bs_ref, ir_ref, compute_metrics=False)
++            now_key = round(float(obs["time_s"]), 6)
++            est_pose_by_cap[now_key] = (float(occ_ref.pose[0]), float(occ_ref.pose[1]), float(occ_ref.pose[2]), float(occ_ref.pitch_rad))
++            est_pose_at_proc[t] = (float(occ_ref.pose[0]), float(occ_ref.pose[1]), float(occ_ref.pose[2]), float(occ_ref.pitch_rad))
++            if occ_ref.last_capture_s != last_cap_before:
++                cap_time_by_proc_tick[t] = round(float(obs["capture_s"]), 6)
++                cam_applied_ticks.add(t)
++
++            ir_ctl = mon_ctl.step(obs, imu_enabled=True)
++            bs_ctl = sb_ctl.update(obs, delta_yaw_rad=ir_ctl.delta_yaw_rad, heading_unc_delta_rad=ir_ctl.heading_uncertainty_delta_rad, action_cmd=prev)
++            occ_ctl.update(obs, prev, bs_ctl, ir_ctl, compute_metrics=False)
++
++            ir_cap = mon_cap.step(obs, imu_enabled=True)
++            bs_cap = sb_cap.update(obs, delta_yaw_rad=ir_cap.delta_yaw_rad, heading_unc_delta_rad=ir_cap.heading_uncertainty_delta_rad, action_cmd=prev)
++            occ_cap.update(obs, prev, bs_cap, ir_cap, compute_metrics=False)
++
++            if t < target_tick:
++                prev = baseline["decisions"][t]["action"]
++                sim.step(prev)
++
++        assert np.allclose(occ_ref.log_odds, occ_ctl.log_odds, atol=1e-7), "Control replay mismatch vs SensorLocalOccupancyMap"
++        assert np.allclose(occ_ref.pose, occ_ctl.pose, atol=1e-9)
++
++        now_target = float(obs_by_proc_tick[target_tick]["time_s"])
++        res_ref = occ_ref.evaluate_batch([("fwd_8", SCORED)], now=now_target)[0][2]
++        res_cap = occ_cap.evaluate_batch([("fwd_8", SCORED)], now=now_target)[0][2]
++        cleared_fwd8_eval = (not res_ref["safe"]) and bool(res_cap["safe"])
++
++        # Recompute per-cell and per-(capture, pixel) placement metrics for all actor-attributed hits
++        hit_records = []
++        for cell in veto_rec["cells"]:
++            ldh = cell.get("last_direct_hit")
++            if not ldh or ldh.get("kind") != "actor":
++                continue
++            proc_t = int(ldh["t"])
++            cap_key = cap_time_by_proc_tick[proc_t]
++            proc_pose = est_pose_at_proc[proc_t]
++            cap_pose = est_pose_by_cap.get(cap_key, proc_pose)
++            obs_at_t = obs_by_proc_tick[proc_t]
++            u_px, v_row = int(ldh["pixel"][0]), int(ldh["pixel"][1])
++
++            # Single-column ground projection under processing pose vs capture-time pose
++            det_proc = detect_column_ground_points(obs_at_t, pose_xyy=proc_pose[:3], pitch_rad=proc_pose[3])
++            det_cap = detect_column_ground_points(obs_at_t, pose_xyy=cap_pose[:3], pitch_rad=cap_pose[3])
++
++            idx_p = int(np.searchsorted(det_proc["hit_cols"], u_px))
++            assert idx_p < len(det_proc["hit_cols"]) and int(det_proc["hit_cols"][idx_p]) == u_px
++            pt_proc = det_proc["points_xy"][idx_p]
++
++            if len(det_cap["hit_cols"]) and u_px in det_cap["hit_cols"]:
++                idx_c = int(np.searchsorted(det_cap["hit_cols"], u_px))
++                pt_cap = det_cap["points_xy"][idx_c]
++            else:
++                # Re-project same local optical forward/lateral offset around capture-time pose if depth mask shifted at edge
++                ex_p, ey_p, eyaw_p = proc_pose[:3]
++                dx_loc = float(pt_proc[0]) - ex_p
++                dy_loc = float(pt_proc[1]) - ey_p
++                fwd_m = math.cos(eyaw_p) * dx_loc + math.sin(eyaw_p) * dy_loc
++                lat_m = -math.sin(eyaw_p) * dx_loc + math.cos(eyaw_p) * dy_loc
++                pt_cap = np.array([
++                    cap_pose[0] + math.cos(cap_pose[2]) * fwd_m - math.sin(cap_pose[2]) * lat_m,
++                    cap_pose[1] + math.sin(cap_pose[2]) * fwd_m + math.cos(cap_pose[2]) * lat_m,
++                ])
++
++            ix_p, iy_p, ok_p = occ_ref._to_idx(np.array([pt_proc[0]]), np.array([pt_proc[1]]))
++            ix_c, iy_c, ok_c = occ_cap._to_idx(np.array([pt_cap[0]]), np.array([pt_cap[1]]))
++            cell_orig_from_pt = [int(ix_p[0]), int(iy_p[0])] if ok_p[0] else None
++            cell_cap_from_pt = [int(ix_c[0]), int(iy_c[0])] if ok_c[0] else None
++
++            # Simulator truth only for capture-time actor surface distance evaluation
++            true_cap = true_pose_by_tick[cap_key]
++            aabb_cap = actor_aabb_by_tick[cap_key]
++            wx_orig, wy_orig = _odom_to_world_at_pose(float(pt_proc[0]), float(pt_proc[1]), proc_pose[:3], true_cap)
++            wx_cap, wy_cap = _odom_to_world_at_pose(float(pt_cap[0]), float(pt_cap[1]), cap_pose[:3], true_cap)
++            dist_orig_pt = _aabb_distance_2d(wx_orig, wy_orig, aabb_cap)
++            dist_cap_pt = _aabb_distance_2d(wx_cap, wy_cap, aabb_cap)
++
++            # Cell center distances against actor surface at capture time
++            cx_o, cy_o = float(occ_ref.xs[cell["index"][0]]), float(occ_ref.ys[cell["index"][1]])
++            wx_co, wy_co = _odom_to_world_at_pose(cx_o, cy_o, cap_pose[:3], true_cap)
++            dist_co = _aabb_distance_2d(wx_co, wy_co, aabb_cap)
++            if cell_cap_from_pt is not None:
++                cx_n, cy_n = float(occ_cap.xs[cell_cap_from_pt[0]]), float(occ_cap.ys[cell_cap_from_pt[1]])
++                wx_cn, wy_cn = _odom_to_world_at_pose(cx_n, cy_n, cap_pose[:3], true_cap)
++                dist_cn = _aabb_distance_2d(wx_cn, wy_cn, aabb_cap)
++            else:
++                dist_cn = dist_co
++
++            trans_m = math.hypot(proc_pose[0] - cap_pose[0], proc_pose[1] - cap_pose[1])
++            rot_rad = abs(_wrap(proc_pose[2] - cap_pose[2]))
++            moved_diff_cell = (cell_orig_from_pt != cell_cap_from_pt)
++            moved_closer_pt = (dist_cap_pt < dist_orig_pt - 1e-9)
++
++            hit_records.append({
++                "name": spec["name"],
++                "veto_tick": target_tick,
++                "proc_tick": proc_t,
++                "proc_time_s": round(float(obs_at_t["time_s"]), 6),
++                "capture_time_s": cap_key,
++                "delivery_delay_s": round(float(obs_at_t["time_s"]) - cap_key, 6),
++                "pixel": [u_px, v_row],
++                "original_cell_index": list(cell["index"]),
++                "point_orig_cell": cell_orig_from_pt,
++                "point_capture_cell": cell_cap_from_pt,
++                "rover_translation_m": round(trans_m, 6),
++                "rover_rotation_rad": round(rot_rad, 6),
++                "moved_to_different_cell": bool(moved_diff_cell),
++                "orig_point_dist_to_actor_surface_m": round(dist_orig_pt, 6),
++                "capture_point_dist_to_actor_surface_m": round(dist_cap_pt, 6),
++                "orig_cell_dist_to_actor_surface_m": round(dist_co, 6),
++                "capture_cell_dist_to_actor_surface_m": round(dist_cn, 6),
++                "moved_closer_to_actor_surface": bool(moved_closer_pt),
++            })
++
++    # Also test full closed-loop CapturePose replay vs Baseline up to target_tick (planner & weights unchanged!)
++    def _cap_map_factory(*args, **kwargs):
++        return CapturePoseOccupancyMap(*args, use_capture_pose=True, **kwargs)
++
++    with patch.object(ev, "SensorLocalOccupancyMap", _cap_map_factory):
++        cap_ep = ev.run_bio_crossing_episode(
++            spec,
++            "Full_T4T5",
++            "Full_T4T5",
++            CKPT_PATH,
++            deadline_ms=float("inf"),
++        )
++    # Check whether closed-loop replay also diverges cleanly at or before target_tick
++    base_acts = [d["action"] for d in baseline["decisions"]]
++    first_act_div = next(
++        (i for i, (a, b) in enumerate(zip(base_acts, cap_ep["actions"])) if a != b),
++        None if len(base_acts) == len(cap_ep["actions"]) else min(len(base_acts), len(cap_ep["actions"])),
++    )
++
++    return {
++        "name": spec["name"],
++        "target_tick": target_tick,
++        "ref_fwd8_safe": bool(res_ref["safe"]),
++        "cap_fwd8_safe": bool(res_cap["safe"]),
++        "veto_cleared": bool(cleared_fwd8_eval),
++        "ref_occupied_hits": int(res_ref["occupied_hits"]),
++        "cap_occupied_hits": int(res_cap["occupied_hits"]),
++        "max_abs_log_odds_diff": round(float(np.max(np.abs(occ_ref.log_odds - occ_cap.log_odds))), 6),
++        "cap_episode_goal": bool(cap_ep["goal_reached"]),
++        "cap_episode_contacts": int(cap_ep["contacts"]),
++        "first_action_divergence_tick": first_act_div,
++        "actor_hit_records": hit_records,
++    }
++
++
++def _deduplicate_hits(all_hits: List[dict]) -> List[dict]:
++    """Deduplicate placement error strictly once per distinct (case_name, capture_time_s, pixel)."""
++    seen = set()
++    unique = []
++    for h in all_hits:
++        key = (h["name"], h["capture_time_s"], tuple(h["pixel"]))
++        if key not in seen:
++            seen.add(key)
++            unique.append(h)
++    return unique
++
++
++def _eval_worker_conditional(job):
++    sp, arm_lbl, ckpt_str, use_cap = job
++    if use_cap:
++        with patch.object(ev, "SensorLocalOccupancyMap", CapturePoseOccupancyMap):
++            return ev.run_bio_crossing_episode(sp, arm_lbl, "Full_T4T5", Path(ckpt_str), replicate_idx=0)
++    return ev.run_bio_crossing_episode(sp, arm_lbl, "Full_T4T5", Path(ckpt_str), replicate_idx=0)
++
++
++def main() -> None:
++    parser = argparse.ArgumentParser(description=__doc__)
++    parser.add_argument("--workers", type=int, default=8)
++    args = parser.parse_args()
++
++    out = ev.ROOT / "runs" / ("capture-pose-replay-" + datetime.now().strftime("%Y%m%d-%H%M%S-%f"))
++    out.mkdir(parents=True, exist_ok=True)
++    archive_source(out)
++    cmd_str = " ".join(shlex.quote(a) for a in sys.argv)
++    (out / "command.txt").write_text(f"Set-Location D:\\rover\n.\\rover-python.ps1 {cmd_str}\n", encoding="utf-8")
++
++    veto_pixels = json.loads((BASELINE_RUN / "veto_pixels.json").read_text(encoding="utf-8"))
++    reports = {
++        json.loads(p.read_text(encoding="utf-8"))["spec"]["name"]: json.loads(p.read_text(encoding="utf-8"))
++        for p in sorted(BASELINE_RUN.glob("va*.json"))
++    }
++    manifest = json.loads((SOURCE / "manifest.json").read_text(encoding="utf-8"))
++    for split_rows in manifest.values():
++        for sp in split_rows:
++            if int(sp["seed"]) in SEALED_SEEDS:
++                raise RuntimeError("Sealed seed leakage detected")
++
++    # Step 1: Reproduce baseline (16 vetoes, 77 cells, 52 actor hits)
++    baseline_check = _verify_archived_baseline(veto_pixels, reports)
++
++    # Step 2 & 3: Replay each case with estimated capture-time pose
++    jobs = [(reports[r["name"]], r) for r in veto_pixels]
++    with ProcessPoolExecutor(max_workers=args.workers) as pool:
++        case_outcomes = list(pool.map(_evaluate_one_case_capture_pose, jobs))
++
++    all_hit_records = [h for c in case_outcomes for h in c.pop("actor_hit_records")]
++    unique_hits = _deduplicate_hits(all_hit_records)
++
++    cleared_cases = [c["name"] for c in case_outcomes if c["veto_cleared"]]
++    moved_cells_all = sum(1 for h in all_hit_records if h["moved_to_different_cell"])
++    moved_closer_all = sum(1 for h in all_hit_records if h["moved_closer_to_actor_surface"])
++    moved_cells_unique = sum(1 for h in unique_hits if h["moved_to_different_cell"])
++    moved_closer_unique = sum(1 for h in unique_hits if h["moved_closer_to_actor_surface"])
++    max_trans_m = max((h["rover_translation_m"] for h in all_hit_records), default=0.0)
++    max_rot_rad = max((h["rover_rotation_rad"] for h in all_hit_records), default=0.0)
++    max_delay_s = max((h["delivery_delay_s"] for h in all_hit_records), default=0.0)
++    max_log_odds_diff = max((c["max_abs_log_odds_diff"] for c in case_outcomes), default=0.0)
++
++    (out / "per_hit_records.json").write_text(
++        json.dumps({"all_52_actor_cells": all_hit_records, "distinct_capture_pixel_hits": unique_hits}, indent=2),
++        encoding="utf-8",
++    )
++    (out / "per_case_outcomes.json").write_text(json.dumps(case_outcomes, indent=2), encoding="utf-8")
++
++    summary_lines = [
++        f"run_dir={out.relative_to(ev.ROOT).as_posix()}",
++        f"baseline_verified: vetoes={baseline_check['veto_count']}/16 blocking_cells={baseline_check['total_blocking_cells']}/77 actor_hits={baseline_check['actor_attributed_hits']}/52",
++        f"unique_distinct_capture_pixel_pairs={len(unique_hits)} (from {len(all_hit_records)} actor-attributed cell entries)",
++        f"max_delivery_delay_s={max_delay_s}",
++        f"max_rover_translation_m={max_trans_m}",
++        f"max_rover_rotation_rad={max_rot_rad}",
++        f"max_abs_log_odds_diff_at_target={max_log_odds_diff}",
++        f"hits_moved_to_different_cell_unique={moved_cells_unique}/{len(unique_hits)} (all_entries={moved_cells_all}/{len(all_hit_records)})",
++        f"hits_moved_closer_to_surface_unique={moved_closer_unique}/{len(unique_hits)} (all_entries={moved_closer_all}/{len(all_hit_records)})",
++        f"vetoes_cleared={len(cleared_cases)}/16",
++    ]
++
++    # Step 4: Conditional full 32 val + static controls ONLY if any false veto clears
++    if cleared_cases:
++        val_specs = [s for s in manifest["val"] if s.get("dynamic") or not s.get("custom_layout", True)]
++        ctrl_specs = manifest["controls"] + [s for s in manifest["val"] if not s.get("dynamic")]
++        all_eval_specs = val_specs + ctrl_specs
++        base_jobs = [(sp, "Baseline", str(CKPT_PATH), False) for sp in all_eval_specs]
++        cap_jobs = [(sp, "CapturePose", str(CKPT_PATH), True) for sp in all_eval_specs]
++        with ProcessPoolExecutor(max_workers=args.workers) as pool:
++            base_rows = list(pool.map(_eval_worker_conditional, base_jobs))
++            cap_rows = list(pool.map(_eval_worker_conditional, cap_jobs))
++        base_map = {r["name"]: r for r in base_rows}
++        cap_map = {r["name"]: r for r in cap_rows}
++        newly_unsafe_fwd = [
++            nm for nm in base_map
++            if cap_map[nm]["contacts"] > base_map[nm]["contacts"]
++            and any(a in ("forward", "slow") for a, b in zip(cap_map[nm]["actions"], base_map[nm]["actions"]) if a != b)
++        ]
++        (out / "conditional_suite_results.json").write_text(
++            json.dumps({"baseline": base_rows, "capture_pose": cap_rows, "newly_unsafe_forward_cases": newly_unsafe_fwd}, indent=2),
++            encoding="utf-8",
++        )
++        base_g = sum(1 for r in base_rows if r["goal_reached"])
++        cap_g = sum(1 for r in cap_rows if r["goal_reached"])
++        base_c = sum(int(r["contacts"]) for r in base_rows)
++        cap_c = sum(int(r["contacts"]) for r in cap_rows)
++        summary_lines.append(
++            f"conditional_val_and_controls: baseline_goals={base_g}/{len(base_rows)} cap_goals={cap_g}/{len(cap_rows)} "
++            f"baseline_contacts={base_c} cap_contacts={cap_c} newly_unsafe_fwd={len(newly_unsafe_fwd)}"
++        )
++    else:
++        summary_lines.append("conditional_sweep_skipped=True (0/16 false vetoes cleared; experiment halted per Step 4 rule)")
++
++    (out / "summary.txt").write_text("\n".join(summary_lines) + "\n", encoding="utf-8")
++
++    hashes = {p.relative_to(ev.ROOT).as_posix(): ev._sha256(p) for p in sorted(out.iterdir()) if p.is_file() and p.name != "SHA256.json"}
++    (out / "SHA256.json").write_text(json.dumps(hashes, indent=2), encoding="utf-8")
++    print(str(out))
++
++
++if __name__ == "__main__":
++    main()
+diff --git a/VIGIL_NEURO_FINAL/e4_crossing_clearance_replay.py b/VIGIL_NEURO_FINAL/e4_crossing_clearance_replay.py
+new file mode 100644
+index 0000000..0d9f775
+--- /dev/null
++++ b/VIGIL_NEURO_FINAL/e4_crossing_clearance_replay.py
+@@ -0,0 +1,182 @@
++"""Offline paired clearance diagnosis on development or validation crossing cases."""
++import argparse
++import hashlib
++import json
++import math
++import sys
++from datetime import datetime
++from pathlib import Path
++from unittest.mock import patch
++
++import numpy as np
++import pybullet as pb
++
++import e4_bio_crossing_eval as ev
++from e4_bio_crossing_worlds import build_crossing_env, offline_eval_crossing_state
++
++SOURCE = ev.ROOT / "runs/e4-bio-crossing-20261203-020200"
++SCORED = ("forward",) * 8 + ("brake",) * 72
++
++
++def physical_rollout(spec, actions, expected):
++    """Replay a candidate in an independent simulator, verifying the actual branch state."""
++    with build_crossing_env(spec) as sim:
++        for act in actions:
++            sim.observe()
++            sim.step(act)
++        state = sim.evaluator()
++        for k in ("x_m", "y_m", "yaw_rad", "speed_m_s", "body_contact_events"):
++            if abs(state[k] - expected[k]) > 1e-8:
++                raise RuntimeError(f"Physical branch prefix mismatch: {k}")
++        dist = lambda s: math.dist(spec["goal_xy"], (s["x_m"], s["y_m"]))
++        prefix = None
++        for i, act in enumerate(SCORED[:spec["horizon"] - len(actions)], 1):
++            sim.observe()
++            sim.step(act)
++            end = sim.evaluator()
++            if i == 8:
++                prefix = dict(progress_m=dist(state)-dist(end), contacts=end["body_contact_events"])
++        return dict(prefix=prefix, simulated_ticks=i, end_contacts=end["body_contact_events"])
++
++
++def mask_box(x, y, box, margin):
++    lo, hi = box
++    return ((x >= lo[0]-margin) & (x <= hi[0]+margin) &
++            (y >= lo[1]-margin) & (y <= hi[1]+margin))
++
++
++def run(spec, intervene=None):
++    history = []
++    decisions = []
++    capture = {}
++    evidence = []
++    events = []
++    target = None
++    saw_occupied = False
++    map_class, planner_class = ev.SensorLocalOccupancyMap, ev.BioCrossingPlanner
++
++    def world(s):
++        capture["sim"] = build_crossing_env(s)
++        return capture["sim"]
++
++    class Map(map_class):
++        def update(self, *args, **kwargs):
++            nonlocal saw_occupied, target
++            ret = super().update(*args, **kwargs)
++            t = len(decisions)
++            sim = capture["sim"]
++            occupied = offline_eval_crossing_state(sim, spec)["corridor_occupied_eval"]
++            if not events or occupied != events[-1]["occupied"]:
++                events.append(dict(t=t, occupied=bool(occupied)))
++            saw_occupied |= occupied
++            now = self.last_time_s
++            # Record past footprints in the estimated-map frame at observation time.
++            (rx, ry, _), yaw = sim.pose()
++            ox, oy, oyaw = self.pose
++            dx, dy = self.xs[:, None]-ox, self.ys[None, :]-oy
++            c, s = math.cos(yaw-oyaw), math.sin(yaw-oyaw)
++            x, y = rx+c*dx-s*dy, ry+s*dx+c*dy
++            dynamic = np.zeros(self.log_odds.shape, dtype=bool)
++            for obj in sim._dynamic_objs:
++                dynamic |= mask_box(x, y, pb.getAABB(obj.body_id, physicsClientId=sim.client), 0)
++            if "past" not in capture:
++                capture["past"] = dynamic.copy()
++            state = sim.evaluator()
++            check = (saw_occupied and not occupied and not state["body_contact_events"]
++                     and t+8 <= spec["horizon"] and target is None)
++            if check:
++                result = self.evaluate_batch([("fwd_8", SCORED)], now=now)[0][2]
++                if not evidence or not result["safe"] or intervene == t:
++                    trial = physical_rollout(spec, history, state)
++                    eligible = trial["prefix"]["contacts"] == 0 and trial["prefix"]["progress_m"] > 0.01
++                    if eligible:
++                        current = np.zeros_like(dynamic)
++                        for body in sim.solids:
++                            current |= mask_box(x, y, pb.getAABB(body, physicsClientId=sim.client), self.res_m)
++                        stale = (capture["past"] & ~current & (self.cell_states(now) == 2)
++                                 & (now-self.last_obs_s >= 0.10))
++                        event = dict(t=t, physical=trial, map_safe_before=bool(result["safe"]),
++                                     stale_cells=int(stale.sum()), map_safe_after=bool(result["safe"]))
++                        if not evidence:
++                            evidence.append(event)
++                        # Require physical safety over the entire padded comparison as well.
++                        if (not result["safe"] and trial["simulated_ticks"] == 80
++                                and trial["end_contacts"] == 0 and stale.any()):
++                            target = t
++                            if evidence[-1]["t"] != t:
++                                evidence.append(event)
++                            if intervene == t:
++                                self.log_odds[stale] = 0.0
++                                self.last_obs_s[stale] = -np.inf
++                                event["map_safe_after"] = bool(self.evaluate_batch([("fwd_8", SCORED)], now=now)[0][2]["safe"])
++            capture["past"] |= dynamic
++            return ret
++
++    class Planner(planner_class):
++        def step(self, *args, **kwargs):
++            t = len(decisions)
++            inspect_tick = any(e["t"] == t for e in evidence)
++            row = dict(t=t)
++            def profile(frame, event, arg):
++                if event == "return" and frame.f_code is planner_class.step.__code__:
++                    loc = frame.f_locals
++                    preds = loc.get("learned_map") or {}
++                    row["scored"] = {name: dict(total=float(j), prediction=preds.get(name))
++                                     for j,name,*_ in loc.get("scored", [])
++                                     if name in ("fwd_8","hold_brake")}
++                    row["dynamic_threat"] = bool(loc.get("dyn_loom", False))
++            previous = sys.getprofile()
++            if inspect_tick:
++                sys.setprofile(profile)
++            try:
++                act, reason = super().step(*args, **kwargs)
++            finally:
++                if inspect_tick:
++                    sys.setprofile(previous)
++            history.append(act)
++            decisions.append(dict(row, action=act, reason=reason))
++            return act, reason
++
++    with patch.object(ev,"build_crossing_env",world), patch.object(ev,"SensorLocalOccupancyMap",Map), patch.object(ev,"BioCrossingPlanner",Planner):
++        r = ev.run_bio_crossing_episode(spec,"Full_T4T5","Full_T4T5",SOURCE/"checkpoints/weights_Full_T4T5_rep0.npz",
++                                        deadline_ms=float("inf"))
++    return dict(events=events, opportunities=evidence, target=target, decisions=decisions,
++                goal=r["goal_reached"], contacts=r["contacts"], first_contact=r["first_contact_tick"],
++                distance=r["final_dist_to_goal_m"])
++
++
++def main():
++    parser=argparse.ArgumentParser(description=__doc__)
++    parser.add_argument("--split", choices=["dev_r05_canonical","val"], default="dev_r05_canonical")
++    parser.add_argument("--limit", type=int)
++    args=parser.parse_args()
++    specs=json.loads((SOURCE/"manifest.json").read_text())[args.split]
++    specs=[s for s in specs if s.get("dynamic") or not s.get("custom_layout",True)]
++    if args.limit is not None:
++        if args.limit < 1: parser.error("--limit must be positive")
++        specs=specs[:args.limit]
++    out=ev.ROOT/"runs"/("clearance-replay-"+datetime.now().strftime("%Y%m%d-%H%M%S-%f"))
++    out.mkdir()
++    print(out, flush=True)
++    lines=[]
++    for spec in specs:
++        a=run(spec)
++        tick=a["target"]
++        b=run(spec,tick) if tick is not None else None
++        if b is not None:
++            assert b["target"] == tick and a["decisions"][:tick] == b["decisions"][:tick]
++        dif=next((i for i,(x,y) in enumerate(zip(a["decisions"],b["decisions"])) if x["action"]!=y["action"]),None) if b else None
++        report=dict(spec=spec,baseline=a,branch=b,first_action_change=dif)
++        (out/(spec["name"]+".json")).write_text(json.dumps(report,indent=2))
++        first=a["opportunities"][0]["t"] if a["opportunities"] else None
++        line=f"{spec['name']} first_feasible={first} intervention={tick} action_change={dif} baseline_goal={a['goal']} baseline_contacts={a['contacts']}"
++        if b: line+=f" branch_goal={b['goal']} branch_contacts={b['contacts']}"
++        lines.append(line)
++        print(line,flush=True)
++        (out/"summary.txt").write_text("\n".join(lines)+"\n")
++    files=[Path(__file__), SOURCE/"manifest.json",SOURCE/"checkpoints/weights_Full_T4T5_rep0.npz",*out.iterdir()]
++    (out/"SHA256.json").write_text(json.dumps({str(p.relative_to(ev.ROOT)):hashlib.sha256(p.read_bytes()).hexdigest() for p in files},indent=2))
++
++
++if __name__=="__main__":
++    main()
+diff --git a/VIGIL_NEURO_FINAL/e4_crossing_map_divergence_trace.py b/VIGIL_NEURO_FINAL/e4_crossing_map_divergence_trace.py
+new file mode 100644
+index 0000000..5d7ac12
+--- /dev/null
++++ b/VIGIL_NEURO_FINAL/e4_crossing_map_divergence_trace.py
+@@ -0,0 +1,798 @@
++"""Three-Case First Map Divergence Diagnostic Trace.
++
++Traces the exact first occupancy-map divergence and subsequent free-ray visibility
++across the three action-changing cases from runs/capture-pose-replay-20261203-183927-481640:
++  - va_funnel_cross__approach_mid__gray__mL
++  - va_funnel_cross__approach_mid__gray__mR
++  - va_funnel_cross__depart_clear__high_vis_red__mL
++"""
++from __future__ import annotations
++
++import argparse
++from datetime import datetime
++import hashlib
++import json
++import math
++from pathlib import Path
++import shlex
++import sys
++from typing import Dict, List, Optional, Tuple
++from unittest.mock import patch
++
++import numpy as np
++import pybullet as pb
++
++PKG = Path(__file__).resolve().parent
++if str(PKG) not in sys.path:
++    sys.path.insert(0, str(PKG))
++
++import e4_bio_crossing_eval as ev
++from e4_bio_crossing_features import (
++    ConvOpticalFlowEstimator,
++    MotionHistoryBuffer,
++    assemble_state_by_mode,
++    extract_shared_base_state,
++)
++from e4_bio_crossing_planner import BioCrossingPlanner
++from e4_bio_crossing_train import PortableBioCrossingPredictor
++from e4_bio_crossing_worlds import SEALED_SEEDS, build_crossing_env
++from e4_crossing_capture_pose_replay import CKPT_PATH, CapturePoseOccupancyMap, _aabb_distance_2d, _odom_to_world_at_pose
++from e4_crossing_clearance_replay import SOURCE, mask_box
++from e4_g41_evidence import archive_source
++from ground_range_estimator import CAM_OFFSET_X_M
++from p710_audit_observability import detect_column_ground_points
++from p712_phase_e3_geometry import compute_goal_corridor_roi
++from real_world_env import RealWorldEnv
++from sensor_occupancy_map import SensorLocalOccupancyMap, _wrap
++from t4_t5_vision import DEFAULT_CX, DEFAULT_FX
++
++CAP_REPLAY_RUN = ev.ROOT / "runs" / "capture-pose-replay-20261203-183927-481640"
++
++
++def _detect_with_vbot(obs: dict, pose_xyy: Tuple[float, float, float], pitch_rad: float) -> dict:
++    """Run detect_column_ground_points and capture internal v_bot_arr via sys.settrace."""
++    captured: Dict[str, np.ndarray] = {}
++    target_code = detect_column_ground_points.__code__
++    prev_trace = sys.gettrace()
++
++    def _tracer(frame, event, arg):
++        if event == "return" and frame.f_code is target_code:
++            arr = frame.f_locals.get("v_bot_arr", frame.f_locals.get("v_bot"))
++            if arr is not None:
++                captured["v_bot_arr"] = np.array(arr, dtype=np.int32, copy=True)
++        return _tracer
++
++    sys.settrace(_tracer)
++    try:
++        det = detect_column_ground_points(obs, pose_xyy=pose_xyy, pitch_rad=pitch_rad)
++    finally:
++        sys.settrace(prev_trace)
++    if "v_bot_arr" not in captured or len(captured["v_bot_arr"]) != 128:
++        raise RuntimeError("Failed to capture v_bot_arr from detect_column_ground_points")
++    det = dict(det)
++    det["v_bot_arr"] = captured["v_bot_arr"]
++    return det
++
++
++def _seg_kind_at_col(
++    u_col: int,
++    v_bot_arr: np.ndarray,
++    rendered_cam: Optional[dict],
++    model_sensor,
++    dyn_ids: set,
++    static_ids: set,
++) -> Tuple[str, Optional[int], int]:
++    """Resolve PyBullet segmentation body kind at the column's actual ground-contact row v_bot."""
++    row_bot = max(0, min(95, int(v_bot_arr[u_col])))
++    if rendered_cam is None or model_sensor is None:
++        return "unknown", None, row_bot
++    shift = round(model_sensor.cam.shutter_px_per_rad_s * rendered_cam["yaw_rate"] * row_bot / 96)
++    sy, sx = model_sensor._distortion_map[row_bot, (int(u_col) - shift) % 128]
++    rr, cc = int(round(float(sy))), int(round(float(sx)))
++    body = int(rendered_cam["seg"][rr, cc])
++    kind = "actor" if body in dyn_ids else ("static" if body in static_ids else "other")
++    return kind, body, row_bot
++
++
++def _substep_deltas_and_writers(
++    lo_before: np.ndarray,
++    target_cells: List[Tuple[int, int]],
++    obs: dict,
++    est_pose: Tuple[float, float, float, float],
++    det: dict,
++    now_val: float,
++    dt: float,
++    proc_pose: Tuple[float, float, float, float],
++    was_touching_before: bool,
++    rendered_cam: Optional[dict],
++    model_sensor,
++    dyn_ids: set,
++    static_ids: set,
++) -> dict:
++    """Replay each SensorLocalOccupancyMap update substep on a scratch map to attribute exact writers."""
++    probe = SensorLocalOccupancyMap(x_min=-0.45, x_max=2.05, y_min=-1.15, y_max=1.15, res_m=0.03)
++    probe.log_odds = lo_before.copy()
++    if dt > 0.0:
++        probe.log_odds *= float(math.exp(-dt / probe.decay_tau_s))
++    lo_decay = probe.log_odds.copy()
++
++    # Whisker tactile writes at proc_pose
++    cy_p, sy_p = math.cos(proc_pose[2]), math.sin(proc_pose[2])
++    w_left = bool(obs.get("whisker_left"))
++    w_right = bool(obs.get("whisker_right"))
++    for is_hit, lat_off in ((w_left, +0.07), (w_right, -0.07)):
++        if is_hit:
++            for rx_off in (0.125, 0.165):
++                wx = proc_pose[0] + rx_off * cy_p - lat_off * sy_p
++                wy = proc_pose[1] + rx_off * sy_p + lat_off * cy_p
++                ix, iy, ok = probe._to_idx(np.array([wx]), np.array([wy]))
++                if ok[0]:
++                    probe.log_odds[ix[0], iy[0]] = min(5.0, probe.log_odds[ix[0], iy[0]] + 3.0)
++    lo_whisker = probe.log_odds.copy()
++
++    proj_x, proj_y, proj_yaw, _proj_pitch = est_pose
++    py_c, py_s = math.cos(proj_yaw), math.sin(proj_yaw)
++    cam_x = proj_x + CAM_OFFSET_X_M * py_c
++    cam_y = proj_y + CAM_OFFSET_X_M * py_s
++
++    free_cols = det["free_cols"]
++    hit_cols = det["hit_cols"]
++    clipped_cols = det.get("clipped_cols")
++    n_clip = 0 if clipped_cols is None else len(clipped_cols)
++    if len(free_cols) and n_clip < 35:
++        blocked_cols = np.zeros(128, dtype=bool)
++        for c_arr in (hit_cols, clipped_cols):
++            if c_arr is not None and len(c_arr):
++                for col_idx in c_arr:
++                    blocked_cols[max(0, int(col_idx) - 3) : min(128, int(col_idx) + 4)] = True
++        fc_safe = [u for u in free_cols[::3] if not blocked_cols[int(u)]]
++        if fc_safe:
++            fc = np.asarray(fc_safe, dtype=np.float64)
++            angs = proj_yaw - np.arctan((fc - DEFAULT_CX) / DEFAULT_FX)
++            probe._mark_rays_free_batch(cam_x, cam_y, cam_x + 1.05 * np.cos(angs), cam_y + 1.05 * np.sin(angs), now_val, log_delta=-0.50)
++    lo_free_cols = probe.log_odds.copy()
++
++    pts = det["points_xy"]
++    depths = det["hit_depth_m"]
++    target_set = set(target_cells)
++    hit_writers: Dict[Tuple[int, int], List[dict]] = {c: [] for c in target_cells}
++    lo_prefix_free = lo_free_cols.copy()
++    if len(pts):
++        dx = pts[:, 0] - cam_x
++        dy = pts[:, 1] - cam_y
++        dist = np.hypot(dx, dy)
++        ok_d = dist > 0.06
++        if np.any(ok_d):
++            ux = dx[ok_d] / dist[ok_d]
++            uy = dy[ok_d] / dist[ok_d]
++            free_end = np.maximum(0.0, dist[ok_d] - 0.10)
++            has_free = free_end > 0.03
++            if np.any(has_free):
++                probe._mark_rays_free_batch(
++                    cam_x,
++                    cam_y,
++                    cam_x + free_end[has_free] * ux[has_free],
++                    cam_y + free_end[has_free] * uy[has_free],
++                    now_val,
++                    log_delta=-0.45,
++                )
++            lo_prefix_free = probe.log_odds.copy()
++
++            pts_ok = pts[ok_d]
++            d_ok = depths[ok_d]
++            cols_ok = hit_cols[ok_d]
++            w_hit = np.where(d_ok <= 0.90, 1.8, 1.1).astype(np.float32)
++            for step_d in (0.0, 0.025):
++                hx = pts_ok[:, 0] + step_d * ux
++                hy = pts_ok[:, 1] + step_d * uy
++                ix, iy, ok_h = probe._to_idx(hx, hy)
++                if np.any(ok_h):
++                    ix_h, iy_h, wh = ix[ok_h], iy[ok_h], w_hit[ok_h]
++                    np.add.at(probe.log_odds, (ix_h, iy_h), wh)
++                    np.clip(probe.log_odds, -4.0, 4.5, out=probe.log_odds)
++                    # Record exact source columns landing in any traced cell
++                    c_h = cols_ok[ok_h]
++                    d_h = d_ok[ok_h]
++                    for ci_v, cj_v, u_v, d_v, w_v in zip(ix_h, iy_h, c_h, d_h, wh):
++                        key = (int(ci_v), int(cj_v))
++                        if key in target_set:
++                            skind, sbody, v_row = _seg_kind_at_col(int(u_v), det["v_bot_arr"], rendered_cam, model_sensor, dyn_ids, static_ids)
++                            hit_writers[key].append({
++                                "u": int(u_v),
++                                "v_bot_row": int(v_row),
++                                "hit_depth_m": round(float(d_v), 4),
++                                "step_d": float(step_d),
++                                "w_hit": round(float(w_v), 3),
++                                "seg_kind": skind,
++                                "body_id": sbody,
++                            })
++    lo_hits = probe.log_odds.copy()
++
++    if clipped_cols is not None and len(clipped_cols):
++        cc = np.asarray(clipped_cols, dtype=np.float64)[::2]
++        if len(cc):
++            angs_c = proj_yaw - np.arctan((cc - DEFAULT_CX) / DEFAULT_FX)
++            r_steps = np.array([0.12, 0.18, 0.24, 0.30], dtype=np.float64)
++            cx_r = cam_x + np.cos(angs_c)[:, None] * r_steps[None, :]
++            cy_r = cam_y + np.sin(angs_c)[:, None] * r_steps[None, :]
++            ix_c, iy_c, ok_c = probe._to_idx(cx_r.ravel(), cy_r.ravel())
++            if np.any(ok_c):
++                ix_c, iy_c = ix_c[ok_c], iy_c[ok_c]
++                already_occ = probe.log_odds[ix_c, iy_c] >= 0.40
++                if np.any(already_occ):
++                    uo_x, uo_y = ix_c[already_occ], iy_c[already_occ]
++                    probe.log_odds[uo_x, uo_y] = np.minimum(4.5, probe.log_odds[uo_x, uo_y] + 0.35)
++    lo_clipped = probe.log_odds.copy()
++
++    if not was_touching_before:
++        fx = proc_pose[0] + probe._fp_x * cy_p - probe._fp_y * sy_p
++        fy = proc_pose[1] + probe._fp_x * sy_p + probe._fp_y * cy_p
++        ix, iy, ok = probe._to_idx(fx, fy)
++        if np.any(ok):
++            ix, iy = ix[ok], iy[ok]
++            non_obs = probe.log_odds[ix, iy] < 0.25
++            probe.log_odds[ix[non_obs], iy[non_obs]] = np.maximum(-4.0, probe.log_odds[ix[non_obs], iy[non_obs]] - 0.45)
++    lo_final = probe.log_odds.copy()
++
++    per_cell = {}
++    for ci, cj in target_cells:
++        per_cell[(ci, cj)] = {
++            "substep_deltas": {
++                "decay": round(float(lo_decay[ci, cj] - lo_before[ci, cj]), 5),
++                "whisker": round(float(lo_whisker[ci, cj] - lo_decay[ci, cj]), 5),
++                "free_cols": round(float(lo_free_cols[ci, cj] - lo_whisker[ci, cj]), 5),
++                "hit_prefix_free": round(float(lo_prefix_free[ci, cj] - lo_free_cols[ci, cj]), 5),
++                "hit_writes": round(float(lo_hits[ci, cj] - lo_prefix_free[ci, cj]), 5),
++                "clipped_refresh": round(float(lo_clipped[ci, cj] - lo_hits[ci, cj]), 5),
++                "footprint_clear": round(float(lo_final[ci, cj] - lo_clipped[ci, cj]), 5),
++            },
++            "direct_hit_writers": hit_writers[(ci, cj)],
++        }
++    return {"final_log_odds": lo_final, "per_cell": per_cell}
++
++
++def _cell_camera_visibility(
++    cell_i: int,
++    cell_j: int,
++    occ_map: SensorLocalOccupancyMap,
++    obs: dict,
++    est_pose: Tuple[float, float, float, float],
++    det: dict,
++    rendered_cam: Optional[dict],
++    yaw_rate: float,
++    model_sensor,
++    dyn_ids: set,
++    static_ids: set,
++    actor_aabb: Optional[Tuple[Tuple[float, ...], Tuple[float, ...]]],
++    true_pose: Tuple[float, float, float],
++) -> dict:
++    """Determine how a camera frame treats cell (i, j): sightline column, actor occupancy, free/hit ray."""
++    cx_m = float(occ_map.xs[cell_i])
++    cy_m = float(occ_map.ys[cell_j])
++    rx_e, ry_e, ryaw_e, _pitch = est_pose
++    dx_e, dy_e = cx_m - rx_e, cy_m - ry_e
++    c, s = math.cos(ryaw_e), math.sin(ryaw_e)
++    loc_x = c * dx_e + s * dy_e
++    loc_y = -s * dx_e + c * dy_e
++
++    wx, wy = _odom_to_world_at_pose(cx_m, cy_m, est_pose[:3], true_pose)
++    actor_in_cell = bool(actor_aabb is not None and _aabb_distance_2d(wx, wy, actor_aabb) <= 0.5 * occ_map.res_m)
++
++    # Check camera horizontal frustum and project cell center onto image column u
++    rel_ang = math.atan2(loc_y, loc_x) if loc_x > 0.05 else None
++    u_proj = None
++    in_fov = False
++    if loc_x > 0.08 and abs(rel_ang) <= 0.5 * occ_map.cam_hfov_rad:
++        u_f = DEFAULT_CX - DEFAULT_FX * math.tan(rel_ang)
++        u_int = int(round(u_f))
++        if 0 <= u_int < 128:
++            u_proj = u_int
++            in_fov = True
++
++    free_cols = set(int(u) for u in det["free_cols"])
++    hit_cols = det["hit_cols"]
++    clipped_cols = set(int(u) for u in det["clipped_cols"])
++
++    col_class = "outside_fov"
++    hit_depth_m = None
++    seg_kind = None
++    v_bot_px = None
++    body_id = None
++    if u_proj is not None:
++        if u_proj in clipped_cols:
++            col_class = "clipped_close"
++        elif len(hit_cols) and u_proj in set(int(u) for u in hit_cols):
++            idx = int(np.searchsorted(hit_cols, u_proj))
++            hit_depth_m = float(det["hit_depth_m"][idx])
++            col_class = "obstacle_hit"
++        elif u_proj in free_cols:
++            col_class = "free_column"
++        else:
++            col_class = "unclassified_gap"
++
++        # Inspect ground-truth segmentation body at actual projected column bottom row v_bot
++        if rendered_cam is not None and model_sensor is not None:
++            seg_kind, body_id, v_bot_px = _seg_kind_at_col(u_proj, det["v_bot_arr"], rendered_cam, model_sensor, dyn_ids, static_ids)
++
++    # Determine whether SensorLocalOccupancyMap free-ray logic actually treats (i, j) as observed free
++    cell_range_m = math.hypot(dx_e, dy_e)
++    blocked_adj = False
++    if u_proj is not None:
++        all_occ_c = set(int(u) for u in hit_cols) | clipped_cols
++        blocked_adj = any(abs(u_proj - c_o) <= 3 for c_o in all_occ_c)
++
++    free_ray_reaches_cell = bool(
++        in_fov
++        and (
++            (col_class == "free_column" and not blocked_adj and cell_range_m <= 1.15)
++            or (col_class == "obstacle_hit" and hit_depth_m is not None and cell_range_m < hit_depth_m - 0.12)
++        )
++    )
++
++    return {
++        "cell": [int(cell_i), int(cell_j)],
++        "actor_overlaps_cell": actor_in_cell,
++        "cell_range_from_cam_m": round(cell_range_m, 4),
++        "in_fov": in_fov,
++        "u_proj": u_proj,
++        "v_bot_px": v_bot_px,
++        "col_class": col_class,
++        "blocked_within_3px_of_hit": blocked_adj,
++        "hit_depth_m": round(hit_depth_m, 4) if hit_depth_m is not None else None,
++        "seg_kind_in_column": seg_kind,
++        "body_id_in_column": body_id,
++        "camera_shows_cell_free": free_ray_reaches_cell,
++    }
++
++
++def _trace_single_case(spec: dict, expected_div_tick: Optional[int]) -> dict:
++    """Run Baseline and CapturePose in parallel locks up to action divergence, then continue CapturePose."""
++    if int(spec["seed"]) in SEALED_SEEDS:
++        raise RuntimeError("Sealed seed forbidden")
++
++    w = np.load(CKPT_PATH, allow_pickle=False)
++    w_dict = {k: w[k] for k in w.files}
++
++    vis_ref = ev.DualPathwayT4T5Vision()
++    conv_ref = ConvOpticalFlowEstimator()
++    sb_ref = ev.FactorizedSpatialBelief(max_age_s=0.6)
++    mon_ref = ev.ObservationIntegrityMonitor()
++    occ_ref = CapturePoseOccupancyMap(x_min=-0.45, x_max=2.05, y_min=-1.15, y_max=1.15, res_m=0.03, use_capture_pose=False)
++    occ_ref.evaluate_batch([("hold_brake", ("brake",) * 4)], now=0.0)
++    hist_ref = MotionHistoryBuffer()
++    pl_ref = BioCrossingPlanner(
++        predictor=PortableBioCrossingPredictor(w_dict, mode="Full_T4T5"),
++        mode_name="Full_T4T5_ref",
++        total_budget_ms=48.0,
++    )
++
++    vis_cap = ev.DualPathwayT4T5Vision()
++    conv_cap = ConvOpticalFlowEstimator()
++    sb_cap = ev.FactorizedSpatialBelief(max_age_s=0.6)
++    mon_cap = ev.ObservationIntegrityMonitor()
++    occ_cap = CapturePoseOccupancyMap(x_min=-0.45, x_max=2.05, y_min=-1.15, y_max=1.15, res_m=0.03, use_capture_pose=True)
++    occ_cap.evaluate_batch([("hold_brake", ("brake",) * 4)], now=0.0)
++    hist_cap = MotionHistoryBuffer()
++    pl_cap = BioCrossingPlanner(
++        predictor=PortableBioCrossingPredictor(w_dict, mode="Full_T4T5"),
++        mode_name="Full_T4T5_cap",
++        total_budget_ms=48.0,
++    )
++
++    rendered_by_cap: Dict[float, dict] = {}
++    true_pose_by_t: Dict[int, Tuple[float, float, float]] = {}
++    actor_aabb_by_t: Dict[int, Optional[Tuple[Tuple[float, ...], Tuple[float, ...]]]] = {}
++    imu_gyro_y_by_t: Dict[int, float] = {}
++    last_time_cap: Optional[float] = None
++
++    render_orig = RealWorldEnv.render
++    get_cam_orig = pb.getCameraImage
++    cur_meta: dict = {}
++
++    def cap_hook(*args, **kwargs):
++        res = get_cam_orig(*args, **kwargs)
++        rendered_by_cap[cur_meta["t_s"]] = {
++            "seg": np.asarray(res[4]),
++            "depth": np.asarray(res[3]),
++            "yaw_rate": cur_meta["yaw_rate"],
++        }
++        return res
++
++    def render_wrap(sim):
++        cur_meta["t_s"] = round(sim._tick / sim.CTRL_HZ, 6)
++        cur_meta["yaw_rate"] = sim._angular_velocity()
++        with patch.object(pb, "getCameraImage", cap_hook):
++            return render_orig(sim)
++
++    goal_xy = (float(spec["goal_xy"][0]), float(spec["goal_xy"][1]))
++    horizon = int(spec["horizon"])
++
++    first_map_div: Optional[dict] = None
++    first_occ_div: Optional[dict] = None
++    first_action_div: Optional[dict] = None
++    tracked_cells: List[Tuple[int, int]] = []
++    tracked_cell_source: Dict[Tuple[int, int], dict] = {}
++    later_frame_records: List[dict] = []
++
++    # Run coupled phase until first action divergence, then continue CapturePose environment independently
++    with patch.object(RealWorldEnv, "render", render_wrap), build_crossing_env(spec) as sim:
++        dyn_ids = {o.body_id for o in sim._dynamic_objs}
++        static_ids = set(sim.solids) - dyn_ids
++
++        prev_ref = "brake"
++        prev_cap = "brake"
++        last_cap_r = None
++        last_cap_c = None
++        vo_r = {"raw_lplc2": 0.0, "residual_lplc2": 0.0, "residual_lc4": 0.0, "lateral_imbalance": 0.0, "spatial_bio_13": np.zeros(13, dtype=np.float32)}
++        vo_c = {"raw_lplc2": 0.0, "residual_lplc2": 0.0, "residual_lc4": 0.0, "lateral_imbalance": 0.0, "spatial_bio_13": np.zeros(13, dtype=np.float32)}
++        conv_r = np.zeros(13, dtype=np.float32)
++        conv_c = np.zeros(13, dtype=np.float32)
++
++        for t in range(horizon):
++            obs = sim.observe()
++            (rx, ry, _), ryaw = sim.pose()
++            true_pose_by_t[t] = (float(rx), float(ry), float(ryaw))
++            actor_aabb_by_t[t] = pb.getAABB(sim._dynamic_objs[0].body_id, physicsClientId=sim.client) if sim._dynamic_objs else None
++
++            # Before first action divergence, BOTH controllers receive the identical simulated observation
++            if first_action_div is None:
++                ir_r = mon_ref.step(obs, imu_enabled=True)
++                cap = obs.get("capture_s")
++                fresh_r = bool(ir_r.camera_healthy and cap is not None and cap != last_cap_r)
++                if fresh_r:
++                    vo_r = vis_ref.step(obs["rgb"], dt=0.10, gyro_z_rad_s=ir_r.imu_gyro_z, gyro_y_rad_s=ir_r.imu_gyro_y)
++                    conv_r = conv_ref.step(obs["rgb"], dt=0.10, gyro_z_rad_s=ir_r.imu_gyro_z, gyro_y_rad_s=ir_r.imu_gyro_y)
++                    last_cap_r = cap
++                bs_r = sb_ref.update(obs, delta_yaw_rad=ir_r.delta_yaw_rad, heading_unc_delta_rad=ir_r.heading_uncertainty_delta_rad, action_cmd=prev_ref)
++
++                lo_ref_before = occ_ref.log_odds.copy()
++                ref_touch_before = bool(occ_ref.was_touching)
++                occ_ref.update(obs, prev_ref, bs_r, ir_r, compute_metrics=False)
++                lo_ref_after = occ_ref.log_odds.copy()
++
++            # CapturePose controller update on every tick (identical simulation state up to first_action_div, then own rollout)
++            ir_c = mon_cap.step(obs, imu_enabled=True)
++            imu_gyro_y_by_t[t] = float(ir_c.imu_gyro_y)
++            cap = obs.get("capture_s")
++            fresh_c = bool(ir_c.camera_healthy and cap is not None and cap != last_cap_c)
++            if fresh_c:
++                vo_c = vis_cap.step(obs["rgb"], dt=0.10, gyro_z_rad_s=ir_c.imu_gyro_z, gyro_y_rad_s=ir_c.imu_gyro_y)
++                conv_c = conv_cap.step(obs["rgb"], dt=0.10, gyro_z_rad_s=ir_c.imu_gyro_z, gyro_y_rad_s=ir_c.imu_gyro_y)
++                last_cap_c = cap
++            bs_c = sb_cap.update(obs, delta_yaw_rad=ir_c.delta_yaw_rad, heading_unc_delta_rad=ir_c.heading_uncertainty_delta_rad, action_cmd=prev_cap)
++
++            now_val = float(obs["time_s"])
++            dt_tick = 0.05 if last_time_cap is None else max(0.0, now_val - last_time_cap)
++            last_time_cap = now_val
++
++            lo_cap_before = occ_cap.log_odds.copy()
++            cap_touch_before = bool(occ_cap.was_touching)
++            occ_cap_applied_before = occ_cap.last_capture_s
++            occ_cap.update(obs, prev_cap, bs_c, ir_c, compute_metrics=False)
++            lo_cap_after = occ_cap.log_odds.copy()
++            occ_cap_applied_this_tick = (occ_cap.last_capture_s != occ_cap_applied_before)
++
++            def _build_div_record(mask_bool: np.ndarray, kind_label: str) -> dict:
++                cap_s_val = float(cap)
++                cap_key = round(cap_s_val, 6)
++                proc_key = round(now_val, 6)
++                est_cap = occ_cap.est_pose_by_time.get(cap_key, (0.0, 0.0, 0.0, 0.0))
++                est_proc = occ_cap.est_pose_by_time[proc_key]
++                trans_m = math.hypot(est_proc[0] - est_cap[0], est_proc[1] - est_cap[1])
++                rot_rad = abs(_wrap(est_proc[2] - est_cap[2]))
++
++                det_r = _detect_with_vbot(obs, pose_xyy=est_proc[:3], pitch_rad=est_proc[3])
++                det_c = _detect_with_vbot(obs, pose_xyy=est_cap[:3], pitch_rad=est_cap[3])
++
++                cap_t_idx = int(round(cap_s_val * 20))
++                cap_aabb = actor_aabb_by_t.get(cap_t_idx)
++                cap_true_pose = true_pose_by_t.get(cap_t_idx, true_pose_by_t[t])
++                rendered_cam = rendered_by_cap.get(cap_key)
++
++                st_ref_mat = occ_ref.cell_states(now_val)
++                st_cap_mat = occ_cap.cell_states(now_val)
++                changed_idx = np.argwhere(mask_bool)
++                changed_sorted = sorted(
++                    [(int(i), int(j), float(abs(lo_cap_after[i, j] - lo_ref_after[i, j]))) for i, j in changed_idx],
++                    key=lambda z: z[2],
++                    reverse=True,
++                )
++                top_cells = [(ci, cj) for ci, cj, _ in changed_sorted[:20]]
++                attr_r = _substep_deltas_and_writers(
++                    lo_ref_before, top_cells, obs, est_proc, det_r, now_val, dt_tick, est_proc, ref_touch_before, rendered_cam, sim._sensor_model, dyn_ids, static_ids
++                )
++                attr_c = _substep_deltas_and_writers(
++                    lo_cap_before, top_cells, obs, est_cap, det_c, now_val, dt_tick, est_proc, cap_touch_before, rendered_cam, sim._sensor_model, dyn_ids, static_ids
++                )
++                assert float(np.max(np.abs(attr_r["final_log_odds"] - lo_ref_after))) < 1e-5, f"{kind_label} ref probe mismatch"
++                assert float(np.max(np.abs(attr_c["final_log_odds"] - lo_cap_after))) < 1e-5, f"{kind_label} cap probe mismatch"
++
++                cell_details = []
++                for ci, cj, cd in changed_sorted[:20]:
++                    cx_m, cy_m = float(occ_cap.xs[ci]), float(occ_cap.ys[cj])
++                    wx_cap, wy_cap = _odom_to_world_at_pose(cx_m, cy_m, est_cap[:3], cap_true_pose)
++                    dist_cap_aabb = _aabb_distance_2d(wx_cap, wy_cap, cap_aabb) if cap_aabb is not None else None
++                    vis_r = _cell_camera_visibility(ci, cj, occ_ref, obs, est_proc, det_r, rendered_cam, 0.0, sim._sensor_model, dyn_ids, static_ids, cap_aabb, cap_true_pose)
++                    vis_c = _cell_camera_visibility(ci, cj, occ_cap, obs, est_cap, det_c, rendered_cam, 0.0, sim._sensor_model, dyn_ids, static_ids, cap_aabb, cap_true_pose)
++                    cell_details.append({
++                        "index": [ci, cj],
++                        "world_xy_at_cap_frame": [round(wx_cap, 4), round(wy_cap, 4)],
++                        "dist_to_actor_aabb_at_capture_m": round(dist_cap_aabb, 4) if dist_cap_aabb is not None else None,
++                        "log_odds_ref_before": round(float(lo_ref_before[ci, cj]), 5),
++                        "log_odds_cap_before": round(float(lo_cap_before[ci, cj]), 5),
++                        "log_odds_ref_after": round(float(lo_ref_after[ci, cj]), 5),
++                        "log_odds_cap_after": round(float(lo_cap_after[ci, cj]), 5),
++                        "delta_ref": round(float(lo_ref_after[ci, cj] - lo_ref_before[ci, cj]), 5),
++                        "delta_cap": round(float(lo_cap_after[ci, cj] - lo_cap_before[ci, cj]), 5),
++                        "abs_diff": round(cd, 5),
++                        "state_ref_after": int(st_ref_mat[ci, cj]),
++                        "state_cap_after": int(st_cap_mat[ci, cj]),
++                        "ref_substeps": attr_r["per_cell"][(ci, cj)]["substep_deltas"],
++                        "cap_substeps": attr_c["per_cell"][(ci, cj)]["substep_deltas"],
++                        "ref_direct_hit_writers": attr_r["per_cell"][(ci, cj)]["direct_hit_writers"],
++                        "cap_direct_hit_writers": attr_c["per_cell"][(ci, cj)]["direct_hit_writers"],
++                        "ref_visibility": vis_r,
++                        "cap_visibility": vis_c,
++                    })
++
++                cap_gy = imu_gyro_y_by_t.get(cap_t_idx)
++                return {
++                    "tick": int(t),
++                    "proc_time_s": round(now_val, 6),
++                    "capture_time_s": cap_key,
++                    "capture_tick": int(cap_t_idx),
++                    "delivery_delay_s": round(now_val - cap_key, 6),
++                    "why_deferred": (
++                        f"cap_tick={cap_t_idx} deferred because abs(imu_gyro_y)={round(abs(cap_gy), 4)} > 0.25 at cap_tick "
++                        f"(at proc_tick={t}, abs(imu_gyro_y)={round(abs(float(ir_c.imu_gyro_y)), 4)})"
++                        if (now_val > cap_key + 1e-6 and cap_gy is not None) else (
++                            f"cap_tick={cap_t_idx} deferred (proc imu_gyro_y={round(float(ir_c.imu_gyro_y), 4)})"
++                            if now_val > cap_key + 1e-6 else "same_tick"
++                        )
++                    ),
++                    "est_pose_at_capture": [round(v, 5) for v in est_cap],
++                    "est_pose_at_proc": [round(v, 5) for v in est_proc],
++                    "translation_between_cap_and_proc_m": round(trans_m, 6),
++                    "rotation_between_cap_and_proc_rad": round(rot_rad, 6),
++                    "num_changed_cells": len(changed_sorted),
++                    "changed_cells_top20": cell_details,
++                }
++
++            # Detect first map divergence (any log_odds diff) and first occupied state==2 divergence while coupled
++            if first_action_div is None:
++                diff = np.abs(lo_cap_after - lo_ref_after)
++                if first_map_div is None and float(np.max(diff)) > 1e-7:
++                    first_map_div = _build_div_record(diff > 1e-7, "first_map_div")
++                    first_map_div["first_map_div_tick"] = first_map_div["tick"]
++                    for d in first_map_div["changed_cells_top20"]:
++                        c_tup = tuple(d["index"])
++                        if (d["state_ref_after"] == 2 or d["state_cap_after"] == 2 or d["abs_diff"] >= 0.4) and len(tracked_cells) < 12:
++                            tracked_cells.append(c_tup)
++                            tracked_cell_source[c_tup] = {
++                                "first_div_kind": "first_map_div",
++                                "first_div_tick": int(t),
++                                "state_ref_at_div": d["state_ref_after"],
++                                "state_cap_at_div": d["state_cap_after"],
++                                "cap_hit_writers_at_div": d["cap_direct_hit_writers"],
++                                "ref_hit_writers_at_div": d["ref_direct_hit_writers"],
++                                "cap_seg_kind_at_div": d["cap_visibility"]["seg_kind_in_column"],
++                                "ref_seg_kind_at_div": d["ref_visibility"]["seg_kind_in_column"],
++                            }
++                    if not tracked_cells and first_map_div["changed_cells_top20"]:
++                        d0 = first_map_div["changed_cells_top20"][0]
++                        c_tup = tuple(d0["index"])
++                        tracked_cells.append(c_tup)
++                        tracked_cell_source[c_tup] = {
++                            "first_div_kind": "first_map_div",
++                            "first_div_tick": int(t),
++                            "state_ref_at_div": d0["state_ref_after"],
++                            "state_cap_at_div": d0["state_cap_after"],
++                            "cap_hit_writers_at_div": d0["cap_direct_hit_writers"],
++                            "ref_hit_writers_at_div": d0["ref_direct_hit_writers"],
++                            "cap_seg_kind_at_div": d0["cap_visibility"]["seg_kind_in_column"],
++                            "ref_seg_kind_at_div": d0["ref_visibility"]["seg_kind_in_column"],
++                        }
++
++                st_r_occ = (occ_ref.cell_states(now_val) == 2)
++                st_c_occ = (occ_cap.cell_states(now_val) == 2)
++                occ_diff_mask = (st_r_occ != st_c_occ)
++                if first_occ_div is None and np.any(occ_diff_mask):
++                    first_occ_div = _build_div_record(occ_diff_mask, "first_occ_div")
++                    for d in first_occ_div["changed_cells_top20"]:
++                        c_tup = tuple(d["index"])
++                        if c_tup not in tracked_cell_source and len(tracked_cells) < 16:
++                            tracked_cells.append(c_tup)
++                            tracked_cell_source[c_tup] = {
++                                "first_div_kind": "first_occ_div",
++                                "first_div_tick": int(t),
++                                "state_ref_at_div": d["state_ref_after"],
++                                "state_cap_at_div": d["state_cap_after"],
++                                "cap_hit_writers_at_div": d["cap_direct_hit_writers"],
++                                "ref_hit_writers_at_div": d["ref_direct_hit_writers"],
++                                "cap_seg_kind_at_div": d["cap_visibility"]["seg_kind_in_column"],
++                                "ref_seg_kind_at_div": d["ref_visibility"]["seg_kind_in_column"],
++                            }
++
++            # Record every applied camera frame after first_map_div so tracked cells from both first_map_div and first_occ_div can be evaluated
++            if first_map_div is not None and occ_cap_applied_this_tick:
++                cap_s_val = float(cap)
++                cap_key = round(cap_s_val, 6)
++                cap_t_idx = int(round(cap_s_val * 20))
++                est_c_now = occ_cap.est_pose_by_time.get(cap_key, occ_cap.est_pose_by_time[round(now_val, 6)])
++                det_c_now = _detect_with_vbot(obs, pose_xyy=est_c_now[:3], pitch_rad=est_c_now[3])
++                later_frame_records.append({
++                    "proc_tick": int(t),
++                    "proc_time_s": round(now_val, 6),
++                    "capture_time_s": cap_key,
++                    "obs": obs,
++                    "est_c_now": est_c_now,
++                    "det_c_now": det_c_now,
++                    "rendered_now": rendered_by_cap.get(cap_key),
++                    "cap_aabb_now": actor_aabb_by_t.get(cap_t_idx, actor_aabb_by_t[t]),
++                    "cap_true_now": true_pose_by_t.get(cap_t_idx, true_pose_by_t[t]),
++                    "st_now": occ_cap.cell_states(now_val).copy(),
++                    "lo_after": lo_cap_after.copy(),
++                    "lo_delta": (lo_cap_after - lo_cap_before).copy(),
++                })
++
++            # Step planners
++            ipm_c = ev.estimate_ground_contact_clearance(obs["rgb"], pitch_rad=occ_cap.pitch_rad) if ir_c.camera_healthy else {
++                "obstacle_detected": False, "ipm_reliable": False, "estimated_clearance_m": 4.0
++            }
++            roi_c = compute_goal_corridor_roi(occ_cap, goal_xy, now=now_val)
++            shared_c = extract_shared_base_state(obs, occ_cap, roi_c, vo_c, ipm_c, ir_c)
++            hist_cap.update(cap, bool(ir_c.camera_healthy), np.asarray(vo_c["spatial_bio_13"], dtype=np.float32) if last_cap_c is not None else None, conv_c if last_cap_c is not None else None, float(ir_c.imu_gyro_z), float(occ_cap.speed))
++            sv_c = assemble_state_by_mode(shared_c, hist_cap, is_fresh_now=fresh_c)["Full_T4T5"]
++            act_c, rsn_c = pl_cap.step(obs, occ_cap, bs_c, ir_c, vo_c, goal_xy, prev_action=prev_cap, ipm_out=ipm_c, state_vec=sv_c, deadline_ms=float("inf"))
++
++            if first_action_div is None:
++                ipm_r = ev.estimate_ground_contact_clearance(obs["rgb"], pitch_rad=occ_ref.pitch_rad) if ir_r.camera_healthy else {
++                    "obstacle_detected": False, "ipm_reliable": False, "estimated_clearance_m": 4.0
++                }
++                roi_r = compute_goal_corridor_roi(occ_ref, goal_xy, now=now_val)
++                shared_r = extract_shared_base_state(obs, occ_ref, roi_r, vo_r, ipm_r, ir_r)
++                hist_ref.update(cap, bool(ir_r.camera_healthy), np.asarray(vo_r["spatial_bio_13"], dtype=np.float32) if last_cap_r is not None else None, conv_r if last_cap_r is not None else None, float(ir_r.imu_gyro_z), float(occ_ref.speed))
++                sv_r = assemble_state_by_mode(shared_r, hist_ref, is_fresh_now=fresh_r)["Full_T4T5"]
++                act_r, rsn_r = pl_ref.step(obs, occ_ref, bs_r, ir_r, vo_r, goal_xy, prev_action=prev_ref, ipm_out=ipm_r, state_vec=sv_r, deadline_ms=float("inf"))
++
++                if act_c != act_r:
++                    first_action_div = {
++                        "tick": int(t),
++                        "expected_div_tick": expected_div_tick,
++                        "action_ref": act_r,
++                        "action_cap": act_c,
++                        "reason_ref": rsn_r,
++                        "reason_cap": rsn_c,
++                    }
++                prev_ref = act_r
++
++            sim.step(act_c)
++            prev_cap = act_c
++            ev_s = sim.evaluator()
++            if math.hypot(goal_xy[0] - float(ev_s["x_m"]), goal_xy[1] - float(ev_s["y_m"])) <= float(spec["goal_tol_m"]) and int(ev_s["body_contact_events"]) == 0:
++                break
++
++        # Evaluate tracked cells using frames strictly after each cell's first_div_tick inside build_crossing_env context
++        later_frame_history: List[dict] = []
++        for rec in later_frame_records:
++            per_cell_later = []
++            for ci, cj in tracked_cells:
++                vis_l = _cell_camera_visibility(
++                    ci, cj, occ_cap, rec["obs"], rec["est_c_now"], rec["det_c_now"],
++                    rec["rendered_now"], 0.0, sim._sensor_model, dyn_ids, static_ids,
++                    rec["cap_aabb_now"], rec["cap_true_now"],
++                )
++                vis_l["log_odds_cap_after"] = round(float(rec["lo_after"][ci, cj]), 5)
++                vis_l["delta_cap"] = round(float(rec["lo_delta"][ci, cj]), 5)
++                vis_l["cell_state_after"] = int(rec["st_now"][ci, cj])
++                per_cell_later.append(vis_l)
++            later_frame_history.append({
++                "proc_tick": rec["proc_tick"],
++                "proc_time_s": rec["proc_time_s"],
++                "capture_time_s": rec["capture_time_s"],
++                "cells": per_cell_later,
++            })
++
++    # Summarize per-tracked-cell post-divergence free visibility after actor departure
++    cell_departure_summary = []
++    for idx_pos, (ci, cj) in enumerate(tracked_cells):
++        src = tracked_cell_source[(ci, cj)]
++        div_t = src["first_div_tick"]
++        saw_free_after_depart = False
++        first_free_tick = None
++        cleared_to_non_occ = False
++        first_cleared_tick = None
++        final_state = None
++        final_log_odds = None
++        max_state_seen = max(src["state_ref_at_div"], src["state_cap_at_div"])
++        later_checked = 0
++        for frame in later_frame_history:
++            if frame["proc_tick"] <= div_t:
++                continue
++            later_checked += 1
++            ce = frame["cells"][idx_pos]
++            st_v = ce["cell_state_after"]
++            max_state_seen = max(max_state_seen, st_v)
++            final_state = st_v
++            final_log_odds = ce["log_odds_cap_after"]
++            if (not ce["actor_overlaps_cell"]) and ce["camera_shows_cell_free"]:
++                saw_free_after_depart = True
++                if first_free_tick is None:
++                    first_free_tick = frame["proc_tick"]
++            if max_state_seen == 2 and saw_free_after_depart and st_v != 2 and first_cleared_tick is None:
++                cleared_to_non_occ = True
++                first_cleared_tick = frame["proc_tick"]
++        cell_departure_summary.append({
++            "cell": [ci, cj],
++            "source_meta": src,
++            "later_frames_checked": later_checked,
++            "ever_occupied_state2": max_state_seen == 2,
++            "later_frame_showed_free_after_actor_departed": saw_free_after_depart,
++            "first_free_after_depart_tick": first_free_tick,
++            "cleared_from_occupied_state2": cleared_to_non_occ,
++            "first_cleared_tick": first_cleared_tick,
++            "final_state_after_horizon": final_state,
++            "final_log_odds_after_horizon": final_log_odds,
++        })
++
++    return {
++        "name": spec["name"],
++        "first_map_divergence": first_map_div,
++        "first_occupied_divergence": first_occ_div,
++        "first_action_divergence": first_action_div,
++        "tracked_cells_after_departure": cell_departure_summary,
++        "later_frames_sample": later_frame_history[:15],
++    }
++
++
++def main() -> None:
++    parser = argparse.ArgumentParser(description=__doc__)
++    parser.parse_args()
++
++    cap_outcomes = json.loads((CAP_REPLAY_RUN / "per_case_outcomes.json").read_text(encoding="utf-8"))
++    target_cases = [c for c in cap_outcomes if c["first_action_divergence_tick"] is not None]
++    assert len(target_cases) == 3, f"Expected 3 action-changing cases, got {len(target_cases)}"
++
++    manifest = json.loads((SOURCE / "manifest.json").read_text(encoding="utf-8"))
++    by_name = {s["name"]: s for s in manifest["val"]}
++
++    out = ev.ROOT / "runs" / ("map-divergence-trace-" + datetime.now().strftime("%Y%m%d-%H%M%S-%f"))
++    out.mkdir(parents=True, exist_ok=True)
++    archive_source(out)
++    (out / "command.txt").write_text("Set-Location D:\\rover\n.\\rover-python.ps1 VIGIL_NEURO_FINAL\\e4_crossing_map_divergence_trace.py\n", encoding="utf-8")
++
++    traces = []
++    summary_lines = [f"run_dir={out.relative_to(ev.ROOT).as_posix()}"]
++    for c in target_cases:
++        spec = by_name[c["name"]]
++        res = _trace_single_case(spec, c["first_action_divergence_tick"])
++        traces.append(res)
++        md = res["first_map_divergence"]
++        od = res["first_occupied_divergence"]
++        ad = res["first_action_divergence"]
++        dep = res["tracked_cells_after_departure"]
++        n_free = sum(1 for d in dep if d["later_frame_showed_free_after_actor_departed"])
++        n_occ = sum(1 for d in dep if d["ever_occupied_state2"])
++        n_clr = sum(1 for d in dep if d["cleared_from_occupied_state2"])
++        top_c = md["changed_cells_top20"][0] if md else {}
++        occ_info = f"first_occ_div_t={od['tick']}" if od else "first_occ_div_t=None"
++        summary_lines.append(
++            f"{spec['name']}: first_map_div_t={md['first_map_div_tick']} cap_s={md['capture_time_s']} proc_s={md['proc_time_s']} "
++            f"delay_s={md['delivery_delay_s']} trans_m={md['translation_between_cap_and_proc_m']} rot_rad={md['rotation_between_cap_and_proc_rad']} "
++            f"changed_cells={md['num_changed_cells']} top_cell={top_c.get('index')} lo_ref={top_c.get('log_odds_ref_after')} lo_cap={top_c.get('log_odds_cap_after')} "
++            f"seg={top_c.get('cap_visibility', {}).get('seg_kind_in_column')} {occ_info} "
++            f"first_action_div_t={ad['tick'] if ad else None} (exp={c['first_action_divergence_tick']}, {ad['action_ref']}->{ad['action_cap'] if ad else None}) "
++            f"tracked_occ={n_occ}/{len(dep)} later_free_after_depart={n_free}/{len(dep)} cleared={n_clr}/{n_occ}"
++        )
++
++    (out / "per_case_divergence.json").write_text(json.dumps(traces, indent=2), encoding="utf-8")
++    (out / "summary.txt").write_text("\n".join(summary_lines) + "\n", encoding="utf-8")
++    hashes = {p.relative_to(ev.ROOT).as_posix(): ev._sha256(p) for p in sorted(out.iterdir()) if p.is_file() and p.name != "SHA256.json"}
++    (out / "SHA256.json").write_text(json.dumps(hashes, indent=2), encoding="utf-8")
++    print(str(out))
++    for ln in summary_lines:
++        print(ln)
++
++
++if __name__ == "__main__":
++    main()
+diff --git a/VIGIL_NEURO_FINAL/e4_crossing_veto_cells.py b/VIGIL_NEURO_FINAL/e4_crossing_veto_cells.py
+new file mode 100644
+index 0000000..f0625c8
+--- /dev/null
++++ b/VIGIL_NEURO_FINAL/e4_crossing_veto_cells.py
+@@ -0,0 +1,151 @@
++"""Attribute archived validation vetoes using the frozen occupancy rollout."""
++import argparse
++from collections import Counter
++from concurrent.futures import ProcessPoolExecutor
++import json
++import math
++from pathlib import Path
++import sys
++from unittest.mock import patch
++
++import numpy as np
++import pybullet as pb
++import e4_bio_crossing_eval as ev
++from e4_crossing_clearance_replay import SCORED, mask_box
++from p710_audit_observability import detect_column_ground_points
++
++
++def diagnose(report, wanted=None, rendered=None):
++    spec = report["spec"]
++    baseline = report["baseline"]
++    target = baseline["target"]
++    occ = ev.SensorLocalOccupancyMap(x_min=-0.45, x_max=2.05, y_min=-1.15, y_max=1.15, res_m=0.03)
++    belief = ev.FactorizedSpatialBelief(max_age_s=0.6)
++    monitor = ev.ObservationIntegrityMonitor()
++    past = np.zeros_like(occ.log_odds, dtype=bool)
++    writer = np.zeros_like(occ.log_odds, dtype=int)
++    prev = "brake"
++    sources = {}
++    with ev.build_crossing_env(spec) as sim:
++        for t in range(target + 1):
++            obs = sim.observe()
++            ir = monitor.step(obs, imu_enabled=True)
++            bs = belief.update(obs, delta_yaw_rad=ir.delta_yaw_rad,
++                               heading_unc_delta_rad=ir.heading_uncertainty_delta_rad, action_cmd=prev)
++            before = occ.log_odds.copy()
++            last_line = 0
++            def watch(frame, event, arg):
++                nonlocal last_line
++                if wanted and frame.f_code is detect_column_ground_points.__code__:
++                    if event == "return":
++                        sources["bottom"] = frame.f_locals["v_bot_arr"]
++                    return watch
++                if frame.f_code is not occ.update.__func__.__code__:
++                    return None
++                if event in ("line", "return"):
++                    if wanted and frame.f_lineno == 308 and event == "line":
++                        v = frame.f_locals
++                        cols = v["det"]["hit_cols"][v["ok_d"]][v["ok_h"]]
++                        for i,j,u in zip(v["ix_h"],v["iy_h"],cols):
++                            if (i,j) not in wanted:
++                                continue
++                            image = rendered[round(float(obs["capture_s"]), 8)]
++                            row = int(sources["bottom"][u])
++                            model = sim._sensor_model
++                            shift = round(model.cam.shutter_px_per_rad_s * image["yaw_rate"] * row/96)
++                            sy,sx = model._distortion_map[row,(int(u)-shift)%128]
++                            rr,cc = int(round(float(sy))),int(round(float(sx)))
++                            body = int(image["seg"][rr,cc])
++                            depth = float(image["depth"][rr,cc])
++                            z = 8*.015/(8-(8-.015)*depth)
++                            kind = "actor" if body in {obj.body_id for obj in sim._dynamic_objs} else "static" if body in sim.solids else "other"
++                            sources[i,j] = dict(t=t,pixel=[int(u),row],body=body,kind=kind,
++                                                optical_depth_m=z,estimated_rover_forward_m=float(v["det"]["hit_depth_m"][np.searchsorted(v["det"]["hit_cols"],u)]))
++                    writer[occ.log_odds > before] = last_line
++                    before[:] = occ.log_odds
++                    last_line = frame.f_lineno
++                return watch
++            old_trace = sys.gettrace()
++            sys.settrace(watch)
++            try:
++                occ.update(obs, prev, bs, ir, compute_metrics=False)
++            finally:
++                sys.settrace(old_trace)
++            (rx, ry, _), yaw = sim.pose()
++            ox, oy, heading = occ.pose
++            c, s = math.cos(yaw-heading), math.sin(yaw-heading)
++            dx, dy = occ.xs[:, None]-ox, occ.ys[None, :]-oy
++            x, y = rx+c*dx-s*dy, ry+s*dx+c*dy
++            dynamic = np.zeros_like(past)
++            for obj in sim._dynamic_objs:
++                dynamic |= mask_box(x, y, pb.getAABB(obj.body_id, physicsClientId=sim.client), 0)
++            if t < target:
++                past |= dynamic
++                prev = baseline["decisions"][t]["action"]
++                sim.step(prev)
++        solid = np.zeros_like(past)
++        for body in sim.solids:
++            solid |= mask_box(x, y, pb.getAABB(body, physicsClientId=sim.client), occ.res_m)
++        now = obs["time_s"]
++        removed = past & ~solid & (occ.cell_states(now)==2) & (now-occ.last_obs_s >= .1)
++        assert removed.sum() == baseline["opportunities"][-1]["stale_cells"]
++        cells = []
++
++        def record(frame, event, arg):
++            if event == "return" and frame.f_code is occ.evaluate_batch.__func__.__code__:
++                v = frame.f_locals
++                ids, counts = np.unique(v["flat_idx"][v["vals"] == 2], return_counts=True)
++                for index, count in zip(ids, counts):
++                    i, j = divmod(int(index), occ.ny)
++                    cells.append(dict(index=[i,j], samples=int(count), age_s=float(now-occ.last_obs_s[i,j]),
++                                      last_direct_hit=sources.get((i,j)),
++                                      last_increase_line=int(writer[i,j]),
++                                      world_xy=[float(x[i,j]),float(y[i,j])], past_actor=bool(past[i,j]),
++                                      near_current_solid=bool(solid[i,j]), removed=bool(removed[i,j])))
++        previous = sys.getprofile()
++        sys.setprofile(record)
++        try:
++            result = occ.evaluate_batch([("fwd_8", SCORED)], now=now)[0][2]
++        finally:
++            sys.setprofile(previous)
++        assert cells and sum(r["samples"] for r in cells) == result["occupied_hits"]
++        return dict(name=spec["name"], tick=target, cells=cells)
++
++
++def trace_pixels(job):
++    report, wanted = job
++    render = pb.getCameraImage
++    rendered = {}
++    from real_world_env import RealWorldEnv
++    original = RealWorldEnv.render
++    current = {}
++    def stamp(sim):
++        current.update(time=round(sim._tick/sim.CTRL_HZ,8), yaw_rate=sim._angular_velocity())
++        return original(sim)
++    def capture(*args, **kwargs):
++        result = render(*args, **kwargs)
++        rendered[current["time"]] = dict(depth=np.asarray(result[3]), seg=np.asarray(result[4]), yaw_rate=current["yaw_rate"])
++        return result
++    with patch.object(pb, "getCameraImage", capture), patch.object(RealWorldEnv,"render",stamp):
++        return diagnose(report, wanted, rendered)
++
++
++if __name__ == "__main__":
++    parser = argparse.ArgumentParser(description=__doc__)
++    parser.add_argument("run", type=Path)
++    parser.add_argument("--pixels", action="store_true")
++    args = parser.parse_args()
++    reports = [json.loads(p.read_text()) for p in sorted(args.run.glob("va*.json"))]
++    with ProcessPoolExecutor(max_workers=4) as pool:
++        rows = list(pool.map(diagnose, [r for r in reports if r["baseline"]["target"] is not None]))
++    assert rows
++    if args.pixels:
++        reports_by_name = {r["spec"]["name"]:r for r in reports}
++        jobs = [(reports_by_name[r["name"]], {tuple(c["index"]) for c in r["cells"]}) for r in rows]
++        with ProcessPoolExecutor(max_workers=4) as pool:
++            rows = list(pool.map(trace_pixels,jobs))
++    out = args.run/("veto_pixels.json" if args.pixels else "veto_cells.json")
++    out.write_text(json.dumps(rows,indent=2))
++    print(len(rows), "vetoes", out)
++    print(Counter((c["near_current_solid"], c["past_actor"], c["removed"])
++                  for row in rows for c in row["cells"]))

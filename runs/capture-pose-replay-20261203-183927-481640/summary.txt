@@ -1,0 +1,11 @@
+run_dir=runs/capture-pose-replay-20261203-183927-481640
+baseline_verified: vetoes=16/16 blocking_cells=77/77 actor_hits=52/52
+unique_distinct_capture_pixel_pairs=49 (from 52 actor-attributed cell entries)
+max_delivery_delay_s=0.0
+max_rover_translation_m=0.0
+max_rover_rotation_rad=0.0
+max_abs_log_odds_diff_at_target=6.959212
+hits_moved_to_different_cell_unique=0/49 (all_entries=0/52)
+hits_moved_closer_to_surface_unique=0/49 (all_entries=0/52)
+vetoes_cleared=0/16
+conditional_sweep_skipped=True (0/16 false vetoes cleared; experiment halted per Step 4 rule)

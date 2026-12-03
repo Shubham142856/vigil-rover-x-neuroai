@@ -1,0 +1,1330 @@
+[
+  {
+    "name": "va_funnel_cross__approach_conflict__gray__mL",
+    "tick": 40,
+    "cells": [
+      {
+        "index": [
+          40,
+          36
+        ],
+        "samples": 65,
+        "age_s": 0.0,
+        "last_increase_line": 308,
+        "world_xy": [
+          0.7650735502662774,
+          -0.058820933146114814
+        ],
+        "past_actor": false,
+        "near_current_solid": false,
+        "removed": false
+      }
+    ]
+  },
+  {
+    "name": "va_funnel_cross__approach_conflict__gray__mR",
+    "tick": 36,
+    "cells": [
+      {
+        "index": [
+          30,
+          50
+        ],
+        "samples": 2,
+        "age_s": 0.0,
+        "last_increase_line": 308,
+        "world_xy": [
+          0.46680308699149914,
+          0.3656037441141376
+        ],
+        "past_actor": false,
+        "near_current_solid": false,
+        "removed": false
+      }
+    ]
+  },
+  {
+    "name": "va_funnel_cross__approach_conflict__high_vis_red__mL",
+    "tick": 48,
+    "cells": [
+      {
+        "index": [
+          38,
+          28
+        ],
+        "samples": 66,
+        "age_s": 0.3000001907348633,
+        "last_increase_line": 308,
+        "world_xy": [
+          0.7089177629606926,
+          -0.300177736680745
+        ],
+        "past_actor": false,
+        "near_current_solid": false,
+        "removed": false
+      },
+      {
+        "index": [
+          38,
+          29
+        ],
+        "samples": 67,
+        "age_s": 0.3000001907348633,
+        "last_increase_line": 308,
+        "world_xy": [
+          0.708946606434624,
+          -0.2701777505465146
+        ],
+        "past_actor": false,
+        "near_current_solid": false,
+        "removed": false
+      },
+      {
+        "index": [
+          39,
+          31
+        ],
+        "samples": 67,
+        "age_s": 0.0,
+        "last_increase_line": 308,
+        "world_xy": [
+          0.7390042795167174,
+          -0.2102066217519855
+        ],
+        "past_actor": false,
+        "near_current_solid": false,
+        "removed": false
+      }
+    ]
+  },
+  {
+    "name": "va_funnel_cross__approach_conflict__high_vis_red__mR",
+    "tick": 45,
+    "cells": [
+      {
+        "index": [
+          40,
+          42
+        ],
+        "samples": 68,
+        "age_s": 0.04999995231628418,
+        "last_increase_line": 308,
+        "world_xy": [
+          0.7662006134291108,
+          0.12338265642916146
+        ],
+        "past_actor": false,
+        "near_current_solid": false,
+        "removed": false
+      },
+      {
+        "index": [
+          40,
+          43
+        ],
+        "samples": 65,
+        "age_s": 0.04999995231628418,
+        "last_increase_line": 308,
+        "world_xy": [
+          0.7662084887576084,
+          0.1533826553954815
+        ],
+        "past_actor": false,
+        "near_current_solid": false,
+        "removed": false
+      }
+    ]
+  },
+  {
+    "name": "va_funnel_cross__approach_mid__gray__mL",
+    "tick": 39,
+    "cells": [
+      {
+        "index": [
+          36,
+          50
+        ],
+        "samples": 67,
+        "age_s": 0.05000007152557373,
+        "last_increase_line": 308,
+        "world_xy": [
+          0.5331002786674212,
+          0.313531654725191
+        ],
+        "past_actor": false,
+        "near_current_solid": false,
+        "removed": false
+      }
+    ]
+  },
+  {
+    "name": "va_funnel_cross__approach_mid__gray__mR",
+    "tick": 68,
+    "cells": [
+      {
+        "index": [
+          34,
+          51
+        ],
+        "samples": 2,
+        "age_s": 0.7000000476837158,
+        "last_increase_line": 327,
+        "world_xy": [
+          0.4843212169357362,
+          0.32646526916893426
+        ],
+        "past_actor": false,
+        "near_current_solid": false,
+        "removed": false
+      },
+      {
+        "index": [
+          36,
+          52
+        ],
+        "samples": 71,
+        "age_s": 0.20000004768371582,
+        "last_increase_line": 327,
+        "world_xy": [
+          0.544369714335032,
+          0.3563680777341305
+        ],
+        "past_actor": false,
+        "near_current_solid": false,
+        "removed": false
+      },
+      {
+        "index": [
+          37,
+          52
+        ],
+        "samples": 1,
+        "age_s": 0.10000014305114746,
+        "last_increase_line": 327,
+        "world_xy": [
+          0.5743696750077896,
+          0.35631950168034987
+        ],
+        "past_actor": false,
+        "near_current_solid": false,
+        "removed": false
+      },
+      {
+        "index": [
+          37,
+          53
+        ],
+        "samples": 3,
+        "age_s": 0.0,
+        "last_increase_line": 327,
+        "world_xy": [
+          0.5744182510615702,
+          0.38631946235310743
+        ],
+        "past_actor": false,
+        "near_current_solid": true,
+        "removed": false
+      },
+      {
+        "index": [
+          38,
+          52
+        ],
+        "samples": 70,
+        "age_s": 0.0,
+        "last_increase_line": 327,
+        "world_xy": [
+          0.6043696356805471,
+          0.35627092562656915
+        ],
+        "past_actor": false,
+        "near_current_solid": false,
+        "removed": false
+      },
+      {
+        "index": [
+          38,
+          53
+        ],
+        "samples": 67,
+        "age_s": 0.0,
+        "last_increase_line": 327,
+        "world_xy": [
+          0.6044182117343277,
+          0.3862708862993267
+        ],
+        "past_actor": false,
+        "near_current_solid": true,
+        "removed": false
+      },
+      {
+        "index": [
+          41,
+          48
+        ],
+        "samples": 5,
+        "age_s": 0.40000009536743164,
+        "last_increase_line": 308,
+        "world_xy": [
+          0.6941752134836969,
+          0.23612535477419694
+        ],
+        "past_actor": true,
+        "near_current_solid": false,
+        "removed": true
+      },
+      {
+        "index": [
+          41,
+          49
+        ],
+        "samples": 68,
+        "age_s": 0.40000009536743164,
+        "last_increase_line": 308,
+        "world_xy": [
+          0.6942237895374777,
+          0.2661253154469545
+        ],
+        "past_actor": true,
+        "near_current_solid": false,
+        "removed": true
+      },
+      {
+        "index": [
+          42,
+          48
+        ],
+        "samples": 65,
+        "age_s": 0.40000009536743164,
+        "last_increase_line": 308,
+        "world_xy": [
+          0.7241751741564545,
+          0.23607677872041627
+        ],
+        "past_actor": true,
+        "near_current_solid": false,
+        "removed": true
+      }
+    ]
+  },
+  {
+    "name": "va_funnel_cross__approach_mid__high_vis_red__mL",
+    "tick": 26,
+    "cells": [
+      {
+        "index": [
+          35,
+          37
+        ],
+        "samples": 1,
+        "age_s": 0.0,
+        "last_increase_line": 308,
+        "world_xy": [
+          0.6192363408897964,
+          -0.025613308464098785
+        ],
+        "past_actor": false,
+        "near_current_solid": false,
+        "removed": false
+      }
+    ]
+  },
+  {
+    "name": "va_funnel_cross__approach_mid__high_vis_red__mR",
+    "tick": 69,
+    "cells": [
+      {
+        "index": [
+          40,
+          41
+        ],
+        "samples": 69,
+        "age_s": 0.04999995231628418,
+        "last_increase_line": 308,
+        "world_xy": [
+          0.7267322196442939,
+          0.06714012275028897
+        ],
+        "past_actor": false,
+        "near_current_solid": false,
+        "removed": false
+      },
+      {
+        "index": [
+          40,
+          42
+        ],
+        "samples": 69,
+        "age_s": 0.04999995231628418,
+        "last_increase_line": 308,
+        "world_xy": [
+          0.7268544708797527,
+          0.09713987365984537
+        ],
+        "past_actor": false,
+        "near_current_solid": false,
+        "removed": false
+      },
+      {
+        "index": [
+          40,
+          43
+        ],
+        "samples": 69,
+        "age_s": 0.04999995231628418,
+        "last_increase_line": 308,
+        "world_xy": [
+          0.7269767221152116,
+          0.12713962456940178
+        ],
+        "past_actor": false,
+        "near_current_solid": false,
+        "removed": false
+      },
+      {
+        "index": [
+          40,
+          44
+        ],
+        "samples": 69,
+        "age_s": 0.04999995231628418,
+        "last_increase_line": 308,
+        "world_xy": [
+          0.7270989733506703,
+          0.15713937547895818
+        ],
+        "past_actor": false,
+        "near_current_solid": false,
+        "removed": false
+      },
+      {
+        "index": [
+          40,
+          45
+        ],
+        "samples": 69,
+        "age_s": 0.04999995231628418,
+        "last_increase_line": 308,
+        "world_xy": [
+          0.7272212245861291,
+          0.1871391263885146
+        ],
+        "past_actor": false,
+        "near_current_solid": false,
+        "removed": false
+      }
+    ]
+  },
+  {
+    "name": "va_funnel_cross__depart_clear__gray__mL",
+    "tick": 57,
+    "cells": [
+      {
+        "index": [
+          38,
+          38
+        ],
+        "samples": 5,
+        "age_s": 0.04999995231628418,
+        "last_increase_line": 327,
+        "world_xy": [
+          0.6475718661673021,
+          -0.01724701136046039
+        ],
+        "past_actor": false,
+        "near_current_solid": false,
+        "removed": false
+      },
+      {
+        "index": [
+          39,
+          38
+        ],
+        "samples": 69,
+        "age_s": 0.04999995231628418,
+        "last_increase_line": 308,
+        "world_xy": [
+          0.6775718299139163,
+          -0.01729365041958396
+        ],
+        "past_actor": false,
+        "near_current_solid": false,
+        "removed": false
+      },
+      {
+        "index": [
+          40,
+          38
+        ],
+        "samples": 3,
+        "age_s": 0.04999995231628418,
+        "last_increase_line": 308,
+        "world_xy": [
+          0.7075717936605302,
+          -0.017340289478707527
+        ],
+        "past_actor": false,
+        "near_current_solid": false,
+        "removed": false
+      },
+      {
+        "index": [
+          41,
+          38
+        ],
+        "samples": 68,
+        "age_s": 0.04999995231628418,
+        "last_increase_line": 308,
+        "world_xy": [
+          0.7375717574071444,
+          -0.017386928537831095
+        ],
+        "past_actor": true,
+        "near_current_solid": false,
+        "removed": false
+      },
+      {
+        "index": [
+          41,
+          39
+        ],
+        "samples": 68,
+        "age_s": 0.04999995231628418,
+        "last_increase_line": 308,
+        "world_xy": [
+          0.737618396466268,
+          0.012613035208783097
+        ],
+        "past_actor": true,
+        "near_current_solid": false,
+        "removed": false
+      },
+      {
+        "index": [
+          41,
+          40
+        ],
+        "samples": 68,
+        "age_s": 0.04999995231628418,
+        "last_increase_line": 308,
+        "world_xy": [
+          0.7376650355253916,
+          0.042612998955397066
+        ],
+        "past_actor": false,
+        "near_current_solid": false,
+        "removed": false
+      },
+      {
+        "index": [
+          41,
+          43
+        ],
+        "samples": 68,
+        "age_s": 0.04999995231628418,
+        "last_increase_line": 308,
+        "world_xy": [
+          0.7378049527027623,
+          0.13261289019523964
+        ],
+        "past_actor": false,
+        "near_current_solid": false,
+        "removed": false
+      },
+      {
+        "index": [
+          41,
+          44
+        ],
+        "samples": 68,
+        "age_s": 0.04999995231628418,
+        "last_increase_line": 308,
+        "world_xy": [
+          0.7378515917618859,
+          0.16261285394185382
+        ],
+        "past_actor": false,
+        "near_current_solid": false,
+        "removed": false
+      }
+    ]
+  },
+  {
+    "name": "va_funnel_cross__depart_clear__gray__mR",
+    "tick": 59,
+    "cells": [
+      {
+        "index": [
+          38,
+          42
+        ],
+        "samples": 67,
+        "age_s": 0.04999995231628418,
+        "last_increase_line": 308,
+        "world_xy": [
+          0.653903228242459,
+          0.10443548069326128
+        ],
+        "past_actor": false,
+        "near_current_solid": false,
+        "removed": false
+      },
+      {
+        "index": [
+          39,
+          36
+        ],
+        "samples": 1,
+        "age_s": 0.04999995231628418,
+        "last_increase_line": 308,
+        "world_xy": [
+          0.6842459905023199,
+          -0.07550705674144739
+        ],
+        "past_actor": false,
+        "near_current_solid": false,
+        "removed": false
+      },
+      {
+        "index": [
+          39,
+          37
+        ],
+        "samples": 3,
+        "age_s": 0.04999995231628418,
+        "last_increase_line": 308,
+        "world_xy": [
+          0.6841888543908481,
+          -0.045507111150417265
+        ],
+        "past_actor": false,
+        "near_current_solid": false,
+        "removed": false
+      },
+      {
+        "index": [
+          39,
+          38
+        ],
+        "samples": 4,
+        "age_s": 0.04999995231628418,
+        "last_increase_line": 308,
+        "world_xy": [
+          0.6841317182793762,
+          -0.015507165559387151
+        ],
+        "past_actor": false,
+        "near_current_solid": false,
+        "removed": false
+      },
+      {
+        "index": [
+          39,
+          39
+        ],
+        "samples": 68,
+        "age_s": 0.04999995231628418,
+        "last_increase_line": 308,
+        "world_xy": [
+          0.6840745821679044,
+          0.014492780031642963
+        ],
+        "past_actor": false,
+        "near_current_solid": false,
+        "removed": false
+      },
+      {
+        "index": [
+          40,
+          36
+        ],
+        "samples": 5,
+        "age_s": 0.04999995231628418,
+        "last_increase_line": 308,
+        "world_xy": [
+          0.71424593609335,
+          -0.07544992062997555
+        ],
+        "past_actor": false,
+        "near_current_solid": false,
+        "removed": false
+      },
+      {
+        "index": [
+          40,
+          37
+        ],
+        "samples": 68,
+        "age_s": 0.04999995231628418,
+        "last_increase_line": 308,
+        "world_xy": [
+          0.7141887999818781,
+          -0.045449975038945434
+        ],
+        "past_actor": false,
+        "near_current_solid": false,
+        "removed": false
+      },
+      {
+        "index": [
+          40,
+          38
+        ],
+        "samples": 66,
+        "age_s": 0.04999995231628418,
+        "last_increase_line": 308,
+        "world_xy": [
+          0.7141316638704063,
+          -0.01545002944791532
+        ],
+        "past_actor": false,
+        "near_current_solid": false,
+        "removed": false
+      },
+      {
+        "index": [
+          41,
+          36
+        ],
+        "samples": 65,
+        "age_s": 0.04999995231628418,
+        "last_increase_line": 308,
+        "world_xy": [
+          0.74424588168438,
+          -0.07539278451850373
+        ],
+        "past_actor": true,
+        "near_current_solid": false,
+        "removed": false
+      }
+    ]
+  },
+  {
+    "name": "va_funnel_cross__depart_clear__high_vis_red__mL",
+    "tick": 24,
+    "cells": [
+      {
+        "index": [
+          31,
+          48
+        ],
+        "samples": 69,
+        "age_s": 0.05000007152557373,
+        "last_increase_line": 308,
+        "world_xy": [
+          0.41549520588086747,
+          0.26828132736595
+        ],
+        "past_actor": false,
+        "near_current_solid": false,
+        "removed": false
+      }
+    ]
+  },
+  {
+    "name": "va_funnel_cross__depart_clear__high_vis_red__mR",
+    "tick": 58,
+    "cells": [
+      {
+        "index": [
+          39,
+          31
+        ],
+        "samples": 3,
+        "age_s": 0.20000004768371582,
+        "last_increase_line": 308,
+        "world_xy": [
+          0.7338711645250718,
+          -0.20603267180628126
+        ],
+        "past_actor": false,
+        "near_current_solid": false,
+        "removed": false
+      },
+      {
+        "index": [
+          39,
+          32
+        ],
+        "samples": 2,
+        "age_s": 0.0,
+        "last_increase_line": 327,
+        "world_xy": [
+          0.7338499288273911,
+          -0.17603267932219646
+        ],
+        "past_actor": false,
+        "near_current_solid": false,
+        "removed": false
+      },
+      {
+        "index": [
+          39,
+          33
+        ],
+        "samples": 2,
+        "age_s": 0.0,
+        "last_increase_line": 308,
+        "world_xy": [
+          0.7338286931297104,
+          -0.14603268683811174
+        ],
+        "past_actor": false,
+        "near_current_solid": false,
+        "removed": false
+      },
+      {
+        "index": [
+          39,
+          34
+        ],
+        "samples": 66,
+        "age_s": 0.0,
+        "last_increase_line": 308,
+        "world_xy": [
+          0.7338074574320297,
+          -0.11603269435402692
+        ],
+        "past_actor": false,
+        "near_current_solid": false,
+        "removed": false
+      },
+      {
+        "index": [
+          39,
+          35
+        ],
+        "samples": 68,
+        "age_s": 0.0,
+        "last_increase_line": 308,
+        "world_xy": [
+          0.7337862217343489,
+          -0.0860327018699421
+        ],
+        "past_actor": false,
+        "near_current_solid": false,
+        "removed": false
+      },
+      {
+        "index": [
+          39,
+          36
+        ],
+        "samples": 68,
+        "age_s": 0.0,
+        "last_increase_line": 308,
+        "world_xy": [
+          0.7337649860366683,
+          -0.056032709385857284
+        ],
+        "past_actor": false,
+        "near_current_solid": false,
+        "removed": false
+      },
+      {
+        "index": [
+          39,
+          37
+        ],
+        "samples": 69,
+        "age_s": 0.0,
+        "last_increase_line": 308,
+        "world_xy": [
+          0.7337437503389875,
+          -0.02603271690177246
+        ],
+        "past_actor": false,
+        "near_current_solid": false,
+        "removed": false
+      },
+      {
+        "index": [
+          40,
+          31
+        ],
+        "samples": 68,
+        "age_s": 0.0,
+        "last_increase_line": 308,
+        "world_xy": [
+          0.7638711570091564,
+          -0.20601143610860054
+        ],
+        "past_actor": false,
+        "near_current_solid": true,
+        "removed": false
+      },
+      {
+        "index": [
+          40,
+          32
+        ],
+        "samples": 69,
+        "age_s": 0.0,
+        "last_increase_line": 308,
+        "world_xy": [
+          0.7638499213114757,
+          -0.1760114436245157
+        ],
+        "past_actor": false,
+        "near_current_solid": false,
+        "removed": false
+      },
+      {
+        "index": [
+          40,
+          33
+        ],
+        "samples": 69,
+        "age_s": 0.0,
+        "last_increase_line": 308,
+        "world_xy": [
+          0.763828685613795,
+          -0.14601145114043101
+        ],
+        "past_actor": false,
+        "near_current_solid": false,
+        "removed": false
+      },
+      {
+        "index": [
+          40,
+          34
+        ],
+        "samples": 69,
+        "age_s": 0.0,
+        "last_increase_line": 308,
+        "world_xy": [
+          0.7638074499161143,
+          -0.1160114586563462
+        ],
+        "past_actor": false,
+        "near_current_solid": false,
+        "removed": false
+      },
+      {
+        "index": [
+          40,
+          35
+        ],
+        "samples": 4,
+        "age_s": 0.0,
+        "last_increase_line": 308,
+        "world_xy": [
+          0.7637862142184335,
+          -0.08601146617226137
+        ],
+        "past_actor": false,
+        "near_current_solid": false,
+        "removed": false
+      },
+      {
+        "index": [
+          40,
+          36
+        ],
+        "samples": 4,
+        "age_s": 0.0,
+        "last_increase_line": 308,
+        "world_xy": [
+          0.7637649785207529,
+          -0.056011473688176557
+        ],
+        "past_actor": false,
+        "near_current_solid": false,
+        "removed": false
+      },
+      {
+        "index": [
+          40,
+          37
+        ],
+        "samples": 4,
+        "age_s": 0.0,
+        "last_increase_line": 308,
+        "world_xy": [
+          0.7637437428230721,
+          -0.026011481204091733
+        ],
+        "past_actor": false,
+        "near_current_solid": false,
+        "removed": false
+      },
+      {
+        "index": [
+          41,
+          35
+        ],
+        "samples": 65,
+        "age_s": 0.0,
+        "last_increase_line": 308,
+        "world_xy": [
+          0.7937862067025183,
+          -0.08599023047458065
+        ],
+        "past_actor": true,
+        "near_current_solid": false,
+        "removed": false
+      },
+      {
+        "index": [
+          41,
+          36
+        ],
+        "samples": 66,
+        "age_s": 0.0,
+        "last_increase_line": 308,
+        "world_xy": [
+          0.7937649710048377,
+          -0.05599023799049584
+        ],
+        "past_actor": true,
+        "near_current_solid": false,
+        "removed": false
+      },
+      {
+        "index": [
+          41,
+          37
+        ],
+        "samples": 66,
+        "age_s": 0.0,
+        "last_increase_line": 308,
+        "world_xy": [
+          0.7937437353071569,
+          -0.02599024550641102
+        ],
+        "past_actor": true,
+        "near_current_solid": false,
+        "removed": false
+      }
+    ]
+  },
+  {
+    "name": "va_funnel_cross__depart_flank__gray__mL",
+    "tick": 51,
+    "cells": [
+      {
+        "index": [
+          29,
+          50
+        ],
+        "samples": 70,
+        "age_s": 0.0,
+        "last_increase_line": 308,
+        "world_xy": [
+          0.410348003790644,
+          0.34373044796832986
+        ],
+        "past_actor": false,
+        "near_current_solid": false,
+        "removed": false
+      },
+      {
+        "index": [
+          30,
+          50
+        ],
+        "samples": 2,
+        "age_s": 0.0,
+        "last_increase_line": 308,
+        "world_xy": [
+          0.44034799569026,
+          0.34375249389699947
+        ],
+        "past_actor": false,
+        "near_current_solid": false,
+        "removed": false
+      },
+      {
+        "index": [
+          30,
+          51
+        ],
+        "samples": 69,
+        "age_s": 0.0,
+        "last_increase_line": 308,
+        "world_xy": [
+          0.4403259497615904,
+          0.3737524857966155
+        ],
+        "past_actor": false,
+        "near_current_solid": true,
+        "removed": false
+      },
+      {
+        "index": [
+          32,
+          50
+        ],
+        "samples": 64,
+        "age_s": 0.0,
+        "last_increase_line": 308,
+        "world_xy": [
+          0.5003479794894922,
+          0.3437965857543387
+        ],
+        "past_actor": false,
+        "near_current_solid": false,
+        "removed": false
+      }
+    ]
+  },
+  {
+    "name": "va_funnel_cross__depart_flank__gray__mR",
+    "tick": 54,
+    "cells": [
+      {
+        "index": [
+          39,
+          38
+        ],
+        "samples": 2,
+        "age_s": 0.0,
+        "last_increase_line": 308,
+        "world_xy": [
+          0.7185220185200124,
+          -0.011773982377990724
+        ],
+        "past_actor": false,
+        "near_current_solid": false,
+        "removed": false
+      },
+      {
+        "index": [
+          39,
+          39
+        ],
+        "samples": 2,
+        "age_s": 0.0,
+        "last_increase_line": 308,
+        "world_xy": [
+          0.7183512131887027,
+          0.018225531377048673
+        ],
+        "past_actor": false,
+        "near_current_solid": false,
+        "removed": false
+      },
+      {
+        "index": [
+          40,
+          35
+        ],
+        "samples": 4,
+        "age_s": 0.0,
+        "last_increase_line": 308,
+        "world_xy": [
+          0.7490339482689807,
+          -0.10160171831179915
+        ],
+        "past_actor": false,
+        "near_current_solid": false,
+        "removed": false
+      },
+      {
+        "index": [
+          40,
+          36
+        ],
+        "samples": 4,
+        "age_s": 0.0,
+        "last_increase_line": 308,
+        "world_xy": [
+          0.748863142937671,
+          -0.07160220455675975
+        ],
+        "past_actor": false,
+        "near_current_solid": false,
+        "removed": false
+      },
+      {
+        "index": [
+          40,
+          37
+        ],
+        "samples": 5,
+        "age_s": 0.0,
+        "last_increase_line": 308,
+        "world_xy": [
+          0.7486923376063612,
+          -0.04160269080172036
+        ],
+        "past_actor": false,
+        "near_current_solid": false,
+        "removed": false
+      },
+      {
+        "index": [
+          40,
+          38
+        ],
+        "samples": 69,
+        "age_s": 0.0,
+        "last_increase_line": 308,
+        "world_xy": [
+          0.7485215322750515,
+          -0.01160317704668097
+        ],
+        "past_actor": false,
+        "near_current_solid": false,
+        "removed": false
+      },
+      {
+        "index": [
+          40,
+          39
+        ],
+        "samples": 69,
+        "age_s": 0.0,
+        "last_increase_line": 308,
+        "world_xy": [
+          0.7483507269437417,
+          0.018396336708358427
+        ],
+        "past_actor": false,
+        "near_current_solid": false,
+        "removed": false
+      },
+      {
+        "index": [
+          40,
+          40
+        ],
+        "samples": 68,
+        "age_s": 0.0,
+        "last_increase_line": 308,
+        "world_xy": [
+          0.748179921612432,
+          0.04839585046339761
+        ],
+        "past_actor": false,
+        "near_current_solid": false,
+        "removed": false
+      },
+      {
+        "index": [
+          41,
+          35
+        ],
+        "samples": 66,
+        "age_s": 0.0,
+        "last_increase_line": 308,
+        "world_xy": [
+          0.7790334620240201,
+          -0.1014309129804894
+        ],
+        "past_actor": true,
+        "near_current_solid": false,
+        "removed": false
+      },
+      {
+        "index": [
+          41,
+          36
+        ],
+        "samples": 66,
+        "age_s": 0.0,
+        "last_increase_line": 308,
+        "world_xy": [
+          0.7788626566927104,
+          -0.07143139922545
+        ],
+        "past_actor": true,
+        "near_current_solid": false,
+        "removed": false
+      },
+      {
+        "index": [
+          41,
+          37
+        ],
+        "samples": 64,
+        "age_s": 0.0,
+        "last_increase_line": 308,
+        "world_xy": [
+          0.7786918513614006,
+          -0.04143188547041061
+        ],
+        "past_actor": true,
+        "near_current_solid": false,
+        "removed": false
+      }
+    ]
+  },
+  {
+    "name": "va_funnel_cross__depart_flank__high_vis_red__mL",
+    "tick": 93,
+    "cells": [
+      {
+        "index": [
+          40,
+          43
+        ],
+        "samples": 70,
+        "age_s": 0.05000019073486328,
+        "last_increase_line": 327,
+        "world_xy": [
+          0.7439141382635044,
+          0.14954131917838456
+        ],
+        "past_actor": false,
+        "near_current_solid": false,
+        "removed": false
+      },
+      {
+        "index": [
+          40,
+          44
+        ],
+        "samples": 4,
+        "age_s": 0.05000019073486328,
+        "last_increase_line": 327,
+        "world_xy": [
+          0.7436133613465205,
+          0.17953981136126287
+        ],
+        "past_actor": false,
+        "near_current_solid": false,
+        "removed": false
+      },
+      {
+        "index": [
+          41,
+          44
+        ],
+        "samples": 67,
+        "age_s": 0.05000019073486328,
+        "last_increase_line": 327,
+        "world_xy": [
+          0.7736118535293989,
+          0.17984058827824678
+        ],
+        "past_actor": true,
+        "near_current_solid": false,
+        "removed": false
+      }
+    ]
+  },
+  {
+    "name": "va_funnel_cross__depart_flank__high_vis_red__mR",
+    "tick": 59,
+    "cells": [
+      {
+        "index": [
+          39,
+          37
+        ],
+        "samples": 69,
+        "age_s": 0.04999995231628418,
+        "last_increase_line": 308,
+        "world_xy": [
+          0.7334878640388105,
+          -0.03249020994577301
+        ],
+        "past_actor": false,
+        "near_current_solid": false,
+        "removed": false
+      }
+    ]
+  }
+]

@@ -1,0 +1,2 @@
+cap_5a_moving_pedestrian first_feasible=None intervention=None action_change=None baseline_goal=False baseline_contacts=0
+cap_5b_moving_forklift first_feasible=41 intervention=None action_change=None baseline_goal=False baseline_contacts=1

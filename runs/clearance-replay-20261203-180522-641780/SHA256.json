@@ -1,0 +1,7 @@
+{
+  "VIGIL_NEURO_FINAL\\e4_crossing_clearance_replay.py": "fb9b817037ae3c8230c6b25ba2dc1dc31169b9d6a8a15e2261360909293a1b0a",
+  "runs\\e4-bio-crossing-20261203-020200\\manifest.json": "8bfab55ff87cfed82ccd098b255433368572ea5664c1f02940f4e0b6e54ba0f0",
+  "runs\\e4-bio-crossing-20261203-020200\\checkpoints\\weights_Full_T4T5_rep0.npz": "2efd1aea0b6bdefc9da47d626a665eaa18feb623b734703e33a69e09370ee332",
+  "runs\\clearance-replay-20261203-180522-641780\\summary.txt": "557e3f7db473c73a9ffc0d61b9793168d9dc6e0ca75cea97e2373a737eec75d3",
+  "runs\\clearance-replay-20261203-180522-641780\\va_funnel_cross__approach_conflict__gray__mL.json": "7d5856c0b59cc55c678416de0463555163e159ebb27d8d90fb96c7d44f903f7e"
+}

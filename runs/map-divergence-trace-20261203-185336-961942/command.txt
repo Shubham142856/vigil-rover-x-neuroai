@@ -1,0 +1,2 @@
+Set-Location D:\rover
+.\rover-python.ps1 VIGIL_NEURO_FINAL\e4_crossing_map_divergence_trace.py
