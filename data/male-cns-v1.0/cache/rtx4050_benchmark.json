@@ -1,0 +1,85 @@
+{
+  "device": "cuda",
+  "batch_size": 8,
+  "modes": {
+    "mode1_whole_cns_min5": {
+      "n_nodes": 165122,
+      "n_edges": 6235682,
+      "csr_bytes_mb": 48.2,
+      "init_ms": 260.64,
+      "lif_steps": 50,
+      "lif_total_ms": 138.61,
+      "lif_ms_per_1ms_step": 2.772,
+      "rate_steps": 5,
+      "rate_total_ms_per_50ms_tick": 11.17,
+      "fits_50ms_tick_rate": true,
+      "fits_50ms_tick_lif": false,
+      "last_step_spikes": 0.0,
+      "gpu_mem": {
+        "cuda_available": true,
+        "device_name": "NVIDIA GeForce RTX 4050 Laptop GPU",
+        "vram_total_mb": 6140.5,
+        "vram_free_mb": 4894.0,
+        "vram_used_mb": 1246.5,
+        "cupy_pool_used_mb": 126.65,
+        "cupy_pool_total_mb": 161.46
+      }
+    },
+    "mode2_functional_reduced": {
+      "n_nodes": 5177,
+      "n_edges": 255448,
+      "csr_bytes_mb": 1.97,
+      "init_ms": 2.56,
+      "lif_steps": 50,
+      "lif_total_ms": 70.38,
+      "lif_ms_per_1ms_step": 1.408,
+      "rate_steps": 5,
+      "rate_total_ms_per_50ms_tick": 2.7,
+      "fits_50ms_tick_rate": true,
+      "fits_50ms_tick_lif": false,
+      "last_step_spikes": 0.0,
+      "gpu_mem": {
+        "cuda_available": true,
+        "device_name": "NVIDIA GeForce RTX 4050 Laptop GPU",
+        "vram_total_mb": 6140.5,
+        "vram_free_mb": 5054.0,
+        "vram_used_mb": 1086.5,
+        "cupy_pool_used_mb": 4.89,
+        "cupy_pool_total_mb": 12.84
+      }
+    },
+    "mode3_realtime_sub": {
+      "n_nodes": 1674,
+      "n_edges": 35057,
+      "csr_bytes_mb": 0.27,
+      "init_ms": 1.11,
+      "lif_steps": 50,
+      "lif_total_ms": 50.45,
+      "lif_ms_per_1ms_step": 1.009,
+      "rate_steps": 5,
+      "rate_total_ms_per_50ms_tick": 1.67,
+      "fits_50ms_tick_rate": true,
+      "fits_50ms_tick_lif": false,
+      "last_step_spikes": 0.0,
+      "gpu_mem": {
+        "cuda_available": true,
+        "device_name": "NVIDIA GeForce RTX 4050 Laptop GPU",
+        "vram_total_mb": 6140.5,
+        "vram_free_mb": 5062.0,
+        "vram_used_mb": 1078.5,
+        "cupy_pool_used_mb": 0.86,
+        "cupy_pool_total_mb": 5.04
+      }
+    }
+  },
+  "whole_stats": {
+    "n_traced_nodes": 165122,
+    "raw_table_rows": 25563197,
+    "mapped_traced_rows": 25563197,
+    "edges_min1": 25563197,
+    "total_synapses_min1": 124025048,
+    "edges_min5": 6235682,
+    "total_synapses_min5": 89731552,
+    "load_seconds": 12.14
+  }
+}

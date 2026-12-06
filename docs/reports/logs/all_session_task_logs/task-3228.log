@@ -1,0 +1,8 @@
+Using Python 3.11.18 environment at: .venv-malecns
+Resolved 10 packages in 5.51s
+Downloading pandas (10.4MiB)
+Downloading scipy (34.9MiB)
+Downloading numpy (12.0MiB)
+Downloading pillow (6.9MiB)
+Downloading pyarrow (27.7MiB)
+ Downloaded pillow

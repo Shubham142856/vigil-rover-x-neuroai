@@ -1,0 +1,5 @@
+pybullet build time: Nov 21 2026 21:40:03
+Bio_Dir_Ablated_MLP val diffs: 3 / 36
+  ('va_funnel_cross__approach_mid__gray__mL', (False, 0, 38), (False, 0, 39))
+  ('va_alcove_ped__approach_conflict__slate_blue__mL', (False, 1, 61), (False, 1, 43))
+  ('va_alcove_ped__depart_clear__amber__mL', (False, 1, 46), (False, 2, 88))

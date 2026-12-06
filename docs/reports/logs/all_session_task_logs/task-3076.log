@@ -1,0 +1,4 @@
+Serving HTTP on 127.0.0.1 port 8765 (http://127.0.0.1:8765/) ...
+127.0.0.1 - - [03/Dec/2026 20:30:13] "GET /crossing-observability.html HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 20:30:14] code 404, message File not found
+127.0.0.1 - - [03/Dec/2026 20:30:14] "GET /favicon.ico HTTP/1.1" 404 -

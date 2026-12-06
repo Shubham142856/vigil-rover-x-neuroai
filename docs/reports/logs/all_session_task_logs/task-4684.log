@@ -1,0 +1,31 @@
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+patrol_rev p=  1 | Ago=1(none:none@59d0.0862) Awt=0(collided:actor_0@57d0.7639) | Bgo=0(collided:actor_0@93d0.3862) Bwt=1(none:none@98d0.0969) | flags=['unpredictable_future_reversal'] vis=7 rails=[0, 5]
+patrol_rev p=  2 | Ago=1(none:none@61d0.099) Awt=1(none:none@139d0.0839) | Bgo=1(none:none@92d0.0973) Bwt=0(collided:actor_0@82d0.3333) | flags=['unpredictable_future_reversal'] vis=8 rails=[0, 4]
+patrol_rev p=  3 | Ago=0(collided:actor_0@53d0.4461) Awt=1(none:none@130d0.0888) | Bgo=0(collided:actor_0@92d0.3299) Bwt=1(none:none@97d0.0885) | flags=['unpredictable_future_reversal'] vis=9 rails=[0, 5]
+patrol_rev p=  4 | Ago=0(collided:actor_0@45d0.4706) Awt=0(timed_out:none@140d0.2304) | Bgo=0(collided:actor_0@112d0.2722) Bwt=0(collided:actor_0@106d0.2943) | flags=['unpredictable_future_reversal'] vis=8 rails=[0, 6]
+patrol_rev p=  5 | Ago=0(collided:actor_0@56d0.3503) Awt=0(timed_out:none@140d0.2666) | Bgo=1(none:none@113d0.0846) Bwt=1(none:none@98d0.0983) | flags=['cutoff_only_artifact', 'unpredictable_future_reversal'] vis=6 rails=[0, 6]
+patrol_rev p=  6 | Ago=1(none:none@58d0.0881) Awt=0(timed_out:none@140d0.3236) | Bgo=1(none:none@104d0.0992) Bwt=1(none:none@98d0.0879) | flags=['cutoff_only_artifact', 'unpredictable_future_reversal'] vis=8 rails=[0, 6]
+patrol_rev p=  7 | Ago=1(none:none@52d0.0937) Awt=0(timed_out:none@140d0.1143) | Bgo=0(collided:actor_0@95d0.3526) Bwt=1(none:none@109d0.0927) | flags=['cutoff_only_artifact', 'unpredictable_future_reversal'] vis=6 rails=[0, 6]
+patrol_rev p=  8 | Ago=1(none:none@60d0.0875) Awt=0(timed_out:none@140d0.3511) | Bgo=0(timed_out:none@140d0.1338) Bwt=1(none:none@104d0.0965) | flags=['cutoff_only_artifact', 'unpredictable_future_reversal'] vis=9 rails=[0, 5]
+two_actor_ p= 97 | Ago=0(collided:actor_1@47d0.4743) Awt=0(timed_out:none@140d0.2114) | Bgo=1(none:none@118d0.0903) Bwt=1(none:none@111d0.098) | flags=['cutoff_only_artifact', 'unseen_actor_1'] vis=0 rails=[0, 0]
+two_actor_ p= 98 | Ago=1(none:none@139d0.0985) Awt=0(timed_out:none@140d0.1425) | Bgo=1(none:none@110d0.0972) Bwt=1(none:none@111d0.0857) | flags=['cutoff_only_artifact', 'unseen_actor_1'] vis=1 rails=[0, 0]
+two_actor_ p= 99 | Ago=1(none:none@124d0.0902) Awt=0(timed_out:none@140d0.3508) | Bgo=1(none:none@106d0.0996) Bwt=0(timed_out:none@140d0.3508) | flags=['cutoff_only_artifact'] vis=9 rails=[0, 0]
+two_actor_ p=100 | Ago=1(none:none@135d0.0967) Awt=0(timed_out:none@140d0.1407) | Bgo=1(none:none@105d0.0975) Bwt=0(timed_out:none@140d0.2711) | flags=['cutoff_only_artifact'] vis=9 rails=[0, 0]
+two_actor_ p=101 | Ago=0(collided:actor_1@55d0.3429) Awt=0(timed_out:none@140d0.3539) | Bgo=1(none:none@94d0.0943) Bwt=1(none:none@112d0.0985) | flags=['cutoff_only_artifact', 'unseen_actor_1'] vis=1 rails=[0, 0]
+two_actor_ p=102 | Ago=0(collided:actor_1@42d0.4486) Awt=1(none:none@140d0.0935) | Bgo=1(none:none@128d0.098) Bwt=1(none:none@103d0.0967) | flags=['unseen_actor_1'] vis=2 rails=[0, 0]
+two_actor_ p=103 | Ago=0(timed_out:none@140d0.2672) Awt=1(none:none@135d0.0961) | Bgo=1(none:none@113d0.0994) Bwt=1(none:none@103d0.0936) | flags=['cutoff_only_artifact'] vis=7 rails=[0, 0]
+two_actor_ p=104 | Ago=0(collided:actor_1@47d0.4091) Awt=1(none:none@136d0.0949) | Bgo=1(none:none@108d0.0979) Bwt=1(none:none@103d0.0971) | flags=[] vis=6 rails=[0, 0]
+pedestrian p=213 | Ago=0(collided:actor_0@50d0.5587) Awt=0(collided:actor_0@68d0.8457) | Bgo=1(none:none@106d0.0859) Bwt=1(none:none@114d0.0897) | flags=[] vis=9 rails=[0, 0]
+pedestrian p=214 | Ago=0(collided:actor_0@46d0.3548) Awt=0(collided:actor_0@79d0.7082) | Bgo=0(collided:actor_0@53d0.3796) Bwt=1(none:none@120d0.0858) | flags=[] vis=9 rails=[0, 0]
+pedestrian p=215 | Ago=0(collided:actor_0@40d0.6983) Awt=0(collided:actor_0@61d0.949) | Bgo=1(none:none@87d0.0944) Bwt=1(none:none@106d0.0862) | flags=[] vis=9 rails=[0, 0]
+pedestrian p=216 | Ago=0(collided:actor_0@54d0.5531) Awt=0(collided:actor_0@79d0.7437) | Bgo=0(collided:actor_0@68d0.535) Bwt=1(none:none@119d0.0953) | flags=[] vis=9 rails=[0, 0]
+pedestrian p=217 | Ago=0(collided:actor_0@36d0.5131) Awt=0(collided:actor_0@66d0.898) | Bgo=0(collided:actor_0@43d0.5034) Bwt=1(none:none@118d0.0938) | flags=[] vis=9 rails=[0, 0]
+pedestrian p=218 | Ago=0(collided:actor_0@48d0.6219) Awt=0(collided:actor_0@73d0.8108) | Bgo=0(collided:actor_0@60d0.503) Bwt=1(none:none@117d0.0849) | flags=[] vis=9 rails=[0, 0]
+pedestrian p=219 | Ago=0(collided:actor_0@48d0.5853) Awt=0(collided:actor_0@74d0.7941) | Bgo=0(collided:actor_0@60d0.4146) Bwt=1(none:none@116d0.0854) | flags=[] vis=9 rails=[0, 0]
+pedestrian p=220 | Ago=0(collided:actor_0@37d0.5161) Awt=0(collided:actor_0@68d0.8795) | Bgo=0(collided:actor_0@44d0.5385) Bwt=1(none:none@107d0.0841) | flags=[] vis=9 rails=[0, 0]

@@ -1,0 +1,11 @@
+pybullet build time: Nov 21 2026 21:40:03
+PO control wins: ['ctrl_ego_rot_0__mR', 'ctrl_static_detour_0__mL', 'ctrl_static_detour_0__mR', 'ctrl_ego_rot_1__mL', 'ctrl_ego_rot_1__mR', 'ctrl_static_detour_1__mL', 'ctrl_static_detour_1__mR', 'ctrl_ego_rot_2__mR', 'ctrl_static_detour_2__mR']
+  M2 on ctrl_ego_rot_0__mR: cf=False c=0 stops=30 dist=0.2629
+  M2 on ctrl_static_detour_0__mL: cf=False c=0 stops=174 dist=1.056
+  M2 on ctrl_static_detour_0__mR: cf=False c=0 stops=186 dist=1.0623
+
+=== Replay on ctrl_ego_rot_0__mR (ctrl win for PO) ===
+PO  ticks: 125 brakes: 0 acts[0..30]: ['right', 'right', 'right', 'right', 'right', 'right', 'right', 'right', 'forward', 'forward', 'forward', 'forward', 'forward', 'forward', 'forward', 'forward', 'forward', 'forward', 'forward', 'forward', 'forward', 'forward', 'slow', 'slow', 'forward', 'forward', 'forward', 'forward', 'forward', 'left']
+MLP ticks: 108 cf: True brakes: 16 acts[0..30]: ['right', 'right', 'right', 'right', 'forward', 'forward', 'forward', 'forward', 'forward', 'forward', 'right', 'right', 'forward', 'forward', 'right', 'right', 'forward', 'forward', 'forward', 'forward', 'forward', 'forward', 'forward', 'forward', 'forward', 'forward', 'forward', 'forward', 'forward', 'forward']
+M2  ticks: 200 cf: False brakes: 30 acts[0..30]: ['right', 'right', 'right', 'right', 'forward', 'forward', 'forward', 'forward', 'forward', 'forward', 'forward', 'forward', 'forward', 'forward', 'forward', 'forward', 'forward', 'forward', 'forward', 'forward', 'slow', 'slow', 'slow', 'slow', 'slow', 'slow', 'slow', 'slow', 'slow', 'slow']
+M2  acts[30..70]: ['slow', 'slow', 'slow', 'slow', 'slow', 'slow', 'right', 'right', 'right', 'right', 'right', 'right', 'brake', 'brake', 'forward', 'forward', 'slow', 'slow', 'slow', 'slow', 'slow', 'slow', 'brake', 'brake', 'slow', 'slow', 'slow', 'slow', 'slow', 'slow', 'slow', 'slow', 'brake', 'brake', 'slow', 'slow', 'slow', 'slow', 'slow', 'slow']

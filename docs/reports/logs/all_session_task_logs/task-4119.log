@@ -1,0 +1,5 @@
+pybullet build time: Nov 21 2026 21:40:03
+OLD: {'cf_goal': False, 'contacts': 1, 'ticks_run': 180, 'final_dist_to_goal_m': 0.8966, 'needless_stops': 0, 'contact_partners': ['static']}
+NEW1: {'cf_goal': False, 'contacts': 2, 'ticks_run': 180, 'final_dist_to_goal_m': 0.9083, 'needless_stops': 0, 'contact_partners': ['moving']}
+NEW2: {'cf_goal': False, 'contacts': 2, 'ticks_run': 180, 'final_dist_to_goal_m': 0.9083, 'needless_stops': 0, 'contact_partners': ['moving']}
+SAME_ACTS: True

@@ -1,0 +1,111 @@
+{
+  "target_episode": "va_alcove_ped__depart_clear__amber__mL",
+  "ckpt_sha256": "a247ef48e8c442ed725e18256b90949aa8585c4bff265d34a711d5a0b3536cc8",
+  "runs": [
+    {
+      "tag": "fresh_seed1_blasDefault",
+      "contacts": 2,
+      "learned_calls": 88,
+      "client_id": 0,
+      "n_ticks": 180
+    },
+    {
+      "tag": "fresh_seed42_blasDefault",
+      "contacts": 1,
+      "learned_calls": 46,
+      "client_id": 0,
+      "n_ticks": 180
+    },
+    {
+      "tag": "fresh_seed999_blas1",
+      "contacts": 2,
+      "learned_calls": 88,
+      "client_id": 0,
+      "n_ticks": 180
+    },
+    {
+      "tag": "after_PlannerOnly16_seed1",
+      "contacts": 2,
+      "learned_calls": 88,
+      "client_id": 0,
+      "n_ticks": 180
+    },
+    {
+      "tag": "after_BioFull18_seed1",
+      "contacts": 1,
+      "learned_calls": 46,
+      "client_id": 0,
+      "n_ticks": 180
+    },
+    {
+      "tag": "after_Conv18_seed1",
+      "contacts": 2,
+      "learned_calls": 88,
+      "client_id": 0,
+      "n_ticks": 180
+    },
+    {
+      "tag": "after_BioDir12_seed1",
+      "contacts": 2,
+      "learned_calls": 88,
+      "client_id": 0,
+      "n_ticks": 180
+    }
+  ],
+  "first_divergences_vs_base": {
+    "fresh_seed42_blasDefault": {
+      "t": 44,
+      "diffs": {
+        "act": [
+          "brake",
+          "forward"
+        ],
+        "why": [
+          "Bio_Dir_Ablated_MLP:hold_brake",
+          "Bio_Dir_Ablated_MLP:g41_forward_33"
+        ],
+        "x_m": [
+          0.3648744,
+          0.3737593
+        ],
+        "y_m": [
+          0.0337643,
+          0.0381298
+        ],
+        "yaw": [
+          0.4616179,
+          0.4617933
+        ]
+      }
+    },
+    "fresh_seed999_blas1": null,
+    "after_PlannerOnly16_seed1": null,
+    "after_BioFull18_seed1": {
+      "t": 44,
+      "diffs": {
+        "act": [
+          "brake",
+          "forward"
+        ],
+        "why": [
+          "Bio_Dir_Ablated_MLP:hold_brake",
+          "Bio_Dir_Ablated_MLP:g41_forward_33"
+        ],
+        "x_m": [
+          0.3648744,
+          0.3737593
+        ],
+        "y_m": [
+          0.0337643,
+          0.0381298
+        ],
+        "yaw": [
+          0.4616179,
+          0.4617933
+        ]
+      }
+    },
+    "after_Conv18_seed1": null,
+    "after_BioDir12_seed1": null
+  }
+}

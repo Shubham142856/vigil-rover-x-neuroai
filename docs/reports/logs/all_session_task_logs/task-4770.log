@@ -1,0 +1,20 @@
+pybullet build time: Nov 21 2026 21:40:03
+Rail sweep jobs: 78
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+RAIL tested=78 raw=16 rail>=5_clean=2 rail>=6_clean=1
+  RAIL: B dir= right actor_vis= 6 rail_vis= [6, 9] cutoff= False Ago/wt= (('collided', 47), ('none', 'none', 124), ('none', 'none', 93), ('collided', 99)) {'x0': 0.5, 'speed': 0.26, 'span': 0.57, 'end_off': 0.33, 'goal_x': 0.96, 'visible_rails': False, 'base_statics': [{'pos': [3.85, -0.74, 0.28], 'half': [3.55, 0.03, 0.28], 'rgba': [0.22, 0.24, 0.28, 1.0]}, {'pos': [3.85, 0.74, 0.28], 'half': [3.55, 0.03, 0.28], 'rgba': [0.22, 0.24, 0.28, 1.0]}]}
+Scissors sweep jobs: 36
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+SCISSORS tested=36 raw=2 obs=0
+  SCISSORS: A vis= 7 flags= ['cutoff_only_artifact'] Ago= (True, 134) Awt= ('timed_out', 'none', 140, 'pure_episode_cutoff') Bgo= ('collided', 'actor_0', 27) Bwt= (True, 124) {'x0': 0.7, 'v0': 0.22, 'off0': 0.5, 'x1': 1.04, 'v1': 0.17, 'off1': 0.66, 'actor1_side': -1.0}
+  SCISSORS: A vis= 6 flags= ['cutoff_only_artifact'] Ago= (True, 140) Awt= ('timed_out', 'none', 140, 'pure_episode_cutoff') Bgo= ('collided', 'actor_0', 28) Bwt= (True, 120) {'x0': 0.72, 'v0': 0.23, 'off0': 0.52, 'x1': 0.96, 'v1': 0.14, 'off1': 0.52, 'actor1_side': -1.0}

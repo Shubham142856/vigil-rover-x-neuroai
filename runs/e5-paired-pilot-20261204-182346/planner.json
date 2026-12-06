@@ -1,0 +1,146 @@
+[
+  {
+    "pair": 24,
+    "direction": -1,
+    "goal": false,
+    "contacts": 0
+  },
+  {
+    "pair": 24,
+    "direction": 1,
+    "goal": true,
+    "contacts": 0
+  },
+  {
+    "pair": 25,
+    "direction": -1,
+    "goal": true,
+    "contacts": 0
+  },
+  {
+    "pair": 25,
+    "direction": 1,
+    "goal": false,
+    "contacts": 0
+  },
+  {
+    "pair": 26,
+    "direction": -1,
+    "goal": false,
+    "contacts": 0
+  },
+  {
+    "pair": 26,
+    "direction": 1,
+    "goal": true,
+    "contacts": 0
+  },
+  {
+    "pair": 27,
+    "direction": -1,
+    "goal": true,
+    "contacts": 0
+  },
+  {
+    "pair": 27,
+    "direction": 1,
+    "goal": false,
+    "contacts": 0
+  },
+  {
+    "pair": 28,
+    "direction": -1,
+    "goal": false,
+    "contacts": 0
+  },
+  {
+    "pair": 28,
+    "direction": 1,
+    "goal": true,
+    "contacts": 0
+  },
+  {
+    "pair": 29,
+    "direction": -1,
+    "goal": true,
+    "contacts": 0
+  },
+  {
+    "pair": 29,
+    "direction": 1,
+    "goal": false,
+    "contacts": 0
+  },
+  {
+    "pair": 30,
+    "direction": -1,
+    "goal": false,
+    "contacts": 0
+  },
+  {
+    "pair": 30,
+    "direction": 1,
+    "goal": true,
+    "contacts": 0
+  },
+  {
+    "pair": 31,
+    "direction": -1,
+    "goal": true,
+    "contacts": 0
+  },
+  {
+    "pair": 31,
+    "direction": 1,
+    "goal": false,
+    "contacts": 0
+  },
+  {
+    "pair": 32,
+    "direction": -1,
+    "goal": false,
+    "contacts": 0
+  },
+  {
+    "pair": 32,
+    "direction": 1,
+    "goal": true,
+    "contacts": 0
+  },
+  {
+    "pair": 33,
+    "direction": -1,
+    "goal": false,
+    "contacts": 0
+  },
+  {
+    "pair": 33,
+    "direction": 1,
+    "goal": false,
+    "contacts": 0
+  },
+  {
+    "pair": 34,
+    "direction": -1,
+    "goal": false,
+    "contacts": 0
+  },
+  {
+    "pair": 34,
+    "direction": 1,
+    "goal": true,
+    "contacts": 0
+  },
+  {
+    "pair": 35,
+    "direction": -1,
+    "goal": true,
+    "contacts": 0
+  },
+  {
+    "pair": 35,
+    "direction": 1,
+    "goal": false,
+    "contacts": 0
+  }
+]

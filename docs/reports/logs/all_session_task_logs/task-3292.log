@@ -1,0 +1,27 @@
+[GCS] Checking/fetching body-annotations-male-cns-v1.0-minconf-0.5.feather (13.8 MB)...
+[GCS] Checking/fetching body-neurotransmitters-male-cns-v1.0.feather (41.3 MB)...
+[GCS] Checking/fetching connectome-weights-male-cns-v1.0-minconf-0.5-traced-only.feather (484.5 MB)...
+  connectome-weights-male-cns-v1.0-minconf-0.5-traced-only.feather: 8/122 chunks (6.6%) elapsed=66.1s
+  connectome-weights-male-cns-v1.0-minconf-0.5-traced-only.feather: 16/122 chunks (13.1%) elapsed=88.5s
+  connectome-weights-male-cns-v1.0-minconf-0.5-traced-only.feather: 24/122 chunks (19.7%) elapsed=119.4s
+  connectome-weights-male-cns-v1.0-minconf-0.5-traced-only.feather: 32/122 chunks (26.2%) elapsed=145.0s
+  connectome-weights-male-cns-v1.0-minconf-0.5-traced-only.feather: 40/122 chunks (32.8%) elapsed=179.2s
+  connectome-weights-male-cns-v1.0-minconf-0.5-traced-only.feather: 48/122 chunks (39.3%) elapsed=214.4s
+  connectome-weights-male-cns-v1.0-minconf-0.5-traced-only.feather: 56/122 chunks (45.9%) elapsed=240.1s
+  connectome-weights-male-cns-v1.0-minconf-0.5-traced-only.feather: 64/122 chunks (52.5%) elapsed=272.4s
+  connectome-weights-male-cns-v1.0-minconf-0.5-traced-only.feather: 72/122 chunks (59.0%) elapsed=309.1s
+  connectome-weights-male-cns-v1.0-minconf-0.5-traced-only.feather: 80/122 chunks (65.6%) elapsed=326.9s
+  connectome-weights-male-cns-v1.0-minconf-0.5-traced-only.feather: 88/122 chunks (72.1%) elapsed=358.1s
+  connectome-weights-male-cns-v1.0-minconf-0.5-traced-only.feather: 96/122 chunks (78.7%) elapsed=402.0s
+  connectome-weights-male-cns-v1.0-minconf-0.5-traced-only.feather: 104/122 chunks (85.2%) elapsed=432.9s
+  connectome-weights-male-cns-v1.0-minconf-0.5-traced-only.feather: 112/122 chunks (91.8%) elapsed=472.7s
+  connectome-weights-male-cns-v1.0-minconf-0.5-traced-only.feather: 120/122 chunks (98.4%) elapsed=509.6s
+  connectome-weights-male-cns-v1.0-minconf-0.5-traced-only.feather: 122/122 chunks (100.0%) elapsed=512.5s
+[GitHub] Checking/fetching dnan_cluster_function_20260509.csv...
+[retry 1/9] dnan_cluster_function_20260509.csv: HTTP Error 404: Not Found
+[retry 2/9] dnan_cluster_function_20260509.csv: HTTP Error 404: Not Found
+[retry 3/9] dnan_cluster_function_20260509.csv: HTTP Error 404: Not Found
+[retry 4/9] dnan_cluster_function_20260509.csv: HTTP Error 404: Not Found
+[retry 5/9] dnan_cluster_function_20260509.csv: HTTP Error 404: Not Found
+[retry 6/9] dnan_cluster_function_20260509.csv: HTTP Error 404: Not Found
+[retry 7/9] dnan_cluster_function_20260509.csv: HTTP Error 404: Not Found

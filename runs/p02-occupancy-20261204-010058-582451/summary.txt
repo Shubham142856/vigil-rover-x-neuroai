@@ -1,0 +1,17 @@
+run_dir=runs/p02-occupancy-20261204-010058-582451
+=== Funnel Vetoes (16 cases, safe phys check) ===
+  P0_2_Cap35: cleared=5/16 newly_unsafe=0 mean_occ_hits=186.25 writes=13189/44934 cutouts_avoided=14 wall[36,52]=2 cell[41,49]=0
+  P0_2_BayesSplit: cleared=11/16 newly_unsafe=0 mean_occ_hits=48.31 writes=13189/44934 cutouts_avoided=14 wall[36,52]=2 cell[41,49]=1
+=== Static Chicane Holdout (16 cases, 80t) ===
+  P0_2_Cap35: {'n': 16, 'cf_goals': 16, 'b1_clear': 16, 'b2_clear': 15, 'contacts': 0, 'stalls': 0}
+  P0_2_BayesSplit: {'n': 16, 'cf_goals': 16, 'b1_clear': 16, 'b2_clear': 15, 'contacts': 0, 'stalls': 0}
+=== BIO-1 Val32 + Controls12 (Planner_Only) ===
+  P0_2_Cap35 val32: {'n': 36, 'cf_goals': 4, 'contact_episodes': 22, 'total_contacts': 35, 'moving_contact_eps': 21, 'static_contact_eps': 5, 'mean_delay_after_clear_t': 18.78, 'mean_needless_stops': 16.44, 'mean_final_dist_m': 0.633}
+  P0_2_Cap35 ctrl12: {'n': 12, 'cf_goals': 9, 'contact_episodes': 0, 'total_contacts': 0, 'moving_contact_eps': 0, 'static_contact_eps': 0, 'mean_delay_after_clear_t': 0.0, 'mean_needless_stops': 0.0, 'mean_final_dist_m': 0.315}
+  P0_2_BayesSplit val32: {'n': 36, 'cf_goals': 1, 'contact_episodes': 20, 'total_contacts': 33, 'moving_contact_eps': 19, 'static_contact_eps': 1, 'mean_delay_after_clear_t': 25.64, 'mean_needless_stops': 22.61, 'mean_final_dist_m': 0.667}
+  P0_2_BayesSplit ctrl12: {'n': 12, 'cf_goals': 10, 'contact_episodes': 0, 'total_contacts': 0, 'moving_contact_eps': 0, 'static_contact_eps': 0, 'mean_delay_after_clear_t': 0.0, 'mean_needless_stops': 0.0, 'mean_final_dist_m': 0.302}
+=== BIO-1 Val32 + Controls12 (Full_T4T5_rep0 frozen weights) ===
+  P0_2_Cap35 val32: {'n': 36, 'cf_goals': 3, 'contact_episodes': 15, 'total_contacts': 22, 'moving_contact_eps': 15, 'static_contact_eps': 5, 'mean_delay_after_clear_t': 15.17, 'mean_needless_stops': 10.42, 'mean_final_dist_m': 0.677}
+  P0_2_Cap35 ctrl12: {'n': 12, 'cf_goals': 7, 'contact_episodes': 1, 'total_contacts': 1, 'moving_contact_eps': 0, 'static_contact_eps': 1, 'mean_delay_after_clear_t': 0.0, 'mean_needless_stops': 1.67, 'mean_final_dist_m': 0.281}
+  P0_2_BayesSplit val32: {'n': 36, 'cf_goals': 2, 'contact_episodes': 16, 'total_contacts': 26, 'moving_contact_eps': 16, 'static_contact_eps': 2, 'mean_delay_after_clear_t': 19.03, 'mean_needless_stops': 15.81, 'mean_final_dist_m': 0.668}
+  P0_2_BayesSplit ctrl12: {'n': 12, 'cf_goals': 7, 'contact_episodes': 1, 'total_contacts': 1, 'moving_contact_eps': 0, 'static_contact_eps': 1, 'mean_delay_after_clear_t': 0.0, 'mean_needless_stops': 1.67, 'mean_final_dist_m': 0.281}

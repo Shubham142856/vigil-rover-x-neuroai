@@ -1,0 +1,8 @@
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+{'total_tested': 36, 'raw_decisive': 1, 'observable_decisive': 0, 'obs_left': 0, 'obs_right': 0, 'by_family': {'patrol_reversal_rail': {'total_tested': 12, 'endpoint_identical': 12, 'raw_decisive': 1, 'observable_decisive': 0, 'obs_left': 0, 'obs_right': 0, 'obs_A_go': 0, 'obs_B_go': 0, 'cutoff_rejected': 0, 'unseen_rejected': 0, 'unpredictable_rev_rejected': 1, 'insufficient_signal_rejected': 0}, 'two_actor_scissors': {'total_tested': 12, 'endpoint_identical': 12, 'raw_decisive': 0, 'observable_decisive': 0, 'obs_left': 0, 'obs_right': 0, 'obs_A_go': 0, 'obs_B_go': 0, 'cutoff_rejected': 0, 'unseen_rejected': 0, 'unpredictable_rev_rejected': 0, 'insufficient_signal_rejected': 0}, 'pedestrian_cart_corridor': {'total_tested': 12, 'endpoint_identical': 12, 'raw_decisive': 0, 'observable_decisive': 0, 'obs_left': 0, 'obs_right': 0, 'obs_A_go': 0, 'obs_B_go': 0, 'cutoff_rejected': 0, 'unseen_rejected': 0, 'unpredictable_rev_rejected': 0, 'insufficient_signal_rejected': 0}}, 'branch_outcomes': {'none': 55, 'timed_out': 28, 'collided': 61}, 'timeout_extra_time_diagnoses': {'pure_episode_cutoff': 23, 'missed_opening': 3, 'stalled_blocked': 2}}

@@ -1,0 +1,14 @@
+pybullet build time: Nov 21 2026 21:40:03
+test_all_three_families_produce_byte_identical_endpoints_and_motion_diff (VIGIL_NEURO_FINAL.test_e5_crossing_benchmark.TestE5CrossingBenchmarkBuilder.test_all_three_families_produce_byte_identical_endpoints_and_motion_diff)
+Verify History A and B match byte-for-byte at t=0.80s while differing in earlier motion features. ... ok
+test_cutoff_timeout_diagnostic_preserves_primary_outcome_and_flags_artifact (VIGIL_NEURO_FINAL.test_e5_crossing_benchmark.TestE5CrossingBenchmarkBuilder.test_cutoff_timeout_diagnostic_preserves_primary_outcome_and_flags_artifact)
+Ensure pure episode-cutoff timeouts are flagged out of observable decisive labels cleanly. ... ok
+test_no_sealed_seeds_in_any_candidate_pool (VIGIL_NEURO_FINAL.test_e5_crossing_benchmark.TestE5CrossingBenchmarkBuilder.test_no_sealed_seeds_in_any_candidate_pool)
+Strictly ensure zero SEALED_SEEDS (871072..871095) appear anywhere in dev/eval/unfiltered pools. ... ok
+test_observability_validator_flags_unseen_actor_and_hidden_reversal (VIGIL_NEURO_FINAL.test_e5_crossing_benchmark.TestE5CrossingBenchmarkBuilder.test_observability_validator_flags_unseen_actor_and_hidden_reversal)
+Confirm unseen_actor and unpredictable_future_reversal probes are strictly rejected. ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 19.202s
+
+OK

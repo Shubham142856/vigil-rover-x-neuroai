@@ -1,0 +1,5 @@
+pybullet build time: Nov 21 2026 21:40:03
+CTRL SPEC KEYS: ['appearance', 'base_scene', 'custom_layout', 'dynamic', 'goal_tol_m', 'goal_xy', 'horizon', 'layout_family', 'mirror_sign', 'name', 'pair_id', 'regime', 'seed', 'split', 'start_pose', 'statics', 'trajectory_family', 'unreachable'] dynamic: None custom: True
+PO acts[:25]: False 200 ['left', 'left', 'left', 'left', 'left', 'left', 'left', 'left', 'forward', 'forward', 'forward', 'forward', 'forward', 'forward', 'forward', 'forward', 'forward', 'right', 'right', 'right', 'right', 'right', 'slow', 'slow', 'slow']
+MLP acts[:25]: True 140 brakes: 44 ['left', 'left', 'left', 'left', 'left', 'left', 'forward', 'forward', 'forward', 'forward', 'forward', 'forward', 'forward', 'forward', 'forward', 'forward', 'forward', 'forward', 'forward', 'forward', 'forward', 'forward', 'forward', 'forward', 'forward']
+M2 acts[:25]: False 200 brakes: 66 ['left', 'left', 'forward', 'forward', 'left', 'left', 'forward', 'left', 'forward', 'left', 'forward', 'forward', 'forward', 'forward', 'forward', 'forward', 'forward', 'forward', 'slow', 'slow', 'slow', 'slow', 'brake', 'brake', 'brake']

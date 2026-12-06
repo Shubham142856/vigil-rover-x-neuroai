@@ -1,0 +1,30 @@
+[WHL] numpy-2.4.6-cp311-cp311-win_amd64.whl (12.61 MB)...
+  numpy-2.4.6-cp311-cp311-win_amd64.whl: 7/7 chunks (100.0%) elapsed=48.2s
+  OK numpy-2.4.6-cp311-cp311-win_amd64.whl
+[WHL] scipy-1.17.1-cp311-cp311-win_amd64.whl (36.61 MB)...
+Traceback (most recent call last):
+  File "C:\Users\shiva\.gemini\antigravity\brain\1a997838-3d20-454d-a3b8-e762bb924724\scratch\fetch_wheels.py", line 51, in <module>
+    h = _download_chunked_parallel(u["url"], dst, expected_bytes=u["size"], expected_md5_b64=None, chunk_bytes=2*1024*1024, workers=6)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\rover\VIGIL_NEURO_FINAL\malecns_fetch.py", line 201, in _download_chunked_parallel
+    list(ex.map(_worker, ranges))
+  File "D:\rover\.tools\rover-env\Lib\concurrent\futures\_base.py", line 619, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\rover\.tools\rover-env\Lib\concurrent\futures\_base.py", line 317, in _result_or_cancel
+    return fut.result(timeout)
+           ^^^^^^^^^^^^^^^^^^^
+  File "D:\rover\.tools\rover-env\Lib\concurrent\futures\_base.py", line 456, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "D:\rover\.tools\rover-env\Lib\concurrent\futures\_base.py", line 401, in __get_result
+    raise self._exception
+  File "D:\rover\.tools\rover-env\Lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\rover\VIGIL_NEURO_FINAL\malecns_fetch.py", line 192, in _worker
+    data = _fetch_range_chunk(url, s, e)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\rover\VIGIL_NEURO_FINAL\malecns_fetch.py", line 137, in _fetch_range_chunk
+    raise RuntimeError(f"Failed range {start}-{end} from {url}")
+RuntimeError: Failed range 0-2097151 from https://files.pythonhosted.org/packages/95/da/0d1df507cf574b3f224ccc3d45244c9a1d732c81dcb26b1e8a766ae271a8/scipy-1.17.1-cp311-cp311-win_amd64.whl

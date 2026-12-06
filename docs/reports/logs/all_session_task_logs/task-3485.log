@@ -1,0 +1,48 @@
+D:\rover\.venv-malecns\Lib\site-packages\cupy\_environment.py:286: UserWarning: CUDA path could not be detected. Set CUDA_PATH environment variable if CuPy fails to load.
+  warnings.warn(
+Traceback (most recent call last):
+  File "D:\rover\.venv-malecns\Lib\site-packages\cupy_backends\cuda\libs\__init__.py", line 34, in __getattr__
+    _pathfinder.load_nvidia_dynamic_lib(pathfinder_name)
+  File "D:\rover\.venv-malecns\Lib\site-packages\cuda\pathfinder\_dynamic_libs\load_nvidia_dynamic_lib.py", line 330, in load_nvidia_dynamic_lib
+    return _load_lib_no_cache(libname)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\rover\.venv-malecns\Lib\site-packages\cuda\pathfinder\_dynamic_libs\load_nvidia_dynamic_lib.py", line 178, in _load_lib_no_cache
+    load_dependencies(desc, load_nvidia_dynamic_lib)
+  File "D:\rover\.venv-malecns\Lib\site-packages\cuda\pathfinder\_dynamic_libs\load_dl_common.py", line 42, in load_dependencies
+    load_func(dep)
+  File "D:\rover\.venv-malecns\Lib\site-packages\cuda\pathfinder\_dynamic_libs\load_nvidia_dynamic_lib.py", line 330, in load_nvidia_dynamic_lib
+    return _load_lib_no_cache(libname)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\rover\.venv-malecns\Lib\site-packages\cuda\pathfinder\_dynamic_libs\load_nvidia_dynamic_lib.py", line 199, in _load_lib_no_cache
+    ctx.raise_not_found()
+  File "D:\rover\.venv-malecns\Lib\site-packages\cuda\pathfinder\_dynamic_libs\search_steps.py", line 69, in raise_not_found
+    raise DynamicLibNotFoundError(f'Failure finding "{self.lib_searched_for}": {err}\n{att}')
+cuda.pathfinder._dynamic_libs.load_dl_common.DynamicLibNotFoundError: Failure finding "known nvJitLink DLL": No such file: known nvJitLink DLL, No such file: known nvJitLink DLL
+
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\rover\VIGIL_NEURO_FINAL\malecns_data.py", line 625, in <module>
+    main()
+  File "D:\rover\VIGIL_NEURO_FINAL\malecns_data.py", line 602, in main
+    bench = benchmark_sparse_cns_modes(
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\rover\VIGIL_NEURO_FINAL\malecns_lif.py", line 270, in benchmark_sparse_cns_modes
+    lif = ConnectomeLIFSimulator(w_csr, device=dev, batch_size=batch_size)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\rover\VIGIL_NEURO_FINAL\malecns_lif.py", line 136, in __init__
+    self.W = cp_sparse.csr_matrix(w_csr.astype(np.float32))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\rover\.venv-malecns\Lib\site-packages\cupyx\scipy\sparse\_base.py", line 786, in __init__
+    super().__init__(*args, **kwargs)
+  File "D:\rover\.venv-malecns\Lib\site-packages\cupyx\scipy\sparse\_compressed.py", line 233, in __init__
+    from cupyx import cusparse
+  File "D:\rover\.venv-malecns\Lib\site-packages\cupyx\__init__.py", line 36, in __getattr__
+    import cupyx.cusparse
+  File "D:\rover\.venv-malecns\Lib\site-packages\cupyx\cusparse.py", line 11, in <module>
+    from cupy_backends.cuda.libs import cusparse as _cusparse
+  File "D:\rover\.venv-malecns\Lib\site-packages\cupy_backends\cuda\libs\__init__.py", line 38, in __getattr__
+    raise ImportError(str(e)) from e
+ImportError: Failure finding "known nvJitLink DLL": No such file: known nvJitLink DLL, No such file: known nvJitLink DLL
+

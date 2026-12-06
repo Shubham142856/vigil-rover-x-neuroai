@@ -1,0 +1,30 @@
+D:\rover\.venv-malecns\Lib\site-packages\cupy\_environment.py:286: UserWarning: CUDA path could not be detected. Set CUDA_PATH environment variable if CuPy fails to load.
+  warnings.warn(
+{"epoch": 1, "batches": 4, "train_loss": 1.38819, "val_loss": 1.16984, "val_risk_ap": 0.1922, "val_prog_pearson": -0.1533, "val_util_pearson": 0.1176, "theta_grad_norm": 0.000611, "epoch_s": 1.76}
+{"epoch": 2, "batches": 4, "train_loss": 1.3694, "val_loss": 1.11355, "val_risk_ap": 0.2102, "val_prog_pearson": -0.1533, "val_util_pearson": 0.1106, "theta_grad_norm": 0.001101, "epoch_s": 0.493}
+{"epoch": 3, "batches": 4, "train_loss": 1.32561, "val_loss": 1.05363, "val_risk_ap": 0.2429, "val_prog_pearson": -0.1539, "val_util_pearson": 0.1091, "theta_grad_norm": 0.002006, "epoch_s": 0.479}
+{
+  "run_dir": "D:\\rover\\runs\\malecns-batch-20261203-220016-122179",
+  "best_val_loss": 1.05363,
+  "elapsed_s": 2.886
+}
+D:\rover\.venv-malecns\Lib\site-packages\cupy\_environment.py:286: UserWarning: CUDA path could not be detected. Set CUDA_PATH environment variable if CuPy fails to load.
+  warnings.warn(
+{"epoch": 1, "batches": 4, "train_loss": 1.32068, "val_loss": 1.01003, "val_risk_ap": 0.2461, "val_prog_pearson": -0.161, "val_util_pearson": 0.1178, "theta_grad_norm": 0.003565, "epoch_s": 8.625}
+{"epoch": 2, "batches": 4, "train_loss": 1.12988, "val_loss": 0.84176, "val_risk_ap": 0.3656, "val_prog_pearson": -0.1454, "val_util_pearson": 0.1238, "theta_grad_norm": 0.004746, "epoch_s": 0.573}
+{"epoch": 3, "batches": 4, "train_loss": 0.96445, "val_loss": 0.72727, "val_risk_ap": 0.4541, "val_prog_pearson": -0.0338, "val_util_pearson": 0.2322, "theta_grad_norm": 0.003992, "epoch_s": 0.549}
+{
+  "run_dir": "D:\\rover\\runs\\malecns-batch-20261203-220028-188498",
+  "best_val_loss": 0.72727,
+  "elapsed_s": 10.013
+}
+D:\rover\.venv-malecns\Lib\site-packages\cupy\_environment.py:286: UserWarning: CUDA path could not be detected. Set CUDA_PATH environment variable if CuPy fails to load.
+  warnings.warn(
+{"epoch": 1, "batches": 4, "train_loss": 1.44062, "val_loss": 1.27372, "val_risk_ap": 0.1531, "val_prog_pearson": -0.3566, "val_util_pearson": 0.1115, "theta_grad_norm": 0.001356, "epoch_s": 0.684}
+{"epoch": 2, "batches": 4, "train_loss": 1.44685, "val_loss": 1.20819, "val_risk_ap": 0.1597, "val_prog_pearson": -0.3243, "val_util_pearson": 0.1229, "theta_grad_norm": 0.002397, "epoch_s": 0.2}
+{"epoch": 3, "batches": 4, "train_loss": 1.40191, "val_loss": 1.1396, "val_risk_ap": 0.1703, "val_prog_pearson": -0.2794, "val_util_pearson": 0.155, "theta_grad_norm": 0.003359, "epoch_s": 0.192}
+{
+  "run_dir": "D:\\rover\\runs\\malecns-batch-20261203-220031-442513",
+  "best_val_loss": 1.1396,
+  "elapsed_s": 1.131
+}

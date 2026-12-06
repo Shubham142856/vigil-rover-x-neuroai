@@ -1,0 +1,11 @@
+pybullet build time: Nov 21 2026 21:40:03
+ctrl_ego_rot_1__mL P0_1 goal= True c= 0 first_c_t=  acts= llllllllffffffffffffffffffllllfflll
+ctrl_ego_rot_1__mL P0_2a_Dedup goal= False c= 1 first_c_t=  acts= llllllllffffffffffffffffffllllfflll
+ctrl_ego_rot_1__mL P0_2b_LocalClear goal= True c= 0 first_c_t=  acts= llllllllffffffffffffffffffllllfflll
+ctrl_ego_rot_1__mL P0_2ab_Sym goal= False c= 1 first_c_t=  acts= llllllllffffffffffffffffffllllfflll
+ctrl_ego_rot_1__mL P0_2abd_Split goal= True c= 0 first_c_t=  acts= llllllllffffffffffffffffffllllllllf
+va_alcove_ped__approach_conflict__slate_blue__mL P0_1 goal= True c= 0 first_c_t=  acts= llllllllfffffffffffffffffffffffffff
+va_alcove_ped__approach_conflict__slate_blue__mL P0_2a_Dedup goal= False c= 2 first_c_t=  acts= llllllllfffffffffffffffffffffffffff
+va_alcove_ped__approach_conflict__slate_blue__mL P0_2b_LocalClear goal= True c= 0 first_c_t=  acts= llllllllfffffffffffffffffffffffffff
+va_alcove_ped__approach_conflict__slate_blue__mL P0_2ab_Sym goal= False c= 2 first_c_t=  acts= llllllllfffffffffffffffffffffffffff
+va_alcove_ped__approach_conflict__slate_blue__mL P0_2abd_Split goal= False c= 2 first_c_t=  acts= llllllllfffffffffffffffffffffffffff

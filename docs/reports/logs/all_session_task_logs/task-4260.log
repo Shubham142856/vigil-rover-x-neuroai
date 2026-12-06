@@ -1,0 +1,9 @@
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+S1 trace t>=40: [[40, 'left', 'Bio_Dir_Ablated_MLP:continue_left_4_f10_right9_f10', 0.161974, 1.0, 0.067021], [41, 'left', 'hold_plan:continue_left_4_f10_right9_f10', 0.161974, 1.0, 0.02234], [42, 'brake', 'Bio_Dir_Ablated_MLP:hold_brake', 0.0, 1.0, 0.01117], [43, 'brake', 'hold_plan:hold_brake', 0.0, 1.0, 0.01117], [44, 'brake', 'Bio_Dir_Ablated_MLP:hold_brake', 0.145206, 1.0, 0.0], [45, 'brake', 'hold_plan:hold_brake', 0.145206, 1.0, 0.0]]
+S42 trace t>=40: [[40, 'left', 'Bio_Dir_Ablated_MLP:continue_left_4_f10_right9_f10', 0.161974, 1.0, 0.067021], [41, 'left', 'hold_plan:continue_left_4_f10_right9_f10', 0.161974, 1.0, 0.02234], [42, 'brake', 'Bio_Dir_Ablated_MLP:hold_brake', 0.0, 1.0, 0.01117], [43, 'brake', 'hold_plan:hold_brake', 0.0, 1.0, 0.01117], [44, 'brake', 'Bio_Dir_Ablated_MLP:hold_brake', 0.145206, 1.0, 0.0], [45, 'brake', 'hold_plan:hold_brake', 0.145206, 1.0, 0.0]]
+top_k t=42 same? True
+top_k t=44 same? True
+  S1: [[-0.216616266, 'hold_brake'], [0.147710197, 'g41_forward_33'], [-0.105293313, 'g41_slow_8'], [-0.066728687, 'scurve_right_4_f7_left4_f8']]
+  S42: [[-0.216616266, 'hold_brake'], [0.147710197, 'g41_forward_33'], [-0.105293313, 'g41_slow_8'], [-0.066728687, 'scurve_right_4_f7_left4_f8']]

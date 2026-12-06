@@ -1,0 +1,27 @@
+pybullet build time: Nov 21 2026 21:40:03
+Running 124 jobs...
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+=== pedestrian_loop_corridor: tested=40 raw=20 obs=20 ===
+  A dir=left obs=True vis=9 flags=[] Ago=(True,none,64) Awt=(False,collided,actor_0,89) Bgo=(False,collided,actor_0,49) Bwt=(True,none,100) prm={'x0': 0.688, 'cy0': 0.182, 'v0': 0.395, 'ped_r': 0.427, 'th_end': -0.309, 'x1': 0.96, 'v1': 0.0, 'off1': 0.5, 'actor1_side': 1.0, 'goal_x': 1.0}
+  A dir=left obs=True vis=9 flags=[] Ago=(True,none,74) Awt=(False,collided,actor_0,95) Bgo=(False,collided,actor_0,52) Bwt=(True,none,121) prm={'x0': 0.671, 'cy0': 0.19, 'v0': 0.438, 'ped_r': 0.429, 'th_end': 0.143, 'x1': 0.96, 'v1': 0.0, 'off1': 0.5, 'actor1_side': 1.0, 'goal_x': 1.0}
+  A dir=left obs=True vis=9 flags=[] Ago=(True,none,55) Awt=(False,collided,actor_0,87) Bgo=(False,collided,actor_0,44) Bwt=(True,none,106) prm={'x0': 0.643, 'cy0': 0.187, 'v0': 0.415, 'ped_r': 0.443, 'th_end': -0.303, 'x1': 0.96, 'v1': 0.0, 'off1': 0.5, 'actor1_side': 1.0, 'goal_x': 1.0}
+  A dir=right obs=True vis=9 flags=[] Ago=(True,none,54) Awt=(False,collided,actor_0,74) Bgo=(False,collided,actor_0,44) Bwt=(True,none,125) prm={'x0': 0.621, 'cy0': 0.199, 'v0': 0.431, 'ped_r': 0.457, 'th_end': 0.05, 'x1': 0.96, 'v1': 0.0, 'off1': 0.5, 'actor1_side': 1.0, 'goal_x': 1.0}
+  A dir=left obs=True vis=9 flags=[] Ago=(True,none,76) Awt=(False,collided,actor_0,85) Bgo=(False,collided,actor_0,54) Bwt=(True,none,113) prm={'x0': 0.712, 'cy0': 0.215, 'v0': 0.395, 'ped_r': 0.455, 'th_end': 0.135, 'x1': 0.96, 'v1': 0.0, 'off1': 0.5, 'actor1_side': 1.0, 'goal_x': 1.0}
+  A dir=right obs=True vis=9 flags=[] Ago=(True,none,57) Awt=(False,collided,actor_0,75) Bgo=(False,collided,actor_0,46) Bwt=(True,none,102) prm={'x0': 0.648, 'cy0': 0.212, 'v0': 0.441, 'ped_r': 0.432, 'th_end': -0.028, 'x1': 0.96, 'v1': 0.0, 'off1': 0.5, 'actor1_side': 1.0, 'goal_x': 1.0}
+  A dir=right obs=True vis=9 flags=[] Ago=(True,none,66) Awt=(False,collided,actor_0,78) Bgo=(False,collided,actor_0,54) Bwt=(True,none,136) prm={'x0': 0.651, 'cy0': 0.181, 'v0': 0.382, 'ped_r': 0.44, 'th_end': -0.075, 'x1': 0.96, 'v1': 0.0, 'off1': 0.5, 'actor1_side': 1.0, 'goal_x': 1.0}
+  A dir=left obs=True vis=9 flags=[] Ago=(True,none,65) Awt=(False,collided,actor_0,87) Bgo=(False,collided,actor_0,60) Bwt=(True,none,136) prm={'x0': 0.67, 'cy0': 0.21, 'v0': 0.42, 'ped_r': 0.437, 'th_end': -0.133, 'x1': 0.96, 'v1': 0.0, 'off1': 0.5, 'actor1_side': 1.0, 'goal_x': 1.0}
+=== ped_plus_cart_scissors: tested=48 raw=0 obs=0 ===
+=== patrol_reversal_rail: tested=36 raw=15 obs=0 ===
+  B dir=left obs=False vis=7 flags=['unpredictable_future_reversal'] Ago=(False,collided,48) Awt=(True,none,none,125) Bgo=(True,none,none,90) Bwt=(False,collided,99) prm={'x0': 0.599, 'speed': 0.277, 'span': 0.608, 'end_off': 0.37, 'goal_x': 0.98, 'visible_rails': True}
+  B dir=right obs=False vis=9 flags=['unpredictable_future_reversal'] Ago=(False,collided,49) Awt=(True,none,none,121) Bgo=(True,none,none,77) Bwt=(False,collided,91) prm={'x0': 0.592, 'speed': 0.261, 'span': 0.553, 'end_off': 0.267, 'goal_x': 0.98, 'visible_rails': True}
+  B dir=right obs=False vis=7 flags=['unpredictable_future_reversal'] Ago=(False,collided,47) Awt=(True,none,none,139) Bgo=(True,none,none,109) Bwt=(False,collided,98) prm={'x0': 0.521, 'speed': 0.26, 'span': 0.574, 'end_off': 0.305, 'goal_x': 0.98, 'visible_rails': True}
+  B dir=left obs=False vis=9 flags=['unpredictable_future_reversal'] Ago=(False,collided,47) Awt=(True,none,none,129) Bgo=(True,none,none,100) Bwt=(False,collided,85) prm={'x0': 0.548, 'speed': 0.272, 'span': 0.542, 'end_off': 0.268, 'goal_x': 0.98, 'visible_rails': True}
+  B dir=right obs=False vis=6 flags=['unpredictable_future_reversal'] Ago=(False,collided,45) Awt=(True,none,none,115) Bgo=(True,none,none,89) Bwt=(False,collided,95) prm={'x0': 0.542, 'speed': 0.288, 'span': 0.599, 'end_off': 0.352, 'goal_x': 0.98, 'visible_rails': True}
+  B dir=left obs=False vis=9 flags=['unpredictable_future_reversal'] Ago=(False,collided,49) Awt=(True,none,none,126) Bgo=(True,none,none,80) Bwt=(False,collided,90) prm={'x0': 0.552, 'speed': 0.264, 'span': 0.558, 'end_off': 0.277, 'goal_x': 0.98, 'visible_rails': True}
+  B dir=left obs=False vis=9 flags=['unpredictable_future_reversal'] Ago=(False,collided,48) Awt=(True,none,none,129) Bgo=(True,none,none,84) Bwt=(False,collided,87) prm={'x0': 0.604, 'speed': 0.277, 'span': 0.584, 'end_off': 0.316, 'goal_x': 0.98, 'visible_rails': True}
+  B dir=right obs=False vis=9 flags=['unpredictable_future_reversal'] Ago=(False,collided,45) Awt=(True,none,none,130) Bgo=(True,none,none,100) Bwt=(False,collided,102) prm={'x0': 0.592, 'speed': 0.262, 'span': 0.586, 'end_off': 0.332, 'goal_x': 0.98, 'visible_rails': True}

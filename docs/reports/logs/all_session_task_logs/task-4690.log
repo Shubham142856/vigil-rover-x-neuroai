@@ -1,0 +1,22 @@
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+p=1 params: {'x0': 0.4329, 'speed': 0.23, 'span': 0.5601, 'end_off': 0.2686, 'goal_x': 0.96, 'app_0': 'gray', 'visible_rails': True, 'base_statics': []}
+p=3 params: {'x0': 0.5148, 'speed': 0.2373, 'span': 0.5369, 'end_off': 0.2831, 'goal_x': 0.96, 'app_0': 'amber', 'visible_rails': True, 'base_statics': []}
+p=7 params: {'x0': 0.4553, 'speed': 0.2355, 'span': 0.5235, 'end_off': 0.2973, 'goal_x': 0.96, 'app_0': 'gray', 'visible_rails': True, 'base_statics': []}
+two_actor_ p=800 raw=False obs=False | Ago=0(collided:actor_1@50) Awt=0(timed_out:none@140) | Bgo=1(none:none@112) Bwt=1(none:none@126) | flags=['cutoff_only_artifact', 'unseen_actor_1'] vis=0
+two_actor_ p=801 raw=False obs=False | Ago=0(collided:actor_1@47) Awt=0(timed_out:none@140) | Bgo=1(none:none@106) Bwt=0(timed_out:none@140) | flags=['cutoff_only_artifact', 'unseen_actor_1'] vis=0
+two_actor_ p=802 raw=False obs=False | Ago=0(collided:actor_1@49) Awt=0(timed_out:none@140) | Bgo=1(none:none@94) Bwt=1(none:none@102) | flags=['cutoff_only_artifact', 'unseen_actor_1'] vis=0
+two_actor_ p=803 raw=False obs=False | Ago=0(collided:actor_1@46) Awt=0(timed_out:none@140) | Bgo=1(none:none@106) Bwt=1(none:none@113) | flags=['cutoff_only_artifact', 'unseen_actor_1'] vis=0
+two_actor_ p=804 raw=False obs=False | Ago=0(collided:actor_1@54) Awt=0(timed_out:none@140) | Bgo=1(none:none@92) Bwt=0(timed_out:none@140) | flags=['cutoff_only_artifact', 'unseen_actor_1'] vis=0
+two_actor_ p=805 raw=False obs=False | Ago=0(timed_out:none@140) Awt=0(timed_out:none@140) | Bgo=0(timed_out:none@140) Bwt=1(none:none@118) | flags=['cutoff_only_artifact', 'unseen_actor_1'] vis=0
+pedestrian p=900 raw=False obs=False | Ago=0(collided:actor_0@53) Awt=0(collided:actor_0@72) | Bgo=1(none:none@89) Bwt=1(none:none@108) | flags=[] vis=6
+pedestrian p=901 raw=False obs=False | Ago=0(collided:actor_1@43) Awt=0(collided:actor_0@70) | Bgo=0(collided:actor_0@44) Bwt=1(none:none@104) | flags=['unseen_actor_0'] vis=5
+pedestrian p=902 raw=False obs=False | Ago=0(collided:actor_0@61) Awt=0(collided:actor_0@80) | Bgo=1(none:none@114) Bwt=0(timed_out:none@140) | flags=['cutoff_only_artifact'] vis=8
+pedestrian p=903 raw=False obs=False | Ago=0(collided:actor_0@50) Awt=0(collided:actor_0@76) | Bgo=0(collided:actor_0@47) Bwt=1(none:none@117) | flags=[] vis=7
+pedestrian p=904 raw=False obs=False | Ago=0(collided:actor_0@59) Awt=0(collided:actor_0@80) | Bgo=1(none:none@83) Bwt=1(none:none@121) | flags=[] vis=8
+pedestrian p=905 raw=False obs=False | Ago=0(collided:actor_0@78) Awt=0(collided:actor_0@80) | Bgo=1(none:none@81) Bwt=0(timed_out:none@140) | flags=['cutoff_only_artifact'] vis=9

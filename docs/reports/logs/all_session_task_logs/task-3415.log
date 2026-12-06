@@ -1,0 +1,67 @@
+[WHL] numpy-2.4.6-cp311-cp311-win_amd64.whl (12.61 MB)...
+  OK numpy-2.4.6-cp311-cp311-win_amd64.whl
+[WHL] scipy-1.17.1-cp311-cp311-win_amd64.whl (36.61 MB)...
+  scipy-1.17.1-cp311-cp311-win_amd64.whl: 8/35 chunks (22.9%) elapsed=7.3s
+  scipy-1.17.1-cp311-cp311-win_amd64.whl: 16/35 chunks (45.7%) elapsed=15.9s
+  scipy-1.17.1-cp311-cp311-win_amd64.whl: 24/35 chunks (68.6%) elapsed=31.2s
+  scipy-1.17.1-cp311-cp311-win_amd64.whl: 32/35 chunks (91.4%) elapsed=40.8s
+  scipy-1.17.1-cp311-cp311-win_amd64.whl: 35/35 chunks (100.0%) elapsed=45.9s
+  OK scipy-1.17.1-cp311-cp311-win_amd64.whl
+[WHL] pyarrow-26.0.1-cp311-cp311-win_amd64.whl (29.03 MB)...
+  pyarrow-26.0.1-cp311-cp311-win_amd64.whl: 8/28 chunks (28.6%) elapsed=11.0s
+  pyarrow-26.0.1-cp311-cp311-win_amd64.whl: 16/28 chunks (57.1%) elapsed=27.6s
+  pyarrow-26.0.1-cp311-cp311-win_amd64.whl: 24/28 chunks (85.7%) elapsed=34.5s
+  pyarrow-26.0.1-cp311-cp311-win_amd64.whl: 28/28 chunks (100.0%) elapsed=44.0s
+  OK pyarrow-26.0.1-cp311-cp311-win_amd64.whl
+[WHL] pandas-3.1.2-cp311-cp311-win_amd64.whl (10.90 MB)...
+  pandas-3.1.2-cp311-cp311-win_amd64.whl: 8/11 chunks (72.7%) elapsed=10.6s
+  pandas-3.1.2-cp311-cp311-win_amd64.whl: 11/11 chunks (100.0%) elapsed=13.6s
+  OK pandas-3.1.2-cp311-cp311-win_amd64.whl
+[WHL] pillow-13.0.0-cp311-cp311-win_amd64.whl (7.28 MB)...
+  pillow-13.0.0-cp311-cp311-win_amd64.whl: 7/7 chunks (100.0%) elapsed=7.7s
+  OK pillow-13.0.0-cp311-cp311-win_amd64.whl
+[WHL] openpyxl-3.1.5-py2.py3-none-any.whl (0.25 MB)...
+  OK openpyxl-3.1.5-py2.py3-none-any.whl
+[WHL] networkx-3.7-py3-none-any.whl (2.14 MB)...
+  networkx-3.7-py3-none-any.whl: 3/3 chunks (100.0%) elapsed=1.6s
+  OK networkx-3.7-py3-none-any.whl
+[WHL] cupy_cuda12x-14.2.0-cp311-cp311-win_amd64.whl (98.88 MB)...
+  cupy_cuda12x-14.2.0-cp311-cp311-win_amd64.whl: 8/95 chunks (8.4%) elapsed=9.8s
+  cupy_cuda12x-14.2.0-cp311-cp311-win_amd64.whl: 16/95 chunks (16.8%) elapsed=15.6s
+  cupy_cuda12x-14.2.0-cp311-cp311-win_amd64.whl: 24/95 chunks (25.3%) elapsed=19.8s
+  cupy_cuda12x-14.2.0-cp311-cp311-win_amd64.whl: 32/95 chunks (33.7%) elapsed=24.8s
+  cupy_cuda12x-14.2.0-cp311-cp311-win_amd64.whl: 40/95 chunks (42.1%) elapsed=30.8s
+  cupy_cuda12x-14.2.0-cp311-cp311-win_amd64.whl: 48/95 chunks (50.5%) elapsed=36.7s
+  cupy_cuda12x-14.2.0-cp311-cp311-win_amd64.whl: 56/95 chunks (58.9%) elapsed=42.2s
+  cupy_cuda12x-14.2.0-cp311-cp311-win_amd64.whl: 64/95 chunks (67.4%) elapsed=47.2s
+  cupy_cuda12x-14.2.0-cp311-cp311-win_amd64.whl: 72/95 chunks (75.8%) elapsed=54.6s
+  cupy_cuda12x-14.2.0-cp311-cp311-win_amd64.whl: 80/95 chunks (84.2%) elapsed=61.5s
+  cupy_cuda12x-14.2.0-cp311-cp311-win_amd64.whl: 88/95 chunks (92.6%) elapsed=69.2s
+  cupy_cuda12x-14.2.0-cp311-cp311-win_amd64.whl: 95/95 chunks (100.0%) elapsed=72.8s
+  OK cupy_cuda12x-14.2.0-cp311-cp311-win_amd64.whl
+[WHL] cuda_pathfinder-1.9.1-py3-none-any.whl (0.06 MB)...
+  OK cuda_pathfinder-1.9.1-py3-none-any.whl
+[WHL] python_dateutil-4.0.0-py3-none-any.whl (0.09 MB)...
+  OK python_dateutil-4.0.0-py3-none-any.whl
+[WHL] tzdata-2026.6-py2.py3-none-any.whl (0.35 MB)...
+  OK tzdata-2026.6-py2.py3-none-any.whl
+[WHL] et_xmlfile-2.0.0-py3-none-any.whl (0.02 MB)...
+  OK et_xmlfile-2.0.0-py3-none-any.whl
+[WHL] six-1.17.0-py2.py3-none-any.whl (0.01 MB)...
+  OK six-1.17.0-py2.py3-none-any.whl
+[WHL] fastrlock-0.8.4-cp311-cp311-win_amd64.whl (0.03 MB)...
+  OK fastrlock-0.8.4-cp311-cp311-win_amd64.whl
+Looking in links: d:\rover\.cache\wheels
+Processing d:\rover\.cache\wheels\numpy-2.4.6-cp311-cp311-win_amd64.whl
+Processing d:\rover\.cache\wheels\scipy-1.17.1-cp311-cp311-win_amd64.whl
+Processing d:\rover\.cache\wheels\pyarrow-26.0.1-cp311-cp311-win_amd64.whl
+Processing d:\rover\.cache\wheels\pandas-3.1.2-cp311-cp311-win_amd64.whl
+Processing d:\rover\.cache\wheels\pillow-13.0.0-cp311-cp311-win_amd64.whl
+Processing d:\rover\.cache\wheels\openpyxl-3.1.5-py2.py3-none-any.whl
+Processing d:\rover\.cache\wheels\networkx-3.7-py3-none-any.whl
+Processing d:\rover\.cache\wheels\cupy_cuda12x-14.2.0-cp311-cp311-win_amd64.whl
+Processing d:\rover\.cache\wheels\python_dateutil-4.0.0-py3-none-any.whl (from pandas)
+Processing d:\rover\.cache\wheels\tzdata-2026.6-py2.py3-none-any.whl (from pandas)
+Processing d:\rover\.cache\wheels\et_xmlfile-2.0.0-py3-none-any.whl (from openpyxl)
+INFO: pip is looking at multiple versions of networkx to determine which version is compatible with other requirements. This could take a while.
+ERROR: Package 'networkx' requires a different Python: 3.11.18 not in '!=3.14.1,>=3.12'

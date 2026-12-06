@@ -1,0 +1,13 @@
+pybullet build time: Nov 21 2026 21:40:03
+Traceback (most recent call last):
+  File "D:\rover\VIGIL_NEURO_FINAL\e4_experiment_p02_occupancy.py", line 787, in <module>
+    main()
+  File "D:\rover\VIGIL_NEURO_FINAL\e4_experiment_p02_occupancy.py", line 699, in main
+    rows.append(_eval_veto_replay_case(by_name[nm], archived, cfg))
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\rover\VIGIL_NEURO_FINAL\e4_experiment_p02_occupancy.py", line 565, in _eval_veto_replay_case
+    occ.update(obs, prev, bs, ir, compute_metrics=False)
+  File "D:\rover\VIGIL_NEURO_FINAL\e4_experiment_p02_occupancy.py", line 308, in update
+    is_dyn = self.known_free_floor[ux_h, uy_h]
+                                   ^^^^
+UnboundLocalError: cannot access local variable 'ux_h' where it is not associated with a value

@@ -1,0 +1,51 @@
+## main...origin/main
+From https://github.com/Shubham142856/vigil-rover-x-neuroai
+   1467738..bf48616  main       -> origin/main
+Updating 1467738..bf48616
+Filtering content: 100% (2/2)Filtering content: 100% (2/2), 328.19 MiB | 3.18 MiB/sFiltering content: 100% (2/2), 328.19 MiB | 2.99 MiB/s, done.
+Fast-forward
+ .claude/settings.local.json                        |  21 +
+ .gitattributes                                     |   2 +
+ .gitignore                                         |  12 +-
+ .tools/kaggle-pilot.ps1                            |  14 +
+ README.md                                          |   7 +-
+ data/fafb-v783/bucket.json                         | 501 +++++++++++++++++++++
+ data/fafb-v783/classification.csv.gz               | Bin 0 -> 934402 bytes
+ data/fafb-v783/column_assignment.csv.gz            | Bin 0 -> 462838 bytes
+ data/fafb-v783/connections_princeton.csv.gz        |   3 +
+ .../connections_princeton_no_threshold.csv.gz      |   3 +
+ data/fafb-v783/consolidated_cell_types.csv.gz      | Bin 0 -> 901707 bytes
+ data/fafb-v783/fw_and_hemibrain_types.csv.gz       | Bin 0 -> 1043857 bytes
+ data/fafb-v783/names.csv.gz                        | Bin 0 -> 1181576 bytes
+ data/fafb-v783/neurons.csv.gz                      | Bin 0 -> 1679884 bytes
+ data/fafb-v783/visual_neuron_types.csv.gz          | Bin 0 -> 631701 bytes
+ environment-rover-env.yml                          |  18 +
+ requirements-rover-env.txt                         |  16 +
+ requirements-venv.txt                              |  48 ++
+ setup-env.ps1                                      |  80 ++++
+ 19 files changed, 720 insertions(+), 5 deletions(-)
+ create mode 100644 .claude/settings.local.json
+ create mode 100644 .gitattributes
+ create mode 100644 .tools/kaggle-pilot.ps1
+ create mode 100644 data/fafb-v783/bucket.json
+ create mode 100644 data/fafb-v783/classification.csv.gz
+ create mode 100644 data/fafb-v783/column_assignment.csv.gz
+ create mode 100644 data/fafb-v783/connections_princeton.csv.gz
+ create mode 100644 data/fafb-v783/connections_princeton_no_threshold.csv.gz
+ create mode 100644 data/fafb-v783/consolidated_cell_types.csv.gz
+ create mode 100644 data/fafb-v783/fw_and_hemibrain_types.csv.gz
+ create mode 100644 data/fafb-v783/names.csv.gz
+ create mode 100644 data/fafb-v783/neurons.csv.gz
+ create mode 100644 data/fafb-v783/visual_neuron_types.csv.gz
+ create mode 100644 environment-rover-env.yml
+ create mode 100644 requirements-rover-env.txt
+ create mode 100644 requirements-venv.txt
+ create mode 100644 setup-env.ps1
+bf48616 Add FAFB v783 connections_princeton_no_threshold.csv.gz via Git LFS
+9cf5fdd Add FAFB v783 connections_princeton.csv.gz via Git LFS
+f744822 Add reproducible env specs, setup script, LFS config, and FAFB v783 metadata
+1467738 P7.11 (14/14): Trajectory archives (ShadowPlanner-78008.npz, ShadowPlanner-78009.npz)
+4666147 P7.11 (13/14): Trajectory archives (ShadowPlanner-74007.npz, ShadowPlanner-75000.npz)
+87e731b P7.11 (12/14): Trajectory archives (RetinalPlanner-78008.npz, RetinalPlanner-78009.npz)
+f17ee1b P7.11 (11/14): Trajectory archives (RetinalPlanner-74007.npz, RetinalPlanner-75000.npz)
+9e673af P7.11 (10/14): Trajectory archives (MotionConfirmedPlanner-78008.npz, MotionConfirmedPlanner-78009.npz)

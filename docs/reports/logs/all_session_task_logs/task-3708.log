@@ -1,0 +1,36 @@
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+run_dir=runs/p02-occupancy-20261204-004144-910346
+=== Funnel Vetoes (16 cases, safe phys check) ===
+  P0_1: cleared=4/16 newly_unsafe=0 mean_occ_hits=212.06 writes=44934/44934 cutouts_avoided=0 wall[36,52]=2 cell[41,49]=2
+  P0_2a_Dedup: cleared=7/16 newly_unsafe=0 mean_occ_hits=147.56 writes=13189/44934 cutouts_avoided=0 wall[36,52]=2 cell[41,49]=2
+  P0_2b_LocalClear: cleared=4/16 newly_unsafe=0 mean_occ_hits=199.25 writes=44934/44934 cutouts_avoided=14 wall[36,52]=2 cell[41,49]=0
+  P0_2ab_Sym: cleared=7/16 newly_unsafe=0 mean_occ_hits=134.75 writes=13189/44934 cutouts_avoided=14 wall[36,52]=2 cell[41,49]=0
+  P0_2abd_Split: cleared=12/16 newly_unsafe=0 mean_occ_hits=44.06 writes=13189/44934 cutouts_avoided=14 wall[36,52]=2 cell[41,49]=1
+=== Static Chicane Holdout (16 cases, 80t) ===
+  P0_1: {'n': 16, 'cf_goals': 16, 'b1_clear': 16, 'b2_clear': 15, 'contacts': 0, 'stalls': 0}
+  P0_2a_Dedup: {'n': 16, 'cf_goals': 16, 'b1_clear': 16, 'b2_clear': 15, 'contacts': 0, 'stalls': 0}
+  P0_2b_LocalClear: {'n': 16, 'cf_goals': 16, 'b1_clear': 16, 'b2_clear': 15, 'contacts': 0, 'stalls': 0}
+  P0_2ab_Sym: {'n': 16, 'cf_goals': 16, 'b1_clear': 16, 'b2_clear': 15, 'contacts': 0, 'stalls': 0}
+  P0_2abd_Split: {'n': 16, 'cf_goals': 16, 'b1_clear': 16, 'b2_clear': 15, 'contacts': 0, 'stalls': 0}
+=== BIO-1 Val32 + Controls12 (Planner_Only across all 5 arms) ===
+  P0_1 val32: {'n': 36, 'cf_goals': 4, 'contact_episodes': 21, 'total_contacts': 29, 'moving_contact_eps': 20, 'static_contact_eps': 4, 'mean_delay_after_clear_t': 19.78, 'mean_needless_stops': 17.28, 'mean_final_dist_m': 0.651}
+  P0_1 ctrl12: {'n': 12, 'cf_goals': 9, 'contact_episodes': 0, 'total_contacts': 0, 'moving_contact_eps': 0, 'static_contact_eps': 0, 'mean_delay_after_clear_t': 0.0, 'mean_needless_stops': 0.0, 'mean_final_dist_m': 0.315}
+  P0_2a_Dedup val32: {'n': 36, 'cf_goals': 3, 'contact_episodes': 21, 'total_contacts': 44, 'moving_contact_eps': 21, 'static_contact_eps': 1, 'mean_delay_after_clear_t': 23.81, 'mean_needless_stops': 20.42, 'mean_final_dist_m': 0.681}
+  P0_2a_Dedup ctrl12: {'n': 12, 'cf_goals': 8, 'contact_episodes': 1, 'total_contacts': 1, 'moving_contact_eps': 0, 'static_contact_eps': 1, 'mean_delay_after_clear_t': 0.0, 'mean_needless_stops': 0.0, 'mean_final_dist_m': 0.312}
+  P0_2b_LocalClear val32: {'n': 36, 'cf_goals': 4, 'contact_episodes': 21, 'total_contacts': 27, 'moving_contact_eps': 20, 'static_contact_eps': 2, 'mean_delay_after_clear_t': 18.31, 'mean_needless_stops': 16.72, 'mean_final_dist_m': 0.649}
+  P0_2b_LocalClear ctrl12: {'n': 12, 'cf_goals': 9, 'contact_episodes': 0, 'total_contacts': 0, 'moving_contact_eps': 0, 'static_contact_eps': 0, 'mean_delay_after_clear_t': 0.0, 'mean_needless_stops': 0.0, 'mean_final_dist_m': 0.315}
+  P0_2ab_Sym val32: {'n': 36, 'cf_goals': 3, 'contact_episodes': 21, 'total_contacts': 42, 'moving_contact_eps': 21, 'static_contact_eps': 2, 'mean_delay_after_clear_t': 22.94, 'mean_needless_stops': 19.64, 'mean_final_dist_m': 0.68}
+  P0_2ab_Sym ctrl12: {'n': 12, 'cf_goals': 8, 'contact_episodes': 1, 'total_contacts': 1, 'moving_contact_eps': 0, 'static_contact_eps': 1, 'mean_delay_after_clear_t': 0.0, 'mean_needless_stops': 0.0, 'mean_final_dist_m': 0.312}
+  P0_2abd_Split val32: {'n': 36, 'cf_goals': 2, 'contact_episodes': 20, 'total_contacts': 33, 'moving_contact_eps': 19, 'static_contact_eps': 1, 'mean_delay_after_clear_t': 24.83, 'mean_needless_stops': 19.92, 'mean_final_dist_m': 0.686}
+  P0_2abd_Split ctrl12: {'n': 12, 'cf_goals': 10, 'contact_episodes': 1, 'total_contacts': 1, 'moving_contact_eps': 0, 'static_contact_eps': 1, 'mean_delay_after_clear_t': 0.0, 'mean_needless_stops': 0.0, 'mean_final_dist_m': 0.333}
+=== BIO-1 Val32 + Controls12 (Full_T4T5_rep0 frozen weights) ===
+  P0_1 val32: {'n': 36, 'cf_goals': 3, 'contact_episodes': 16, 'total_contacts': 25, 'moving_contact_eps': 16, 'static_contact_eps': 0, 'mean_delay_after_clear_t': 18.94, 'mean_needless_stops': 14.81, 'mean_final_dist_m': 0.697}
+  P0_1 ctrl12: {'n': 12, 'cf_goals': 7, 'contact_episodes': 1, 'total_contacts': 1, 'moving_contact_eps': 0, 'static_contact_eps': 1, 'mean_delay_after_clear_t': 0.0, 'mean_needless_stops': 1.67, 'mean_final_dist_m': 0.281}
+  P0_2abd_Split val32: {'n': 36, 'cf_goals': 1, 'contact_episodes': 20, 'total_contacts': 30, 'moving_contact_eps': 18, 'static_contact_eps': 2, 'mean_delay_after_clear_t': 20.67, 'mean_needless_stops': 16.92, 'mean_final_dist_m': 0.679}
+  P0_2abd_Split ctrl12: {'n': 12, 'cf_goals': 10, 'contact_episodes': 0, 'total_contacts': 0, 'moving_contact_eps': 0, 'static_contact_eps': 0, 'mean_delay_after_clear_t': 0.0, 'mean_needless_stops': 0.0, 'mean_final_dist_m': 0.232}

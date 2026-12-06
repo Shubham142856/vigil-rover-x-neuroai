@@ -1,0 +1,67 @@
+pybullet build time: Nov 21 2026 21:40:03
+[Stage 6.1] Training matched GELU MLPs (25 epochs each)...
+{"arm": "Conventional_MLP", "device": "cpu_numpy", "state_dim": 171, "cand_dim": 18, "mode_key": "Conv_Motion", "cand_key": "C_conv", "epochs": 25, "n_trainable_params": 21347, "elapsed_s": 2.567, "best_val_loss": 0.28792, "val_risk_ap": 0.6269, "val_brier_raw": 0.0766, "val_ece_raw": 0.0449, "val_brier_cal": 0.0776, "val_ece_cal": 0.056, "val_prog_pearson": 0.5034, "val_util_pearson": 0.592, "cal_a": 1.3156, "cal_b": -0.3821, "ckpt_path": "runs/controlled-cns-cycle-v1/ckpts/Conventional_MLP/mlp_weights.npz"}
+{"arm": "Bio_Full_MLP", "device": "cpu_numpy", "state_dim": 171, "cand_dim": 18, "mode_key": "Full_T4T5", "cand_key": "C", "epochs": 25, "n_trainable_params": 21347, "elapsed_s": 3.061, "best_val_loss": 0.29416, "val_risk_ap": 0.6619, "val_brier_raw": 0.0748, "val_ece_raw": 0.0467, "val_brier_cal": 0.0737, "val_ece_cal": 0.0532, "val_prog_pearson": 0.5033, "val_util_pearson": 0.5597, "cal_a": 1.3177, "cal_b": -0.4034, "ckpt_path": "runs/controlled-cns-cycle-v1/ckpts/Bio_Full_MLP/mlp_weights.npz"}
+{"arm": "Bio_Dir_Ablated_MLP", "device": "cpu_numpy", "state_dim": 171, "cand_dim": 18, "mode_key": "Dir_Ablated", "cand_key": "C", "epochs": 25, "n_trainable_params": 21347, "elapsed_s": 3.057, "best_val_loss": 0.29404, "val_risk_ap": 0.629, "val_brier_raw": 0.0791, "val_ece_raw": 0.045, "val_brier_cal": 0.079, "val_ece_cal": 0.0569, "val_prog_pearson": 0.5444, "val_util_pearson": 0.5417, "cal_a": 1.3462, "cal_b": -0.4202, "ckpt_path": "runs/controlled-cns-cycle-v1/ckpts/Bio_Dir_Ablated_MLP/mlp_weights.npz"}
+[Stage 6.2] Training MaleCNS connectomes on RTX 4050 CUDA (25 epochs each)...
+  trained MaleCNS_Mode2: val_loss=0.37887 cal_ece=0.0379 elapsed=47.818s
+  trained MaleCNS_Mode3: val_loss=0.3803 cal_ece=0.0486 elapsed=24.776s
+  trained MaleCNS_UntrainedGains: val_loss=0.37591 cal_ece=0.0477 elapsed=46.436s
+  trained MaleCNS_Rewired: val_loss=0.36725 cal_ece=0.0411 elapsed=56.796s
+[Stage 7.1] Running dataset circuit lesion + restoration audit on converged MaleCNS_Mode2...
+[Stage 6.3] Evaluating 8 matched arms on dev val(36) + controls(12) + chicane(16)...
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+[Stage 7.2] Evaluating closed-loop circuit lesions on MaleCNS_Mode2 (val=36)...
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+[Stage 8.1] Running 1-worker serial real-time 48ms deadline audit (12 val crossings)...
+D:\rover\.tools\rover-env\Lib\site-packages\numpy\_core\fromnumeric.py:3824: RuntimeWarning: Mean of empty slice
+  return _methods._mean(a, axis=axis, dtype=dtype,
+D:\rover\.tools\rover-env\Lib\site-packages\numpy\_core\_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+[Stage 8.2] Executing SINGLE clean held-out test(48) pass across 8 arms...
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+RUN_DIR: runs/controlled-cns-cycle-v1
+ELAPSED_S: 1160.69
+CHICANE_16: {"n": 16, "cf_goals": 16, "b1_clear": 16, "b2_clear": 15, "contacts": 0}
+RESTORATION_EXACT: True
+
+=== DEV VAL(36) ===
+  Planner_Only            : {"n": 36, "cf_goals": 4, "cf_goal_rate": 0.1111, "contact_episodes": 21, "total_contacts": 27, "moving_contact_eps": 20, "static_contact_eps": 2, "mean_delay_after_clear_t": 18.31, "mean_needless_stops": 16.72, "mean_final_dist_m": 0.649, "mean_ttg_ticks": 160.0, "mean_p95_ms": 45.996, "max_total_ms": 76.517, "total_missed_50ms": 274}
+  Conventional_MLP        : {"n": 36, "cf_goals": 2, "cf_goal_rate": 0.0556, "contact_episodes": 20, "total_contacts": 24, "moving_contact_eps": 0, "static_contact_eps": 20, "mean_delay_after_clear_t": 0.0, "mean_needless_stops": 22.78, "mean_final_dist_m": 0.781, "mean_ttg_ticks": 122.0, "mean_p95_ms": 37.696, "max_total_ms": 88.126, "total_missed_50ms": 29}
+  Bio_Full_MLP            : {"n": 36, "cf_goals": 1, "cf_goal_rate": 0.0278, "contact_episodes": 27, "total_contacts": 33, "moving_contact_eps": 0, "static_contact_eps": 27, "mean_delay_after_clear_t": 0.0, "mean_needless_stops": 25.75, "mean_final_dist_m": 0.798, "mean_ttg_ticks": 118.0, "mean_p95_ms": 35.852, "max_total_ms": 76.893, "total_missed_50ms": 6}
+  Bio_Dir_Ablated_MLP     : {"n": 36, "cf_goals": 1, "cf_goal_rate": 0.0278, "contact_episodes": 24, "total_contacts": 35, "moving_contact_eps": 0, "static_contact_eps": 24, "mean_delay_after_clear_t": 0.0, "mean_needless_stops": 24.86, "mean_final_dist_m": 0.799, "mean_ttg_ticks": 131.0, "mean_p95_ms": 46.313, "max_total_ms": 74.02, "total_missed_50ms": 111}
+  MaleCNS_Mode2           : {"n": 36, "cf_goals": 0, "cf_goal_rate": 0.0, "contact_episodes": 21, "total_contacts": 26, "moving_contact_eps": 0, "static_contact_eps": 21, "mean_delay_after_clear_t": 0.0, "mean_needless_stops": 36.5, "mean_final_dist_m": 0.816, "mean_ttg_ticks": null, "mean_p95_ms": 60.661, "max_total_ms": 145.435, "total_missed_50ms": 1476}
+  MaleCNS_Mode3           : {"n": 36, "cf_goals": 0, "cf_goal_rate": 0.0, "contact_episodes": 22, "total_contacts": 30, "moving_contact_eps": 0, "static_contact_eps": 22, "mean_delay_after_clear_t": 0.0, "mean_needless_stops": 32.58, "mean_final_dist_m": 0.806, "mean_ttg_ticks": null, "mean_p95_ms": 48.353, "max_total_ms": 86.262, "total_missed_50ms": 481}
+  MaleCNS_UntrainedGains  : {"n": 36, "cf_goals": 0, "cf_goal_rate": 0.0, "contact_episodes": 23, "total_contacts": 37, "moving_contact_eps": 0, "static_contact_eps": 23, "mean_delay_after_clear_t": 0.0, "mean_needless_stops": 34.53, "mean_final_dist_m": 0.819, "mean_ttg_ticks": null, "mean_p95_ms": 63.338, "max_total_ms": 108.15, "total_missed_50ms": 1496}
+  MaleCNS_Rewired         : {"n": 36, "cf_goals": 0, "cf_goal_rate": 0.0, "contact_episodes": 24, "total_contacts": 30, "moving_contact_eps": 0, "static_contact_eps": 23, "mean_delay_after_clear_t": 0.0, "mean_needless_stops": 34.17, "mean_final_dist_m": 0.76, "mean_ttg_ticks": null, "mean_p95_ms": 62.389, "max_total_ms": 110.67, "total_missed_50ms": 1531}
+
+=== HELD-OUT TEST(48) SINGLE PASS ===
+  Planner_Only            : {"n": 48, "cf_goals": 2, "cf_goal_rate": 0.0417, "contact_episodes": 27, "total_contacts": 34, "moving_contact_eps": 27, "static_contact_eps": 4, "mean_delay_after_clear_t": 27.54, "mean_needless_stops": 17.62, "mean_final_dist_m": 0.755, "mean_ttg_ticks": 135.5, "mean_p95_ms": 46.637, "max_total_ms": 75.476, "total_missed_50ms": 328}
+  Conventional_MLP        : {"n": 48, "cf_goals": 0, "cf_goal_rate": 0.0, "contact_episodes": 18, "total_contacts": 29, "moving_contact_eps": 0, "static_contact_eps": 18, "mean_delay_after_clear_t": 0.0, "mean_needless_stops": 28.31, "mean_final_dist_m": 0.79, "mean_ttg_ticks": null, "mean_p95_ms": 48.479, "max_total_ms": 61.202, "total_missed_50ms": 239}
+  Bio_Full_MLP            : {"n": 48, "cf_goals": 0, "cf_goal_rate": 0.0, "contact_episodes": 19, "total_contacts": 30, "moving_contact_eps": 0, "static_contact_eps": 18, "mean_delay_after_clear_t": 0.0, "mean_needless_stops": 33.5, "mean_final_dist_m": 0.783, "mean_ttg_ticks": null, "mean_p95_ms": 48.247, "max_total_ms": 57.089, "total_missed_50ms": 252}
+  Bio_Dir_Ablated_MLP     : {"n": 48, "cf_goals": 0, "cf_goal_rate": 0.0, "contact_episodes": 30, "total_contacts": 47, "moving_contact_eps": 0, "static_contact_eps": 30, "mean_delay_after_clear_t": 0.0, "mean_needless_stops": 27.88, "mean_final_dist_m": 0.791, "mean_ttg_ticks": null, "mean_p95_ms": 48.994, "max_total_ms": 56.767, "total_missed_50ms": 324}
+  MaleCNS_Mode2           : {"n": 48, "cf_goals": 0, "cf_goal_rate": 0.0, "contact_episodes": 32, "total_contacts": 47, "moving_contact_eps": 0, "static_contact_eps": 32, "mean_delay_after_clear_t": 0.0, "mean_needless_stops": 25.71, "mean_final_dist_m": 0.818, "mean_ttg_ticks": null, "mean_p95_ms": 63.63, "max_total_ms": 74.56, "total_missed_50ms": 1830}
+  MaleCNS_Mode3           : {"n": 48, "cf_goals": 0, "cf_goal_rate": 0.0, "contact_episodes": 22, "total_contacts": 40, "moving_contact_eps": 0, "static_contact_eps": 22, "mean_delay_after_clear_t": 0.0, "mean_needless_stops": 27.96, "mean_final_dist_m": 0.811, "mean_ttg_ticks": null, "mean_p95_ms": 52.33, "max_total_ms": 84.818, "total_missed_50ms": 931}
+  MaleCNS_UntrainedGains  : {"n": 48, "cf_goals": 0, "cf_goal_rate": 0.0, "contact_episodes": 28, "total_contacts": 40, "moving_contact_eps": 0, "static_contact_eps": 28, "mean_delay_after_clear_t": 0.0, "mean_needless_stops": 28.27, "mean_final_dist_m": 0.811, "mean_ttg_ticks": null, "mean_p95_ms": 64.454, "max_total_ms": 112.857, "total_missed_50ms": 1871}
+  MaleCNS_Rewired         : {"n": 48, "cf_goals": 0, "cf_goal_rate": 0.0, "contact_episodes": 33, "total_contacts": 41, "moving_contact_eps": 0, "static_contact_eps": 33, "mean_delay_after_clear_t": 0.0, "mean_needless_stops": 23.58, "mean_final_dist_m": 0.834, "mean_ttg_ticks": null, "mean_p95_ms": 63.65, "max_total_ms": 75.905, "total_missed_50ms": 2004}
+
+=== REALTIME 1-WORKER 48ms ===
+  Planner_Only            : {"n": 0, "cf_goals": 0, "cf_goal_rate": 0.0, "contact_episodes": 0, "total_contacts": 0, "moving_contact_eps": 0, "static_contact_eps": 0, "mean_delay_after_clear_t": NaN, "mean_needless_stops": NaN, "mean_final_dist_m": NaN, "mean_ttg_ticks": null, "mean_p95_ms": NaN, "max_total_ms": 0.0, "total_missed_50ms": 0, "mean_p50_ms": NaN, "mean_eng_ms": NaN, "mean_pred_ms": NaN, "mean_plan_ms": NaN, "deadline_fallbacks": 0, "voi_skipped_budget": 0, "meets_hard_50ms": true}
+  Bio_Full_MLP            : {"n": 0, "cf_goals": 0, "cf_goal_rate": 0.0, "contact_episodes": 0, "total_contacts": 0, "moving_contact_eps": 0, "static_contact_eps": 0, "mean_delay_after_clear_t": NaN, "mean_needless_stops": NaN, "mean_final_dist_m": NaN, "mean_ttg_ticks": null, "mean_p95_ms": NaN, "max_total_ms": 0.0, "total_missed_50ms": 0, "mean_p50_ms": NaN, "mean_eng_ms": NaN, "mean_pred_ms": NaN, "mean_plan_ms": NaN, "deadline_fallbacks": 0, "voi_skipped_budget": 0, "meets_hard_50ms": true}
+  MaleCNS_Mode3           : {"n": 0, "cf_goals": 0, "cf_goal_rate": 0.0, "contact_episodes": 0, "total_contacts": 0, "moving_contact_eps": 0, "static_contact_eps": 0, "mean_delay_after_clear_t": NaN, "mean_needless_stops": NaN, "mean_final_dist_m": NaN, "mean_ttg_ticks": null, "mean_p95_ms": NaN, "max_total_ms": 0.0, "total_missed_50ms": 0, "mean_p50_ms": NaN, "mean_eng_ms": NaN, "mean_pred_ms": NaN, "mean_plan_ms": NaN, "deadline_fallbacks": 0, "voi_skipped_budget": 0, "meets_hard_50ms": true}
+  MaleCNS_Mode2           : {"n": 0, "cf_goals": 0, "cf_goal_rate": 0.0, "contact_episodes": 0, "total_contacts": 0, "moving_contact_eps": 0, "static_contact_eps": 0, "mean_delay_after_clear_t": NaN, "mean_needless_stops": NaN, "mean_final_dist_m": NaN, "mean_ttg_ticks": null, "mean_p95_ms": NaN, "max_total_ms": 0.0, "total_missed_50ms": 0, "mean_p50_ms": NaN, "mean_eng_ms": NaN, "mean_pred_ms": NaN, "mean_plan_ms": NaN, "deadline_fallbacks": 0, "voi_skipped_budget": 0, "meets_hard_50ms": true}

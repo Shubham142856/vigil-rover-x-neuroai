@@ -1,0 +1,8 @@
+pybullet build time: Nov 21 2026 21:40:03
+Traceback (most recent call last):
+  File "D:\rover\VIGIL_NEURO_FINAL\e4_crossing_observability_studio.py", line 756, in <module>
+    main()
+  File "D:\rover\VIGIL_NEURO_FINAL\e4_crossing_observability_studio.py", line 717, in main
+    "stops": f"hit_delta={v['mean_occ_hit_delta']}",
+                          ~^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'mean_occ_hit_delta'

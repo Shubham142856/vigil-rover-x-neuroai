@@ -1,0 +1,287 @@
+{
+  "created_at": "2026-12-05T01:50:00",
+  "status": "FROZEN_PRE_TRAINING_GATE",
+  "gate_passed": true,
+  "generator_script": "VIGIL_NEURO_FINAL/e5_crossing_benchmark_builder.py",
+  "generator_sha256_prefix": "8c0cf65da1e9a379",
+  "sealed_seeds_untouched": true,
+  "seed_bands": {
+    "dev": "962000..963999",
+    "eval": "964000..965999",
+    "sealed_excluded": "871072..871095"
+  },
+  "protocol": {
+    "warmup_ticks": 16,
+    "decision_horizon": 140,
+    "extra_diag_horizon": 260,
+    "wait_ticks": 45,
+    "goal_tol_m": 0.1,
+    "min_actor_fov_frames": 6
+  },
+  "denominators": {
+    "dev": {
+      "total_tested": 172,
+      "raw_decisive": 62,
+      "observable_decisive": 58,
+      "obs_left": 31,
+      "obs_right": 27,
+      "by_family": {
+        "patrol_reversal_rail": {
+          "total_tested": 60,
+          "endpoint_identical": 60,
+          "raw_decisive": 21,
+          "observable_decisive": 17,
+          "obs_left": 8,
+          "obs_right": 9,
+          "obs_A_go": 0,
+          "obs_B_go": 17,
+          "cutoff_rejected": 0,
+          "unseen_rejected": 0,
+          "unpredictable_rev_rejected": 4,
+          "insufficient_signal_rejected": 0
+        },
+        "two_actor_scissors": {
+          "total_tested": 64,
+          "endpoint_identical": 64,
+          "raw_decisive": 16,
+          "observable_decisive": 16,
+          "obs_left": 13,
+          "obs_right": 3,
+          "obs_A_go": 16,
+          "obs_B_go": 0,
+          "cutoff_rejected": 0,
+          "unseen_rejected": 0,
+          "unpredictable_rev_rejected": 0,
+          "insufficient_signal_rejected": 0
+        },
+        "pedestrian_cart_corridor": {
+          "total_tested": 48,
+          "endpoint_identical": 48,
+          "raw_decisive": 25,
+          "observable_decisive": 25,
+          "obs_left": 10,
+          "obs_right": 15,
+          "obs_A_go": 25,
+          "obs_B_go": 0,
+          "cutoff_rejected": 0,
+          "unseen_rejected": 0,
+          "unpredictable_rev_rejected": 0,
+          "insufficient_signal_rejected": 0
+        }
+      },
+      "branch_outcomes": {
+        "collided": 343,
+        "none": 312,
+        "timed_out": 33
+      },
+      "timeout_extra_time_diagnoses": {
+        "missed_opening": 25,
+        "pure_episode_cutoff": 6,
+        "stalled_blocked": 2
+      }
+    },
+    "eval": {
+      "total_tested": 128,
+      "raw_decisive": 39,
+      "observable_decisive": 34,
+      "obs_left": 22,
+      "obs_right": 12,
+      "by_family": {
+        "patrol_reversal_rail": {
+          "total_tested": 44,
+          "endpoint_identical": 44,
+          "raw_decisive": 14,
+          "observable_decisive": 9,
+          "obs_left": 6,
+          "obs_right": 3,
+          "obs_A_go": 0,
+          "obs_B_go": 9,
+          "cutoff_rejected": 0,
+          "unseen_rejected": 0,
+          "unpredictable_rev_rejected": 5,
+          "insufficient_signal_rejected": 0
+        },
+        "two_actor_scissors": {
+          "total_tested": 48,
+          "endpoint_identical": 48,
+          "raw_decisive": 7,
+          "observable_decisive": 7,
+          "obs_left": 4,
+          "obs_right": 3,
+          "obs_A_go": 7,
+          "obs_B_go": 0,
+          "cutoff_rejected": 0,
+          "unseen_rejected": 0,
+          "unpredictable_rev_rejected": 0,
+          "insufficient_signal_rejected": 0
+        },
+        "pedestrian_cart_corridor": {
+          "total_tested": 36,
+          "endpoint_identical": 36,
+          "raw_decisive": 18,
+          "observable_decisive": 18,
+          "obs_left": 12,
+          "obs_right": 6,
+          "obs_A_go": 18,
+          "obs_B_go": 0,
+          "cutoff_rejected": 0,
+          "unseen_rejected": 0,
+          "unpredictable_rev_rejected": 0,
+          "insufficient_signal_rejected": 0
+        }
+      },
+      "branch_outcomes": {
+        "collided": 265,
+        "none": 231,
+        "timed_out": 16
+      },
+      "timeout_extra_time_diagnoses": {
+        "missed_opening": 12,
+        "pure_episode_cutoff": 4
+      }
+    },
+    "uncertainty_probes": {
+      "total_tested": 8,
+      "raw_decisive": 0,
+      "observable_decisive": 0,
+      "obs_left": 0,
+      "obs_right": 0,
+      "by_family": {
+        "two_actor_scissors": {
+          "total_tested": 4,
+          "endpoint_identical": 4,
+          "raw_decisive": 0,
+          "observable_decisive": 0,
+          "obs_left": 0,
+          "obs_right": 0,
+          "obs_A_go": 0,
+          "obs_B_go": 0,
+          "cutoff_rejected": 0,
+          "unseen_rejected": 0,
+          "unpredictable_rev_rejected": 0,
+          "insufficient_signal_rejected": 0
+        },
+        "patrol_reversal_rail": {
+          "total_tested": 4,
+          "endpoint_identical": 4,
+          "raw_decisive": 0,
+          "observable_decisive": 0,
+          "obs_left": 0,
+          "obs_right": 0,
+          "obs_A_go": 0,
+          "obs_B_go": 0,
+          "cutoff_rejected": 0,
+          "unseen_rejected": 0,
+          "unpredictable_rev_rejected": 0,
+          "insufficient_signal_rejected": 0
+        }
+      },
+      "branch_outcomes": {
+        "collided": 13,
+        "none": 15,
+        "timed_out": 4
+      },
+      "timeout_extra_time_diagnoses": {
+        "missed_opening": 3,
+        "pure_episode_cutoff": 1
+      }
+    }
+  },
+  "balanced_counts": {
+    "dev_manifest_pairs": 30,
+    "dev_manifest_histories": 60,
+    "eval_manifest_pairs": 22,
+    "eval_manifest_histories": 44
+  },
+  "unfiltered_summary": {
+    "n_histories": 48,
+    "always_go_goals": 25,
+    "always_wait_goals": 16,
+    "oracle_either_goals": 33,
+    "opposite_required_histories": 25
+  },
+  "replays": [
+    {
+      "tag": "rep_patrol_reversal_rail",
+      "family": "patrol_reversal_rail",
+      "mirror_dir": "left",
+      "observable_decisive": true,
+      "flags": [],
+      "per_frame_l1_A_vs_B": [
+        51.9521,
+        46.3357,
+        39.4623,
+        32.2926,
+        26.3041,
+        21.6482,
+        15.7029,
+        7.9103,
+        0.0
+      ],
+      "replay_json": "runs/e5-crossing-benchmark-20261205-014942/replays/rep_patrol_reversal_rail/replay.json",
+      "strip_png": "runs/e5-crossing-benchmark-20261205-014942/replays/rep_patrol_reversal_rail/synchronized_strip.png"
+    },
+    {
+      "tag": "rep_two_actor_scissors",
+      "family": "two_actor_scissors",
+      "mirror_dir": "left",
+      "observable_decisive": true,
+      "flags": [],
+      "per_frame_l1_A_vs_B": [
+        32.9542,
+        32.8802,
+        31.9312,
+        27.1066,
+        22.2871,
+        17.3055,
+        11.4887,
+        6.2571,
+        0.0
+      ],
+      "replay_json": "runs/e5-crossing-benchmark-20261205-014942/replays/rep_two_actor_scissors/replay.json",
+      "strip_png": "runs/e5-crossing-benchmark-20261205-014942/replays/rep_two_actor_scissors/synchronized_strip.png"
+    },
+    {
+      "tag": "rep_pedestrian_cart_corridor",
+      "family": "pedestrian_cart_corridor",
+      "mirror_dir": "left",
+      "observable_decisive": true,
+      "flags": [],
+      "per_frame_l1_A_vs_B": [
+        19.1698,
+        17.6205,
+        15.483,
+        12.0498,
+        9.3286,
+        7.6158,
+        5.5255,
+        2.9483,
+        0.0
+      ],
+      "replay_json": "runs/e5-crossing-benchmark-20261205-014942/replays/rep_pedestrian_cart_corridor/replay.json",
+      "strip_png": "runs/e5-crossing-benchmark-20261205-014942/replays/rep_pedestrian_cart_corridor/synchronized_strip.png"
+    },
+    {
+      "tag": "rep_flagged_uncertainty",
+      "family": "two_actor_scissors",
+      "mirror_dir": "left",
+      "observable_decisive": false,
+      "flags": [
+        "unseen_actor_1"
+      ],
+      "per_frame_l1_A_vs_B": [
+        74.1374,
+        72.2735,
+        62.5309,
+        48.5953,
+        34.2922,
+        25.3869,
+        17.2194,
+        7.9801,
+        0.0
+      ],
+      "replay_json": "runs/e5-crossing-benchmark-20261205-014942/replays/rep_flagged_uncertainty/replay.json",
+      "strip_png": "runs/e5-crossing-benchmark-20261205-014942/replays/rep_flagged_uncertainty/synchronized_strip.png"
+    }
+  ]
+}

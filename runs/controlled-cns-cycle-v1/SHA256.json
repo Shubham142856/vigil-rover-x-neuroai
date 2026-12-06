@@ -1,0 +1,21 @@
+{
+  "runs/controlled-cns-cycle-v1/ckpts/Bio_Dir_Ablated_MLP/mlp_weights.npz": "a247ef48e8c442ed725e18256b90949aa8585c4bff265d34a711d5a0b3536cc8",
+  "runs/controlled-cns-cycle-v1/ckpts/Bio_Dir_Ablated_MLP/summary.json": "8a97733433763bf348a7e6ce997281128558a58b70b322a7993d47697f3ac250",
+  "runs/controlled-cns-cycle-v1/ckpts/Bio_Full_MLP/mlp_weights.npz": "7dfd2a9619672e822c9e5c3179a46375a6b537598bb39258a03f858b73c297dd",
+  "runs/controlled-cns-cycle-v1/ckpts/Bio_Full_MLP/summary.json": "890ca1379afb8d101bff32006b98a549e487f9529ff4384fa4d78818fac3c11e",
+  "runs/controlled-cns-cycle-v1/ckpts/Conventional_MLP/mlp_weights.npz": "53a77f3f6ea781cf0152ffb08caf0ea3b7003d2ef9c35a19e236ec367da33139",
+  "runs/controlled-cns-cycle-v1/ckpts/Conventional_MLP/summary.json": "bd914cfa27203e00a33be9b6787d6d60bbd0e6e34cd197672318edf0d4be62c9",
+  "runs/controlled-cns-cycle-v1/ckpts/MaleCNS_Mode2/malecns_gains.npz": "4fc4b64f29367bd661dc1de6e6fa1ef71dc53360f061dbf8005ea39e3adc2ba6",
+  "runs/controlled-cns-cycle-v1/ckpts/MaleCNS_Mode2/summary.json": "467bc236e18f1a49f20089131d653508b623cb16536abf8ecf977345be753223",
+  "runs/controlled-cns-cycle-v1/ckpts/MaleCNS_Mode3/malecns_gains.npz": "6b9ec5b913e8ce46f0162cd6198b7aad994cceb0a09d3a792c8eb66653d939a9",
+  "runs/controlled-cns-cycle-v1/ckpts/MaleCNS_Mode3/summary.json": "6fce03a8cfd021c601baa0acb4878809f6b8d02caa77a4f17b49c7e7777336f6",
+  "runs/controlled-cns-cycle-v1/ckpts/MaleCNS_Rewired/malecns_gains.npz": "4439d39e141176933c3587c7e4bf0f1b92cebc0fcca0405cd520a346e29a18f9",
+  "runs/controlled-cns-cycle-v1/ckpts/MaleCNS_Rewired/summary.json": "06527df4d1ccc4e2ea48adb4818b5f3dede3a55d512304ace1b702f52aa9cc74",
+  "runs/controlled-cns-cycle-v1/ckpts/MaleCNS_UntrainedGains/malecns_gains.npz": "3482ab29b363da8cfdd82a43b0c3e78e1bbdfa8bdf9cadbca8c453f1648c746e",
+  "runs/controlled-cns-cycle-v1/ckpts/MaleCNS_UntrainedGains/summary.json": "d846650a0c78945893ab36e6cc3d4316d9df67b7987c81f82bac335fbdcab804",
+  "runs/controlled-cns-cycle-v1/command.txt": "299a6fcd88f5cdc691421a598b8ea1eff23c474c19afbf1a9a526f4dda7e80f8",
+  "runs/controlled-cns-cycle-v1/per_episode_dev.json": "5879056dac92020383ab0d6cf7aab166d7410705a4bb4003b3a3fae7a339e2cc",
+  "runs/controlled-cns-cycle-v1/per_episode_test.json": "2d7ed1dd7132cce272a91af0d3c05c16f3a08f0a008a910a7e15cbd0f049a4a9",
+  "runs/controlled-cns-cycle-v1/summary.json": "aff0a1376599969977bc35acf8f25104a1daa66f0e7345f23e206e89870de47b",
+  "runs/controlled-cns-cycle-v1/summary.txt": "3b799eff0c03c414d820413771bac94d3f9f28da59436221f9d392096cb36b8a"
+}

@@ -1,0 +1,8 @@
+D:\rover\.venv-malecns\Lib\site-packages\cupy\_environment.py:286: UserWarning: CUDA path could not be detected. Set CUDA_PATH environment variable if CuPy fails to load.
+  warnings.warn(
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "D:\rover\VIGIL_NEURO_FINAL\malecns_batch_learn.py", line 596, in load_cached_connectome_subgraph
+    npz_path = cache_dir / f"{subgraph_name}.npz"
+               ~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~
+TypeError: unsupported operand type(s) for /: 'str' and 'str'

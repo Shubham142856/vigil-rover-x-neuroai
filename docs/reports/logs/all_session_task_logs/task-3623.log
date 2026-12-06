@@ -1,0 +1,10 @@
+D:\rover\.venv-malecns\Lib\site-packages\cupy\_environment.py:286: UserWarning: CUDA path could not be detected. Set CUDA_PATH environment variable if CuPy fails to load.
+  warnings.warn(
+{"epoch": 1, "batches": 4, "train_loss": 1.38776, "val_loss": 1.16877, "val_risk_ap": 0.1926, "val_prog_pearson": -0.1542, "val_util_pearson": 0.1172, "theta_grad_norm": 0.000649, "epoch_s": 12.255}
+{"epoch": 2, "batches": 4, "train_loss": 1.36753, "val_loss": 1.11086, "val_risk_ap": 0.2121, "val_prog_pearson": -0.1558, "val_util_pearson": 0.1092, "theta_grad_norm": 0.001194, "epoch_s": 0.518}
+{"epoch": 3, "batches": 4, "train_loss": 1.32105, "val_loss": 1.04852, "val_risk_ap": 0.2488, "val_prog_pearson": -0.1574, "val_util_pearson": 0.1079, "theta_grad_norm": 0.002203, "epoch_s": 0.496}
+{
+  "run_dir": "D:\\rover\\runs\\malecns-batch-20261203-215953-463240",
+  "best_val_loss": 1.04852,
+  "elapsed_s": 13.604
+}

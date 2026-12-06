@@ -1,0 +1,18 @@
+Using CPython 3.11.18 interpreter at: .tools\rover-env\python.exe
+Creating virtual environment at: .venv-malecns
+Activate with: .venv-malecns\Scripts\activate
+Using Python 3.11.18 environment at: .venv-malecns
+Resolved 10 packages in 4.16s
+Downloading setuptools (1.2MiB)
+Downloading torch (2.4GiB)
+Downloading networkx (2.0MiB)
+Downloading sympy (6.0MiB)
+ Downloaded setuptools
+ Downloaded networkx
+ Downloaded sympy
+  × Failed to download `torch==2.14.1+cu126`
+  ├─▶ Request failed after 4 retries in 85.4s
+  ├─▶ Failed to fetch:
+  │   `https://download-r2.pytorch.org/whl/cu126/torch-2.14.1%2Bcu126-cp311-cp311-win_amd64.whl`
+  ╰─▶ HTTP status server error (502 Bad Gateway) for url
+      (https://download-r2.pytorch.org/whl/cu126/torch-2.14.1%2Bcu126-cp311-cp311-win_amd64.whl)

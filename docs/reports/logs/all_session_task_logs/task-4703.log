@@ -1,0 +1,23 @@
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+two_acto p=  0 raw=False | Ago=0(timed_out:none@140) Awt=1(none:none@138) | Bgo=1(none:none@89) Bwt=1(none:none@113) | vis=6 rails=[0, 0]
+two_acto p=  1 raw=False | Ago=0(collided:actor_1@42) Awt=0(timed_out:none@140) | Bgo=1(none:none@84) Bwt=1(none:none@111) | vis=5 rails=[0, 0]
+two_acto p=  2 raw=False | Ago=0(collided:actor_1@45) Awt=0(timed_out:none@140) | Bgo=0(timed_out:none@140) Bwt=1(none:none@125) | vis=4 rails=[0, 0]
+two_acto p=  3 raw=False | Ago=0(collided:actor_1@51) Awt=0(timed_out:none@140) | Bgo=0(timed_out:none@140) Bwt=1(none:none@123) | vis=3 rails=[0, 0]
+two_acto p=  4 raw=False | Ago=0(collided:actor_1@53) Awt=0(timed_out:none@140) | Bgo=1(none:none@93) Bwt=1(none:none@118) | vis=2 rails=[0, 0]
+two_acto p=  5 raw=False | Ago=1(none:none@56) Awt=0(timed_out:none@140) | Bgo=0(collided:actor_0@13) Bwt=0(timed_out:none@140) | vis=1 rails=[0, 0]
+two_acto p=  6 raw=False | Ago=0(collided:actor_1@69) Awt=0(timed_out:none@140) | Bgo=0(collided:actor_0@15) Bwt=1(none:none@112) | vis=0 rails=[0, 0]
+two_acto p=  7 raw=True | Ago=1(none:none@57) Awt=0(timed_out:none@140) | Bgo=0(collided:actor_0@17) Bwt=1(none:none@112) | vis=0 rails=[0, 0]
+patrol_r p=100 raw=True | Ago=0(collided:actor_0@57) Awt=1(none:none@135) | Bgo=1(none:none@102) Bwt=0(collided:actor_0@86) | vis=9 rails=[0, 2]
+patrol_r p=101 raw=False | Ago=0(collided:actor_0@52) Awt=0(timed_out:none@140) | Bgo=1(none:none@95) Bwt=0(collided:actor_0@85) | vis=9 rails=[0, 3]
+patrol_r p=102 raw=False | Ago=0(collided:actor_0@51) Awt=0(collided:actor_0@132) | Bgo=1(none:none@86) Bwt=0(collided:actor_0@87) | vis=9 rails=[0, 4]
+patrol_r p=103 raw=False | Ago=1(none:none@52) Awt=1(none:none@131) | Bgo=0(collided:actor_0@83) Bwt=0(collided:actor_0@85) | vis=8 rails=[0, 4]
+patrol_r p=104 raw=False | Ago=0(collided:actor_0@48) Awt=1(none:none@137) | Bgo=1(none:none@85) Bwt=1(none:none@98) | vis=8 rails=[0, 5]
+patrol_r p=105 raw=False | Ago=1(none:none@52) Awt=1(none:none@139) | Bgo=1(none:none@86) Bwt=1(none:none@97) | vis=7 rails=[0, 5]
+patrol_r p=106 raw=False | Ago=0(collided:actor_0@50) Awt=0(timed_out:none@140) | Bgo=0(collided:actor_0@88) Bwt=0(collided:actor_0@94) | vis=6 rails=[0, 6]
+patrol_r p=107 raw=False | Ago=0(collided:actor_0@48) Awt=0(collided:actor_0@126) | Bgo=0(collided:actor_0@92) Bwt=1(none:none@105) | vis=6 rails=[0, 7]

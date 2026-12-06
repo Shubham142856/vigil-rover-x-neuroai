@@ -1,0 +1,11 @@
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+=== patrol_reversal_rail === tot=24 raw_dec=1 non_cutoff=1 vis_ok=1
+   EX: (20, 'right', 'B', ['unpredictable_future_reversal'], 7) {'x0': 0.4882, 'speed': 0.2596, 'span': 0.5182, 'end_off': 0.2814, 'goal_x': 0.96, 'app_0': 'gray', 'visible_rails': False}
+=== two_actor_scissors === tot=24 raw_dec=0 non_cutoff=0 vis_ok=0
+=== pedestrian_cart_corridor === tot=24 raw_dec=0 non_cutoff=0 vis_ok=0

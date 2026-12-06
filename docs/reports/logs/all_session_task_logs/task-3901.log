@@ -1,0 +1,4 @@
+pybullet build time: Nov 21 2026 21:40:03
+va_static_ctrl_detour_1__mL n= 40 y_mean= 0.05 bio_st|y0: 0.206 bio_st|y1: 0.811 conv_st|y0: 0.03 conv_st|y1: 0.204
+va_funnel_cross__approach_conflict__gray__mL n= 44 y_mean= 0.0 bio_st|y0: 0.55 bio_st|y1: None conv_st|y0: 0.29 conv_st|y1: None
+va_alcove_ped__approach_conflict__slate_blue__mL n= 42 y_mean= 0.095 bio_st|y0: 0.265 bio_st|y1: 0.952 conv_st|y0: 0.158 conv_st|y1: 0.0

@@ -1,0 +1,1086 @@
+{
+  "intact": {
+    "device": "cuda",
+    "first_loss": 1.0611821562051773,
+    "last_loss": 0.23953665234148502,
+    "choices": [
+      {
+        "pair": 24,
+        "direction": -1,
+        "wait": 0,
+        "goal": false,
+        "ticks": 140,
+        "predicted": [
+          -0.4034571945667267,
+          -0.5044689774513245
+        ]
+      },
+      {
+        "pair": 24,
+        "direction": 1,
+        "wait": 0,
+        "goal": false,
+        "ticks": 140,
+        "predicted": [
+          -0.38325145840644836,
+          -0.49374544620513916
+        ]
+      },
+      {
+        "pair": 25,
+        "direction": -1,
+        "wait": 0,
+        "goal": false,
+        "ticks": 140,
+        "predicted": [
+          -0.3808795213699341,
+          -0.4929641783237457
+        ]
+      },
+      {
+        "pair": 25,
+        "direction": 1,
+        "wait": 0,
+        "goal": true,
+        "ticks": 79,
+        "predicted": [
+          -0.41149383783340454,
+          -0.5093651413917542
+        ]
+      },
+      {
+        "pair": 26,
+        "direction": -1,
+        "wait": 0,
+        "goal": true,
+        "ticks": 72,
+        "predicted": [
+          -0.3953118920326233,
+          -0.49967679381370544
+        ]
+      },
+      {
+        "pair": 26,
+        "direction": 1,
+        "wait": 0,
+        "goal": false,
+        "ticks": 140,
+        "predicted": [
+          -0.3831569254398346,
+          -0.49370792508125305
+        ]
+      },
+      {
+        "pair": 27,
+        "direction": -1,
+        "wait": 0,
+        "goal": false,
+        "ticks": 140,
+        "predicted": [
+          -0.38723546266555786,
+          -0.4958265423774719
+        ]
+      },
+      {
+        "pair": 27,
+        "direction": 1,
+        "wait": 0,
+        "goal": false,
+        "ticks": 140,
+        "predicted": [
+          -0.416511595249176,
+          -0.5123310089111328
+        ]
+      },
+      {
+        "pair": 28,
+        "direction": -1,
+        "wait": 0,
+        "goal": true,
+        "ticks": 85,
+        "predicted": [
+          -0.4026423394680023,
+          -0.5039467811584473
+        ]
+      },
+      {
+        "pair": 28,
+        "direction": 1,
+        "wait": 0,
+        "goal": true,
+        "ticks": 63,
+        "predicted": [
+          -0.3864299952983856,
+          -0.49497106671333313
+        ]
+      },
+      {
+        "pair": 29,
+        "direction": -1,
+        "wait": 0,
+        "goal": true,
+        "ticks": 46,
+        "predicted": [
+          -0.38588982820510864,
+          -0.49518057703971863
+        ]
+      },
+      {
+        "pair": 29,
+        "direction": 1,
+        "wait": 0,
+        "goal": true,
+        "ticks": 78,
+        "predicted": [
+          -0.41642269492149353,
+          -0.5122725367546082
+        ]
+      },
+      {
+        "pair": 30,
+        "direction": -1,
+        "wait": 0,
+        "goal": false,
+        "ticks": 140,
+        "predicted": [
+          -0.4097616970539093,
+          -0.508193850517273
+        ]
+      },
+      {
+        "pair": 30,
+        "direction": 1,
+        "wait": 0,
+        "goal": false,
+        "ticks": 140,
+        "predicted": [
+          -0.3818757236003876,
+          -0.4931814968585968
+        ]
+      },
+      {
+        "pair": 31,
+        "direction": -1,
+        "wait": 0,
+        "goal": true,
+        "ticks": 46,
+        "predicted": [
+          -0.38512688875198364,
+          -0.49481335282325745
+        ]
+      },
+      {
+        "pair": 31,
+        "direction": 1,
+        "wait": 0,
+        "goal": false,
+        "ticks": 140,
+        "predicted": [
+          -0.41275641322135925,
+          -0.5100968480110168
+        ]
+      },
+      {
+        "pair": 32,
+        "direction": -1,
+        "wait": 0,
+        "goal": false,
+        "ticks": 140,
+        "predicted": [
+          -0.4024868309497833,
+          -0.5038633942604065
+        ]
+      },
+      {
+        "pair": 32,
+        "direction": 1,
+        "wait": 0,
+        "goal": false,
+        "ticks": 140,
+        "predicted": [
+          -0.3840560019016266,
+          -0.4940745532512665
+        ]
+      },
+      {
+        "pair": 33,
+        "direction": -1,
+        "wait": 0,
+        "goal": false,
+        "ticks": 140,
+        "predicted": [
+          -0.3861842751502991,
+          -0.49532023072242737
+        ]
+      },
+      {
+        "pair": 33,
+        "direction": 1,
+        "wait": 0,
+        "goal": false,
+        "ticks": 15,
+        "predicted": [
+          -0.4164280593395233,
+          -0.5122835636138916
+        ]
+      },
+      {
+        "pair": 34,
+        "direction": -1,
+        "wait": 0,
+        "goal": false,
+        "ticks": 140,
+        "predicted": [
+          -0.3942066431045532,
+          -0.49903011322021484
+        ]
+      },
+      {
+        "pair": 34,
+        "direction": 1,
+        "wait": 0,
+        "goal": false,
+        "ticks": 140,
+        "predicted": [
+          -0.38180774450302124,
+          -0.4931334853172302
+        ]
+      },
+      {
+        "pair": 35,
+        "direction": -1,
+        "wait": 0,
+        "goal": false,
+        "ticks": 140,
+        "predicted": [
+          -0.3852577805519104,
+          -0.49486619234085083
+        ]
+      },
+      {
+        "pair": 35,
+        "direction": 1,
+        "wait": 0,
+        "goal": false,
+        "ticks": 140,
+        "predicted": [
+          -0.4048076570034027,
+          -0.5054722428321838
+        ]
+      }
+    ]
+  },
+  "ablated": {
+    "device": "cuda",
+    "first_loss": 1.0635729134082794,
+    "last_loss": 0.23925256729125977,
+    "choices": [
+      {
+        "pair": 24,
+        "direction": -1,
+        "wait": 0,
+        "goal": false,
+        "ticks": 140,
+        "predicted": [
+          -0.39146363735198975,
+          -0.49539849162101746
+        ]
+      },
+      {
+        "pair": 24,
+        "direction": 1,
+        "wait": 0,
+        "goal": false,
+        "ticks": 140,
+        "predicted": [
+          -0.39146363735198975,
+          -0.49539849162101746
+        ]
+      },
+      {
+        "pair": 25,
+        "direction": -1,
+        "wait": 0,
+        "goal": false,
+        "ticks": 140,
+        "predicted": [
+          -0.39146363735198975,
+          -0.49539849162101746
+        ]
+      },
+      {
+        "pair": 25,
+        "direction": 1,
+        "wait": 0,
+        "goal": true,
+        "ticks": 79,
+        "predicted": [
+          -0.39146363735198975,
+          -0.49539849162101746
+        ]
+      },
+      {
+        "pair": 26,
+        "direction": -1,
+        "wait": 0,
+        "goal": true,
+        "ticks": 72,
+        "predicted": [
+          -0.39146363735198975,
+          -0.49539849162101746
+        ]
+      },
+      {
+        "pair": 26,
+        "direction": 1,
+        "wait": 0,
+        "goal": false,
+        "ticks": 140,
+        "predicted": [
+          -0.39146363735198975,
+          -0.49539849162101746
+        ]
+      },
+      {
+        "pair": 27,
+        "direction": -1,
+        "wait": 0,
+        "goal": false,
+        "ticks": 140,
+        "predicted": [
+          -0.39146363735198975,
+          -0.49539849162101746
+        ]
+      },
+      {
+        "pair": 27,
+        "direction": 1,
+        "wait": 0,
+        "goal": false,
+        "ticks": 140,
+        "predicted": [
+          -0.39146363735198975,
+          -0.49539849162101746
+        ]
+      },
+      {
+        "pair": 28,
+        "direction": -1,
+        "wait": 0,
+        "goal": true,
+        "ticks": 85,
+        "predicted": [
+          -0.39146363735198975,
+          -0.49539849162101746
+        ]
+      },
+      {
+        "pair": 28,
+        "direction": 1,
+        "wait": 0,
+        "goal": true,
+        "ticks": 63,
+        "predicted": [
+          -0.39146363735198975,
+          -0.49539849162101746
+        ]
+      },
+      {
+        "pair": 29,
+        "direction": -1,
+        "wait": 0,
+        "goal": true,
+        "ticks": 46,
+        "predicted": [
+          -0.39146363735198975,
+          -0.49539849162101746
+        ]
+      },
+      {
+        "pair": 29,
+        "direction": 1,
+        "wait": 0,
+        "goal": true,
+        "ticks": 78,
+        "predicted": [
+          -0.39146363735198975,
+          -0.49539849162101746
+        ]
+      },
+      {
+        "pair": 30,
+        "direction": -1,
+        "wait": 0,
+        "goal": false,
+        "ticks": 140,
+        "predicted": [
+          -0.39146363735198975,
+          -0.49539849162101746
+        ]
+      },
+      {
+        "pair": 30,
+        "direction": 1,
+        "wait": 0,
+        "goal": false,
+        "ticks": 140,
+        "predicted": [
+          -0.39146363735198975,
+          -0.49539849162101746
+        ]
+      },
+      {
+        "pair": 31,
+        "direction": -1,
+        "wait": 0,
+        "goal": true,
+        "ticks": 46,
+        "predicted": [
+          -0.39146363735198975,
+          -0.49539849162101746
+        ]
+      },
+      {
+        "pair": 31,
+        "direction": 1,
+        "wait": 0,
+        "goal": false,
+        "ticks": 140,
+        "predicted": [
+          -0.39146363735198975,
+          -0.49539849162101746
+        ]
+      },
+      {
+        "pair": 32,
+        "direction": -1,
+        "wait": 0,
+        "goal": false,
+        "ticks": 140,
+        "predicted": [
+          -0.39146363735198975,
+          -0.49539849162101746
+        ]
+      },
+      {
+        "pair": 32,
+        "direction": 1,
+        "wait": 0,
+        "goal": false,
+        "ticks": 140,
+        "predicted": [
+          -0.39146363735198975,
+          -0.49539849162101746
+        ]
+      },
+      {
+        "pair": 33,
+        "direction": -1,
+        "wait": 0,
+        "goal": false,
+        "ticks": 140,
+        "predicted": [
+          -0.39146363735198975,
+          -0.49539849162101746
+        ]
+      },
+      {
+        "pair": 33,
+        "direction": 1,
+        "wait": 0,
+        "goal": false,
+        "ticks": 15,
+        "predicted": [
+          -0.39146363735198975,
+          -0.49539849162101746
+        ]
+      },
+      {
+        "pair": 34,
+        "direction": -1,
+        "wait": 0,
+        "goal": false,
+        "ticks": 140,
+        "predicted": [
+          -0.39146363735198975,
+          -0.49539849162101746
+        ]
+      },
+      {
+        "pair": 34,
+        "direction": 1,
+        "wait": 0,
+        "goal": false,
+        "ticks": 140,
+        "predicted": [
+          -0.39146363735198975,
+          -0.49539849162101746
+        ]
+      },
+      {
+        "pair": 35,
+        "direction": -1,
+        "wait": 0,
+        "goal": false,
+        "ticks": 140,
+        "predicted": [
+          -0.39146363735198975,
+          -0.49539849162101746
+        ]
+      },
+      {
+        "pair": 35,
+        "direction": 1,
+        "wait": 0,
+        "goal": false,
+        "ticks": 140,
+        "predicted": [
+          -0.39146363735198975,
+          -0.49539849162101746
+        ]
+      }
+    ]
+  },
+  "rewired": {
+    "device": "cuda",
+    "first_loss": 1.0677283257246017,
+    "last_loss": 0.24213213194161654,
+    "choices": [
+      {
+        "pair": 24,
+        "direction": -1,
+        "wait": 0,
+        "goal": false,
+        "ticks": 140,
+        "predicted": [
+          -0.4334038496017456,
+          -0.5353373885154724
+        ]
+      },
+      {
+        "pair": 24,
+        "direction": 1,
+        "wait": 0,
+        "goal": false,
+        "ticks": 140,
+        "predicted": [
+          -0.35266441106796265,
+          -0.46539071202278137
+        ]
+      },
+      {
+        "pair": 25,
+        "direction": -1,
+        "wait": 0,
+        "goal": false,
+        "ticks": 140,
+        "predicted": [
+          -0.35764384269714355,
+          -0.4727917015552521
+        ]
+      },
+      {
+        "pair": 25,
+        "direction": 1,
+        "wait": 0,
+        "goal": true,
+        "ticks": 79,
+        "predicted": [
+          -0.4389649033546448,
+          -0.5321202278137207
+        ]
+      },
+      {
+        "pair": 26,
+        "direction": -1,
+        "wait": 0,
+        "goal": true,
+        "ticks": 72,
+        "predicted": [
+          -0.4010408818721771,
+          -0.5075909495353699
+        ]
+      },
+      {
+        "pair": 26,
+        "direction": 1,
+        "wait": 0,
+        "goal": false,
+        "ticks": 140,
+        "predicted": [
+          -0.34562957286834717,
+          -0.45883896946907043
+        ]
+      },
+      {
+        "pair": 27,
+        "direction": -1,
+        "wait": 0,
+        "goal": false,
+        "ticks": 140,
+        "predicted": [
+          -0.3771643340587616,
+          -0.48780468106269836
+        ]
+      },
+      {
+        "pair": 27,
+        "direction": 1,
+        "wait": 0,
+        "goal": false,
+        "ticks": 140,
+        "predicted": [
+          -0.4721043109893799,
+          -0.5518539547920227
+        ]
+      },
+      {
+        "pair": 28,
+        "direction": -1,
+        "wait": 0,
+        "goal": true,
+        "ticks": 85,
+        "predicted": [
+          -0.4080335795879364,
+          -0.5094223022460938
+        ]
+      },
+      {
+        "pair": 28,
+        "direction": 1,
+        "wait": 0,
+        "goal": true,
+        "ticks": 63,
+        "predicted": [
+          -0.34559887647628784,
+          -0.45876413583755493
+        ]
+      },
+      {
+        "pair": 29,
+        "direction": -1,
+        "wait": 0,
+        "goal": true,
+        "ticks": 46,
+        "predicted": [
+          -0.3738399147987366,
+          -0.4854290783405304
+        ]
+      },
+      {
+        "pair": 29,
+        "direction": 1,
+        "wait": 0,
+        "goal": true,
+        "ticks": 78,
+        "predicted": [
+          -0.4700838625431061,
+          -0.5506193041801453
+        ]
+      },
+      {
+        "pair": 30,
+        "direction": -1,
+        "wait": 0,
+        "goal": false,
+        "ticks": 140,
+        "predicted": [
+          -0.44254830479621887,
+          -0.5367711782455444
+        ]
+      },
+      {
+        "pair": 30,
+        "direction": 1,
+        "wait": 0,
+        "goal": false,
+        "ticks": 140,
+        "predicted": [
+          -0.3394361436367035,
+          -0.454130619764328
+        ]
+      },
+      {
+        "pair": 31,
+        "direction": -1,
+        "wait": 0,
+        "goal": true,
+        "ticks": 46,
+        "predicted": [
+          -0.37306728959083557,
+          -0.4851890206336975
+        ]
+      },
+      {
+        "pair": 31,
+        "direction": 1,
+        "wait": 0,
+        "goal": false,
+        "ticks": 140,
+        "predicted": [
+          -0.44753551483154297,
+          -0.5382391810417175
+        ]
+      },
+      {
+        "pair": 32,
+        "direction": -1,
+        "wait": 0,
+        "goal": false,
+        "ticks": 140,
+        "predicted": [
+          -0.42532098293304443,
+          -0.5280371904373169
+        ]
+      },
+      {
+        "pair": 32,
+        "direction": 1,
+        "wait": 0,
+        "goal": false,
+        "ticks": 140,
+        "predicted": [
+          -0.34748852252960205,
+          -0.4601645767688751
+        ]
+      },
+      {
+        "pair": 33,
+        "direction": -1,
+        "wait": 0,
+        "goal": false,
+        "ticks": 140,
+        "predicted": [
+          -0.3737957179546356,
+          -0.4851706922054291
+        ]
+      },
+      {
+        "pair": 33,
+        "direction": 1,
+        "wait": 0,
+        "goal": false,
+        "ticks": 15,
+        "predicted": [
+          -0.4704451858997345,
+          -0.5507359504699707
+        ]
+      },
+      {
+        "pair": 34,
+        "direction": -1,
+        "wait": 0,
+        "goal": false,
+        "ticks": 140,
+        "predicted": [
+          -0.3859930634498596,
+          -0.4928269386291504
+        ]
+      },
+      {
+        "pair": 34,
+        "direction": 1,
+        "wait": 0,
+        "goal": false,
+        "ticks": 140,
+        "predicted": [
+          -0.339408814907074,
+          -0.4542916715145111
+        ]
+      },
+      {
+        "pair": 35,
+        "direction": -1,
+        "wait": 0,
+        "goal": false,
+        "ticks": 140,
+        "predicted": [
+          -0.3722122311592102,
+          -0.4843584895133972
+        ]
+      },
+      {
+        "pair": 35,
+        "direction": 1,
+        "wait": 0,
+        "goal": false,
+        "ticks": 140,
+        "predicted": [
+          -0.4161321818828583,
+          -0.5169365406036377
+        ]
+      }
+    ]
+  },
+  "conventional": {
+    "device": "cuda",
+    "first_loss": 0.9381356835365295,
+    "last_loss": 0.20035197213292122,
+    "choices": [
+      {
+        "pair": 24,
+        "direction": -1,
+        "wait": 0,
+        "goal": false,
+        "ticks": 140,
+        "predicted": [
+          -0.7377188801765442,
+          -0.9050455093383789
+        ]
+      },
+      {
+        "pair": 24,
+        "direction": 1,
+        "wait": 0,
+        "goal": false,
+        "ticks": 140,
+        "predicted": [
+          -0.19047856330871582,
+          -0.6321927905082703
+        ]
+      },
+      {
+        "pair": 25,
+        "direction": -1,
+        "wait": 0,
+        "goal": false,
+        "ticks": 140,
+        "predicted": [
+          -0.08699947595596313,
+          -0.6039462685585022
+        ]
+      },
+      {
+        "pair": 25,
+        "direction": 1,
+        "wait": 0,
+        "goal": true,
+        "ticks": 79,
+        "predicted": [
+          -0.2753315269947052,
+          -0.5826341509819031
+        ]
+      },
+      {
+        "pair": 26,
+        "direction": -1,
+        "wait": 0,
+        "goal": true,
+        "ticks": 72,
+        "predicted": [
+          -0.44223248958587646,
+          -0.4484383463859558
+        ]
+      },
+      {
+        "pair": 26,
+        "direction": 1,
+        "wait": 0,
+        "goal": false,
+        "ticks": 140,
+        "predicted": [
+          -0.13396978378295898,
+          -0.5057572722434998
+        ]
+      },
+      {
+        "pair": 27,
+        "direction": -1,
+        "wait": 0,
+        "goal": false,
+        "ticks": 140,
+        "predicted": [
+          -0.095030277967453,
+          -0.4405231475830078
+        ]
+      },
+      {
+        "pair": 27,
+        "direction": 1,
+        "wait": 0,
+        "goal": false,
+        "ticks": 140,
+        "predicted": [
+          -0.19572363793849945,
+          -0.6442521214485168
+        ]
+      },
+      {
+        "pair": 28,
+        "direction": -1,
+        "wait": 45,
+        "goal": true,
+        "ticks": 91,
+        "predicted": [
+          -0.5848323702812195,
+          -0.21997854113578796
+        ]
+      },
+      {
+        "pair": 28,
+        "direction": 1,
+        "wait": 0,
+        "goal": true,
+        "ticks": 63,
+        "predicted": [
+          -0.18706059455871582,
+          -0.29670414328575134
+        ]
+      },
+      {
+        "pair": 29,
+        "direction": -1,
+        "wait": 0,
+        "goal": true,
+        "ticks": 46,
+        "predicted": [
+          0.08837208151817322,
+          -0.4582018256187439
+        ]
+      },
+      {
+        "pair": 29,
+        "direction": 1,
+        "wait": 0,
+        "goal": true,
+        "ticks": 78,
+        "predicted": [
+          -0.38988929986953735,
+          -0.5760827660560608
+        ]
+      },
+      {
+        "pair": 30,
+        "direction": -1,
+        "wait": 45,
+        "goal": true,
+        "ticks": 92,
+        "predicted": [
+          -0.7621179223060608,
+          -0.14384110271930695
+        ]
+      },
+      {
+        "pair": 30,
+        "direction": 1,
+        "wait": 0,
+        "goal": false,
+        "ticks": 140,
+        "predicted": [
+          -0.1205906867980957,
+          -0.295328825712204
+        ]
+      },
+      {
+        "pair": 31,
+        "direction": -1,
+        "wait": 0,
+        "goal": true,
+        "ticks": 46,
+        "predicted": [
+          -0.14058083295822144,
+          -0.7561641335487366
+        ]
+      },
+      {
+        "pair": 31,
+        "direction": 1,
+        "wait": 0,
+        "goal": false,
+        "ticks": 140,
+        "predicted": [
+          -0.002462477423250675,
+          -0.6771745085716248
+        ]
+      },
+      {
+        "pair": 32,
+        "direction": -1,
+        "wait": 45,
+        "goal": true,
+        "ticks": 91,
+        "predicted": [
+          -0.7995131015777588,
+          -0.6699141263961792
+        ]
+      },
+      {
+        "pair": 32,
+        "direction": 1,
+        "wait": 0,
+        "goal": false,
+        "ticks": 140,
+        "predicted": [
+          -0.14117756485939026,
+          -0.624737560749054
+        ]
+      },
+      {
+        "pair": 33,
+        "direction": -1,
+        "wait": 0,
+        "goal": false,
+        "ticks": 140,
+        "predicted": [
+          0.28066688776016235,
+          -0.3918267488479614
+        ]
+      },
+      {
+        "pair": 33,
+        "direction": 1,
+        "wait": 0,
+        "goal": false,
+        "ticks": 15,
+        "predicted": [
+          -0.4935016632080078,
+          -0.543024480342865
+        ]
+      },
+      {
+        "pair": 34,
+        "direction": -1,
+        "wait": 45,
+        "goal": false,
+        "ticks": 140,
+        "predicted": [
+          -0.4351557493209839,
+          -0.2487024962902069
+        ]
+      },
+      {
+        "pair": 34,
+        "direction": 1,
+        "wait": 0,
+        "goal": false,
+        "ticks": 140,
+        "predicted": [
+          -0.12034425139427185,
+          -0.293251633644104
+        ]
+      },
+      {
+        "pair": 35,
+        "direction": -1,
+        "wait": 0,
+        "goal": false,
+        "ticks": 140,
+        "predicted": [
+          -0.10428982973098755,
+          -0.7603039741516113
+        ]
+      },
+      {
+        "pair": 35,
+        "direction": 1,
+        "wait": 0,
+        "goal": false,
+        "ticks": 140,
+        "predicted": [
+          0.03685826063156128,
+          -0.6761379241943359
+        ]
+      }
+    ]
+  }
+}

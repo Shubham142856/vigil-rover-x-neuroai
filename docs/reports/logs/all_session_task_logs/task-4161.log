@@ -1,0 +1,11 @@
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+TOTAL val diffs across 252 episodes: 3
+  ('Conventional_MLP', 'va_alcove_ped__approach_conflict__slate_blue__mR', (False, 1, 59), (False, 1, 62))
+  ('Conventional_MLP', 'va_alcove_ped__depart_flank__slate_blue__mL', (False, 1, 64), (False, 1, 63))
+  ('Bio_Dir_Ablated_MLP', 'va_alcove_ped__approach_conflict__slate_blue__mL', (False, 1, 61), (False, 1, 43))

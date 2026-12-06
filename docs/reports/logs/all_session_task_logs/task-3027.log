@@ -1,0 +1,28 @@
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+run_dir=runs/p01-camera-pitch-20261203-201803-069323
+funnel_veto_16: cleared=4/16, newly_unsafe=0, mean_occ_hit_delta=-12.56
+  veto va_funnel_cross__approach_conflict__gray__mL@40: occ_hits 65->65 safe False->False cleared=False
+  veto va_funnel_cross__approach_conflict__gray__mR@36: occ_hits 2->2 safe False->False cleared=False
+  veto va_funnel_cross__approach_conflict__high_vis_red__mL@48: occ_hits 200->133 safe False->False cleared=False
+  veto va_funnel_cross__approach_conflict__high_vis_red__mR@45: occ_hits 133->133 safe False->False cleared=False
+  veto va_funnel_cross__approach_mid__gray__mL@39: occ_hits 67->0 safe False->True cleared=True cell[36,50]=(2, 1)
+  veto va_funnel_cross__approach_mid__gray__mR@68: occ_hits 352->424 safe False->False cleared=False wall[36,52]=(2, 2)
+  veto va_funnel_cross__approach_mid__high_vis_red__mL@26: occ_hits 1->0 safe False->True cleared=True
+  veto va_funnel_cross__approach_mid__high_vis_red__mR@69: occ_hits 345->345 safe False->False cleared=False
+  veto va_funnel_cross__depart_clear__gray__mL@57: occ_hits 417->485 safe False->False cleared=False
+  veto va_funnel_cross__depart_clear__gray__mR@59: occ_hits 347->343 safe False->False cleared=False
+  veto va_funnel_cross__depart_clear__high_vis_red__mL@24: occ_hits 69->0 safe False->True cleared=True cell[31,48]=(2, 1)
+  veto va_funnel_cross__depart_clear__high_vis_red__mR@58: occ_hits 762->762 safe False->False cleared=False
+  veto va_funnel_cross__depart_flank__gray__mL@51: occ_hits 205->141 safe False->False cleared=False
+  veto va_funnel_cross__depart_flank__gray__mR@54: occ_hits 419->419 safe False->False cleared=False
+  veto va_funnel_cross__depart_flank__high_vis_red__mL@93: occ_hits 141->141 safe False->False cleared=False
+  veto va_funnel_cross__depart_flank__high_vis_red__mR@59: occ_hits 69->0 safe False->True cleared=True
+static_chicane_16 (80t): Baseline={'n': 16, 'cf_goals': 16, 'b1_clear': 16, 'b2_clear': 15, 'contacts': 0, 'stalls': 0} | P0_1={'n': 16, 'cf_goals': 16, 'b1_clear': 16, 'b2_clear': 15, 'contacts': 0, 'stalls': 0}
+Planner_Only val32: Baseline={'n': 36, 'cf_goals': 1, 'contact_episodes': 23, 'total_contacts': 39, 'moving_contact_eps': 22, 'static_contact_eps': 5, 'mean_delay_after_clear_t': 22.86, 'mean_needless_stops': 18.89, 'mean_final_dist_m': 0.661} | P0_1={'n': 36, 'cf_goals': 4, 'contact_episodes': 21, 'total_contacts': 29, 'moving_contact_eps': 20, 'static_contact_eps': 4, 'mean_delay_after_clear_t': 19.78, 'mean_needless_stops': 17.28, 'mean_final_dist_m': 0.651}
+Planner_Only controls12: Baseline={'n': 12, 'cf_goals': 9, 'contact_episodes': 0, 'total_contacts': 0, 'moving_contact_eps': 0, 'static_contact_eps': 0, 'mean_delay_after_clear_t': 0.0, 'mean_needless_stops': 0.0, 'mean_final_dist_m': 0.314} | P0_1={'n': 12, 'cf_goals': 9, 'contact_episodes': 0, 'total_contacts': 0, 'moving_contact_eps': 0, 'static_contact_eps': 0, 'mean_delay_after_clear_t': 0.0, 'mean_needless_stops': 0.0, 'mean_final_dist_m': 0.315}
+Full_T4T5_rep0 val32: Baseline={'n': 36, 'cf_goals': 3, 'contact_episodes': 16, 'total_contacts': 22, 'moving_contact_eps': 15, 'static_contact_eps': 2, 'mean_delay_after_clear_t': 16.64, 'mean_needless_stops': 13.06, 'mean_final_dist_m': 0.649} | P0_1={'n': 36, 'cf_goals': 3, 'contact_episodes': 16, 'total_contacts': 25, 'moving_contact_eps': 16, 'static_contact_eps': 0, 'mean_delay_after_clear_t': 18.94, 'mean_needless_stops': 14.81, 'mean_final_dist_m': 0.697}
+Full_T4T5_rep0 controls12: Baseline={'n': 12, 'cf_goals': 7, 'contact_episodes': 0, 'total_contacts': 0, 'moving_contact_eps': 0, 'static_contact_eps': 0, 'mean_delay_after_clear_t': 0.0, 'mean_needless_stops': 1.17, 'mean_final_dist_m': 0.325} | P0_1={'n': 12, 'cf_goals': 7, 'contact_episodes': 1, 'total_contacts': 1, 'moving_contact_eps': 0, 'static_contact_eps': 1, 'mean_delay_after_clear_t': 0.0, 'mean_needless_stops': 1.67, 'mean_final_dist_m': 0.281}

@@ -1,0 +1,123 @@
+{
+  "pathways": {
+    "optic_t4_t5": {
+      "total_traced_nodes": 13581,
+      "known_sign_fraction": 0.9999,
+      "unknown_or_modulatory_nodes": 1,
+      "nt_breakdown": {
+        "acetylcholine": 13580,
+        "unclear": 1
+      }
+    },
+    "optic_lc4_lplc2": {
+      "total_traced_nodes": 542,
+      "known_sign_fraction": 1.0,
+      "unknown_or_modulatory_nodes": 0,
+      "nt_breakdown": {
+        "acetylcholine": 542
+      }
+    },
+    "central_complex_heading_steering": {
+      "total_traced_nodes": 847,
+      "known_sign_fraction": 1.0,
+      "unknown_or_modulatory_nodes": 0,
+      "nt_breakdown": {
+        "glutamate": 42,
+        "acetylcholine": 805
+      }
+    },
+    "mushroom_body_memory": {
+      "total_traced_nodes": 4495,
+      "known_sign_fraction": 0.9261,
+      "unknown_or_modulatory_nodes": 332,
+      "nt_breakdown": {
+        "glutamate": 26,
+        "acetylcholine": 4114,
+        "gaba": 23,
+        "dopamine": 332
+      }
+    },
+    "descending_motor_commands": {
+      "total_traced_nodes": 1318,
+      "known_sign_fraction": 0.9681,
+      "unknown_or_modulatory_nodes": 42,
+      "nt_breakdown": {
+        "acetylcholine": 931,
+        "gaba": 241,
+        "glutamate": 104,
+        "serotonin": 6,
+        "unclear": 36
+      }
+    },
+    "vnc_premotor_motor": {
+      "total_traced_nodes": 13953,
+      "known_sign_fraction": 0.9302,
+      "unknown_or_modulatory_nodes": 974,
+      "nt_breakdown": {
+        "gaba": 5317,
+        "acetylcholine": 5557,
+        "octopamine": 49,
+        "unclear": 619,
+        "glutamate": 2405,
+        "histamine": 2,
+        "unknown": 4
+      }
+    },
+    "ascending_feedback": {
+      "total_traced_nodes": 2413,
+      "known_sign_fraction": 0.9755,
+      "unknown_or_modulatory_nodes": 59,
+      "nt_breakdown": {
+        "acetylcholine": 1791,
+        "gaba": 417,
+        "unclear": 57,
+        "glutamate": 142,
+        "unknown": 1,
+        "histamine": 4,
+        "serotonin": 1
+      }
+    }
+  },
+  "flows": [
+    {
+      "bridge": "T4/T5 -> LC4/LPLC2",
+      "directed_edges_ge5": 12721,
+      "total_synapses": 89132
+    },
+    {
+      "bridge": "Optic(T4/T5+LC4/LPLC2) -> CX",
+      "directed_edges_ge5": 0,
+      "total_synapses": 0
+    },
+    {
+      "bridge": "CX (EPG/PFL/hDelta) -> Descending(DN)",
+      "directed_edges_ge5": 242,
+      "total_synapses": 5295
+    },
+    {
+      "bridge": "MB -> Descending(DN)",
+      "directed_edges_ge5": 166,
+      "total_synapses": 4009
+    },
+    {
+      "bridge": "LC4/LPLC2 -> Descending(DN)",
+      "directed_edges_ge5": 3997,
+      "total_synapses": 92743
+    },
+    {
+      "bridge": "Descending(DN) -> VNC Premotor/Motor",
+      "directed_edges_ge5": 91760,
+      "total_synapses": 1654223
+    },
+    {
+      "bridge": "VNC -> Ascending(AN)",
+      "directed_edges_ge5": 77083,
+      "total_synapses": 1329454
+    },
+    {
+      "bridge": "Ascending(AN) -> Central Brain (CX/MB/DN)",
+      "directed_edges_ge5": 22825,
+      "total_synapses": 506641
+    }
+  ]
+}

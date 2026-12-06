@@ -1,0 +1,10 @@
+pybullet build time: Nov 21 2026 21:40:03
+va_funnel_cross__approach_conflict__gray__mL first_diff= (75, 'slow', 'right') len= 180 -> 180 c= 3 -> 1 d= 26 -> 0
+va_funnel_cross__approach_conflict__gray__mR first_diff= (83, 'slow', 'left') len= 180 -> 180 c= 0 -> 1 d= 34 -> 0
+va_funnel_cross__approach_conflict__high_vis_red__mL first_diff= (67, 'right', 'left') len= 180 -> 180 c= 0 -> 0 d= 47 -> 43
+va_funnel_cross__approach_conflict__high_vis_red__mR first_diff= (176, 'slow', 'left') len= 180 -> 180 c= 0 -> 0 d= 39 -> 42
+va_funnel_cross__approach_mid__gray__mL first_diff= (91, 'forward', 'left') len= 180 -> 180 c= 1 -> 1 d= 0 -> 15
+va_funnel_cross__depart_clear__gray__mL first_diff= (74, 'brake', 'slow') len= 180 -> 180 c= 1 -> 0 d= 14 -> 39
+va_funnel_cross__depart_clear__high_vis_red__mR first_diff= (107, 'slow', 'right') len= 180 -> 180 c= 1 -> 1 d= 18 -> 19
+va_funnel_cross__depart_flank__gray__mL first_diff= (92, 'slow', 'left') len= 180 -> 180 c= 1 -> 1 d= 11 -> 0
+va_funnel_cross__depart_flank__high_vis_red__mL first_diff= (103, 'brake', 'left') len= 180 -> 180 c= 1 -> 1 d= 22 -> 0

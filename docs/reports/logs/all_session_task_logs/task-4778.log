@@ -1,0 +1,20 @@
+pybullet build time: Nov 21 2026 21:40:03
+Total probe jobs: 81
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+=== RAIL: tested=57 dec=9 ===
+  A side=1 vis=6 rail=5 Ago=(63,w=0) Awt=(none@140,w=34) Bgo=(actor_0@92,w=35) Bwt=(98,w=0) prm={'x0': 0.46, 'speed': 0.24, 'span': 0.56, 'end_off': 0.31, 'goal_x': 0.98, 'visible_rails': False}
+  A side=-1 vis=3 rail=8 Ago=(56,w=0) Awt=(actor_0@59,w=0) Bgo=(actor_0@14,w=1) Bwt=(99,w=0) prm={'x0': 0.46, 'speed': 0.24, 'span': 0.64, 'end_off': 0.37, 'goal_x': 0.98, 'visible_rails': False}
+  B side=1 vis=5 rail=5 Ago=(47,w=0) Awt=(none@123,w=25) Bgo=(none@105,w=31) Bwt=(88,w=0) prm={'x0': 0.46, 'speed': 0.27, 'span': 0.56, 'end_off': 0.31, 'goal_x': 0.98, 'visible_rails': False}
+  B side=1 vis=6 rail=6 Ago=(50,w=0) Awt=(none@128,w=30) Bgo=(none@90,w=36) Bwt=(104,w=0) prm={'x0': 0.5, 'speed': 0.24, 'span': 0.56, 'end_off': 0.34, 'goal_x': 0.98, 'visible_rails': False}
+  A side=-1 vis=4 rail=8 Ago=(55,w=0) Awt=(none@140,w=34) Bgo=(actor_0@18,w=4) Bwt=(111,w=0) prm={'x0': 0.5, 'speed': 0.24, 'span': 0.6, 'end_off': 0.37, 'goal_x': 0.98, 'visible_rails': False}
+  A side=1 vis=5 rail=7 Ago=(56,w=0) Awt=(actor_0@62,w=2) Bgo=(actor_0@118,w=36) Bwt=(97,w=0) prm={'x0': 0.5, 'speed': 0.24, 'span': 0.64, 'end_off': 0.37, 'goal_x': 0.98, 'visible_rails': False}
+  B side=-1 vis=6 rail=5 Ago=(44,w=0) Awt=(none@131,w=23) Bgo=(none@94,w=30) Bwt=(93,w=0) prm={'x0': 0.5, 'speed': 0.27, 'span': 0.56, 'end_off': 0.31, 'goal_x': 0.98, 'visible_rails': False}
+  B side=-1 vis=6 rail=4 Ago=(49,w=0) Awt=(none@137,w=25) Bgo=(none@81,w=26) Bwt=(94,w=0) prm={'x0': 0.5, 'speed': 0.3, 'span': 0.64, 'end_off': 0.31, 'goal_x': 0.98, 'visible_rails': False}
+  B side=-1 vis=6 rail=5 Ago=(44,w=0) Awt=(none@124,w=15) Bgo=(none@79,w=25) Bwt=(90,w=0) prm={'x0': 0.54, 'speed': 0.3, 'span': 0.6, 'end_off': 0.34, 'goal_x': 0.98, 'visible_rails': False}
+=== SCISSORS: tested=16 dec=0 ===
+=== CART_PLUS_PED: tested=8 dec=0 ===

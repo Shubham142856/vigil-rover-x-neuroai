@@ -1,0 +1,33 @@
+pybullet build time: Nov 21 2026 21:40:03
+test_analytical_gradient_matches_central_finite_difference (test_e4_bio_crossing.TestBioCrossingExperiment.test_analytical_gradient_matches_central_finite_difference) ... ok
+test_completed_run_artifacts_and_sha256_integrity (test_e4_bio_crossing.TestBioCrossingExperiment.test_completed_run_artifacts_and_sha256_integrity) ... ok
+test_directional_ablation_and_mirror_equivariance (test_e4_bio_crossing.TestBioCrossingExperiment.test_directional_ablation_and_mirror_equivariance) ... ok
+test_planner_validation_hooks_and_stage0_protection (test_e4_bio_crossing.TestBioCrossingExperiment.test_planner_validation_hooks_and_stage0_protection) ... ok
+test_splits_disjoint_mirrors_paired_and_zero_sealed_seeds (test_e4_bio_crossing.TestBioCrossingExperiment.test_splits_disjoint_mirrors_paired_and_zero_sealed_seeds) ... ok
+test_freeze_blackout_delay_and_same_content (test_e4_delivery.InterventionTests.test_freeze_blackout_delay_and_same_content) ... ok
+test_freeze_does_not_trigger_extra_motion_measurements (test_e4_delivery.InterventionTests.test_freeze_does_not_trigger_extra_motion_measurements) ... ok
+test_mask_sham_duplicate_and_restoration (test_e4_delivery.InterventionTests.test_mask_sham_duplicate_and_restoration) ... ok
+test_progress_alone_cannot_credit_reveal (test_e4_delivery.InterventionTests.test_progress_alone_cannot_credit_reveal) ... ok
+test_new_captures_after_reveal_reach_monitor (test_e4_delivery.ObservationDeliveryTests.test_new_captures_after_reveal_reach_monitor) ... ok
+test_ledger_complete_and_every_replay_verified (test_e4_g1.TestE4G1Diagnosis.test_ledger_complete_and_every_replay_verified) ... ok
+test_matched_branches_preserve_repeat_exact_parity (test_e4_g1.TestE4G1Diagnosis.test_matched_branches_preserve_repeat_exact_parity) ... ok
+test_raw_search_and_g0_counts_match_artifacts (test_e4_g1.TestE4G1Diagnosis.test_raw_search_and_g0_counts_match_artifacts) ... ok
+test_timing_replays_hashes_and_report_agree (test_e4_g1.TestE4G1Diagnosis.test_timing_replays_hashes_and_report_agree) ... ok
+test_artifacts_ledgers_hashes_and_report_agree (test_e4_g2.TestE4G2Semantics.test_artifacts_ledgers_hashes_and_report_agree) ... ok
+test_condition_a_matches_frozen_c_explicit_voi_step_parity (test_e4_g2.TestE4G2Semantics.test_condition_a_matches_frozen_c_explicit_voi_step_parity) ... ok
+test_eff_refresh_4_suppression_when_lc4_high (test_e4_g2.TestE4G2Semantics.test_eff_refresh_4_suppression_when_lc4_high) ... ok
+test_extended_lattice_symmetry_and_unknown_never_free (test_e4_g2.TestE4G2Semantics.test_extended_lattice_symmetry_and_unknown_never_free) ... ok
+test_suppress_periodic_continues_safe_plan_but_immediately_interrupts_unsafe_plan (test_e4_g2.TestE4G2Semantics.test_suppress_periodic_continues_safe_plan_but_immediately_interrupts_unsafe_plan) ... ok
+test_protective_interruption_during_extended_maneuver (test_e4_g41.TestE4G41Contracts.test_protective_interruption_during_extended_maneuver) ... ok
+test_queued_execution_uses_original_commands_and_scores_sum_to_total (test_e4_g41.TestE4G41Contracts.test_queued_execution_uses_original_commands_and_scores_sum_to_total) ... ok
+test_rollout_backend_does_not_truncate_80_ticks (test_e4_g41.TestE4G41Contracts.test_rollout_backend_does_not_truncate_80_ticks) ... ok
+test_run_artifacts_parity_and_sha256_integrity (test_e4_g41.TestE4G41Contracts.test_run_artifacts_parity_and_sha256_integrity) ... ok
+test_missing_capture_missing_output_and_measured_zero (test_e4_g41_evidence.TestMotionEvidence.test_missing_capture_missing_output_and_measured_zero) ... ok
+test_independent_factors (test_e4_g41_protocol.TestG41Protocol.test_independent_factors) ... ok
+test_g4_0_artifacts_far_goal_alignment_and_capability_suite (test_e4_g4_audit.TestE4G4Audit.test_g4_0_artifacts_far_goal_alignment_and_capability_suite) ... ok
+test_recording_and_ranking_swap_catches_unused_vs_active_learned_evaluator (test_e4_g4_audit.TestE4G4Audit.test_recording_and_ranking_swap_catches_unused_vs_active_learned_evaluator) ... ok
+
+----------------------------------------------------------------------
+Ran 27 tests in 8.639s
+
+OK

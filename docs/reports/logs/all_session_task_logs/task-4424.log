@@ -1,0 +1,48 @@
+pybullet build time: Nov 21 2026 21:40:03
+test_rewired_backend_preserves_rewired_csr_topology (VIGIL_NEURO_FINAL.test_recovery_v2_gate.TestStage0DeterminismAndRewiredProvenance.test_rewired_backend_preserves_rewired_csr_topology)
+Verify MaleCNSRateBackend applies degree-preserving CSR rewiring when rewired_seed is set. ... ok
+test_track_anchor_uses_monotonic_uid_across_heap_churn (VIGIL_NEURO_FINAL.test_recovery_v2_gate.TestStage0DeterminismAndRewiredProvenance.test_track_anchor_uses_monotonic_uid_across_heap_churn)
+Ensure retired tracks never donate stale anchor coordinates if heap addresses repeat. ... ERROR
+test_stage1_event_commit_interrupts_on_whisker_and_holds_when_margin_small (VIGIL_NEURO_FINAL.test_recovery_v2_gate.TestStage1AndStage2Executives.test_stage1_event_commit_interrupts_on_whisker_and_holds_when_margin_small)
+Ensure Stage-0 whisker threat overrides any active commitment immediately. ... FAIL
+test_stage2_progressive_deadline_triggers_validated_reflex_under_zero_budget (VIGIL_NEURO_FINAL.test_recovery_v2_gate.TestStage1AndStage2Executives.test_stage2_progressive_deadline_triggers_validated_reflex_under_zero_budget)
+When tick wall-clock budget is already exhausted, ProgressiveDeadlineExecutive falls back safely. ... FAIL
+test_sensory_mask_routes_pathways_without_crosstalk (VIGIL_NEURO_FINAL.test_recovery_v2_gate.TestStage4MaleCNSV2Architecture.test_sensory_mask_routes_pathways_without_crosstalk)
+Verify M_sens isolates T4/T5, LC4/LPLC2, CX heading, and spatial channels cleanly. ... ok
+test_sequence_bptt_analytical_gradients_match_central_finite_differences (VIGIL_NEURO_FINAL.test_recovery_v2_gate.TestStage4MaleCNSV2Architecture.test_sequence_bptt_analytical_gradients_match_central_finite_differences)
+Numerically verify exact analytical gradients for theta, b_in, bilinear heads, and auxiliaries. ... ok
+test_sequential_persistence_and_bilinear_state_dependence (VIGIL_NEURO_FINAL.test_recovery_v2_gate.TestStage4MaleCNSV2Architecture.test_sequential_persistence_and_bilinear_state_dependence)
+Ensure true sequential state h_t != h_0 changes candidate scores when d_cand bypass is off. ... ok
+
+======================================================================
+ERROR: test_track_anchor_uses_monotonic_uid_across_heap_churn (VIGIL_NEURO_FINAL.test_recovery_v2_gate.TestStage0DeterminismAndRewiredProvenance.test_track_anchor_uses_monotonic_uid_across_heap_churn)
+Ensure retired tracks never donate stale anchor coordinates if heap addresses repeat.
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\rover\VIGIL_NEURO_FINAL\test_recovery_v2_gate.py", line 89, in test_track_anchor_uses_monotonic_uid_across_heap_churn
+    cond1, w1 = eng._condition_tracks(eng._last_vis)
+                                      ^^^^^^^^^^^^^
+AttributeError: 'SharedPredictiveBeliefEngine' object has no attribute '_last_vis'
+
+======================================================================
+FAIL: test_stage1_event_commit_interrupts_on_whisker_and_holds_when_margin_small (VIGIL_NEURO_FINAL.test_recovery_v2_gate.TestStage1AndStage2Executives.test_stage1_event_commit_interrupts_on_whisker_and_holds_when_margin_small)
+Ensure Stage-0 whisker threat overrides any active commitment immediately.
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\rover\VIGIL_NEURO_FINAL\test_recovery_v2_gate.py", line 165, in test_stage1_event_commit_interrupts_on_whisker_and_holds_when_margin_small
+    self.assertTrue(why.startswith("EventCommit_Test:"))
+AssertionError: False is not true
+
+======================================================================
+FAIL: test_stage2_progressive_deadline_triggers_validated_reflex_under_zero_budget (VIGIL_NEURO_FINAL.test_recovery_v2_gate.TestStage1AndStage2Executives.test_stage2_progressive_deadline_triggers_validated_reflex_under_zero_budget)
+When tick wall-clock budget is already exhausted, ProgressiveDeadlineExecutive falls back safely.
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\rover\VIGIL_NEURO_FINAL\test_recovery_v2_gate.py", line 184, in test_stage2_progressive_deadline_triggers_validated_reflex_under_zero_budget
+    self.assertTrue(why.startswith("budget_precheck_reflex_"))
+AssertionError: False is not true
+
+----------------------------------------------------------------------
+Ran 7 tests in 1.241s
+
+FAILED (failures=2, errors=1)

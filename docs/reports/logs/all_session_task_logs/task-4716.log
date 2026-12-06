@@ -1,0 +1,19 @@
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+Tall rail vis frames (A, B): [0, 6]
+=== two_actor_scissors === tested=24 raw_dec=0
+  PATTERNS: {((False, False), (True, True)): 14, ((False, False), (False, True)): 2, ((True, False), (True, True)): 3, ((False, False), (True, False)): 4, ((False, False), (False, False)): 1}
+  EX: ((False, 'actor_1', 57, False, 'none', 140), (True, 'none', 108, True, 'none', 109)) 8
+  EX: ((False, 'none', 140, False, 'none', 140), (True, 'none', 111, True, 'none', 137)) 8
+  EX: ((False, 'actor_1', 71, False, 'none', 140), (False, 'none', 140, True, 'none', 120)) 8
+  EX: ((False, 'actor_1', 52, False, 'none', 140), (True, 'none', 136, True, 'none', 116)) 6
+=== pedestrian_cart_corridor === tested=28 raw_dec=4
+  RAW: A vis= 9 flags= [] A= (True, 'none', 56, '|', False, 'collided', None) B= (False, 'collided', 49, '|', True, 'none', None) prm= {'x0': 0.68, 'cy0': 0.18, 'v0': 0.42, 'ped_r': 0.44, 'th_end': -0.4, 'x1': 2.5, 'v1': 0.0, 'off1': 1.5, 'actor1_side': -1.0, 'goal_x': 1.0, 'app_0': 'amber', 'app_1': 'gray'}
+  RAW: A vis= 9 flags= [] A= (True, 'none', 56, '|', False, 'collided', None) B= (False, 'collided', 48, '|', True, 'none', None) prm= {'x0': 0.68, 'cy0': 0.18, 'v0': 0.42, 'ped_r': 0.44, 'th_end': 0.1, 'x1': 2.5, 'v1': 0.0, 'off1': 1.5, 'actor1_side': -1.0, 'goal_x': 1.0, 'app_0': 'amber', 'app_1': 'gray'}
+  RAW: A vis= 9 flags= [] A= (True, 'none', 63, '|', False, 'collided', None) B= (False, 'collided', 54, '|', True, 'none', None) prm= {'x0': 0.68, 'cy0': 0.22, 'v0': 0.42, 'ped_r': 0.44, 'th_end': 0.1, 'x1': 2.5, 'v1': 0.0, 'off1': 1.5, 'actor1_side': -1.0, 'goal_x': 1.0, 'app_0': 'amber', 'app_1': 'gray'}
+  RAW: A vis= 9 flags= [] A= (True, 'none', 55, '|', False, 'collided', None) B= (False, 'collided', 53, '|', True, 'none', None) prm= {'x0': 0.68, 'cy0': 0.22, 'v0': 0.42, 'ped_r': 0.44, 'th_end': 0.4, 'x1': 2.5, 'v1': 0.0, 'off1': 1.5, 'actor1_side': -1.0, 'goal_x': 1.0, 'app_0': 'amber', 'app_1': 'gray'}

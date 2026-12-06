@@ -1,0 +1,13 @@
+Looking in links: c:\Users\shiva\.gemini\antigravity\brain\1a997838-3d20-454d-a3b8-e762bb924724\scratch\cuda_wheels
+Processing c:\users\shiva\.gemini\antigravity\brain\1a997838-3d20-454d-a3b8-e762bb924724\scratch\cuda_wheels\nvidia_cuda_runtime_cu12-12.9.79-py3-none-win_amd64.whl
+Processing c:\users\shiva\.gemini\antigravity\brain\1a997838-3d20-454d-a3b8-e762bb924724\scratch\cuda_wheels\nvidia_cuda_cccl_cu12-12.9.27-py3-none-win_amd64.whl
+Processing c:\users\shiva\.gemini\antigravity\brain\1a997838-3d20-454d-a3b8-e762bb924724\scratch\cuda_wheels\nvidia_nvjitlink_cu12-12.9.86-py3-none-win_amd64.whl
+Processing c:\users\shiva\.gemini\antigravity\brain\1a997838-3d20-454d-a3b8-e762bb924724\scratch\cuda_wheels\nvidia_cuda_nvrtc_cu12-12.9.86-py3-none-win_amd64.whl
+Processing c:\users\shiva\.gemini\antigravity\brain\1a997838-3d20-454d-a3b8-e762bb924724\scratch\cuda_wheels\nvidia_curand_cu12-10.3.10.19-py3-none-win_amd64.whl
+Processing c:\users\shiva\.gemini\antigravity\brain\1a997838-3d20-454d-a3b8-e762bb924724\scratch\cuda_wheels\nvidia_cusparse_cu12-12.5.10.65-py3-none-win_amd64.whl
+Processing c:\users\shiva\.gemini\antigravity\brain\1a997838-3d20-454d-a3b8-e762bb924724\scratch\cuda_wheels\nvidia_cublas_cu12-12.9.2.10-py3-none-win_amd64.whl
+Installing collected packages: nvidia-nvjitlink-cu12, nvidia-curand-cu12, nvidia-cuda-runtime-cu12, nvidia-cuda-nvrtc-cu12, nvidia-cuda-cccl-cu12, nvidia-cusparse-cu12, nvidia-cublas-cu12
+Successfully installed nvidia-cublas-cu12-12.9.2.10 nvidia-cuda-cccl-cu12-12.9.27 nvidia-cuda-nvrtc-cu12-12.9.86 nvidia-cuda-runtime-cu12-12.9.79 nvidia-curand-cu12-10.3.10.19 nvidia-cusparse-cu12-12.5.10.65 nvidia-nvjitlink-cu12-12.9.86
+D:\rover\.venv-malecns\Lib\site-packages\cupy\_environment.py:286: UserWarning: CUDA path could not be detected. Set CUDA_PATH environment variable if CuPy fails to load.
+  warnings.warn(
+CUDA_SPARSE_OK 6.0

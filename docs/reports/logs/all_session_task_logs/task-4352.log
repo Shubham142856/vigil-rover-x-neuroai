@@ -1,0 +1,26 @@
+pybullet build time: Nov 21 2026 21:40:03
+[Stage 1.1] Evaluating Planner_Only reference...
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+[Stage 1.2] Running 408 factorial + component episodes...
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+SAVED: runs/stage1-executive-factorial-20261204-034624-621669
+  Planner_Only             | ctrl12: cf=9/12 stops=0.0 | val36: cf=4/36 ce=21 tot_c=27 stops=16.72
+  A_OrigSched_NoScore      | ctrl12: cf=7/12 stops=63.83 | val36: cf=1/36 ce=21 tot_c=36 stops=29.36
+  B1_OrigSched_BioMLP      | ctrl12: cf=5/12 stops=93.75 | val36: cf=1/36 ce=28 tot_c=32 stops=25.39
+  B2_OrigSched_Mode2       | ctrl12: cf=1/12 stops=112.5 | val36: cf=0/36 ce=21 tot_c=23 stops=34.22
+  C_SixTick_NoScore        | ctrl12: cf=5/12 stops=71.5 | val36: cf=1/36 ce=21 tot_c=26 stops=29.19
+  D1_SixTick_BioMLP        | ctrl12: cf=5/12 stops=84.42 | val36: cf=1/36 ce=27 tot_c=33 stops=27.11
+  D2_SixTick_Mode2         | ctrl12: cf=1/12 stops=113.25 | val36: cf=0/36 ce=21 tot_c=26 stops=36.5
+  E1_EventCommit_BioMLP    | ctrl12: cf=7/12 stops=75.75 | val36: cf=1/36 ce=24 tot_c=30 stops=29.36
+  E2_EventCommit_Mode2     | ctrl12: cf=1/12 stops=110.17 | val36: cf=0/36 ce=23 tot_c=28 stops=37.28
+  COMPONENT CONTROLS: {'n': 12, 'cf_goals': 7, 'cf_goal_rate': 0.5833, 'contact_episodes': 1, 'total_contacts': 2, 'moving_contact_eps': 0, 'static_contact_eps': 1, 'mean_delay_after_clear_t': 0.0, 'mean_needless_stops': 56.83, 'mean_final_dist_m': 0.357, 'mean_ttg_ticks': 115.86, 'mean_p95_ms': 0.0, 'max_total_ms': 0.0, 'total_missed_50ms': 0} | {'n': 12, 'cf_goals': 0, 'cf_goal_rate': 0.0, 'contact_episodes': 1, 'total_contacts': 4, 'moving_contact_eps': 0, 'static_contact_eps': 1, 'mean_delay_after_clear_t': 0.0, 'mean_needless_stops': 126.92, 'mean_final_dist_m': 0.837, 'mean_ttg_ticks': None, 'mean_p95_ms': 0.0, 'max_total_ms': 0.0, 'total_missed_50ms': 0}

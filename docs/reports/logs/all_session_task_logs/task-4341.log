@@ -1,0 +1,68 @@
+pybullet build time: Nov 21 2026 21:40:03
+[
+  {
+    "arm": "Conventional_MLP",
+    "episode": "va_alcove_ped__approach_conflict__slate_blue__mR",
+    "exact_same_actions_contacts": true,
+    "s1": {
+      "contacts": 1,
+      "learned_calls": 62
+    },
+    "s42": {
+      "contacts": 1,
+      "learned_calls": 62
+    }
+  },
+  {
+    "arm": "Conventional_MLP",
+    "episode": "va_alcove_ped__depart_flank__slate_blue__mL",
+    "exact_same_actions_contacts": true,
+    "s1": {
+      "contacts": 1,
+      "learned_calls": 63
+    },
+    "s42": {
+      "contacts": 1,
+      "learned_calls": 63
+    }
+  },
+  {
+    "arm": "Bio_Dir_Ablated_MLP",
+    "episode": "va_alcove_ped__approach_conflict__slate_blue__mL",
+    "exact_same_actions_contacts": true,
+    "s1": {
+      "contacts": 1,
+      "learned_calls": 43
+    },
+    "s42": {
+      "contacts": 1,
+      "learned_calls": 43
+    }
+  },
+  {
+    "arm": "Bio_Full_MLP",
+    "episode": "te_chicane_ped_cross__approach_conflict__charcoal__mL",
+    "exact_same_actions_contacts": true,
+    "s1": {
+      "contacts": 0,
+      "learned_calls": 86
+    },
+    "s42": {
+      "contacts": 0,
+      "learned_calls": 86
+    }
+  },
+  {
+    "arm": "Bio_Dir_Ablated_MLP",
+    "episode": "te_blind_bay_cross__depart_flank__gray__mL",
+    "exact_same_actions_contacts": true,
+    "s1": {
+      "contacts": 3,
+      "learned_calls": 34
+    },
+    "s42": {
+      "contacts": 3,
+      "learned_calls": 34
+    }
+  }
+]

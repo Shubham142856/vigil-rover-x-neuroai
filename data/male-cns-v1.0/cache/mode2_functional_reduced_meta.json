@@ -1,0 +1,19 @@
+{
+  "name": "mode2_functional_reduced",
+  "n_nodes": 5177,
+  "n_edges": 255448,
+  "min_syn": 3,
+  "n_sensory": 1914,
+  "n_cand_mod": 1400,
+  "n_readout": 2268,
+  "group_counts": {
+    "t4t5_directional_motion": 800,
+    "lc4_lplc2_looming": 514,
+    "central_complex_heading": 600,
+    "recurrent_temporal_memory": 800,
+    "dynamic_predictive_belief": 1400,
+    "causal_active_perception": 1400,
+    "descending_command_circuitry": 563,
+    "vnc_ascending_feedback": 1705
+  }
+}

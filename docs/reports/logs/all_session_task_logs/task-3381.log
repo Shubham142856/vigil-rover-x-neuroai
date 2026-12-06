@@ -1,0 +1,40 @@
+[GCS] Checking/fetching body-annotations-male-cns-v1.0-minconf-0.5.feather (13.8 MB)...
+[GCS] Checking/fetching body-neurotransmitters-male-cns-v1.0.feather (41.3 MB)...
+[GCS] Checking/fetching connectome-weights-male-cns-v1.0-minconf-0.5-traced-only.feather (484.5 MB)...
+[GitHub] Checking/fetching dnan_cluster_function_20260509.csv...
+[GitHub] Checking/fetching mcns_fw_edge_comp_mappings.json...
+  mcns_fw_edge_comp_mappings.json: 2/2 chunks (100.0%) elapsed=10.5s
+[GitHub] Checking/fetching sensory_network_traversal_model_layers.feather...
+[GitHub] Checking/fetching mcns_lvl_6_hsbm_communities.feather...
+[GitHub] Checking/fetching mcns_fw_edge_comp.feather...
+Traceback (most recent call last):
+  File "D:\rover\VIGIL_NEURO_FINAL\malecns_fetch.py", line 312, in <module>
+    main()
+  File "D:\rover\VIGIL_NEURO_FINAL\malecns_fetch.py", line 307, in main
+    res = fetch_all(args.data_dir, include_supplemental=not args.skip_supplemental, workers=args.workers)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\rover\VIGIL_NEURO_FINAL\malecns_fetch.py", line 268, in fetch_all
+    h = _download_chunked_parallel(url, dst, expected_bytes=c_len, expected_md5_b64=None, workers=workers)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\rover\VIGIL_NEURO_FINAL\malecns_fetch.py", line 201, in _download_chunked_parallel
+    list(ex.map(_worker, ranges))
+  File "D:\rover\.tools\rover-env\Lib\concurrent\futures\_base.py", line 619, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\rover\.tools\rover-env\Lib\concurrent\futures\_base.py", line 317, in _result_or_cancel
+    return fut.result(timeout)
+           ^^^^^^^^^^^^^^^^^^^
+  File "D:\rover\.tools\rover-env\Lib\concurrent\futures\_base.py", line 456, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "D:\rover\.tools\rover-env\Lib\concurrent\futures\_base.py", line 401, in __get_result
+    raise self._exception
+  File "D:\rover\.tools\rover-env\Lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\rover\VIGIL_NEURO_FINAL\malecns_fetch.py", line 192, in _worker
+    data = _fetch_range_chunk(url, s, e)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\rover\VIGIL_NEURO_FINAL\malecns_fetch.py", line 137, in _fetch_range_chunk
+    raise RuntimeError(f"Failed range {start}-{end} from {url}")
+RuntimeError: Failed range 0-4194303 from https://raw.githubusercontent.com/flyconnectome/2025malecns/main/supplemental_data/mcns_fw_edge_comp.feather

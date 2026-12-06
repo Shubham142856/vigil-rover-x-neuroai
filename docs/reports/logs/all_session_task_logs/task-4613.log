@@ -1,0 +1,9 @@
+pybullet build time: Nov 21 2026 21:40:03
+[E5 Builder] Running 328 candidate pairs (1312 PyBullet branches) across 6 workers...
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+SAVED: runs/e5-crossing-benchmark-20261204-185402 | gate_passed=False | dev_obs=0/184 | eval_obs=0/112

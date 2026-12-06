@@ -1,0 +1,10 @@
+pybullet build time: Nov 21 2026 21:40:03
+ctrl_ego_rot_1__mL P0_1 div_t= None len= 150 c= 0 mid= ffllllssssssssssssssllllfffffffffffffffrrrrrrrrrrrrfffffffff
+ctrl_ego_rot_1__mL P0_2a_Dedup div_t= 36 len= 200 c= 1 mid= ffllllfssllllfffffffffffffffffffffffffrrrrrrrfffffffffffffff
+ctrl_ego_rot_1__mL P0_2abd_Split div_t= 30 len= 134 c= 0 mid= llllffffffffffrrrrrrrrffffffffffffffffffffsssssffffffffffrrr
+va_alcove_ped__approach_conflict__slate_blue__mL P0_1 div_t= None len= 160 c= 0 mid= fffffffffffffffffffffffrssssssssssssrrrrrrrfffffsssssrrrrsll
+va_alcove_ped__approach_conflict__slate_blue__mL P0_2a_Dedup div_t= 54 len= 180 c= 2 mid= fffffffffffffffffffffffrrrrfffffrrrrrrrffffffffrrrrfllllffrr
+va_alcove_ped__approach_conflict__slate_blue__mL P0_2abd_Split div_t= 54 len= 180 c= 2 mid= fffffffffffffffffffffffrrrrrrrffffffffffrrrrrrrrrllllffffsrr
+ctrl_ego_rot_0__mL P0_1 div_t= None len= 200 c= 0 mid= rrssssrrrrrrrrffffffffssssrrrrrrssssrrrrrrffllllffffffffffff
+ctrl_ego_rot_0__mL P0_2a_Dedup div_t= 72 len= 200 c= 0 mid= rrssssrrrrrrrrffffffffssssrrrrrrssssrrrrrrrrllllllllssssffff
+ctrl_ego_rot_0__mL P0_2abd_Split div_t= 45 len= 200 c= 1 mid= rrssssrrrrrrrrflllllllssssrrrrrrrrflllllllssssfffffrssssrrrr

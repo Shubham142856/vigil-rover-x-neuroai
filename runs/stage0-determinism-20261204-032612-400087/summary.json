@@ -1,0 +1,63 @@
+{
+  "target_episode": "va_alcove_ped__depart_clear__amber__mL",
+  "ckpt_sha256": "a247ef48e8c442ed725e18256b90949aa8585c4bff265d34a711d5a0b3536cc8",
+  "runs": [
+    {
+      "tag": "fresh_seed1_blasDefault",
+      "contacts": 1,
+      "learned_calls": 46,
+      "client_id": 0,
+      "n_ticks": 180
+    },
+    {
+      "tag": "fresh_seed42_blasDefault",
+      "contacts": 1,
+      "learned_calls": 46,
+      "client_id": 0,
+      "n_ticks": 180
+    },
+    {
+      "tag": "fresh_seed999_blas1",
+      "contacts": 1,
+      "learned_calls": 46,
+      "client_id": 0,
+      "n_ticks": 180
+    },
+    {
+      "tag": "after_PlannerOnly16_seed1",
+      "contacts": 1,
+      "learned_calls": 46,
+      "client_id": 0,
+      "n_ticks": 180
+    },
+    {
+      "tag": "after_BioFull18_seed1",
+      "contacts": 1,
+      "learned_calls": 46,
+      "client_id": 0,
+      "n_ticks": 180
+    },
+    {
+      "tag": "after_Conv18_seed1",
+      "contacts": 1,
+      "learned_calls": 46,
+      "client_id": 0,
+      "n_ticks": 180
+    },
+    {
+      "tag": "after_BioDir12_seed1",
+      "contacts": 1,
+      "learned_calls": 46,
+      "client_id": 0,
+      "n_ticks": 180
+    }
+  ],
+  "first_divergences_vs_base": {
+    "fresh_seed42_blasDefault": null,
+    "fresh_seed999_blas1": null,
+    "after_PlannerOnly16_seed1": null,
+    "after_BioFull18_seed1": null,
+    "after_Conv18_seed1": null,
+    "after_BioDir12_seed1": null
+  }
+}

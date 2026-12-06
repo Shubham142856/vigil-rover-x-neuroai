@@ -1,0 +1,18 @@
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+BIO_CHECKED 48 CHANGED_ACTIONS 9
+  {'name': 'va_funnel_cross__approach_conflict__gray__mL', 'split': 'val', 'family': 'va_funnel_cross', 'first_diff': (75, 'slow', 'right'), 'len1': 180, 'len2': 180, 'cf1': False, 'cf2': False, 'c1': 3, 'c2': 1, 'd1': 26, 'd2': 0, 's1': 17, 's2': 0}
+  {'name': 'va_funnel_cross__approach_conflict__gray__mR', 'split': 'val', 'family': 'va_funnel_cross', 'first_diff': (83, 'slow', 'left'), 'len1': 180, 'len2': 180, 'cf1': False, 'cf2': False, 'c1': 0, 'c2': 1, 'd1': 34, 'd2': 0, 's1': 24, 's2': 0}
+  {'name': 'va_funnel_cross__approach_mid__gray__mL', 'split': 'val', 'family': 'va_funnel_cross', 'first_diff': (91, 'forward', 'left'), 'len1': 180, 'len2': 180, 'cf1': False, 'cf2': False, 'c1': 1, 'c2': 1, 'd1': 0, 'd2': 15, 's1': 0, 's2': 0}
+  {'name': 'va_funnel_cross__depart_clear__gray__mL', 'split': 'val', 'family': 'va_funnel_cross', 'first_diff': (74, 'brake', 'slow'), 'len1': 180, 'len2': 180, 'cf1': False, 'cf2': False, 'c1': 1, 'c2': 0, 'd1': 14, 'd2': 39, 's1': 0, 's2': 36}
+  {'name': 'va_funnel_cross__depart_flank__gray__mL', 'split': 'val', 'family': 'va_funnel_cross', 'first_diff': (92, 'slow', 'left'), 'len1': 180, 'len2': 180, 'cf1': False, 'cf2': False, 'c1': 1, 'c2': 1, 'd1': 11, 'd2': 0, 's1': 5, 's2': 0}
+  {'name': 'va_funnel_cross__approach_conflict__high_vis_red__mL', 'split': 'val', 'family': 'va_funnel_cross', 'first_diff': (67, 'right', 'left'), 'len1': 180, 'len2': 180, 'cf1': False, 'cf2': False, 'c1': 0, 'c2': 0, 'd1': 47, 'd2': 43, 's1': 46, 's2': 42}
+  {'name': 'va_funnel_cross__approach_conflict__high_vis_red__mR', 'split': 'val', 'family': 'va_funnel_cross', 'first_diff': (176, 'slow', 'left'), 'len1': 180, 'len2': 180, 'cf1': False, 'cf2': False, 'c1': 0, 'c2': 0, 'd1': 39, 'd2': 42, 's1': 26, 's2': 26}
+  {'name': 'va_funnel_cross__depart_clear__high_vis_red__mR', 'split': 'val', 'family': 'va_funnel_cross', 'first_diff': (107, 'slow', 'right'), 'len1': 180, 'len2': 180, 'cf1': False, 'cf2': False, 'c1': 1, 'c2': 1, 'd1': 18, 'd2': 19, 's1': 3, 's2': 3}
+  {'name': 'va_funnel_cross__depart_flank__high_vis_red__mL', 'split': 'val', 'family': 'va_funnel_cross', 'first_diff': (103, 'brake', 'left'), 'len1': 180, 'len2': 180, 'cf1': False, 'cf2': False, 'c1': 1, 'c2': 1, 'd1': 22, 'd2': 0, 's1': 6, 's2': 0}
+CHIC_CHECKED 16 CHANGED 0

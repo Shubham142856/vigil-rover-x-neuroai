@@ -1,0 +1,43 @@
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+{
+  "run_dir": "runs/p02-clean-dataset-20261204-013005-102524",
+  "dataset_npz": "runs/p02-clean-dataset-20261204-013005-102524/bio_crossing_clean_dataset.npz",
+  "state_dim": 171,
+  "cand_dim": 18,
+  "prefix_ticks": 15,
+  "resume_ticks": 15,
+  "perception_substrate": "P0_1_flat_cam + P0_2b_LocalClear + PhaseD_ProbabilisticDynamicTracker",
+  "train_rows": 2894,
+  "val_rows": 1468,
+  "train_risk_rate": 0.1044,
+  "val_risk_rate": 0.124,
+  "train_decision_critical_frac": 0.9806,
+  "train_dyn_crit_hold_brake_risk": 0.0644,
+  "train_dyn_crit_forward80_risk": 0.1617,
+  "train_families": [
+    "tr_aisle_bay",
+    "tr_pillar_cross",
+    "tr_rack_pass",
+    "tr_static_ctrl",
+    "tr_wide_dock"
+  ],
+  "val_families": [
+    "va_alcove_ped",
+    "va_funnel_cross",
+    "va_static_ctrl"
+  ],
+  "sealed_seeds_excluded": true,
+  "splits_disjoint": true
+}

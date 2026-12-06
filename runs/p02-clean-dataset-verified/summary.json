@@ -1,0 +1,30 @@
+{
+  "run_dir": "runs/p02-clean-dataset-verified",
+  "dataset_npz": "runs/p02-clean-dataset-verified/bio_crossing_clean_dataset.npz",
+  "state_dim": 171,
+  "cand_dim": 18,
+  "prefix_ticks": 15,
+  "resume_ticks": 15,
+  "perception_substrate": "P0_1_flat_cam + P0_2b_LocalClear + PhaseD_ProbabilisticDynamicTracker",
+  "train_rows": 2868,
+  "val_rows": 1454,
+  "train_risk_rate": 0.1063,
+  "val_risk_rate": 0.1245,
+  "train_decision_critical_frac": 0.8926,
+  "train_dyn_crit_hold_brake_risk": 0.0712,
+  "train_dyn_crit_forward80_risk": 0.1738,
+  "train_families": [
+    "tr_aisle_bay",
+    "tr_pillar_cross",
+    "tr_rack_pass",
+    "tr_static_ctrl",
+    "tr_wide_dock"
+  ],
+  "val_families": [
+    "va_alcove_ped",
+    "va_funnel_cross",
+    "va_static_ctrl"
+  ],
+  "sealed_seeds_excluded": true,
+  "splits_disjoint": true
+}

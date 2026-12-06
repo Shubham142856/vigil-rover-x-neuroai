@@ -1,0 +1,212 @@
+{
+  "core_467_mapping": [
+    {
+      "group": "escape",
+      "fafb_type": "LC4",
+      "fafb_count": 104,
+      "malecns_type": "LC4",
+      "malecns_traced_count": 126,
+      "malecns_sides": {
+        "L": 71,
+        "R": 55
+      },
+      "malecns_nts": {
+        "acetylcholine": 126
+      },
+      "edge_comp_total": 999,
+      "edge_comp_verdicts": {
+        "isomorphic": 406,
+        "noise": 588,
+        "dimorphic": 5
+      }
+    },
+    {
+      "group": "escape",
+      "fafb_type": "LPLC2",
+      "fafb_count": 210,
+      "malecns_type": "LPLC2",
+      "malecns_traced_count": 185,
+      "malecns_sides": {
+        "L": 94,
+        "R": 91
+      },
+      "malecns_nts": {
+        "acetylcholine": 185
+      },
+      "edge_comp_total": 1219,
+      "edge_comp_verdicts": {
+        "noise": 636,
+        "isomorphic": 574,
+        "dimorphic": 9
+      }
+    },
+    {
+      "group": "escape",
+      "fafb_type": "DNp01",
+      "fafb_count": 2,
+      "malecns_type": "DNp01",
+      "malecns_traced_count": 2,
+      "malecns_sides": {
+        "R": 1,
+        "L": 1
+      },
+      "malecns_nts": {
+        "acetylcholine": 2
+      },
+      "edge_comp_total": 810,
+      "edge_comp_verdicts": {
+        "isomorphic": 213,
+        "noise": 594,
+        "dimorphic": 3
+      }
+    },
+    {
+      "group": "compass",
+      "fafb_type": "EPG",
+      "fafb_count": 47,
+      "malecns_type": "EPG",
+      "malecns_traced_count": 46,
+      "malecns_sides": {
+        "R": 23,
+        "L": 23
+      },
+      "malecns_nts": {
+        "acetylcholine": 46
+      },
+      "edge_comp_total": 479,
+      "edge_comp_verdicts": {
+        "isomorphic": 177,
+        "noise": 302
+      }
+    },
+    {
+      "group": "compass",
+      "fafb_type": "PEG",
+      "fafb_count": 20,
+      "malecns_type": "PEG",
+      "malecns_traced_count": 18,
+      "malecns_sides": {
+        "R": 9,
+        "L": 9
+      },
+      "malecns_nts": {
+        "acetylcholine": 18
+      },
+      "edge_comp_total": 334,
+      "edge_comp_verdicts": {
+        "noise": 237,
+        "isomorphic": 97
+      }
+    },
+    {
+      "group": "compass",
+      "fafb_type": "PEN_a/PEN1",
+      "fafb_count": 20,
+      "malecns_type": "PEN_a(PEN1)",
+      "malecns_traced_count": 20,
+      "malecns_sides": {
+        "L": 10,
+        "R": 10
+      },
+      "malecns_nts": {
+        "acetylcholine": 20
+      },
+      "edge_comp_total": 193,
+      "edge_comp_verdicts": {
+        "isomorphic": 76,
+        "noise": 117
+      }
+    },
+    {
+      "group": "compass",
+      "fafb_type": "PEN_b/PEN2",
+      "fafb_count": 22,
+      "malecns_type": "PEN_b(PEN2)",
+      "malecns_traced_count": 22,
+      "malecns_sides": {
+        "R": 11,
+        "L": 11
+      },
+      "malecns_nts": {
+        "acetylcholine": 22
+      },
+      "edge_comp_total": 236,
+      "edge_comp_verdicts": {
+        "noise": 146,
+        "isomorphic": 90
+      }
+    },
+    {
+      "group": "compass",
+      "fafb_type": "Delta7",
+      "fafb_count": 42,
+      "malecns_type": "Delta7",
+      "malecns_traced_count": 42,
+      "malecns_sides": {
+        "R": 21,
+        "L": 21
+      },
+      "malecns_nts": {
+        "glutamate": 42
+      },
+      "edge_comp_total": 202,
+      "edge_comp_verdicts": {
+        "isomorphic": 48,
+        "noise": 154
+      }
+    }
+  ],
+  "expanded_families": [
+    {
+      "family": "T4 (a/b/c/d)",
+      "malecns_traced_count": 6861,
+      "unique_types": 4
+    },
+    {
+      "family": "T5 (a/b/c/d)",
+      "malecns_traced_count": 6719,
+      "unique_types": 4
+    },
+    {
+      "family": "PFL steering (PFL1/2/3)",
+      "malecns_traced_count": 50,
+      "unique_types": 3
+    },
+    {
+      "family": "hDelta (A-M)",
+      "malecns_traced_count": 189,
+      "unique_types": 13
+    },
+    {
+      "family": "Kenyon cells (KC*)",
+      "malecns_traced_count": 4064,
+      "unique_types": 15
+    },
+    {
+      "family": "MBON*",
+      "malecns_traced_count": 97,
+      "unique_types": 37
+    },
+    {
+      "family": "DNa/b/p descending",
+      "malecns_traced_count": 412,
+      "unique_types": 167
+    },
+    {
+      "family": "AN ascending",
+      "malecns_traced_count": 1849,
+      "unique_types": 556
+    }
+  ],
+  "fafb_nt": {
+    "escape": {
+      "ACH": 311,
+      "UNKNOWN": 5
+    },
+    "compass": {
+      "ACH": 107,
+      "GLUT": 40,
+      "UNKNOWN": 4
+    }
+  }
+}

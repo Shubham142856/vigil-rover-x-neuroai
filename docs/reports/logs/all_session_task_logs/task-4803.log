@@ -1,0 +1,13 @@
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+two_actor_scissors (cart0 + ped1 with +h): tested=40 raw=6 obs=5
+  A dir=left obs=True vis=7 flags=[] Ago=(True,68) Awt=(collided,actor_1,100) Bgo=(collided,actor_0,26) Bwt=(True,116)
+  A dir=left obs=True vis=6 flags=[] Ago=(True,61) Awt=(collided,actor_1,105) Bgo=(collided,actor_0,61) Bwt=(True,112)
+  A dir=left obs=True vis=8 flags=[] Ago=(True,70) Awt=(collided,actor_1,94) Bgo=(timed_out,none,140) Bwt=(True,114)
+  A dir=left obs=True vis=7 flags=[] Ago=(True,70) Awt=(collided,actor_1,105) Bgo=(collided,actor_0,27) Bwt=(True,139)
+  A dir=left obs=True vis=6 flags=[] Ago=(True,61) Awt=(collided,actor_1,100) Bgo=(collided,actor_0,28) Bwt=(True,121)

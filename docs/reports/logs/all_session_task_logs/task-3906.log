@@ -1,0 +1,24 @@
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+Traceback (most recent call last):
+  File "D:\rover\VIGIL_NEURO_FINAL\e4_clean_rollout_collector.py", line 422, in <module>
+    main()
+  File "D:\rover\VIGIL_NEURO_FINAL\e4_clean_rollout_collector.py", line 418, in main
+    collect_clean_dataset(out_dir=args.out_dir, workers=args.workers)
+  File "D:\rover\VIGIL_NEURO_FINAL\e4_clean_rollout_collector.py", line 385, in collect_clean_dataset
+    "run_dir": out.relative_to(ROOT).as_posix(),
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\rover\.tools\rover-env\Lib\pathlib.py", line 730, in relative_to
+    raise ValueError("{!r} is not in the subpath of {!r}"
+ValueError: 'runs\\p02-clean-dataset-verified' is not in the subpath of 'D:\\rover' OR one path is relative and the other is absolute.

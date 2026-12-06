@@ -1,0 +1,1 @@
+VIGIL_NEURO_FINAL\e4_controlled_cns_cycle.py --dataset runs\p02-clean-dataset-verified\bio_crossing_clean_dataset.npz --out-dir runs\controlled-cns-cycle-v1 --epochs 25 --workers 6

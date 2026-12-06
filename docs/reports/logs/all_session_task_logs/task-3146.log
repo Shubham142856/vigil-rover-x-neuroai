@@ -1,0 +1,45 @@
+Downloading v1.0/connectome-data/flat-connectome/body-annotations-male-cns-v1.0-minconf-0.5.feather...
+Move-Item : The process cannot access the file because it is being used by another process.
+At line:21 char:3
++   Move-Item -Force "$($f.dest).tmp" $f.dest
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (D:\rover\data\m...0.5.feather.tmp:FileInfo) [Move-Item], IOException
+    + FullyQualifiedErrorId : MoveFileInfoItemIOError,Microsoft.PowerShell.Commands.MoveItemCommand
+ 
+VERIFIED_MD5 D:\rover\data\male-cns-v1.0\body-annotations-male-cns-v1.0-minconf-0.5.feather UKdxh3DFciDxYLpPQxq4ng==
+Downloading v1.0/connectome-data/flat-connectome/body-neurotransmitters-male-cns-v1.0.feather...
+Move-Item : The process cannot access the file because it is being used by another process.
+At line:21 char:3
++   Move-Item -Force "$($f.dest).tmp" $f.dest
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (D:\rover\data\m...1.0.feather.tmp:FileInfo) [Move-Item], IOException
+    + FullyQualifiedErrorId : MoveFileInfoItemIOError,Microsoft.PowerShell.Commands.MoveItemCommand
+ 
+VERIFIED_MD5 D:\rover\data\male-cns-v1.0\body-neurotransmitters-male-cns-v1.0.feather PYQrEv5cSe763lKNfdJKHw==
+Downloading v1.0/connectome-data/flat-connectome/connectome-weights-male-cns-v1.0-minconf-0.5-traced-only.feather...
+Exception calling "GetResult" with "0" argument(s): "Error while copying content to a stream."
+At line:17 char:9
++   try { $resp.Content.CopyToAsync($fs).GetAwaiter().GetResult() } fin ...
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:) [], MethodInvocationException
+    + FullyQualifiedErrorId : HttpRequestException
+ 
+Remove-Item : Cannot remove item 
+D:\rover\data\male-cns-v1.0\connectome-weights-male-cns-v1.0-minconf-0.5-traced-only.feather.tmp: The process cannot 
+access the file 'D:\rover\data\male-cns-v1.0\connectome-weights-male-cns-v1.0-minconf-0.5-traced-only.feather.tmp' 
+because it is being used by another process.
+At line:20 char:26
++   if ($b64 -ne $f.md5) { Remove-Item "$($f.dest).tmp" -Force; throw " ...
++                          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (D:\rover\data\m...nly.feather.tmp:FileInfo) [Remove-Item], IOException
+    + FullyQualifiedErrorId : RemoveFileSystemItemIOError,Microsoft.PowerShell.Commands.RemoveItemCommand
+MD5 mismatch for 
+v1.0/connectome-data/flat-connectome/connectome-weights-male-cns-v1.0-minconf-0.5-traced-only.feather: 
+7S3eVtb1H99ZK0ik8s9heg== != ZgHUrQr6mf0D6wh5Ze8kIw==
+At line:20 char:63
++ ... tmp" -Force; throw "MD5 mismatch for $($f.path): $b64 != $($f.md5)" }
++                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : OperationStopped: (MD5 mismatch fo...f0D6wh5Ze8kIw==:String) [], RuntimeException
+    + FullyQualifiedErrorId : MD5 mismatch for v1.0/connectome-data/flat-connectome/connectome-weights-male-cns-v1.0-m 
+   inconf-0.5-traced-only.feather: 7S3eVtb1H99ZK0ik8s9heg== != ZgHUrQr6mf0D6wh5Ze8kIw==
+ 

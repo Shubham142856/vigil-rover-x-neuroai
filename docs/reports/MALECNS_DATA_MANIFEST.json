@@ -1,0 +1,134 @@
+{
+  "release": "male-cns:v1.0",
+  "doi": "10.1016/j.cell.2026.08.015",
+  "portal_url": "https://male-cns.janelia.org/",
+  "download_url": "https://male-cns.janelia.org/download/",
+  "companion_repo": "https://github.com/flyconnectome/2025malecns",
+  "upstream_filters": {
+    "minconf": 0.5,
+    "connectome_weights_table": "connectome-weights-male-cns-v1.0-minconf-0.5-traced-only.feather",
+    "excluded_connections": [
+      "Synapses with confidence < 0.50 excluded by official v1.0-minconf-0.5 release table.",
+      "Untraced / orphan fragments excluded in `-traced-only` edge table (vs all-body table).",
+      "Volumetric 8nm EM and raw 6.8GB/13GB syn-partner/syn-point tables excluded cleanly."
+    ]
+  },
+  "files": [
+    {
+      "key": "body_annotations",
+      "source": "gcs_flyem_male_cns",
+      "url": "https://storage.googleapis.com/flyem-male-cns/v1.0/connectome-data/flat-connectome/body-annotations-male-cns-v1.0-minconf-0.5.feather",
+      "local_path": "data/male-cns-v1.0/body-annotations-male-cns-v1.0-minconf-0.5.feather",
+      "role": "Neuron/body annotations, superclass, type, hemilineage, FlyWire/hemibrain type matches, minconf=0.5",
+      "bytes": 14483314,
+      "sha256": "2177e246113e4cfbf1e7772ec37c6da1955ff22e8063d0b1f833101f99a9a3b2",
+      "md5_b64": "UKdxh3DFciDxYLpPQxq4ng==",
+      "expected_md5_b64": "UKdxh3DFciDxYLpPQxq4ng==",
+      "md5_verified": true
+    },
+    {
+      "key": "body_neurotransmitters",
+      "source": "gcs_flyem_male_cns",
+      "url": "https://storage.googleapis.com/flyem-male-cns/v1.0/connectome-data/flat-connectome/body-neurotransmitters-male-cns-v1.0.feather",
+      "local_path": "data/male-cns-v1.0/body-neurotransmitters-male-cns-v1.0.feather",
+      "role": "Per-body consensus and pre/post neurotransmitter prediction scores",
+      "bytes": 43282834,
+      "sha256": "95c9289220663abeb3409f3ad9e5a7f8a53f8093f5139d15502cd08da8879621",
+      "md5_b64": "PYQrEv5cSe763lKNfdJKHw==",
+      "expected_md5_b64": "PYQrEv5cSe763lKNfdJKHw==",
+      "md5_verified": true
+    },
+    {
+      "key": "connectome_weights_traced",
+      "source": "gcs_flyem_male_cns",
+      "url": "https://storage.googleapis.com/flyem-male-cns/v1.0/connectome-data/flat-connectome/connectome-weights-male-cns-v1.0-minconf-0.5-traced-only.feather",
+      "local_path": "data/male-cns-v1.0/connectome-weights-male-cns-v1.0-minconf-0.5-traced-only.feather",
+      "role": "Flat connectome ROI-specific pre->post directed synapse counts restricted to traced bodies (minconf=0.5)",
+      "bytes": 508025642,
+      "sha256": "9b3beab17bad5f618be3f2c02d3139a8d07b822565919c013f1e5506d93e604b",
+      "md5_b64": "ZgHUrQr6mf0D6wh5Ze8kIw==",
+      "expected_md5_b64": "ZgHUrQr6mf0D6wh5Ze8kIw==",
+      "md5_verified": true
+    },
+    {
+      "key": "dnan_cluster_function",
+      "source": "github_flyconnectome_2025malecns",
+      "url": "https://raw.githubusercontent.com/flyconnectome/2025malecns/main/supplemental_data/dnan_cluster_function_20260509.csv",
+      "local_path": "data/male-cns-v1.0/supplemental/dnan_cluster_function_20260509.csv",
+      "role": "Descending (DN) and ascending (AN) neuron cluster assignments and documented functional annotations",
+      "bytes": 97011,
+      "sha256": "24770406ba3c0916b36d06e839a8a8febccd1551c2a2fefd8063692d757fe6b5",
+      "md5_b64": "l11L+i+EVeVOMzTEU79HnQ=="
+    },
+    {
+      "key": "mcns_fw_edge_comp_mappings",
+      "source": "github_flyconnectome_2025malecns",
+      "url": "https://raw.githubusercontent.com/flyconnectome/2025malecns/main/supplemental_data/mcns_fw_edge_comp_mappings.json",
+      "local_path": "data/male-cns-v1.0/supplemental/mcns_fw_edge_comp_mappings.json",
+      "role": "Cross-matched MaleCNS <-> FlyWire FAFB cell-type correspondence mappings",
+      "bytes": 6723460,
+      "sha256": "94aaadbefedcc314c69fb8ad62a07361c1f78ee39424bad38ac1a6d7ca4d0a12",
+      "md5_b64": "E3IpYAROyzVNbbPql9QTsA=="
+    },
+    {
+      "key": "sensory_traversal_layers",
+      "source": "github_flyconnectome_2025malecns",
+      "url": "https://raw.githubusercontent.com/flyconnectome/2025malecns/main/supplemental_data/sensory_network_traversal_model_layers.feather",
+      "local_path": "data/male-cns-v1.0/supplemental/sensory_network_traversal_model_layers.feather",
+      "role": "Mean/min/max network traversal layer depth seeded from sensory neurons",
+      "bytes": 2209666,
+      "sha256": "a6d0f1ad66bcd7ce576f852f4245c4d7f3e86cdb7ab9da6b5309e6183d22cf35",
+      "md5_b64": "IlTbyieFh0LoyUK0in6vUw=="
+    },
+    {
+      "key": "mcns_hsbm_communities",
+      "source": "github_flyconnectome_2025malecns",
+      "url": "https://raw.githubusercontent.com/flyconnectome/2025malecns/main/supplemental_data/mcns_lvl_6_hsbm_communities.feather",
+      "local_path": "data/male-cns-v1.0/supplemental/mcns_lvl_6_hsbm_communities.feather",
+      "role": "Hierarchical stochastic block model level-6 community assignments",
+      "bytes": 299538,
+      "sha256": "eb583a8520bfb1f4b4fb30e3a8590cdb7e72caa599b888adce583d6de24d04a1",
+      "md5_b64": "Yw8//qpfkYB29wynmd+afw=="
+    },
+    {
+      "key": "mcns_fw_edge_comp",
+      "source": "github_flyconnectome_2025malecns",
+      "url": "https://raw.githubusercontent.com/flyconnectome/2025malecns/main/supplemental_data/mcns_fw_edge_comp.feather",
+      "local_path": "data/male-cns-v1.0/supplemental/mcns_fw_edge_comp.feather",
+      "role": "Cross-matched male CNS vs female FlyWire FAFB central-brain edge comparisons",
+      "bytes": 100367578,
+      "sha256": "1cac309c7760d16f5f041a7b924efbf5cdfa3a46570090fb234c2323ed9e313c",
+      "md5_b64": "0vFrpm32pjk+1FpUR5xElg=="
+    },
+    {
+      "key": "roi_connection_pr",
+      "source": "github_flyconnectome_2025malecns",
+      "url": "https://raw.githubusercontent.com/flyconnectome/2025malecns/main/supplemental_data/male-cns-v1.0-synapse-connection-precision-recall-by-roi.csv",
+      "local_path": "data/male-cns-v1.0/supplemental/male-cns-v1.0-synapse-connection-precision-recall-by-roi.csv",
+      "role": "Automated synapse connection precision/recall metrics per ROI",
+      "bytes": 2972,
+      "sha256": "b8f20da2371a25bb5482d9ff15ac9e2c8bac6eeab8329f8f97f40c00776503fd",
+      "md5_b64": "Ry3shjzgpgja2vzeGnqgdg=="
+    },
+    {
+      "key": "roi_traced_capture",
+      "source": "github_flyconnectome_2025malecns",
+      "url": "https://raw.githubusercontent.com/flyconnectome/2025malecns/main/supplemental_data/male-cns-v1.0-traced-synapse-capture-by-roi.csv",
+      "local_path": "data/male-cns-v1.0/supplemental/male-cns-v1.0-traced-synapse-capture-by-roi.csv",
+      "role": "Fraction of synapses captured on traced neurons per ROI",
+      "bytes": 12726,
+      "sha256": "b91253bcb26d3496b1ddcf17c05006384ee98bebb729ed7d62e3529131e28e64",
+      "md5_b64": "PTtr5hgEgWdkOHkRNFt8vg=="
+    },
+    {
+      "key": "optic_column_assignments",
+      "source": "github_flyconnectome_2025malecns",
+      "url": "https://raw.githubusercontent.com/flyconnectome/2025malecns/main/supplemental_data/optic-column-type-assignments-v1.0.xlsx",
+      "local_path": "data/male-cns-v1.0/supplemental/optic-column-type-assignments-v1.0.xlsx",
+      "role": "Left/right optic lobe column retinotopic assignments (L1, R7, R8)",
+      "bytes": 111565,
+      "sha256": "d4af1cacb751036f7e84bfecc9bec79ca010066ac066559c29b566003ec080d3",
+      "md5_b64": "qHX1yWgpi2OiePKk3fa1Iw=="
+    }
+  ]
+}

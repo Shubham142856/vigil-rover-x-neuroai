@@ -1,0 +1,16 @@
+pybullet build time: Nov 21 2026 21:40:03
+ctrl_ego_rot_1__mL P0_2b_LocalClear True 0 0
+ctrl_ego_rot_1__mL P0_2_Cap28 True 0 0
+ctrl_ego_rot_1__mL P0_2_Cap35 True 0 0
+ctrl_ego_rot_0__mL P0_2b_LocalClear False 0 0
+ctrl_ego_rot_0__mL P0_2_Cap28 False 0 0
+ctrl_ego_rot_0__mL P0_2_Cap35 False 0 0
+va_alcove_ped__approach_conflict__slate_blue__mL P0_2b_LocalClear True 0 7
+va_alcove_ped__approach_conflict__slate_blue__mL P0_2_Cap28 True 0 12
+va_alcove_ped__approach_conflict__slate_blue__mL P0_2_Cap35 True 0 7
+va_alcove_ped__approach_conflict__amber__mL P0_2b_LocalClear True 0 0
+va_alcove_ped__approach_conflict__amber__mL P0_2_Cap28 False 1 0
+va_alcove_ped__approach_conflict__amber__mL P0_2_Cap35 True 0 0
+va_alcove_ped__approach_mid__slate_blue__mR P0_2b_LocalClear False 1 32
+va_alcove_ped__approach_mid__slate_blue__mR P0_2_Cap28 False 1 32
+va_alcove_ped__approach_mid__slate_blue__mR P0_2_Cap35 False 1 32

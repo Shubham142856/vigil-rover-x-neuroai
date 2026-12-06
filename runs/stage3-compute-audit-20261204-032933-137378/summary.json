@@ -1,0 +1,1098 @@
+{
+  "MaleCNS_Mode2": {
+    "arm": "MaleCNS_Mode2",
+    "subgraph": "mode2_functional_reduced",
+    "n_nodes": 5177,
+    "n_edges": 255448,
+    "param_counts": {
+      "theta": 255448,
+      "b_in": 327294,
+      "b_cand": 25200,
+      "c_out": 11340,
+      "d_cand": 90,
+      "bias_out": 5,
+      "h_bias": 1914
+    },
+    "total_params": 621291,
+    "adapter_to_connectome_param_ratio": 1.432,
+    "bptt_semantics": {
+      "bptt_steps": 3,
+      "init_h": "zeros_per_sample",
+      "input_per_step": "constant_ext_col_over_all_steps",
+      "carries_state_across_control_ticks": false
+    },
+    "hidden_saturation_abs_gt_095": 0.1428,
+    "gain_deviation_quantiles": {
+      "mean": 0.02649,
+      "p50": 0.0,
+      "p90": 0.14352,
+      "p99": 0.25368,
+      "max": 0.32934,
+      "frac_gt_005": 0.1583,
+      "frac_gt_020": 0.0445
+    },
+    "decomposition": {
+      "full": {
+        "ap": 0.6233,
+        "brier_cal": 0.0755,
+        "ece_cal": 0.0379,
+        "prog_r": 0.5424,
+        "util_r": 0.3961,
+        "logit_std": 1.8733,
+        "util_std": 0.1711
+      },
+      "cns_readout_no_d_cand": {
+        "ap": 0.5887,
+        "brier_cal": 0.074,
+        "ece_cal": 0.0372,
+        "prog_r": -0.0532,
+        "util_r": 0.0532,
+        "logit_std": 1.7844,
+        "util_std": 0.3536
+      },
+      "d_cand_bypass_only": {
+        "ap": 0.1623,
+        "brier_cal": 0.1561,
+        "ece_cal": 0.1808,
+        "prog_r": 0.3429,
+        "util_r": 0.1283,
+        "logit_std": 0.6528,
+        "util_std": 0.3817
+      },
+      "sensory_cns_only_no_cand": {
+        "ap": 0.5718,
+        "brier_cal": 0.0777,
+        "ece_cal": 0.0419,
+        "prog_r": 0.158,
+        "util_r": 0.1606,
+        "logit_std": 1.7738,
+        "util_std": 0.2282
+      },
+      "reset_theta_to_g1_keep_adapters": {
+        "ap": 0.6192,
+        "util_r": 0.3898,
+        "mean_abs_logit_diff_vs_full": 0.45623
+      },
+      "var_cns_logit": 3.18395,
+      "var_bypass_logit": 0.42614,
+      "corr_bypass_vs_full_logit": 0.3072,
+      "corr_cns_vs_full_logit": 0.9374,
+      "var_cns_util": 0.12504,
+      "var_bypass_util": 0.1457,
+      "corr_bypass_vs_full_util": 0.3823,
+      "corr_cns_vs_full_util": 0.0713
+    },
+    "gradients": {
+      "c_out": {
+        "l2_norm": 0.035544,
+        "rms": 0.000334,
+        "max_abs": 0.006217,
+        "nonzero_frac": 0.8369
+      },
+      "d_cand": {
+        "l2_norm": 0.170374,
+        "rms": 0.017959,
+        "max_abs": 0.050633,
+        "nonzero_frac": 1.0
+      },
+      "bias_out": {
+        "l2_norm": 0.039619,
+        "rms": 0.017718,
+        "max_abs": 0.029092,
+        "nonzero_frac": 1.0
+      },
+      "b_in": {
+        "l2_norm": 0.054355,
+        "rms": 9.5e-05,
+        "max_abs": 0.002517,
+        "nonzero_frac": 0.7917
+      },
+      "h_bias": {
+        "l2_norm": 0.005637,
+        "rms": 0.000129,
+        "max_abs": 0.001022,
+        "nonzero_frac": 0.8255
+      },
+      "b_cand": {
+        "l2_norm": 0.009474,
+        "rms": 6e-05,
+        "max_abs": 0.001813,
+        "nonzero_frac": 0.6529
+      },
+      "theta": {
+        "l2_norm": 0.001477,
+        "rms": 3e-06,
+        "max_abs": 0.000461,
+        "nonzero_frac": 0.1727
+      }
+    },
+    "pathways": {
+      "t4t5_directional_motion": {
+        "n_nodes": 800,
+        "n_edges_incident": 4332,
+        "n_in_sensory": 800,
+        "n_in_cand_mod": 0,
+        "n_in_readout": 0,
+        "b_in_l2": 42.3828,
+        "b_cand_l2": 0.0,
+        "act_rms_full": 0.63772,
+        "act_std_across_samples": 0.60495,
+        "act_rms_sensory_only": 0.63772,
+        "hops_to_readout_min": 2,
+        "hops_to_readout_median": 2.0,
+        "frac_within_3hops": 0.9363,
+        "g_abs_diff_p90": 0.18754,
+        "g_abs_diff_max": 0.26913,
+        "theta_grad_l2": 1.1e-05
+      },
+      "lc4_lplc2_looming": {
+        "n_nodes": 514,
+        "n_edges_incident": 26203,
+        "n_in_sensory": 514,
+        "n_in_cand_mod": 0,
+        "n_in_readout": 0,
+        "b_in_l2": 34.8418,
+        "b_cand_l2": 0.0,
+        "act_rms_full": 0.66658,
+        "act_std_across_samples": 0.61084,
+        "act_rms_sensory_only": 0.66658,
+        "hops_to_readout_min": 1,
+        "hops_to_readout_median": 1.0,
+        "frac_within_3hops": 1.0,
+        "g_abs_diff_p90": 0.21205,
+        "g_abs_diff_max": 0.29293,
+        "theta_grad_l2": 0.001061
+      },
+      "central_complex_heading": {
+        "n_nodes": 600,
+        "n_edges_incident": 26260,
+        "n_in_sensory": 600,
+        "n_in_cand_mod": 600,
+        "n_in_readout": 0,
+        "b_in_l2": 33.5457,
+        "b_cand_l2": 30.0763,
+        "act_rms_full": 0.65566,
+        "act_std_across_samples": 0.64004,
+        "act_rms_sensory_only": 0.59651,
+        "hops_to_readout_min": 1,
+        "hops_to_readout_median": 2.0,
+        "frac_within_3hops": 0.9883,
+        "g_abs_diff_p90": 0.0,
+        "g_abs_diff_max": 0.28204,
+        "theta_grad_l2": 0.000712
+      },
+      "recurrent_temporal_memory": {
+        "n_nodes": 800,
+        "n_edges_incident": 27716,
+        "n_in_sensory": 0,
+        "n_in_cand_mod": 800,
+        "n_in_readout": 0,
+        "b_in_l2": 0.0,
+        "b_cand_l2": 37.407,
+        "act_rms_full": 0.60071,
+        "act_std_across_samples": 0.58533,
+        "act_rms_sensory_only": 0.00039,
+        "hops_to_readout_min": 1,
+        "hops_to_readout_median": 2.0,
+        "frac_within_3hops": 0.9988,
+        "g_abs_diff_p90": 0.00579,
+        "g_abs_diff_max": 0.28199,
+        "theta_grad_l2": 0.000731
+      },
+      "dynamic_predictive_belief": {
+        "n_nodes": 1400,
+        "n_edges_incident": 53963,
+        "n_in_sensory": 600,
+        "n_in_cand_mod": 1400,
+        "n_in_readout": 0,
+        "b_in_l2": 33.5457,
+        "b_cand_l2": 47.9987,
+        "act_rms_full": 0.62485,
+        "act_std_across_samples": 0.60878,
+        "act_rms_sensory_only": 0.39051,
+        "hops_to_readout_min": 1,
+        "hops_to_readout_median": 2.0,
+        "frac_within_3hops": 0.9943,
+        "g_abs_diff_p90": 0.0,
+        "g_abs_diff_max": 0.28204,
+        "theta_grad_l2": 0.00102
+      },
+      "causal_active_perception": {
+        "n_nodes": 1400,
+        "n_edges_incident": 30592,
+        "n_in_sensory": 1400,
+        "n_in_cand_mod": 600,
+        "n_in_readout": 0,
+        "b_in_l2": 54.0519,
+        "b_cand_l2": 30.0763,
+        "act_rms_full": 0.64547,
+        "act_std_across_samples": 0.61999,
+        "act_rms_sensory_only": 0.62039,
+        "hops_to_readout_min": 1,
+        "hops_to_readout_median": 2.0,
+        "frac_within_3hops": 0.9586,
+        "g_abs_diff_p90": 0.0877,
+        "g_abs_diff_max": 0.28204,
+        "theta_grad_l2": 0.000712
+      },
+      "descending_command_circuitry": {
+        "n_nodes": 563,
+        "n_edges_incident": 75121,
+        "n_in_sensory": 0,
+        "n_in_cand_mod": 0,
+        "n_in_readout": 563,
+        "b_in_l2": 0.0,
+        "b_cand_l2": 0.0,
+        "act_rms_full": 0.04306,
+        "act_std_across_samples": 0.01394,
+        "act_rms_sensory_only": 0.0425,
+        "hops_to_readout_min": 0,
+        "hops_to_readout_median": 0.0,
+        "frac_within_3hops": 1.0,
+        "g_abs_diff_p90": 0.21344,
+        "g_abs_diff_max": 0.32934,
+        "theta_grad_l2": 0.001467
+      },
+      "vnc_ascending_feedback": {
+        "n_nodes": 1705,
+        "n_edges_incident": 144526,
+        "n_in_sensory": 0,
+        "n_in_cand_mod": 0,
+        "n_in_readout": 1705,
+        "b_in_l2": 0.0,
+        "b_cand_l2": 0.0,
+        "act_rms_full": 0.0011,
+        "act_std_across_samples": 0.00043,
+        "act_rms_sensory_only": 0.00101,
+        "hops_to_readout_min": 0,
+        "hops_to_readout_median": 0.0,
+        "frac_within_3hops": 1.0,
+        "g_abs_diff_p90": 0.0,
+        "g_abs_diff_max": 0.32934,
+        "theta_grad_l2": 0.000166
+      }
+    }
+  },
+  "MaleCNS_Mode3": {
+    "arm": "MaleCNS_Mode3",
+    "subgraph": "mode3_realtime_sub",
+    "n_nodes": 1674,
+    "n_edges": 35057,
+    "param_counts": {
+      "theta": 35057,
+      "b_in": 127053,
+      "b_cand": 8496,
+      "c_out": 3655,
+      "d_cand": 90,
+      "bias_out": 5,
+      "h_bias": 743
+    },
+    "total_params": 175099,
+    "adapter_to_connectome_param_ratio": 3.995,
+    "bptt_semantics": {
+      "bptt_steps": 3,
+      "init_h": "zeros_per_sample",
+      "input_per_step": "constant_ext_col_over_all_steps",
+      "carries_state_across_control_ticks": false
+    },
+    "hidden_saturation_abs_gt_095": 0.17532,
+    "gain_deviation_quantiles": {
+      "mean": 0.07882,
+      "p50": 0.0,
+      "p90": 0.30913,
+      "p99": 0.44489,
+      "max": 0.58847,
+      "frac_gt_005": 0.288,
+      "frac_gt_020": 0.2302
+    },
+    "decomposition": {
+      "full": {
+        "ap": 0.6178,
+        "brier_cal": 0.0773,
+        "ece_cal": 0.0486,
+        "prog_r": 0.5797,
+        "util_r": 0.4829,
+        "logit_std": 2.2508,
+        "util_std": 0.1614
+      },
+      "cns_readout_no_d_cand": {
+        "ap": 0.5858,
+        "brier_cal": 0.0804,
+        "ece_cal": 0.0476,
+        "prog_r": 0.3387,
+        "util_r": 0.3899,
+        "logit_std": 2.138,
+        "util_std": 0.218
+      },
+      "d_cand_bypass_only": {
+        "ap": 0.1831,
+        "brier_cal": 0.1539,
+        "ece_cal": 0.1781,
+        "prog_r": 0.0284,
+        "util_r": -0.048,
+        "logit_std": 0.6737,
+        "util_std": 0.1477
+      },
+      "sensory_cns_only_no_cand": {
+        "ap": 0.5642,
+        "brier_cal": 0.0829,
+        "ece_cal": 0.0543,
+        "prog_r": 0.3364,
+        "util_r": 0.5025,
+        "logit_std": 2.1008,
+        "util_std": 0.1603
+      },
+      "reset_theta_to_g1_keep_adapters": {
+        "ap": 0.6148,
+        "util_r": 0.4486,
+        "mean_abs_logit_diff_vs_full": 0.81213
+      },
+      "var_cns_logit": 4.57124,
+      "var_bypass_logit": 0.45386,
+      "corr_bypass_vs_full_logit": 0.3128,
+      "corr_cns_vs_full_logit": 0.9542,
+      "var_cns_util": 0.04753,
+      "var_bypass_util": 0.02182,
+      "corr_bypass_vs_full_util": 0.0068,
+      "corr_cns_vs_full_util": 0.7356
+    },
+    "gradients": {
+      "c_out": {
+        "l2_norm": 0.038247,
+        "rms": 0.000633,
+        "max_abs": 0.007955,
+        "nonzero_frac": 0.6416
+      },
+      "d_cand": {
+        "l2_norm": 0.132591,
+        "rms": 0.013976,
+        "max_abs": 0.056068,
+        "nonzero_frac": 1.0
+      },
+      "bias_out": {
+        "l2_norm": 0.009889,
+        "rms": 0.004422,
+        "max_abs": 0.006464,
+        "nonzero_frac": 1.0
+      },
+      "b_in": {
+        "l2_norm": 0.083415,
+        "rms": 0.000234,
+        "max_abs": 0.004182,
+        "nonzero_frac": 0.697
+      },
+      "h_bias": {
+        "l2_norm": 0.005721,
+        "rms": 0.00021,
+        "max_abs": 0.001191,
+        "nonzero_frac": 0.7268
+      },
+      "b_cand": {
+        "l2_norm": 0.018947,
+        "rms": 0.000206,
+        "max_abs": 0.003577,
+        "nonzero_frac": 0.3771
+      },
+      "theta": {
+        "l2_norm": 0.003289,
+        "rms": 1.8e-05,
+        "max_abs": 0.00075,
+        "nonzero_frac": 0.3018
+      }
+    },
+    "pathways": {
+      "t4t5_directional_motion": {
+        "n_nodes": 160,
+        "n_edges_incident": 246,
+        "n_in_sensory": 160,
+        "n_in_cand_mod": 0,
+        "n_in_readout": 0,
+        "b_in_l2": 20.0349,
+        "b_cand_l2": 0.0,
+        "act_rms_full": 0.64328,
+        "act_std_across_samples": 0.60509,
+        "act_rms_sensory_only": 0.64328,
+        "hops_to_readout_min": 2,
+        "hops_to_readout_median": 2.0,
+        "frac_within_3hops": 0.7812,
+        "g_abs_diff_p90": 0.35414,
+        "g_abs_diff_max": 0.47763,
+        "theta_grad_l2": 2.1e-05
+      },
+      "lc4_lplc2_looming": {
+        "n_nodes": 311,
+        "n_edges_incident": 7274,
+        "n_in_sensory": 311,
+        "n_in_cand_mod": 0,
+        "n_in_readout": 0,
+        "b_in_l2": 30.0593,
+        "b_cand_l2": 0.0,
+        "act_rms_full": 0.6884,
+        "act_std_across_samples": 0.61797,
+        "act_rms_sensory_only": 0.6884,
+        "hops_to_readout_min": 1,
+        "hops_to_readout_median": 1.0,
+        "frac_within_3hops": 1.0,
+        "g_abs_diff_p90": 0.35207,
+        "g_abs_diff_max": 0.485,
+        "theta_grad_l2": 0.002529
+      },
+      "central_complex_heading": {
+        "n_nodes": 272,
+        "n_edges_incident": 7892,
+        "n_in_sensory": 272,
+        "n_in_cand_mod": 272,
+        "n_in_readout": 0,
+        "b_in_l2": 23.6163,
+        "b_cand_l2": 20.2897,
+        "act_rms_full": 0.65544,
+        "act_std_across_samples": 0.63616,
+        "act_rms_sensory_only": 0.59659,
+        "hops_to_readout_min": 1,
+        "hops_to_readout_median": 2.0,
+        "frac_within_3hops": 0.7316,
+        "g_abs_diff_p90": 0.0,
+        "g_abs_diff_max": 0.43621,
+        "theta_grad_l2": 0.001601
+      },
+      "recurrent_temporal_memory": {
+        "n_nodes": 200,
+        "n_edges_incident": 2357,
+        "n_in_sensory": 0,
+        "n_in_cand_mod": 200,
+        "n_in_readout": 0,
+        "b_in_l2": 0.0,
+        "b_cand_l2": 17.7749,
+        "act_rms_full": 0.57026,
+        "act_std_across_samples": 0.56204,
+        "act_rms_sensory_only": 0.0012,
+        "hops_to_readout_min": 1,
+        "hops_to_readout_median": 2.0,
+        "frac_within_3hops": 0.93,
+        "g_abs_diff_p90": 0.05657,
+        "g_abs_diff_max": 0.33545,
+        "theta_grad_l2": 0.001304
+      },
+      "dynamic_predictive_belief": {
+        "n_nodes": 472,
+        "n_edges_incident": 10248,
+        "n_in_sensory": 272,
+        "n_in_cand_mod": 472,
+        "n_in_readout": 0,
+        "b_in_l2": 23.6163,
+        "b_cand_l2": 26.9744,
+        "act_rms_full": 0.62078,
+        "act_std_across_samples": 0.60476,
+        "act_rms_sensory_only": 0.45289,
+        "hops_to_readout_min": 1,
+        "hops_to_readout_median": 2.0,
+        "frac_within_3hops": 0.8157,
+        "g_abs_diff_p90": 0.0354,
+        "g_abs_diff_max": 0.43621,
+        "theta_grad_l2": 0.002065
+      },
+      "causal_active_perception": {
+        "n_nodes": 432,
+        "n_edges_incident": 8138,
+        "n_in_sensory": 432,
+        "n_in_cand_mod": 272,
+        "n_in_readout": 0,
+        "b_in_l2": 30.9698,
+        "b_cand_l2": 20.2897,
+        "act_rms_full": 0.65096,
+        "act_std_across_samples": 0.62465,
+        "act_rms_sensory_only": 0.6143,
+        "hops_to_readout_min": 1,
+        "hops_to_readout_median": 2.0,
+        "frac_within_3hops": 0.75,
+        "g_abs_diff_p90": 0.15319,
+        "g_abs_diff_max": 0.47763,
+        "theta_grad_l2": 0.001601
+      },
+      "descending_command_circuitry": {
+        "n_nodes": 297,
+        "n_edges_incident": 11976,
+        "n_in_sensory": 0,
+        "n_in_cand_mod": 0,
+        "n_in_readout": 297,
+        "b_in_l2": 0.0,
+        "b_cand_l2": 0.0,
+        "act_rms_full": 0.06209,
+        "act_std_across_samples": 0.02206,
+        "act_rms_sensory_only": 0.0603,
+        "hops_to_readout_min": 0,
+        "hops_to_readout_median": 0.0,
+        "frac_within_3hops": 1.0,
+        "g_abs_diff_p90": 0.36778,
+        "g_abs_diff_max": 0.58847,
+        "theta_grad_l2": 0.003283
+      },
+      "vnc_ascending_feedback": {
+        "n_nodes": 434,
+        "n_edges_incident": 14070,
+        "n_in_sensory": 0,
+        "n_in_cand_mod": 0,
+        "n_in_readout": 434,
+        "b_in_l2": 0.0,
+        "b_cand_l2": 0.0,
+        "act_rms_full": 0.00303,
+        "act_std_across_samples": 0.0011,
+        "act_rms_sensory_only": 0.0025,
+        "hops_to_readout_min": 0,
+        "hops_to_readout_median": 0.0,
+        "frac_within_3hops": 1.0,
+        "g_abs_diff_p90": 0.0,
+        "g_abs_diff_max": 0.58552,
+        "theta_grad_l2": 0.000233
+      }
+    }
+  },
+  "MaleCNS_UntrainedGains": {
+    "arm": "MaleCNS_UntrainedGains",
+    "subgraph": "mode2_functional_reduced",
+    "n_nodes": 5177,
+    "n_edges": 255448,
+    "param_counts": {
+      "theta": 255448,
+      "b_in": 327294,
+      "b_cand": 25200,
+      "c_out": 11340,
+      "d_cand": 90,
+      "bias_out": 5,
+      "h_bias": 1914
+    },
+    "total_params": 621291,
+    "adapter_to_connectome_param_ratio": 1.432,
+    "bptt_semantics": {
+      "bptt_steps": 3,
+      "init_h": "zeros_per_sample",
+      "input_per_step": "constant_ext_col_over_all_steps",
+      "carries_state_across_control_ticks": false
+    },
+    "hidden_saturation_abs_gt_095": 0.1631,
+    "gain_deviation_quantiles": {
+      "mean": 0.0,
+      "p50": 0.0,
+      "p90": 0.0,
+      "p99": 0.0,
+      "max": 0.0,
+      "frac_gt_005": 0.0,
+      "frac_gt_020": 0.0
+    },
+    "decomposition": {
+      "full": {
+        "ap": 0.6243,
+        "brier_cal": 0.0777,
+        "ece_cal": 0.0477,
+        "prog_r": 0.621,
+        "util_r": 0.4684,
+        "logit_std": 2.1483,
+        "util_std": 0.1981
+      },
+      "cns_readout_no_d_cand": {
+        "ap": 0.5977,
+        "brier_cal": 0.0776,
+        "ece_cal": 0.0492,
+        "prog_r": -0.0474,
+        "util_r": 0.1868,
+        "logit_std": 2.0375,
+        "util_std": 0.3099
+      },
+      "d_cand_bypass_only": {
+        "ap": 0.1788,
+        "brier_cal": 0.1627,
+        "ece_cal": 0.1878,
+        "prog_r": 0.3859,
+        "util_r": 0.1141,
+        "logit_std": 0.7446,
+        "util_std": 0.3058
+      },
+      "sensory_cns_only_no_cand": {
+        "ap": 0.5509,
+        "brier_cal": 0.0813,
+        "ece_cal": 0.0602,
+        "prog_r": 0.1766,
+        "util_r": 0.3632,
+        "logit_std": 2.02,
+        "util_std": 0.204
+      },
+      "reset_theta_to_g1_keep_adapters": {
+        "ap": 0.6243,
+        "util_r": 0.4684,
+        "mean_abs_logit_diff_vs_full": 0.0
+      },
+      "var_cns_logit": 4.15149,
+      "var_bypass_logit": 0.55448,
+      "corr_bypass_vs_full_logit": 0.3183,
+      "corr_cns_vs_full_logit": 0.9381,
+      "var_cns_util": 0.09603,
+      "var_bypass_util": 0.09349,
+      "corr_bypass_vs_full_util": 0.3029,
+      "corr_cns_vs_full_util": 0.3403
+    },
+    "gradients": {
+      "c_out": {
+        "l2_norm": 0.037966,
+        "rms": 0.000357,
+        "max_abs": 0.006652,
+        "nonzero_frac": 0.8369
+      },
+      "d_cand": {
+        "l2_norm": 0.159129,
+        "rms": 0.016774,
+        "max_abs": 0.053391,
+        "nonzero_frac": 1.0
+      },
+      "bias_out": {
+        "l2_norm": 0.029667,
+        "rms": 0.013267,
+        "max_abs": 0.02585,
+        "nonzero_frac": 1.0
+      },
+      "b_in": {
+        "l2_norm": 0.062718,
+        "rms": 0.00011,
+        "max_abs": 0.003239,
+        "nonzero_frac": 0.7917
+      },
+      "h_bias": {
+        "l2_norm": 0.00444,
+        "rms": 0.000101,
+        "max_abs": 0.000788,
+        "nonzero_frac": 0.8255
+      },
+      "b_cand": {
+        "l2_norm": 0.010659,
+        "rms": 6.7e-05,
+        "max_abs": 0.002141,
+        "nonzero_frac": 0.6529
+      },
+      "theta": {
+        "l2_norm": 0.002072,
+        "rms": 4e-06,
+        "max_abs": 0.000341,
+        "nonzero_frac": 0.1727
+      }
+    },
+    "pathways": {
+      "t4t5_directional_motion": {
+        "n_nodes": 800,
+        "n_edges_incident": 4332,
+        "n_in_sensory": 800,
+        "n_in_cand_mod": 0,
+        "n_in_readout": 0,
+        "b_in_l2": 46.4614,
+        "b_cand_l2": 0.0,
+        "act_rms_full": 0.65564,
+        "act_std_across_samples": 0.61987,
+        "act_rms_sensory_only": 0.65564,
+        "hops_to_readout_min": 2,
+        "hops_to_readout_median": 2.0,
+        "frac_within_3hops": 0.9363,
+        "g_abs_diff_p90": 0.0,
+        "g_abs_diff_max": 0.0,
+        "theta_grad_l2": 1.4e-05
+      },
+      "lc4_lplc2_looming": {
+        "n_nodes": 514,
+        "n_edges_incident": 26203,
+        "n_in_sensory": 514,
+        "n_in_cand_mod": 0,
+        "n_in_readout": 0,
+        "b_in_l2": 38.6967,
+        "b_cand_l2": 0.0,
+        "act_rms_full": 0.68351,
+        "act_std_across_samples": 0.62409,
+        "act_rms_sensory_only": 0.68351,
+        "hops_to_readout_min": 1,
+        "hops_to_readout_median": 1.0,
+        "frac_within_3hops": 1.0,
+        "g_abs_diff_p90": 0.0,
+        "g_abs_diff_max": 0.0,
+        "theta_grad_l2": 0.001685
+      },
+      "central_complex_heading": {
+        "n_nodes": 600,
+        "n_edges_incident": 26260,
+        "n_in_sensory": 600,
+        "n_in_cand_mod": 600,
+        "n_in_readout": 0,
+        "b_in_l2": 35.7958,
+        "b_cand_l2": 30.3286,
+        "act_rms_full": 0.66351,
+        "act_std_across_samples": 0.64556,
+        "act_rms_sensory_only": 0.6102,
+        "hops_to_readout_min": 1,
+        "hops_to_readout_median": 2.0,
+        "frac_within_3hops": 0.9883,
+        "g_abs_diff_p90": 0.0,
+        "g_abs_diff_max": 0.0,
+        "theta_grad_l2": 0.000945
+      },
+      "recurrent_temporal_memory": {
+        "n_nodes": 800,
+        "n_edges_incident": 27716,
+        "n_in_sensory": 0,
+        "n_in_cand_mod": 800,
+        "n_in_readout": 0,
+        "b_in_l2": 0.0,
+        "b_cand_l2": 38.5314,
+        "act_rms_full": 0.60814,
+        "act_std_across_samples": 0.59018,
+        "act_rms_sensory_only": 0.00037,
+        "hops_to_readout_min": 1,
+        "hops_to_readout_median": 2.0,
+        "frac_within_3hops": 0.9988,
+        "g_abs_diff_p90": 0.0,
+        "g_abs_diff_max": 0.0,
+        "theta_grad_l2": 0.000725
+      },
+      "dynamic_predictive_belief": {
+        "n_nodes": 1400,
+        "n_edges_incident": 53963,
+        "n_in_sensory": 600,
+        "n_in_cand_mod": 1400,
+        "n_in_readout": 0,
+        "b_in_l2": 35.7958,
+        "b_cand_l2": 49.0357,
+        "act_rms_full": 0.63246,
+        "act_std_across_samples": 0.61392,
+        "act_rms_sensory_only": 0.39947,
+        "hops_to_readout_min": 1,
+        "hops_to_readout_median": 2.0,
+        "frac_within_3hops": 0.9943,
+        "g_abs_diff_p90": 0.0,
+        "g_abs_diff_max": 0.0,
+        "theta_grad_l2": 0.001191
+      },
+      "causal_active_perception": {
+        "n_nodes": 1400,
+        "n_edges_incident": 30592,
+        "n_in_sensory": 1400,
+        "n_in_cand_mod": 600,
+        "n_in_readout": 0,
+        "b_in_l2": 58.6515,
+        "b_cand_l2": 30.3286,
+        "act_rms_full": 0.65902,
+        "act_std_across_samples": 0.63088,
+        "act_rms_sensory_only": 0.63656,
+        "hops_to_readout_min": 1,
+        "hops_to_readout_median": 2.0,
+        "frac_within_3hops": 0.9586,
+        "g_abs_diff_p90": 0.0,
+        "g_abs_diff_max": 0.0,
+        "theta_grad_l2": 0.000945
+      },
+      "descending_command_circuitry": {
+        "n_nodes": 563,
+        "n_edges_incident": 75121,
+        "n_in_sensory": 0,
+        "n_in_cand_mod": 0,
+        "n_in_readout": 563,
+        "b_in_l2": 0.0,
+        "b_cand_l2": 0.0,
+        "act_rms_full": 0.03705,
+        "act_std_across_samples": 0.01158,
+        "act_rms_sensory_only": 0.03662,
+        "hops_to_readout_min": 0,
+        "hops_to_readout_median": 0.0,
+        "frac_within_3hops": 1.0,
+        "g_abs_diff_p90": 0.0,
+        "g_abs_diff_max": 0.0,
+        "theta_grad_l2": 0.002067
+      },
+      "vnc_ascending_feedback": {
+        "n_nodes": 1705,
+        "n_edges_incident": 144526,
+        "n_in_sensory": 0,
+        "n_in_cand_mod": 0,
+        "n_in_readout": 1705,
+        "b_in_l2": 0.0,
+        "b_cand_l2": 0.0,
+        "act_rms_full": 0.00083,
+        "act_std_across_samples": 0.00029,
+        "act_rms_sensory_only": 0.00075,
+        "hops_to_readout_min": 0,
+        "hops_to_readout_median": 0.0,
+        "frac_within_3hops": 1.0,
+        "g_abs_diff_p90": 0.0,
+        "g_abs_diff_max": 0.0,
+        "theta_grad_l2": 0.000156
+      }
+    }
+  },
+  "MaleCNS_Rewired": {
+    "arm": "MaleCNS_Rewired",
+    "subgraph": "mode2_functional_reduced",
+    "n_nodes": 5177,
+    "n_edges": 255448,
+    "param_counts": {
+      "theta": 255448,
+      "b_in": 327294,
+      "b_cand": 25200,
+      "c_out": 11340,
+      "d_cand": 90,
+      "bias_out": 5,
+      "h_bias": 1914
+    },
+    "total_params": 621291,
+    "adapter_to_connectome_param_ratio": 1.432,
+    "bptt_semantics": {
+      "bptt_steps": 3,
+      "init_h": "zeros_per_sample",
+      "input_per_step": "constant_ext_col_over_all_steps",
+      "carries_state_across_control_ticks": false
+    },
+    "hidden_saturation_abs_gt_095": 0.12444,
+    "gain_deviation_quantiles": {
+      "mean": 0.03537,
+      "p50": 0.02553,
+      "p90": 0.0906,
+      "p99": 0.12982,
+      "max": 0.18163,
+      "frac_gt_005": 0.3187,
+      "frac_gt_020": 0.0
+    },
+    "decomposition": {
+      "full": {
+        "ap": 0.6392,
+        "brier_cal": 0.0753,
+        "ece_cal": 0.0411,
+        "prog_r": 0.5744,
+        "util_r": 0.4969,
+        "logit_std": 2.051,
+        "util_std": 0.1852
+      },
+      "cns_readout_no_d_cand": {
+        "ap": 0.6402,
+        "brier_cal": 0.0743,
+        "ece_cal": 0.038,
+        "prog_r": -0.2806,
+        "util_r": 0.0225,
+        "logit_std": 2.1292,
+        "util_std": 0.6597
+      },
+      "d_cand_bypass_only": {
+        "ap": 0.1161,
+        "brier_cal": 0.1813,
+        "ece_cal": 0.2059,
+        "prog_r": 0.37,
+        "util_r": 0.1115,
+        "logit_std": 0.7006,
+        "util_std": 0.6922
+      },
+      "sensory_cns_only_no_cand": {
+        "ap": 0.5673,
+        "brier_cal": 0.0884,
+        "ece_cal": 0.053,
+        "prog_r": 0.1348,
+        "util_r": 0.4484,
+        "logit_std": 1.9514,
+        "util_std": 0.1747
+      },
+      "reset_theta_to_g1_keep_adapters": {
+        "ap": 0.6348,
+        "util_r": 0.4889,
+        "mean_abs_logit_diff_vs_full": 0.343
+      },
+      "var_cns_logit": 4.53358,
+      "var_bypass_logit": 0.49088,
+      "corr_bypass_vs_full_logit": 0.057,
+      "corr_cns_vs_full_logit": 0.9445,
+      "var_cns_util": 0.43526,
+      "var_bypass_util": 0.47908,
+      "corr_bypass_vs_full_util": 0.3047,
+      "corr_cns_vs_full_util": -0.039
+    },
+    "gradients": {
+      "c_out": {
+        "l2_norm": 0.063453,
+        "rms": 0.000596,
+        "max_abs": 0.008144,
+        "nonzero_frac": 1.0
+      },
+      "d_cand": {
+        "l2_norm": 0.212849,
+        "rms": 0.022436,
+        "max_abs": 0.074106,
+        "nonzero_frac": 1.0
+      },
+      "bias_out": {
+        "l2_norm": 0.039371,
+        "rms": 0.017607,
+        "max_abs": 0.029891,
+        "nonzero_frac": 1.0
+      },
+      "b_in": {
+        "l2_norm": 0.057336,
+        "rms": 0.0001,
+        "max_abs": 0.002938,
+        "nonzero_frac": 0.9515
+      },
+      "h_bias": {
+        "l2_norm": 0.004588,
+        "rms": 0.000105,
+        "max_abs": 0.000787,
+        "nonzero_frac": 0.9922
+      },
+      "b_cand": {
+        "l2_norm": 0.020986,
+        "rms": 0.000132,
+        "max_abs": 0.004174,
+        "nonzero_frac": 1.0
+      },
+      "theta": {
+        "l2_norm": 0.002957,
+        "rms": 6e-06,
+        "max_abs": 0.000377,
+        "nonzero_frac": 0.7135
+      }
+    },
+    "pathways": {
+      "t4t5_directional_motion": {
+        "n_nodes": 800,
+        "n_edges_incident": 4443,
+        "n_in_sensory": 800,
+        "n_in_cand_mod": 0,
+        "n_in_readout": 0,
+        "b_in_l2": 39.0485,
+        "b_cand_l2": 0.0,
+        "act_rms_full": 0.62202,
+        "act_std_across_samples": 0.60136,
+        "act_rms_sensory_only": 0.62198,
+        "hops_to_readout_min": 1,
+        "hops_to_readout_median": 1.0,
+        "frac_within_3hops": 0.9862,
+        "g_abs_diff_p90": 0.10026,
+        "g_abs_diff_max": 0.16792,
+        "theta_grad_l2": 0.000575
+      },
+      "lc4_lplc2_looming": {
+        "n_nodes": 514,
+        "n_edges_incident": 39126,
+        "n_in_sensory": 514,
+        "n_in_cand_mod": 0,
+        "n_in_readout": 0,
+        "b_in_l2": 31.5466,
+        "b_cand_l2": 0.0,
+        "act_rms_full": 0.62331,
+        "act_std_across_samples": 0.60042,
+        "act_rms_sensory_only": 0.62332,
+        "hops_to_readout_min": 1,
+        "hops_to_readout_median": 1.0,
+        "frac_within_3hops": 1.0,
+        "g_abs_diff_p90": 0.09694,
+        "g_abs_diff_max": 0.17495,
+        "theta_grad_l2": 0.001537
+      },
+      "central_complex_heading": {
+        "n_nodes": 600,
+        "n_edges_incident": 43945,
+        "n_in_sensory": 600,
+        "n_in_cand_mod": 600,
+        "n_in_readout": 0,
+        "b_in_l2": 33.2271,
+        "b_cand_l2": 30.28,
+        "act_rms_full": 0.66053,
+        "act_std_across_samples": 0.64595,
+        "act_rms_sensory_only": 0.60408,
+        "hops_to_readout_min": 1,
+        "hops_to_readout_median": 1.0,
+        "frac_within_3hops": 1.0,
+        "g_abs_diff_p90": 0.07902,
+        "g_abs_diff_max": 0.15201,
+        "theta_grad_l2": 0.001801
+      },
+      "recurrent_temporal_memory": {
+        "n_nodes": 800,
+        "n_edges_incident": 50318,
+        "n_in_sensory": 0,
+        "n_in_cand_mod": 800,
+        "n_in_readout": 0,
+        "b_in_l2": 0.0,
+        "b_cand_l2": 36.2666,
+        "act_rms_full": 0.58233,
+        "act_std_across_samples": 0.5679,
+        "act_rms_sensory_only": 0.02856,
+        "hops_to_readout_min": 1,
+        "hops_to_readout_median": 1.0,
+        "frac_within_3hops": 1.0,
+        "g_abs_diff_p90": 0.06498,
+        "g_abs_diff_max": 0.14988,
+        "theta_grad_l2": 0.001675
+      },
+      "dynamic_predictive_belief": {
+        "n_nodes": 1400,
+        "n_edges_incident": 89433,
+        "n_in_sensory": 600,
+        "n_in_cand_mod": 1400,
+        "n_in_readout": 0,
+        "b_in_l2": 33.2271,
+        "b_cand_l2": 47.2456,
+        "act_rms_full": 0.61706,
+        "act_std_across_samples": 0.60135,
+        "act_rms_sensory_only": 0.39605,
+        "hops_to_readout_min": 1,
+        "hops_to_readout_median": 1.0,
+        "frac_within_3hops": 1.0,
+        "g_abs_diff_p90": 0.07208,
+        "g_abs_diff_max": 0.15201,
+        "theta_grad_l2": 0.002459
+      },
+      "causal_active_perception": {
+        "n_nodes": 1400,
+        "n_edges_incident": 47985,
+        "n_in_sensory": 1400,
+        "n_in_cand_mod": 600,
+        "n_in_readout": 0,
+        "b_in_l2": 51.2721,
+        "b_cand_l2": 30.28,
+        "act_rms_full": 0.63881,
+        "act_std_across_samples": 0.62047,
+        "act_rms_sensory_only": 0.61437,
+        "hops_to_readout_min": 1,
+        "hops_to_readout_median": 1.0,
+        "frac_within_3hops": 0.9921,
+        "g_abs_diff_p90": 0.08134,
+        "g_abs_diff_max": 0.16792,
+        "theta_grad_l2": 0.00189
+      },
+      "descending_command_circuitry": {
+        "n_nodes": 563,
+        "n_edges_incident": 82149,
+        "n_in_sensory": 0,
+        "n_in_cand_mod": 0,
+        "n_in_readout": 563,
+        "b_in_l2": 0.0,
+        "b_cand_l2": 0.0,
+        "act_rms_full": 0.03482,
+        "act_std_across_samples": 0.02759,
+        "act_rms_sensory_only": 0.0278,
+        "hops_to_readout_min": 0,
+        "hops_to_readout_median": 0.0,
+        "frac_within_3hops": 1.0,
+        "g_abs_diff_p90": 0.09408,
+        "g_abs_diff_max": 0.17572,
+        "theta_grad_l2": 0.001623
+      },
+      "vnc_ascending_feedback": {
+        "n_nodes": 1705,
+        "n_edges_incident": 182823,
+        "n_in_sensory": 0,
+        "n_in_cand_mod": 0,
+        "n_in_readout": 1705,
+        "b_in_l2": 0.0,
+        "b_cand_l2": 0.0,
+        "act_rms_full": 0.02814,
+        "act_std_across_samples": 0.02448,
+        "act_rms_sensory_only": 0.02276,
+        "hops_to_readout_min": 0,
+        "hops_to_readout_median": 0.0,
+        "frac_within_3hops": 1.0,
+        "g_abs_diff_p90": 0.09332,
+        "g_abs_diff_max": 0.18163,
+        "theta_grad_l2": 0.002471
+      }
+    }
+  }
+}

@@ -1,0 +1,53 @@
+pybullet build time: Nov 21 2026 21:40:03
+[E5 Builder] Running 328 candidate pairs (1312 PyBullet branches) across 6 workers...
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+concurrent.futures.process._RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "D:\rover\.tools\rover-env\Lib\concurrent\futures\process.py", line 261, in _process_worker
+    r = call_item.fn(*call_item.args, **call_item.kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\rover\.tools\rover-env\Lib\concurrent\futures\process.py", line 210, in _process_chunk
+    return [fn(*args) for args in chunk]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\rover\.tools\rover-env\Lib\concurrent\futures\process.py", line 210, in <listcomp>
+    return [fn(*args) for args in chunk]
+            ^^^^^^^^^
+  File "D:\rover\VIGIL_NEURO_FINAL\e5_crossing_benchmark_builder.py", line 577, in _evaluate_pair_job
+    spec_b = make_candidate_spec(
+             ^^^^^^^^^^^^^^^^^^^^
+  File "D:\rover\VIGIL_NEURO_FINAL\e5_crossing_benchmark_builder.py", line 243, in make_candidate_spec
+    init_y, init_dir = _cart_state_at_end(end_y, dir_y, speed, span)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\rover\VIGIL_NEURO_FINAL\e5_crossing_benchmark_builder.py", line 128, in _cart_state_at_end
+    raise ValueError(f"Warmup trajectory exceeds span={span}: init_y={init_y:.3f}, end={endpoint_y:.3f}")
+ValueError: Warmup trajectory exceeds span=0.4259: init_y=0.478, end=0.249
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\rover\VIGIL_NEURO_FINAL\e5_crossing_benchmark_builder.py", line 1282, in <module>
+    run_benchmark_generation(workers=args.workers)
+  File "D:\rover\VIGIL_NEURO_FINAL\e5_crossing_benchmark_builder.py", line 1092, in run_benchmark_generation
+    results = list(ex.map(_evaluate_pair_job, all_jobs))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\rover\.tools\rover-env\Lib\concurrent\futures\process.py", line 620, in _chain_from_iterable_of_lists
+    for element in iterable:
+  File "D:\rover\.tools\rover-env\Lib\concurrent\futures\_base.py", line 619, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\rover\.tools\rover-env\Lib\concurrent\futures\_base.py", line 317, in _result_or_cancel
+    return fut.result(timeout)
+           ^^^^^^^^^^^^^^^^^^^
+  File "D:\rover\.tools\rover-env\Lib\concurrent\futures\_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "D:\rover\.tools\rover-env\Lib\concurrent\futures\_base.py", line 401, in __get_result
+    raise self._exception
+ValueError: Warmup trajectory exceeds span=0.4259: init_y=0.478, end=0.249

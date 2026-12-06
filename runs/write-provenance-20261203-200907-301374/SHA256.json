@@ -1,0 +1,7 @@
+{
+  "runs/write-provenance-20261203-200907-301374/command.txt": "68b36932bd7f6f37dcc62fecd9399dced55b0436f1c37d370dba7ffe947521be",
+  "runs/write-provenance-20261203-200907-301374/head.txt": "386ecbd989dbf34d8bc1e34a4c7310231abec7152470dc40c9b277a8479e8a12",
+  "runs/write-provenance-20261203-200907-301374/source_diff.patch": "be98d704776b2432bd3abb6ebcb31852f46dc6ff9f63accbf922d76b7cdd2fc2",
+  "runs/write-provenance-20261203-200907-301374/summary.txt": "b5604fb0f15a2fe9ca289ac60560935bb1da73d39d547bb781f3a39d7e1b1874",
+  "runs/write-provenance-20261203-200907-301374/write_provenance.json": "5e84fe47815ec20cbf89f9a31786f97ed9162987042f7ad3da3cf2566862d8c3"
+}

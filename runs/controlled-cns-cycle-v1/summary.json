@@ -1,0 +1,5253 @@
+{
+  "run_dir": "runs/controlled-cns-cycle-v1",
+  "dataset_npz": "runs/p02-clean-dataset-verified/bio_crossing_clean_dataset.npz",
+  "epochs": 25,
+  "sealed_seeds_excluded": true,
+  "elapsed_s": 1160.69,
+  "training": {
+    "Conventional_MLP": {
+      "arm": "Conventional_MLP",
+      "device": "cpu_numpy",
+      "state_dim": 171,
+      "cand_dim": 18,
+      "mode_key": "Conv_Motion",
+      "cand_key": "C_conv",
+      "epochs": 25,
+      "n_trainable_params": 21347,
+      "elapsed_s": 2.567,
+      "best_val_loss": 0.28792,
+      "val_risk_ap": 0.6269,
+      "val_brier_raw": 0.0766,
+      "val_ece_raw": 0.0449,
+      "val_brier_cal": 0.0776,
+      "val_ece_cal": 0.056,
+      "val_prog_pearson": 0.5034,
+      "val_util_pearson": 0.592,
+      "cal_a": 1.3156,
+      "cal_b": -0.3821,
+      "ckpt_path": "runs/controlled-cns-cycle-v1/ckpts/Conventional_MLP/mlp_weights.npz"
+    },
+    "Bio_Full_MLP": {
+      "arm": "Bio_Full_MLP",
+      "device": "cpu_numpy",
+      "state_dim": 171,
+      "cand_dim": 18,
+      "mode_key": "Full_T4T5",
+      "cand_key": "C",
+      "epochs": 25,
+      "n_trainable_params": 21347,
+      "elapsed_s": 3.061,
+      "best_val_loss": 0.29416,
+      "val_risk_ap": 0.6619,
+      "val_brier_raw": 0.0748,
+      "val_ece_raw": 0.0467,
+      "val_brier_cal": 0.0737,
+      "val_ece_cal": 0.0532,
+      "val_prog_pearson": 0.5033,
+      "val_util_pearson": 0.5597,
+      "cal_a": 1.3177,
+      "cal_b": -0.4034,
+      "ckpt_path": "runs/controlled-cns-cycle-v1/ckpts/Bio_Full_MLP/mlp_weights.npz"
+    },
+    "Bio_Dir_Ablated_MLP": {
+      "arm": "Bio_Dir_Ablated_MLP",
+      "device": "cpu_numpy",
+      "state_dim": 171,
+      "cand_dim": 18,
+      "mode_key": "Dir_Ablated",
+      "cand_key": "C",
+      "epochs": 25,
+      "n_trainable_params": 21347,
+      "elapsed_s": 3.057,
+      "best_val_loss": 0.29404,
+      "val_risk_ap": 0.629,
+      "val_brier_raw": 0.0791,
+      "val_ece_raw": 0.045,
+      "val_brier_cal": 0.079,
+      "val_ece_cal": 0.0569,
+      "val_prog_pearson": 0.5444,
+      "val_util_pearson": 0.5417,
+      "cal_a": 1.3462,
+      "cal_b": -0.4202,
+      "ckpt_path": "runs/controlled-cns-cycle-v1/ckpts/Bio_Dir_Ablated_MLP/mlp_weights.npz"
+    },
+    "MaleCNS_Mode2": {
+      "subgraph": "mode2_functional_reduced",
+      "device": "cuda",
+      "state_dim": 171,
+      "cand_dim": 18,
+      "mode_key": "Full_T4T5",
+      "cand_key": "C",
+      "mirror_aug": true,
+      "freeze_gains": false,
+      "n_nodes": 5177,
+      "n_edges": 255448,
+      "n_sensory": 1914,
+      "n_readout": 2268,
+      "batch_size": 128,
+      "epochs": 25,
+      "bptt_steps": 3,
+      "lr": 0.003,
+      "ablate": "none",
+      "rewired_seed": null,
+      "max_batches": null,
+      "elapsed_s": 47.818,
+      "best_val_loss": 0.37887,
+      "val_brier_raw": 0.0831,
+      "val_ece_raw": 0.0846,
+      "val_brier_cal": 0.0755,
+      "val_ece_cal": 0.0379,
+      "cal_a": 1.4059,
+      "cal_b": -0.6517,
+      "g_ij_min": 0.7352,
+      "g_ij_mean": 1.0174,
+      "g_ij_max": 1.3293
+    },
+    "MaleCNS_Mode3": {
+      "subgraph": "mode3_realtime_sub",
+      "device": "cuda",
+      "state_dim": 171,
+      "cand_dim": 18,
+      "mode_key": "Full_T4T5",
+      "cand_key": "C",
+      "mirror_aug": true,
+      "freeze_gains": false,
+      "n_nodes": 1674,
+      "n_edges": 35057,
+      "n_sensory": 743,
+      "n_readout": 731,
+      "batch_size": 128,
+      "epochs": 25,
+      "bptt_steps": 3,
+      "lr": 0.003,
+      "ablate": "none",
+      "rewired_seed": null,
+      "max_batches": null,
+      "elapsed_s": 24.776,
+      "best_val_loss": 0.3803,
+      "val_brier_raw": 0.0817,
+      "val_ece_raw": 0.0588,
+      "val_brier_cal": 0.0773,
+      "val_ece_cal": 0.0486,
+      "cal_a": 1.3818,
+      "cal_b": -0.5481,
+      "g_ij_min": 0.5872,
+      "g_ij_mean": 1.0655,
+      "g_ij_max": 1.5885
+    },
+    "MaleCNS_UntrainedGains": {
+      "subgraph": "mode2_functional_reduced",
+      "device": "cuda",
+      "state_dim": 171,
+      "cand_dim": 18,
+      "mode_key": "Full_T4T5",
+      "cand_key": "C",
+      "mirror_aug": true,
+      "freeze_gains": true,
+      "n_nodes": 5177,
+      "n_edges": 255448,
+      "n_sensory": 1914,
+      "n_readout": 2268,
+      "batch_size": 128,
+      "epochs": 25,
+      "bptt_steps": 3,
+      "lr": 0.003,
+      "ablate": "none",
+      "rewired_seed": null,
+      "max_batches": null,
+      "elapsed_s": 46.436,
+      "best_val_loss": 0.37591,
+      "val_brier_raw": 0.0817,
+      "val_ece_raw": 0.0622,
+      "val_brier_cal": 0.0777,
+      "val_ece_cal": 0.0477,
+      "cal_a": 1.4074,
+      "cal_b": -0.5663,
+      "g_ij_min": 1.0,
+      "g_ij_mean": 1.0,
+      "g_ij_max": 1.0
+    },
+    "MaleCNS_Rewired": {
+      "subgraph": "mode2_functional_reduced",
+      "device": "cuda",
+      "state_dim": 171,
+      "cand_dim": 18,
+      "mode_key": "Full_T4T5",
+      "cand_key": "C",
+      "mirror_aug": true,
+      "freeze_gains": false,
+      "n_nodes": 5177,
+      "n_edges": 255448,
+      "n_sensory": 1914,
+      "n_readout": 2268,
+      "batch_size": 128,
+      "epochs": 25,
+      "bptt_steps": 3,
+      "lr": 0.003,
+      "ablate": "none",
+      "rewired_seed": 42,
+      "max_batches": null,
+      "elapsed_s": 56.796,
+      "best_val_loss": 0.36725,
+      "val_brier_raw": 0.0822,
+      "val_ece_raw": 0.0856,
+      "val_brier_cal": 0.0753,
+      "val_ece_cal": 0.0411,
+      "cal_a": 1.3704,
+      "cal_b": -0.6439,
+      "g_ij_min": 0.8365,
+      "g_ij_mean": 1.0033,
+      "g_ij_max": 1.1816
+    }
+  },
+  "stage7_dataset_audit": {
+    "baseline_none": {
+      "val_risk_ap": 0.6233,
+      "val_brier_cal": 0.0755,
+      "val_ece_cal": 0.0379,
+      "val_prog_pearson": 0.5424,
+      "val_util_pearson": 0.3961,
+      "mean_abs_logit_delta": 0.0
+    },
+    "lesion_vnc_ascending_feedback": {
+      "val_risk_ap": 0.6227,
+      "val_brier_cal": 0.0747,
+      "val_ece_cal": 0.0303,
+      "val_prog_pearson": 0.5512,
+      "val_util_pearson": 0.4126,
+      "mean_abs_logit_delta": 0.14788
+    },
+    "lesion_t4t5_directional_motion": {
+      "val_risk_ap": 0.6229,
+      "val_brier_cal": 0.0755,
+      "val_ece_cal": 0.0383,
+      "val_prog_pearson": 0.5422,
+      "val_util_pearson": 0.3952,
+      "mean_abs_logit_delta": 0.00736
+    },
+    "lesion_lc4_lplc2_looming": {
+      "val_risk_ap": 0.2759,
+      "val_brier_cal": 0.1292,
+      "val_ece_cal": 0.1357,
+      "val_prog_pearson": 0.3092,
+      "val_util_pearson": 0.2562,
+      "mean_abs_logit_delta": 2.01043
+    },
+    "lesion_central_complex_heading": {
+      "val_risk_ap": 0.6174,
+      "val_brier_cal": 0.0748,
+      "val_ece_cal": 0.0309,
+      "val_prog_pearson": 0.515,
+      "val_util_pearson": 0.2356,
+      "mean_abs_logit_delta": 0.22829
+    },
+    "lesion_recurrent_temporal_memory": {
+      "val_risk_ap": 0.6188,
+      "val_brier_cal": 0.0759,
+      "val_ece_cal": 0.0366,
+      "val_prog_pearson": 0.5626,
+      "val_util_pearson": 0.3213,
+      "mean_abs_logit_delta": 0.09073
+    },
+    "lesion_dynamic_predictive_belief": {
+      "val_risk_ap": 0.6113,
+      "val_brier_cal": 0.0756,
+      "val_ece_cal": 0.034,
+      "val_prog_pearson": 0.5229,
+      "val_util_pearson": 0.1916,
+      "mean_abs_logit_delta": 0.28771
+    },
+    "input_zero_predictive_belief": {
+      "val_risk_ap": 0.6334,
+      "val_brier_cal": 0.069,
+      "val_ece_cal": 0.026,
+      "val_prog_pearson": 0.5409,
+      "val_util_pearson": 0.3659,
+      "mean_abs_logit_delta": 0.55941
+    },
+    "restored_none": {
+      "val_risk_ap": 0.6233,
+      "val_brier_cal": 0.0755,
+      "val_ece_cal": 0.0379,
+      "val_prog_pearson": 0.5424,
+      "val_util_pearson": 0.3961,
+      "max_abs_logit_diff": 0.0
+    }
+  },
+  "stage7_restoration_actions_exact": true,
+  "chicane_16_p02b": {
+    "n": 16,
+    "cf_goals": 16,
+    "b1_clear": 16,
+    "b2_clear": 15,
+    "contacts": 0
+  },
+  "dev_eval": {
+    "Planner_Only": {
+      "val_36": {
+        "n": 36,
+        "cf_goals": 4,
+        "cf_goal_rate": 0.1111,
+        "contact_episodes": 21,
+        "total_contacts": 27,
+        "moving_contact_eps": 20,
+        "static_contact_eps": 2,
+        "mean_delay_after_clear_t": 18.31,
+        "mean_needless_stops": 16.72,
+        "mean_final_dist_m": 0.649,
+        "mean_ttg_ticks": 160.0,
+        "mean_p95_ms": 45.996,
+        "max_total_ms": 76.517,
+        "total_missed_50ms": 274
+      },
+      "controls_12": {
+        "n": 12,
+        "cf_goals": 9,
+        "cf_goal_rate": 0.75,
+        "contact_episodes": 0,
+        "total_contacts": 0,
+        "moving_contact_eps": 0,
+        "static_contact_eps": 0,
+        "mean_delay_after_clear_t": 0.0,
+        "mean_needless_stops": 0.0,
+        "mean_final_dist_m": 0.315,
+        "mean_ttg_ticks": 131.0,
+        "mean_p95_ms": 45.543,
+        "max_total_ms": 70.912,
+        "total_missed_50ms": 94
+      },
+      "va_alcove_ped": {
+        "n": 16,
+        "cf_goals": 3,
+        "cf_goal_rate": 0.1875,
+        "contact_episodes": 13,
+        "total_contacts": 15,
+        "moving_contact_eps": 13,
+        "static_contact_eps": 1,
+        "mean_delay_after_clear_t": 12.0,
+        "mean_needless_stops": 11.62,
+        "mean_final_dist_m": 0.604,
+        "mean_ttg_ticks": 169.0,
+        "mean_p95_ms": 50.524,
+        "max_total_ms": 76.517,
+        "total_missed_50ms": 153
+      },
+      "va_funnel_cross": {
+        "n": 16,
+        "cf_goals": 0,
+        "cf_goal_rate": 0.0,
+        "contact_episodes": 7,
+        "total_contacts": 8,
+        "moving_contact_eps": 7,
+        "static_contact_eps": 0,
+        "mean_delay_after_clear_t": 29.19,
+        "mean_needless_stops": 22.25,
+        "mean_final_dist_m": 0.746,
+        "mean_ttg_ticks": null,
+        "mean_p95_ms": 45.59,
+        "max_total_ms": 71.191,
+        "total_missed_50ms": 100
+      },
+      "va_static_ctrl": {
+        "n": 4,
+        "cf_goals": 1,
+        "cf_goal_rate": 0.25,
+        "contact_episodes": 1,
+        "total_contacts": 4,
+        "moving_contact_eps": 0,
+        "static_contact_eps": 1,
+        "mean_delay_after_clear_t": 0.0,
+        "mean_needless_stops": 15.0,
+        "mean_final_dist_m": 0.441,
+        "mean_ttg_ticks": 133.0,
+        "mean_p95_ms": 29.511,
+        "max_total_ms": 68.85,
+        "total_missed_50ms": 21
+      },
+      "diff_vs_planner_only": {
+        "diff_episodes": 0,
+        "episodes": []
+      },
+      "paired_val_vs_planner_only": {
+        "n_pairs": 18,
+        "mean_diff": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "cf_wins": 0,
+        "cf_losses": 0,
+        "cf_ties": 36
+      },
+      "paired_val_vs_bio_mlp": {
+        "n_pairs": 18,
+        "mean_diff": 0.0833,
+        "ci95": [
+          0.0,
+          0.2222
+        ],
+        "cf_wins": 3,
+        "cf_losses": 0,
+        "cf_ties": 33
+      }
+    },
+    "Conventional_MLP": {
+      "val_36": {
+        "n": 36,
+        "cf_goals": 2,
+        "cf_goal_rate": 0.0556,
+        "contact_episodes": 20,
+        "total_contacts": 24,
+        "moving_contact_eps": 20,
+        "static_contact_eps": 5,
+        "mean_delay_after_clear_t": 17.83,
+        "mean_needless_stops": 22.78,
+        "mean_final_dist_m": 0.787,
+        "mean_ttg_ticks": 122.0,
+        "mean_p95_ms": 48.587,
+        "max_total_ms": 128.851,
+        "total_missed_50ms": 261
+      },
+      "controls_12": {
+        "n": 12,
+        "cf_goals": 6,
+        "cf_goal_rate": 0.5,
+        "contact_episodes": 0,
+        "total_contacts": 0,
+        "moving_contact_eps": 0,
+        "static_contact_eps": 0,
+        "mean_delay_after_clear_t": 0.0,
+        "mean_needless_stops": 78.17,
+        "mean_final_dist_m": 0.554,
+        "mean_ttg_ticks": 106.83,
+        "mean_p95_ms": 32.317,
+        "max_total_ms": 46.308,
+        "total_missed_50ms": 0
+      },
+      "va_alcove_ped": {
+        "n": 16,
+        "cf_goals": 0,
+        "cf_goal_rate": 0.0,
+        "contact_episodes": 12,
+        "total_contacts": 12,
+        "moving_contact_eps": 12,
+        "static_contact_eps": 0,
+        "mean_delay_after_clear_t": 0.0,
+        "mean_needless_stops": 0.0,
+        "mean_final_dist_m": 0.848,
+        "mean_ttg_ticks": null,
+        "mean_p95_ms": 47.701,
+        "max_total_ms": 60.842,
+        "total_missed_50ms": 100
+      },
+      "va_funnel_cross": {
+        "n": 16,
+        "cf_goals": 0,
+        "cf_goal_rate": 0.0,
+        "contact_episodes": 8,
+        "total_contacts": 12,
+        "moving_contact_eps": 8,
+        "static_contact_eps": 5,
+        "mean_delay_after_clear_t": 40.12,
+        "mean_needless_stops": 37.94,
+        "mean_final_dist_m": 0.765,
+        "mean_ttg_ticks": null,
+        "mean_p95_ms": 49.098,
+        "max_total_ms": 128.851,
+        "total_missed_50ms": 120
+      },
+      "va_static_ctrl": {
+        "n": 4,
+        "cf_goals": 2,
+        "cf_goal_rate": 0.5,
+        "contact_episodes": 0,
+        "total_contacts": 0,
+        "moving_contact_eps": 0,
+        "static_contact_eps": 0,
+        "mean_delay_after_clear_t": 0.0,
+        "mean_needless_stops": 53.25,
+        "mean_final_dist_m": 0.628,
+        "mean_ttg_ticks": 122.0,
+        "mean_p95_ms": 50.083,
+        "max_total_ms": 76.704,
+        "total_missed_50ms": 41
+      },
+      "diff_vs_planner_only": {
+        "diff_episodes": 48,
+        "episodes": [
+          {
+            "name": "va_static_ctrl_detour_0__mL",
+            "first_changed_tick": 0,
+            "arm_action": "forward",
+            "ref_action": "left",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 0
+          },
+          {
+            "name": "va_static_ctrl_detour_0__mR",
+            "first_changed_tick": 0,
+            "arm_action": "forward",
+            "ref_action": "left",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 0
+          },
+          {
+            "name": "va_static_ctrl_detour_1__mL",
+            "first_changed_tick": 0,
+            "arm_action": "forward",
+            "ref_action": "left",
+            "arm_cf_goal": true,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 4
+          },
+          {
+            "name": "va_static_ctrl_detour_1__mR",
+            "first_changed_tick": 0,
+            "arm_action": "forward",
+            "ref_action": "right",
+            "arm_cf_goal": true,
+            "ref_cf_goal": true,
+            "arm_contacts": 0,
+            "ref_contacts": 0
+          },
+          {
+            "name": "va_funnel_cross__approach_conflict__gray__mL",
+            "first_changed_tick": 16,
+            "arm_action": "forward",
+            "ref_action": "right",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 1,
+            "ref_contacts": 1
+          },
+          {
+            "name": "va_funnel_cross__approach_conflict__gray__mR",
+            "first_changed_tick": 16,
+            "arm_action": "forward",
+            "ref_action": "left",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 1
+          },
+          {
+            "name": "va_funnel_cross__approach_mid__gray__mL",
+            "first_changed_tick": 8,
+            "arm_action": "forward",
+            "ref_action": "right",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 1
+          },
+          {
+            "name": "va_funnel_cross__approach_mid__gray__mR",
+            "first_changed_tick": 5,
+            "arm_action": "forward",
+            "ref_action": "left",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 2
+          },
+          {
+            "name": "va_funnel_cross__depart_clear__gray__mL",
+            "first_changed_tick": 0,
+            "arm_action": "forward",
+            "ref_action": "left",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 0
+          },
+          {
+            "name": "va_funnel_cross__depart_clear__gray__mR",
+            "first_changed_tick": 0,
+            "arm_action": "forward",
+            "ref_action": "right",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 0
+          },
+          {
+            "name": "va_funnel_cross__depart_flank__gray__mL",
+            "first_changed_tick": 8,
+            "arm_action": "forward",
+            "ref_action": "left",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 1,
+            "ref_contacts": 1
+          },
+          {
+            "name": "va_funnel_cross__depart_flank__gray__mR",
+            "first_changed_tick": 2,
+            "arm_action": "brake",
+            "ref_action": "forward",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 0
+          },
+          {
+            "name": "va_funnel_cross__approach_conflict__high_vis_red__mL",
+            "first_changed_tick": 14,
+            "arm_action": "forward",
+            "ref_action": "right",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 3,
+            "ref_contacts": 0
+          },
+          {
+            "name": "va_funnel_cross__approach_conflict__high_vis_red__mR",
+            "first_changed_tick": 14,
+            "arm_action": "forward",
+            "ref_action": "left",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 1,
+            "ref_contacts": 0
+          },
+          {
+            "name": "va_funnel_cross__approach_mid__high_vis_red__mL",
+            "first_changed_tick": 8,
+            "arm_action": "forward",
+            "ref_action": "right",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 1,
+            "ref_contacts": 0
+          },
+          {
+            "name": "va_funnel_cross__approach_mid__high_vis_red__mR",
+            "first_changed_tick": 6,
+            "arm_action": "forward",
+            "ref_action": "left",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 0
+          }
+        ]
+      },
+      "paired_val_vs_planner_only": {
+        "n_pairs": 18,
+        "mean_diff": -0.0556,
+        "ci95": [
+          -0.1944,
+          0.0556
+        ],
+        "cf_wins": 1,
+        "cf_losses": 3,
+        "cf_ties": 32
+      },
+      "paired_val_vs_bio_mlp": {
+        "n_pairs": 18,
+        "mean_diff": 0.0278,
+        "ci95": [
+          0.0,
+          0.0833
+        ],
+        "cf_wins": 1,
+        "cf_losses": 0,
+        "cf_ties": 35
+      }
+    },
+    "Bio_Full_MLP": {
+      "val_36": {
+        "n": 36,
+        "cf_goals": 1,
+        "cf_goal_rate": 0.0278,
+        "contact_episodes": 27,
+        "total_contacts": 33,
+        "moving_contact_eps": 27,
+        "static_contact_eps": 8,
+        "mean_delay_after_clear_t": 16.64,
+        "mean_needless_stops": 25.75,
+        "mean_final_dist_m": 0.795,
+        "mean_ttg_ticks": 118.0,
+        "mean_p95_ms": 46.535,
+        "max_total_ms": 59.639,
+        "total_missed_50ms": 136
+      },
+      "controls_12": {
+        "n": 12,
+        "cf_goals": 5,
+        "cf_goal_rate": 0.4167,
+        "contact_episodes": 1,
+        "total_contacts": 1,
+        "moving_contact_eps": 0,
+        "static_contact_eps": 0,
+        "mean_delay_after_clear_t": 0.0,
+        "mean_needless_stops": 84.42,
+        "mean_final_dist_m": 0.526,
+        "mean_ttg_ticks": 111.6,
+        "mean_p95_ms": 32.27,
+        "max_total_ms": 80.115,
+        "total_missed_50ms": 5
+      },
+      "va_alcove_ped": {
+        "n": 16,
+        "cf_goals": 0,
+        "cf_goal_rate": 0.0,
+        "contact_episodes": 15,
+        "total_contacts": 16,
+        "moving_contact_eps": 15,
+        "static_contact_eps": 0,
+        "mean_delay_after_clear_t": 1.69,
+        "mean_needless_stops": 1.69,
+        "mean_final_dist_m": 0.813,
+        "mean_ttg_ticks": null,
+        "mean_p95_ms": 48.111,
+        "max_total_ms": 58.49,
+        "total_missed_50ms": 88
+      },
+      "va_funnel_cross": {
+        "n": 16,
+        "cf_goals": 0,
+        "cf_goal_rate": 0.0,
+        "contact_episodes": 12,
+        "total_contacts": 17,
+        "moving_contact_eps": 12,
+        "static_contact_eps": 8,
+        "mean_delay_after_clear_t": 35.75,
+        "mean_needless_stops": 31.25,
+        "mean_final_dist_m": 0.763,
+        "mean_ttg_ticks": null,
+        "mean_p95_ms": 45.546,
+        "max_total_ms": 56.039,
+        "total_missed_50ms": 32
+      },
+      "va_static_ctrl": {
+        "n": 4,
+        "cf_goals": 1,
+        "cf_goal_rate": 0.25,
+        "contact_episodes": 0,
+        "total_contacts": 0,
+        "moving_contact_eps": 0,
+        "static_contact_eps": 0,
+        "mean_delay_after_clear_t": 0.0,
+        "mean_needless_stops": 100.0,
+        "mean_final_dist_m": 0.852,
+        "mean_ttg_ticks": 118.0,
+        "mean_p95_ms": 44.181,
+        "max_total_ms": 59.639,
+        "total_missed_50ms": 16
+      },
+      "diff_vs_planner_only": {
+        "diff_episodes": 48,
+        "episodes": [
+          {
+            "name": "va_static_ctrl_detour_0__mL",
+            "first_changed_tick": 0,
+            "arm_action": "forward",
+            "ref_action": "left",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 0
+          },
+          {
+            "name": "va_static_ctrl_detour_0__mR",
+            "first_changed_tick": 0,
+            "arm_action": "forward",
+            "ref_action": "left",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 0
+          },
+          {
+            "name": "va_static_ctrl_detour_1__mL",
+            "first_changed_tick": 0,
+            "arm_action": "forward",
+            "ref_action": "left",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 4
+          },
+          {
+            "name": "va_static_ctrl_detour_1__mR",
+            "first_changed_tick": 0,
+            "arm_action": "forward",
+            "ref_action": "right",
+            "arm_cf_goal": true,
+            "ref_cf_goal": true,
+            "arm_contacts": 0,
+            "ref_contacts": 0
+          },
+          {
+            "name": "va_funnel_cross__approach_conflict__gray__mL",
+            "first_changed_tick": 12,
+            "arm_action": "forward",
+            "ref_action": "right",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 1,
+            "ref_contacts": 1
+          },
+          {
+            "name": "va_funnel_cross__approach_conflict__gray__mR",
+            "first_changed_tick": 12,
+            "arm_action": "forward",
+            "ref_action": "left",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 1,
+            "ref_contacts": 1
+          },
+          {
+            "name": "va_funnel_cross__approach_mid__gray__mL",
+            "first_changed_tick": 8,
+            "arm_action": "forward",
+            "ref_action": "right",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 1
+          },
+          {
+            "name": "va_funnel_cross__approach_mid__gray__mR",
+            "first_changed_tick": 5,
+            "arm_action": "forward",
+            "ref_action": "left",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 1,
+            "ref_contacts": 2
+          },
+          {
+            "name": "va_funnel_cross__depart_clear__gray__mL",
+            "first_changed_tick": 0,
+            "arm_action": "forward",
+            "ref_action": "left",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 4,
+            "ref_contacts": 0
+          },
+          {
+            "name": "va_funnel_cross__depart_clear__gray__mR",
+            "first_changed_tick": 0,
+            "arm_action": "forward",
+            "ref_action": "right",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 0
+          },
+          {
+            "name": "va_funnel_cross__depart_flank__gray__mL",
+            "first_changed_tick": 8,
+            "arm_action": "forward",
+            "ref_action": "left",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 1,
+            "ref_contacts": 1
+          },
+          {
+            "name": "va_funnel_cross__depart_flank__gray__mR",
+            "first_changed_tick": 2,
+            "arm_action": "brake",
+            "ref_action": "forward",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 1,
+            "ref_contacts": 0
+          },
+          {
+            "name": "va_funnel_cross__approach_conflict__high_vis_red__mL",
+            "first_changed_tick": 12,
+            "arm_action": "forward",
+            "ref_action": "right",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 1,
+            "ref_contacts": 0
+          },
+          {
+            "name": "va_funnel_cross__approach_conflict__high_vis_red__mR",
+            "first_changed_tick": 14,
+            "arm_action": "forward",
+            "ref_action": "left",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 1,
+            "ref_contacts": 0
+          },
+          {
+            "name": "va_funnel_cross__approach_mid__high_vis_red__mL",
+            "first_changed_tick": 8,
+            "arm_action": "forward",
+            "ref_action": "right",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 0
+          },
+          {
+            "name": "va_funnel_cross__approach_mid__high_vis_red__mR",
+            "first_changed_tick": 6,
+            "arm_action": "forward",
+            "ref_action": "left",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 2,
+            "ref_contacts": 0
+          }
+        ]
+      },
+      "paired_val_vs_planner_only": {
+        "n_pairs": 18,
+        "mean_diff": -0.0833,
+        "ci95": [
+          -0.2222,
+          0.0
+        ],
+        "cf_wins": 0,
+        "cf_losses": 3,
+        "cf_ties": 33
+      },
+      "paired_val_vs_bio_mlp": {
+        "n_pairs": 18,
+        "mean_diff": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "cf_wins": 0,
+        "cf_losses": 0,
+        "cf_ties": 36
+      }
+    },
+    "Bio_Dir_Ablated_MLP": {
+      "val_36": {
+        "n": 36,
+        "cf_goals": 1,
+        "cf_goal_rate": 0.0278,
+        "contact_episodes": 24,
+        "total_contacts": 36,
+        "moving_contact_eps": 24,
+        "static_contact_eps": 4,
+        "mean_delay_after_clear_t": 18.03,
+        "mean_needless_stops": 24.86,
+        "mean_final_dist_m": 0.802,
+        "mean_ttg_ticks": 131.0,
+        "mean_p95_ms": 47.138,
+        "max_total_ms": 64.55,
+        "total_missed_50ms": 187
+      },
+      "controls_12": {
+        "n": 12,
+        "cf_goals": 8,
+        "cf_goal_rate": 0.6667,
+        "contact_episodes": 0,
+        "total_contacts": 0,
+        "moving_contact_eps": 0,
+        "static_contact_eps": 0,
+        "mean_delay_after_clear_t": 0.0,
+        "mean_needless_stops": 68.5,
+        "mean_final_dist_m": 0.46,
+        "mean_ttg_ticks": 119.38,
+        "mean_p95_ms": 43.529,
+        "max_total_ms": 52.549,
+        "total_missed_50ms": 9
+      },
+      "va_alcove_ped": {
+        "n": 16,
+        "cf_goals": 0,
+        "cf_goal_rate": 0.0,
+        "contact_episodes": 15,
+        "total_contacts": 16,
+        "moving_contact_eps": 15,
+        "static_contact_eps": 0,
+        "mean_delay_after_clear_t": 1.44,
+        "mean_needless_stops": 1.12,
+        "mean_final_dist_m": 0.842,
+        "mean_ttg_ticks": null,
+        "mean_p95_ms": 47.339,
+        "max_total_ms": 64.55,
+        "total_missed_50ms": 90
+      },
+      "va_funnel_cross": {
+        "n": 16,
+        "cf_goals": 0,
+        "cf_goal_rate": 0.0,
+        "contact_episodes": 9,
+        "total_contacts": 20,
+        "moving_contact_eps": 9,
+        "static_contact_eps": 4,
+        "mean_delay_after_clear_t": 39.12,
+        "mean_needless_stops": 36.19,
+        "mean_final_dist_m": 0.76,
+        "mean_ttg_ticks": null,
+        "mean_p95_ms": 46.6,
+        "max_total_ms": 57.689,
+        "total_missed_50ms": 58
+      },
+      "va_static_ctrl": {
+        "n": 4,
+        "cf_goals": 1,
+        "cf_goal_rate": 0.25,
+        "contact_episodes": 0,
+        "total_contacts": 0,
+        "moving_contact_eps": 0,
+        "static_contact_eps": 0,
+        "mean_delay_after_clear_t": 0.0,
+        "mean_needless_stops": 74.5,
+        "mean_final_dist_m": 0.805,
+        "mean_ttg_ticks": 131.0,
+        "mean_p95_ms": 48.489,
+        "max_total_ms": 58.676,
+        "total_missed_50ms": 39
+      },
+      "diff_vs_planner_only": {
+        "diff_episodes": 48,
+        "episodes": [
+          {
+            "name": "va_static_ctrl_detour_0__mL",
+            "first_changed_tick": 0,
+            "arm_action": "forward",
+            "ref_action": "left",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 0
+          },
+          {
+            "name": "va_static_ctrl_detour_0__mR",
+            "first_changed_tick": 0,
+            "arm_action": "forward",
+            "ref_action": "left",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 0
+          },
+          {
+            "name": "va_static_ctrl_detour_1__mL",
+            "first_changed_tick": 0,
+            "arm_action": "forward",
+            "ref_action": "left",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 4
+          },
+          {
+            "name": "va_static_ctrl_detour_1__mR",
+            "first_changed_tick": 0,
+            "arm_action": "forward",
+            "ref_action": "right",
+            "arm_cf_goal": true,
+            "ref_cf_goal": true,
+            "arm_contacts": 0,
+            "ref_contacts": 0
+          },
+          {
+            "name": "va_funnel_cross__approach_conflict__gray__mL",
+            "first_changed_tick": 12,
+            "arm_action": "forward",
+            "ref_action": "right",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 1
+          },
+          {
+            "name": "va_funnel_cross__approach_conflict__gray__mR",
+            "first_changed_tick": 12,
+            "arm_action": "forward",
+            "ref_action": "left",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 1
+          },
+          {
+            "name": "va_funnel_cross__approach_mid__gray__mL",
+            "first_changed_tick": 8,
+            "arm_action": "forward",
+            "ref_action": "right",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 1
+          },
+          {
+            "name": "va_funnel_cross__approach_mid__gray__mR",
+            "first_changed_tick": 5,
+            "arm_action": "forward",
+            "ref_action": "left",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 4,
+            "ref_contacts": 2
+          },
+          {
+            "name": "va_funnel_cross__depart_clear__gray__mL",
+            "first_changed_tick": 0,
+            "arm_action": "forward",
+            "ref_action": "left",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 5,
+            "ref_contacts": 0
+          },
+          {
+            "name": "va_funnel_cross__depart_clear__gray__mR",
+            "first_changed_tick": 0,
+            "arm_action": "forward",
+            "ref_action": "right",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 0
+          },
+          {
+            "name": "va_funnel_cross__depart_flank__gray__mL",
+            "first_changed_tick": 8,
+            "arm_action": "forward",
+            "ref_action": "left",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 1,
+            "ref_contacts": 1
+          },
+          {
+            "name": "va_funnel_cross__depart_flank__gray__mR",
+            "first_changed_tick": 2,
+            "arm_action": "brake",
+            "ref_action": "forward",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 0
+          },
+          {
+            "name": "va_funnel_cross__approach_conflict__high_vis_red__mL",
+            "first_changed_tick": 12,
+            "arm_action": "forward",
+            "ref_action": "right",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 1,
+            "ref_contacts": 0
+          },
+          {
+            "name": "va_funnel_cross__approach_conflict__high_vis_red__mR",
+            "first_changed_tick": 12,
+            "arm_action": "forward",
+            "ref_action": "left",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 0
+          },
+          {
+            "name": "va_funnel_cross__approach_mid__high_vis_red__mL",
+            "first_changed_tick": 8,
+            "arm_action": "forward",
+            "ref_action": "right",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 1,
+            "ref_contacts": 0
+          },
+          {
+            "name": "va_funnel_cross__approach_mid__high_vis_red__mR",
+            "first_changed_tick": 18,
+            "arm_action": "forward",
+            "ref_action": "slow",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 2,
+            "ref_contacts": 0
+          }
+        ]
+      },
+      "paired_val_vs_planner_only": {
+        "n_pairs": 18,
+        "mean_diff": -0.0833,
+        "ci95": [
+          -0.2222,
+          0.0
+        ],
+        "cf_wins": 0,
+        "cf_losses": 3,
+        "cf_ties": 33
+      },
+      "paired_val_vs_bio_mlp": {
+        "n_pairs": 18,
+        "mean_diff": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "cf_wins": 0,
+        "cf_losses": 0,
+        "cf_ties": 36
+      }
+    },
+    "MaleCNS_Mode2": {
+      "val_36": {
+        "n": 36,
+        "cf_goals": 0,
+        "cf_goal_rate": 0.0,
+        "contact_episodes": 21,
+        "total_contacts": 26,
+        "moving_contact_eps": 21,
+        "static_contact_eps": 4,
+        "mean_delay_after_clear_t": 17.47,
+        "mean_needless_stops": 36.53,
+        "mean_final_dist_m": 0.817,
+        "mean_ttg_ticks": null,
+        "mean_p95_ms": 60.211,
+        "max_total_ms": 86.428,
+        "total_missed_50ms": 1314
+      },
+      "controls_12": {
+        "n": 12,
+        "cf_goals": 1,
+        "cf_goal_rate": 0.0833,
+        "contact_episodes": 1,
+        "total_contacts": 4,
+        "moving_contact_eps": 0,
+        "static_contact_eps": 1,
+        "mean_delay_after_clear_t": 0.0,
+        "mean_needless_stops": 113.25,
+        "mean_final_dist_m": 0.781,
+        "mean_ttg_ticks": 123.0,
+        "mean_p95_ms": 50.208,
+        "max_total_ms": 81.702,
+        "total_missed_50ms": 477
+      },
+      "va_alcove_ped": {
+        "n": 16,
+        "cf_goals": 0,
+        "cf_goal_rate": 0.0,
+        "contact_episodes": 12,
+        "total_contacts": 14,
+        "moving_contact_eps": 12,
+        "static_contact_eps": 0,
+        "mean_delay_after_clear_t": 12.12,
+        "mean_needless_stops": 12.12,
+        "mean_final_dist_m": 0.779,
+        "mean_ttg_ticks": null,
+        "mean_p95_ms": 63.445,
+        "max_total_ms": 77.338,
+        "total_missed_50ms": 550
+      },
+      "va_funnel_cross": {
+        "n": 16,
+        "cf_goals": 0,
+        "cf_goal_rate": 0.0,
+        "contact_episodes": 9,
+        "total_contacts": 12,
+        "moving_contact_eps": 9,
+        "static_contact_eps": 4,
+        "mean_delay_after_clear_t": 27.19,
+        "mean_needless_stops": 25.31,
+        "mean_final_dist_m": 0.786,
+        "mean_ttg_ticks": null,
+        "mean_p95_ms": 63.819,
+        "max_total_ms": 86.428,
+        "total_missed_50ms": 722
+      },
+      "va_static_ctrl": {
+        "n": 4,
+        "cf_goals": 0,
+        "cf_goal_rate": 0.0,
+        "contact_episodes": 0,
+        "total_contacts": 0,
+        "moving_contact_eps": 0,
+        "static_contact_eps": 0,
+        "mean_delay_after_clear_t": 0.0,
+        "mean_needless_stops": 179.0,
+        "mean_final_dist_m": 1.097,
+        "mean_ttg_ticks": null,
+        "mean_p95_ms": 32.845,
+        "max_total_ms": 75.187,
+        "total_missed_50ms": 42
+      },
+      "diff_vs_planner_only": {
+        "diff_episodes": 48,
+        "episodes": [
+          {
+            "name": "va_static_ctrl_detour_0__mL",
+            "first_changed_tick": 0,
+            "arm_action": "forward",
+            "ref_action": "left",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 0
+          },
+          {
+            "name": "va_static_ctrl_detour_0__mR",
+            "first_changed_tick": 0,
+            "arm_action": "forward",
+            "ref_action": "left",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 0
+          },
+          {
+            "name": "va_static_ctrl_detour_1__mL",
+            "first_changed_tick": 0,
+            "arm_action": "forward",
+            "ref_action": "left",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 4
+          },
+          {
+            "name": "va_static_ctrl_detour_1__mR",
+            "first_changed_tick": 0,
+            "arm_action": "forward",
+            "ref_action": "right",
+            "arm_cf_goal": false,
+            "ref_cf_goal": true,
+            "arm_contacts": 0,
+            "ref_contacts": 0
+          },
+          {
+            "name": "va_funnel_cross__approach_conflict__gray__mL",
+            "first_changed_tick": 16,
+            "arm_action": "forward",
+            "ref_action": "right",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 1
+          },
+          {
+            "name": "va_funnel_cross__approach_conflict__gray__mR",
+            "first_changed_tick": 12,
+            "arm_action": "forward",
+            "ref_action": "left",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 1
+          },
+          {
+            "name": "va_funnel_cross__approach_mid__gray__mL",
+            "first_changed_tick": 8,
+            "arm_action": "forward",
+            "ref_action": "right",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 1
+          },
+          {
+            "name": "va_funnel_cross__approach_mid__gray__mR",
+            "first_changed_tick": 5,
+            "arm_action": "forward",
+            "ref_action": "left",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 3,
+            "ref_contacts": 2
+          },
+          {
+            "name": "va_funnel_cross__depart_clear__gray__mL",
+            "first_changed_tick": 2,
+            "arm_action": "forward",
+            "ref_action": "left",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 0
+          },
+          {
+            "name": "va_funnel_cross__depart_clear__gray__mR",
+            "first_changed_tick": 2,
+            "arm_action": "forward",
+            "ref_action": "right",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 1,
+            "ref_contacts": 0
+          },
+          {
+            "name": "va_funnel_cross__depart_flank__gray__mL",
+            "first_changed_tick": 8,
+            "arm_action": "forward",
+            "ref_action": "left",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 1,
+            "ref_contacts": 1
+          },
+          {
+            "name": "va_funnel_cross__depart_flank__gray__mR",
+            "first_changed_tick": 2,
+            "arm_action": "brake",
+            "ref_action": "forward",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 1,
+            "ref_contacts": 0
+          },
+          {
+            "name": "va_funnel_cross__approach_conflict__high_vis_red__mL",
+            "first_changed_tick": 16,
+            "arm_action": "brake",
+            "ref_action": "right",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 1,
+            "ref_contacts": 0
+          },
+          {
+            "name": "va_funnel_cross__approach_conflict__high_vis_red__mR",
+            "first_changed_tick": 14,
+            "arm_action": "forward",
+            "ref_action": "left",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 0
+          },
+          {
+            "name": "va_funnel_cross__approach_mid__high_vis_red__mL",
+            "first_changed_tick": 8,
+            "arm_action": "forward",
+            "ref_action": "right",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 0
+          },
+          {
+            "name": "va_funnel_cross__approach_mid__high_vis_red__mR",
+            "first_changed_tick": 2,
+            "arm_action": "forward",
+            "ref_action": "left",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 0
+          }
+        ]
+      },
+      "paired_val_vs_planner_only": {
+        "n_pairs": 18,
+        "mean_diff": -0.1111,
+        "ci95": [
+          -0.25,
+          0.0
+        ],
+        "cf_wins": 0,
+        "cf_losses": 4,
+        "cf_ties": 32
+      },
+      "paired_val_vs_bio_mlp": {
+        "n_pairs": 18,
+        "mean_diff": -0.0278,
+        "ci95": [
+          -0.0833,
+          0.0
+        ],
+        "cf_wins": 0,
+        "cf_losses": 1,
+        "cf_ties": 35
+      }
+    },
+    "MaleCNS_Mode3": {
+      "val_36": {
+        "n": 36,
+        "cf_goals": 0,
+        "cf_goal_rate": 0.0,
+        "contact_episodes": 22,
+        "total_contacts": 30,
+        "moving_contact_eps": 22,
+        "static_contact_eps": 6,
+        "mean_delay_after_clear_t": 14.08,
+        "mean_needless_stops": 32.58,
+        "mean_final_dist_m": 0.806,
+        "mean_ttg_ticks": null,
+        "mean_p95_ms": 48.661,
+        "max_total_ms": 65.461,
+        "total_missed_50ms": 499
+      },
+      "controls_12": {
+        "n": 12,
+        "cf_goals": 3,
+        "cf_goal_rate": 0.25,
+        "contact_episodes": 0,
+        "total_contacts": 0,
+        "moving_contact_eps": 0,
+        "static_contact_eps": 0,
+        "mean_delay_after_clear_t": 0.0,
+        "mean_needless_stops": 113.92,
+        "mean_final_dist_m": 0.678,
+        "mean_ttg_ticks": 181.0,
+        "mean_p95_ms": 44.917,
+        "max_total_ms": 60.083,
+        "total_missed_50ms": 76
+      },
+      "va_alcove_ped": {
+        "n": 16,
+        "cf_goals": 0,
+        "cf_goal_rate": 0.0,
+        "contact_episodes": 13,
+        "total_contacts": 15,
+        "moving_contact_eps": 13,
+        "static_contact_eps": 0,
+        "mean_delay_after_clear_t": 2.75,
+        "mean_needless_stops": 2.75,
+        "mean_final_dist_m": 0.787,
+        "mean_ttg_ticks": null,
+        "mean_p95_ms": 50.6,
+        "max_total_ms": 65.428,
+        "total_missed_50ms": 281
+      },
+      "va_funnel_cross": {
+        "n": 16,
+        "cf_goals": 0,
+        "cf_goal_rate": 0.0,
+        "contact_episodes": 9,
+        "total_contacts": 15,
+        "moving_contact_eps": 9,
+        "static_contact_eps": 6,
+        "mean_delay_after_clear_t": 28.94,
+        "mean_needless_stops": 27.38,
+        "mean_final_dist_m": 0.757,
+        "mean_ttg_ticks": null,
+        "mean_p95_ms": 50.478,
+        "max_total_ms": 65.461,
+        "total_missed_50ms": 189
+      },
+      "va_static_ctrl": {
+        "n": 4,
+        "cf_goals": 0,
+        "cf_goal_rate": 0.0,
+        "contact_episodes": 0,
+        "total_contacts": 0,
+        "moving_contact_eps": 0,
+        "static_contact_eps": 0,
+        "mean_delay_after_clear_t": 0.0,
+        "mean_needless_stops": 172.75,
+        "mean_final_dist_m": 1.078,
+        "mean_ttg_ticks": null,
+        "mean_p95_ms": 33.638,
+        "max_total_ms": 62.448,
+        "total_missed_50ms": 29
+      },
+      "diff_vs_planner_only": {
+        "diff_episodes": 48,
+        "episodes": [
+          {
+            "name": "va_static_ctrl_detour_0__mL",
+            "first_changed_tick": 0,
+            "arm_action": "forward",
+            "ref_action": "left",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 0
+          },
+          {
+            "name": "va_static_ctrl_detour_0__mR",
+            "first_changed_tick": 2,
+            "arm_action": "right",
+            "ref_action": "left",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 0
+          },
+          {
+            "name": "va_static_ctrl_detour_1__mL",
+            "first_changed_tick": 0,
+            "arm_action": "forward",
+            "ref_action": "left",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 4
+          },
+          {
+            "name": "va_static_ctrl_detour_1__mR",
+            "first_changed_tick": 0,
+            "arm_action": "left",
+            "ref_action": "right",
+            "arm_cf_goal": false,
+            "ref_cf_goal": true,
+            "arm_contacts": 0,
+            "ref_contacts": 0
+          },
+          {
+            "name": "va_funnel_cross__approach_conflict__gray__mL",
+            "first_changed_tick": 12,
+            "arm_action": "forward",
+            "ref_action": "right",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 1,
+            "ref_contacts": 1
+          },
+          {
+            "name": "va_funnel_cross__approach_conflict__gray__mR",
+            "first_changed_tick": 12,
+            "arm_action": "forward",
+            "ref_action": "left",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 1,
+            "ref_contacts": 1
+          },
+          {
+            "name": "va_funnel_cross__approach_mid__gray__mL",
+            "first_changed_tick": 8,
+            "arm_action": "forward",
+            "ref_action": "right",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 1
+          },
+          {
+            "name": "va_funnel_cross__approach_mid__gray__mR",
+            "first_changed_tick": 5,
+            "arm_action": "forward",
+            "ref_action": "left",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 2
+          },
+          {
+            "name": "va_funnel_cross__depart_clear__gray__mL",
+            "first_changed_tick": 2,
+            "arm_action": "forward",
+            "ref_action": "left",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 1,
+            "ref_contacts": 0
+          },
+          {
+            "name": "va_funnel_cross__depart_clear__gray__mR",
+            "first_changed_tick": 0,
+            "arm_action": "forward",
+            "ref_action": "right",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 0
+          },
+          {
+            "name": "va_funnel_cross__depart_flank__gray__mL",
+            "first_changed_tick": 0,
+            "arm_action": "left",
+            "ref_action": "forward",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 1
+          },
+          {
+            "name": "va_funnel_cross__depart_flank__gray__mR",
+            "first_changed_tick": 2,
+            "arm_action": "brake",
+            "ref_action": "forward",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 3,
+            "ref_contacts": 0
+          },
+          {
+            "name": "va_funnel_cross__approach_conflict__high_vis_red__mL",
+            "first_changed_tick": 16,
+            "arm_action": "forward",
+            "ref_action": "right",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 1,
+            "ref_contacts": 0
+          },
+          {
+            "name": "va_funnel_cross__approach_conflict__high_vis_red__mR",
+            "first_changed_tick": 12,
+            "arm_action": "forward",
+            "ref_action": "left",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 0
+          },
+          {
+            "name": "va_funnel_cross__approach_mid__high_vis_red__mL",
+            "first_changed_tick": 8,
+            "arm_action": "forward",
+            "ref_action": "right",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 2,
+            "ref_contacts": 0
+          },
+          {
+            "name": "va_funnel_cross__approach_mid__high_vis_red__mR",
+            "first_changed_tick": 2,
+            "arm_action": "forward",
+            "ref_action": "left",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 2,
+            "ref_contacts": 0
+          }
+        ]
+      },
+      "paired_val_vs_planner_only": {
+        "n_pairs": 18,
+        "mean_diff": -0.1111,
+        "ci95": [
+          -0.25,
+          0.0
+        ],
+        "cf_wins": 0,
+        "cf_losses": 4,
+        "cf_ties": 32
+      },
+      "paired_val_vs_bio_mlp": {
+        "n_pairs": 18,
+        "mean_diff": -0.0278,
+        "ci95": [
+          -0.0833,
+          0.0
+        ],
+        "cf_wins": 0,
+        "cf_losses": 1,
+        "cf_ties": 35
+      }
+    },
+    "MaleCNS_UntrainedGains": {
+      "val_36": {
+        "n": 36,
+        "cf_goals": 0,
+        "cf_goal_rate": 0.0,
+        "contact_episodes": 23,
+        "total_contacts": 37,
+        "moving_contact_eps": 23,
+        "static_contact_eps": 4,
+        "mean_delay_after_clear_t": 16.44,
+        "mean_needless_stops": 34.53,
+        "mean_final_dist_m": 0.819,
+        "mean_ttg_ticks": null,
+        "mean_p95_ms": 61.206,
+        "max_total_ms": 85.569,
+        "total_missed_50ms": 1315
+      },
+      "controls_12": {
+        "n": 12,
+        "cf_goals": 3,
+        "cf_goal_rate": 0.25,
+        "contact_episodes": 0,
+        "total_contacts": 0,
+        "moving_contact_eps": 0,
+        "static_contact_eps": 0,
+        "mean_delay_after_clear_t": 0.0,
+        "mean_needless_stops": 104.92,
+        "mean_final_dist_m": 0.716,
+        "mean_ttg_ticks": 136.33,
+        "mean_p95_ms": 55.4,
+        "max_total_ms": 99.961,
+        "total_missed_50ms": 483
+      },
+      "va_alcove_ped": {
+        "n": 16,
+        "cf_goals": 0,
+        "cf_goal_rate": 0.0,
+        "contact_episodes": 12,
+        "total_contacts": 12,
+        "moving_contact_eps": 12,
+        "static_contact_eps": 0,
+        "mean_delay_after_clear_t": 12.5,
+        "mean_needless_stops": 12.38,
+        "mean_final_dist_m": 0.798,
+        "mean_ttg_ticks": null,
+        "mean_p95_ms": 61.131,
+        "max_total_ms": 85.569,
+        "total_missed_50ms": 511
+      },
+      "va_funnel_cross": {
+        "n": 16,
+        "cf_goals": 0,
+        "cf_goal_rate": 0.0,
+        "contact_episodes": 11,
+        "total_contacts": 25,
+        "moving_contact_eps": 11,
+        "static_contact_eps": 4,
+        "mean_delay_after_clear_t": 24.5,
+        "mean_needless_stops": 22.69,
+        "mean_final_dist_m": 0.769,
+        "mean_ttg_ticks": null,
+        "mean_p95_ms": 63.914,
+        "max_total_ms": 79.795,
+        "total_missed_50ms": 746
+      },
+      "va_static_ctrl": {
+        "n": 4,
+        "cf_goals": 0,
+        "cf_goal_rate": 0.0,
+        "contact_episodes": 0,
+        "total_contacts": 0,
+        "moving_contact_eps": 0,
+        "static_contact_eps": 0,
+        "mean_delay_after_clear_t": 0.0,
+        "mean_needless_stops": 170.5,
+        "mean_final_dist_m": 1.104,
+        "mean_ttg_ticks": null,
+        "mean_p95_ms": 50.673,
+        "max_total_ms": 76.942,
+        "total_missed_50ms": 58
+      },
+      "diff_vs_planner_only": {
+        "diff_episodes": 48,
+        "episodes": [
+          {
+            "name": "va_static_ctrl_detour_0__mL",
+            "first_changed_tick": 0,
+            "arm_action": "right",
+            "ref_action": "left",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 0
+          },
+          {
+            "name": "va_static_ctrl_detour_0__mR",
+            "first_changed_tick": 0,
+            "arm_action": "forward",
+            "ref_action": "left",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 0
+          },
+          {
+            "name": "va_static_ctrl_detour_1__mL",
+            "first_changed_tick": 0,
+            "arm_action": "right",
+            "ref_action": "left",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 4
+          },
+          {
+            "name": "va_static_ctrl_detour_1__mR",
+            "first_changed_tick": 0,
+            "arm_action": "forward",
+            "ref_action": "right",
+            "arm_cf_goal": false,
+            "ref_cf_goal": true,
+            "arm_contacts": 0,
+            "ref_contacts": 0
+          },
+          {
+            "name": "va_funnel_cross__approach_conflict__gray__mL",
+            "first_changed_tick": 16,
+            "arm_action": "forward",
+            "ref_action": "right",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 1
+          },
+          {
+            "name": "va_funnel_cross__approach_conflict__gray__mR",
+            "first_changed_tick": 12,
+            "arm_action": "forward",
+            "ref_action": "left",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 3,
+            "ref_contacts": 1
+          },
+          {
+            "name": "va_funnel_cross__approach_mid__gray__mL",
+            "first_changed_tick": 8,
+            "arm_action": "forward",
+            "ref_action": "right",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 1,
+            "ref_contacts": 1
+          },
+          {
+            "name": "va_funnel_cross__approach_mid__gray__mR",
+            "first_changed_tick": 5,
+            "arm_action": "forward",
+            "ref_action": "left",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 12,
+            "ref_contacts": 2
+          },
+          {
+            "name": "va_funnel_cross__depart_clear__gray__mL",
+            "first_changed_tick": 2,
+            "arm_action": "forward",
+            "ref_action": "left",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 0
+          },
+          {
+            "name": "va_funnel_cross__depart_clear__gray__mR",
+            "first_changed_tick": 2,
+            "arm_action": "forward",
+            "ref_action": "right",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 1,
+            "ref_contacts": 0
+          },
+          {
+            "name": "va_funnel_cross__depart_flank__gray__mL",
+            "first_changed_tick": 8,
+            "arm_action": "forward",
+            "ref_action": "left",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 1,
+            "ref_contacts": 1
+          },
+          {
+            "name": "va_funnel_cross__depart_flank__gray__mR",
+            "first_changed_tick": 2,
+            "arm_action": "brake",
+            "ref_action": "forward",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 1,
+            "ref_contacts": 0
+          },
+          {
+            "name": "va_funnel_cross__approach_conflict__high_vis_red__mL",
+            "first_changed_tick": 16,
+            "arm_action": "forward",
+            "ref_action": "right",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 1,
+            "ref_contacts": 0
+          },
+          {
+            "name": "va_funnel_cross__approach_conflict__high_vis_red__mR",
+            "first_changed_tick": 14,
+            "arm_action": "forward",
+            "ref_action": "left",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 0
+          },
+          {
+            "name": "va_funnel_cross__approach_mid__high_vis_red__mL",
+            "first_changed_tick": 8,
+            "arm_action": "forward",
+            "ref_action": "right",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 0
+          },
+          {
+            "name": "va_funnel_cross__approach_mid__high_vis_red__mR",
+            "first_changed_tick": 2,
+            "arm_action": "forward",
+            "ref_action": "left",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 0
+          }
+        ]
+      },
+      "paired_val_vs_planner_only": {
+        "n_pairs": 18,
+        "mean_diff": -0.1111,
+        "ci95": [
+          -0.25,
+          0.0
+        ],
+        "cf_wins": 0,
+        "cf_losses": 4,
+        "cf_ties": 32
+      },
+      "paired_val_vs_bio_mlp": {
+        "n_pairs": 18,
+        "mean_diff": -0.0278,
+        "ci95": [
+          -0.0833,
+          0.0
+        ],
+        "cf_wins": 0,
+        "cf_losses": 1,
+        "cf_ties": 35
+      }
+    },
+    "MaleCNS_Rewired": {
+      "val_36": {
+        "n": 36,
+        "cf_goals": 0,
+        "cf_goal_rate": 0.0,
+        "contact_episodes": 24,
+        "total_contacts": 30,
+        "moving_contact_eps": 24,
+        "static_contact_eps": 3,
+        "mean_delay_after_clear_t": 16.28,
+        "mean_needless_stops": 34.22,
+        "mean_final_dist_m": 0.76,
+        "mean_ttg_ticks": null,
+        "mean_p95_ms": 61.348,
+        "max_total_ms": 79.922,
+        "total_missed_50ms": 1330
+      },
+      "controls_12": {
+        "n": 12,
+        "cf_goals": 1,
+        "cf_goal_rate": 0.0833,
+        "contact_episodes": 0,
+        "total_contacts": 0,
+        "moving_contact_eps": 0,
+        "static_contact_eps": 0,
+        "mean_delay_after_clear_t": 0.0,
+        "mean_needless_stops": 142.58,
+        "mean_final_dist_m": 0.907,
+        "mean_ttg_ticks": 140.0,
+        "mean_p95_ms": 49.367,
+        "max_total_ms": 72.877,
+        "total_missed_50ms": 329
+      },
+      "va_alcove_ped": {
+        "n": 16,
+        "cf_goals": 0,
+        "cf_goal_rate": 0.0,
+        "contact_episodes": 15,
+        "total_contacts": 16,
+        "moving_contact_eps": 15,
+        "static_contact_eps": 0,
+        "mean_delay_after_clear_t": 9.31,
+        "mean_needless_stops": 9.31,
+        "mean_final_dist_m": 0.745,
+        "mean_ttg_ticks": null,
+        "mean_p95_ms": 62.422,
+        "max_total_ms": 79.922,
+        "total_missed_50ms": 570
+      },
+      "va_funnel_cross": {
+        "n": 16,
+        "cf_goals": 0,
+        "cf_goal_rate": 0.0,
+        "contact_episodes": 9,
+        "total_contacts": 14,
+        "moving_contact_eps": 9,
+        "static_contact_eps": 3,
+        "mean_delay_after_clear_t": 27.31,
+        "mean_needless_stops": 24.81,
+        "mean_final_dist_m": 0.69,
+        "mean_ttg_ticks": null,
+        "mean_p95_ms": 63.396,
+        "max_total_ms": 76.389,
+        "total_missed_50ms": 704
+      },
+      "va_static_ctrl": {
+        "n": 4,
+        "cf_goals": 0,
+        "cf_goal_rate": 0.0,
+        "contact_episodes": 0,
+        "total_contacts": 0,
+        "moving_contact_eps": 0,
+        "static_contact_eps": 0,
+        "mean_delay_after_clear_t": 0.0,
+        "mean_needless_stops": 171.5,
+        "mean_final_dist_m": 1.099,
+        "mean_ttg_ticks": null,
+        "mean_p95_ms": 48.86,
+        "max_total_ms": 79.683,
+        "total_missed_50ms": 56
+      },
+      "diff_vs_planner_only": {
+        "diff_episodes": 48,
+        "episodes": [
+          {
+            "name": "va_static_ctrl_detour_0__mL",
+            "first_changed_tick": 0,
+            "arm_action": "forward",
+            "ref_action": "left",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 0
+          },
+          {
+            "name": "va_static_ctrl_detour_0__mR",
+            "first_changed_tick": 0,
+            "arm_action": "forward",
+            "ref_action": "left",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 0
+          },
+          {
+            "name": "va_static_ctrl_detour_1__mL",
+            "first_changed_tick": 0,
+            "arm_action": "forward",
+            "ref_action": "left",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 4
+          },
+          {
+            "name": "va_static_ctrl_detour_1__mR",
+            "first_changed_tick": 0,
+            "arm_action": "forward",
+            "ref_action": "right",
+            "arm_cf_goal": false,
+            "ref_cf_goal": true,
+            "arm_contacts": 0,
+            "ref_contacts": 0
+          },
+          {
+            "name": "va_funnel_cross__approach_conflict__gray__mL",
+            "first_changed_tick": 10,
+            "arm_action": "right",
+            "ref_action": "forward",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 1,
+            "ref_contacts": 1
+          },
+          {
+            "name": "va_funnel_cross__approach_conflict__gray__mR",
+            "first_changed_tick": 10,
+            "arm_action": "left",
+            "ref_action": "forward",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 1
+          },
+          {
+            "name": "va_funnel_cross__approach_mid__gray__mL",
+            "first_changed_tick": 8,
+            "arm_action": "forward",
+            "ref_action": "right",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 1
+          },
+          {
+            "name": "va_funnel_cross__approach_mid__gray__mR",
+            "first_changed_tick": 4,
+            "arm_action": "left",
+            "ref_action": "forward",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 1,
+            "ref_contacts": 2
+          },
+          {
+            "name": "va_funnel_cross__depart_clear__gray__mL",
+            "first_changed_tick": 0,
+            "arm_action": "forward",
+            "ref_action": "left",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 0
+          },
+          {
+            "name": "va_funnel_cross__depart_clear__gray__mR",
+            "first_changed_tick": 0,
+            "arm_action": "forward",
+            "ref_action": "right",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 0
+          },
+          {
+            "name": "va_funnel_cross__depart_flank__gray__mL",
+            "first_changed_tick": 8,
+            "arm_action": "forward",
+            "ref_action": "left",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 1,
+            "ref_contacts": 1
+          },
+          {
+            "name": "va_funnel_cross__depart_flank__gray__mR",
+            "first_changed_tick": 2,
+            "arm_action": "brake",
+            "ref_action": "forward",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 1,
+            "ref_contacts": 0
+          },
+          {
+            "name": "va_funnel_cross__approach_conflict__high_vis_red__mL",
+            "first_changed_tick": 10,
+            "arm_action": "right",
+            "ref_action": "forward",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 5,
+            "ref_contacts": 0
+          },
+          {
+            "name": "va_funnel_cross__approach_conflict__high_vis_red__mR",
+            "first_changed_tick": 10,
+            "arm_action": "left",
+            "ref_action": "forward",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 2,
+            "ref_contacts": 0
+          },
+          {
+            "name": "va_funnel_cross__approach_mid__high_vis_red__mL",
+            "first_changed_tick": 8,
+            "arm_action": "forward",
+            "ref_action": "right",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 1,
+            "ref_contacts": 0
+          },
+          {
+            "name": "va_funnel_cross__approach_mid__high_vis_red__mR",
+            "first_changed_tick": 2,
+            "arm_action": "forward",
+            "ref_action": "left",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 0
+          }
+        ]
+      },
+      "paired_val_vs_planner_only": {
+        "n_pairs": 18,
+        "mean_diff": -0.1111,
+        "ci95": [
+          -0.25,
+          0.0
+        ],
+        "cf_wins": 0,
+        "cf_losses": 4,
+        "cf_ties": 32
+      },
+      "paired_val_vs_bio_mlp": {
+        "n_pairs": 18,
+        "mean_diff": -0.0278,
+        "ci95": [
+          -0.0833,
+          0.0
+        ],
+        "cf_wins": 0,
+        "cf_losses": 1,
+        "cf_ties": 35
+      }
+    }
+  },
+  "stage7_closed_loop": {
+    "vnc_ascending_feedback": {
+      "val_36": {
+        "n": 36,
+        "cf_goals": 0,
+        "cf_goal_rate": 0.0,
+        "contact_episodes": 23,
+        "total_contacts": 25,
+        "moving_contact_eps": 23,
+        "static_contact_eps": 6,
+        "mean_delay_after_clear_t": 14.22,
+        "mean_needless_stops": 31.92,
+        "mean_final_dist_m": 0.799,
+        "mean_ttg_ticks": null,
+        "mean_p95_ms": 63.322,
+        "max_total_ms": 81.108,
+        "total_missed_50ms": 1444
+      },
+      "paired_vs_intact_mode2": {
+        "n_pairs": 18,
+        "mean_diff": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "cf_wins": 0,
+        "cf_losses": 0,
+        "cf_ties": 36
+      },
+      "diff_vs_intact_mode2": {
+        "diff_episodes": 14,
+        "episodes": [
+          {
+            "name": "va_static_ctrl_detour_0__mL",
+            "first_changed_tick": 0,
+            "arm_action": "right",
+            "ref_action": "forward",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 0
+          },
+          {
+            "name": "va_static_ctrl_detour_1__mL",
+            "first_changed_tick": 0,
+            "arm_action": "right",
+            "ref_action": "forward",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 0
+          },
+          {
+            "name": "va_funnel_cross__approach_conflict__gray__mL",
+            "first_changed_tick": 26,
+            "arm_action": "slow",
+            "ref_action": "forward",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 1,
+            "ref_contacts": 0
+          },
+          {
+            "name": "va_funnel_cross__approach_mid__gray__mL",
+            "first_changed_tick": 20,
+            "arm_action": "slow",
+            "ref_action": "forward",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 0
+          },
+          {
+            "name": "va_funnel_cross__approach_mid__gray__mR",
+            "first_changed_tick": 6,
+            "arm_action": "left",
+            "ref_action": "forward",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 1,
+            "ref_contacts": 3
+          },
+          {
+            "name": "va_funnel_cross__depart_clear__gray__mR",
+            "first_changed_tick": 120,
+            "arm_action": "left",
+            "ref_action": "slow",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 1,
+            "ref_contacts": 1
+          },
+          {
+            "name": "va_funnel_cross__approach_conflict__high_vis_red__mL",
+            "first_changed_tick": 10,
+            "arm_action": "right",
+            "ref_action": "forward",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 1,
+            "ref_contacts": 1
+          },
+          {
+            "name": "va_funnel_cross__approach_mid__high_vis_red__mL",
+            "first_changed_tick": 12,
+            "arm_action": "right",
+            "ref_action": "forward",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 0
+          },
+          {
+            "name": "va_funnel_cross__depart_clear__high_vis_red__mL",
+            "first_changed_tick": 138,
+            "arm_action": "forward",
+            "ref_action": "slow",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 1,
+            "ref_contacts": 1
+          },
+          {
+            "name": "va_funnel_cross__depart_clear__high_vis_red__mR",
+            "first_changed_tick": 42,
+            "arm_action": "slow",
+            "ref_action": "forward",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 1,
+            "ref_contacts": 1
+          },
+          {
+            "name": "va_alcove_ped__approach_conflict__slate_blue__mL",
+            "first_changed_tick": 26,
+            "arm_action": "slow",
+            "ref_action": "forward",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 1,
+            "ref_contacts": 1
+          },
+          {
+            "name": "va_alcove_ped__approach_mid__slate_blue__mL",
+            "first_changed_tick": 0,
+            "arm_action": "left",
+            "ref_action": "forward",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 1,
+            "ref_contacts": 0
+          },
+          {
+            "name": "va_alcove_ped__approach_mid__slate_blue__mR",
+            "first_changed_tick": 14,
+            "arm_action": "slow",
+            "ref_action": "forward",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 1,
+            "ref_contacts": 1
+          },
+          {
+            "name": "va_alcove_ped__depart_flank__amber__mL",
+            "first_changed_tick": 30,
+            "arm_action": "right",
+            "ref_action": "forward",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 1,
+            "ref_contacts": 2
+          }
+        ]
+      }
+    },
+    "t4t5_directional_motion": {
+      "val_36": {
+        "n": 36,
+        "cf_goals": 0,
+        "cf_goal_rate": 0.0,
+        "contact_episodes": 21,
+        "total_contacts": 26,
+        "moving_contact_eps": 21,
+        "static_contact_eps": 4,
+        "mean_delay_after_clear_t": 17.44,
+        "mean_needless_stops": 36.5,
+        "mean_final_dist_m": 0.816,
+        "mean_ttg_ticks": null,
+        "mean_p95_ms": 58.95,
+        "max_total_ms": 98.058,
+        "total_missed_50ms": 1210
+      },
+      "paired_vs_intact_mode2": {
+        "n_pairs": 18,
+        "mean_diff": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "cf_wins": 0,
+        "cf_losses": 0,
+        "cf_ties": 36
+      },
+      "diff_vs_intact_mode2": {
+        "diff_episodes": 0,
+        "episodes": []
+      }
+    },
+    "lc4_lplc2_looming": {
+      "val_36": {
+        "n": 36,
+        "cf_goals": 0,
+        "cf_goal_rate": 0.0,
+        "contact_episodes": 15,
+        "total_contacts": 18,
+        "moving_contact_eps": 15,
+        "static_contact_eps": 1,
+        "mean_delay_after_clear_t": 23.61,
+        "mean_needless_stops": 42.19,
+        "mean_final_dist_m": 0.743,
+        "mean_ttg_ticks": null,
+        "mean_p95_ms": 59.249,
+        "max_total_ms": 82.277,
+        "total_missed_50ms": 1351
+      },
+      "paired_vs_intact_mode2": {
+        "n_pairs": 18,
+        "mean_diff": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "cf_wins": 0,
+        "cf_losses": 0,
+        "cf_ties": 36
+      },
+      "diff_vs_intact_mode2": {
+        "diff_episodes": 29,
+        "episodes": [
+          {
+            "name": "va_static_ctrl_detour_0__mL",
+            "first_changed_tick": 16,
+            "arm_action": "forward",
+            "ref_action": "slow",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 0
+          },
+          {
+            "name": "va_static_ctrl_detour_1__mR",
+            "first_changed_tick": 28,
+            "arm_action": "forward",
+            "ref_action": "slow",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 0
+          },
+          {
+            "name": "va_funnel_cross__approach_conflict__gray__mL",
+            "first_changed_tick": 8,
+            "arm_action": "right",
+            "ref_action": "forward",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 1,
+            "ref_contacts": 0
+          },
+          {
+            "name": "va_funnel_cross__approach_conflict__gray__mR",
+            "first_changed_tick": 10,
+            "arm_action": "left",
+            "ref_action": "forward",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 1,
+            "ref_contacts": 0
+          },
+          {
+            "name": "va_funnel_cross__approach_mid__gray__mL",
+            "first_changed_tick": 2,
+            "arm_action": "right",
+            "ref_action": "forward",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 1,
+            "ref_contacts": 0
+          },
+          {
+            "name": "va_funnel_cross__approach_mid__gray__mR",
+            "first_changed_tick": 2,
+            "arm_action": "left",
+            "ref_action": "forward",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 3
+          },
+          {
+            "name": "va_funnel_cross__depart_clear__gray__mR",
+            "first_changed_tick": 4,
+            "arm_action": "right",
+            "ref_action": "forward",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 1
+          },
+          {
+            "name": "va_funnel_cross__depart_flank__gray__mL",
+            "first_changed_tick": 8,
+            "arm_action": "left",
+            "ref_action": "forward",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 1
+          },
+          {
+            "name": "va_funnel_cross__depart_flank__gray__mR",
+            "first_changed_tick": 14,
+            "arm_action": "right",
+            "ref_action": "forward",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 1
+          },
+          {
+            "name": "va_funnel_cross__approach_conflict__high_vis_red__mL",
+            "first_changed_tick": 10,
+            "arm_action": "right",
+            "ref_action": "forward",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 1,
+            "ref_contacts": 1
+          },
+          {
+            "name": "va_funnel_cross__approach_conflict__high_vis_red__mR",
+            "first_changed_tick": 10,
+            "arm_action": "left",
+            "ref_action": "forward",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 0
+          },
+          {
+            "name": "va_funnel_cross__approach_mid__high_vis_red__mL",
+            "first_changed_tick": 12,
+            "arm_action": "right",
+            "ref_action": "forward",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 0
+          },
+          {
+            "name": "va_funnel_cross__approach_mid__high_vis_red__mR",
+            "first_changed_tick": 24,
+            "arm_action": "forward",
+            "ref_action": "slow",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 0
+          },
+          {
+            "name": "va_funnel_cross__depart_clear__high_vis_red__mL",
+            "first_changed_tick": 162,
+            "arm_action": "right",
+            "ref_action": "slow",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 1,
+            "ref_contacts": 1
+          },
+          {
+            "name": "va_funnel_cross__depart_clear__high_vis_red__mR",
+            "first_changed_tick": 4,
+            "arm_action": "right",
+            "ref_action": "forward",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 1
+          },
+          {
+            "name": "va_funnel_cross__depart_flank__high_vis_red__mL",
+            "first_changed_tick": 4,
+            "arm_action": "left",
+            "ref_action": "forward",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 1
+          }
+        ]
+      }
+    },
+    "central_complex_heading": {
+      "val_36": {
+        "n": 36,
+        "cf_goals": 0,
+        "cf_goal_rate": 0.0,
+        "contact_episodes": 23,
+        "total_contacts": 23,
+        "moving_contact_eps": 23,
+        "static_contact_eps": 6,
+        "mean_delay_after_clear_t": 11.78,
+        "mean_needless_stops": 29.67,
+        "mean_final_dist_m": 0.811,
+        "mean_ttg_ticks": null,
+        "mean_p95_ms": 60.717,
+        "max_total_ms": 77.183,
+        "total_missed_50ms": 1360
+      },
+      "paired_vs_intact_mode2": {
+        "n_pairs": 18,
+        "mean_diff": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "cf_wins": 0,
+        "cf_losses": 0,
+        "cf_ties": 36
+      },
+      "diff_vs_intact_mode2": {
+        "diff_episodes": 24,
+        "episodes": [
+          {
+            "name": "va_static_ctrl_detour_0__mL",
+            "first_changed_tick": 0,
+            "arm_action": "right",
+            "ref_action": "forward",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 0
+          },
+          {
+            "name": "va_static_ctrl_detour_1__mL",
+            "first_changed_tick": 0,
+            "arm_action": "right",
+            "ref_action": "forward",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 0
+          },
+          {
+            "name": "va_funnel_cross__approach_conflict__gray__mL",
+            "first_changed_tick": 26,
+            "arm_action": "slow",
+            "ref_action": "forward",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 1,
+            "ref_contacts": 0
+          },
+          {
+            "name": "va_funnel_cross__approach_mid__gray__mL",
+            "first_changed_tick": 2,
+            "arm_action": "right",
+            "ref_action": "forward",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 1,
+            "ref_contacts": 0
+          },
+          {
+            "name": "va_funnel_cross__approach_mid__gray__mR",
+            "first_changed_tick": 6,
+            "arm_action": "left",
+            "ref_action": "forward",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 1,
+            "ref_contacts": 3
+          },
+          {
+            "name": "va_funnel_cross__depart_clear__gray__mR",
+            "first_changed_tick": 108,
+            "arm_action": "slow",
+            "ref_action": "left",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 1,
+            "ref_contacts": 1
+          },
+          {
+            "name": "va_funnel_cross__depart_flank__gray__mL",
+            "first_changed_tick": 94,
+            "arm_action": "slow",
+            "ref_action": "forward",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 1,
+            "ref_contacts": 1
+          },
+          {
+            "name": "va_funnel_cross__approach_conflict__high_vis_red__mL",
+            "first_changed_tick": 10,
+            "arm_action": "right",
+            "ref_action": "forward",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 1,
+            "ref_contacts": 1
+          },
+          {
+            "name": "va_funnel_cross__approach_mid__high_vis_red__mR",
+            "first_changed_tick": 40,
+            "arm_action": "forward",
+            "ref_action": "right",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 0
+          },
+          {
+            "name": "va_funnel_cross__depart_clear__high_vis_red__mL",
+            "first_changed_tick": 138,
+            "arm_action": "forward",
+            "ref_action": "slow",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 1,
+            "ref_contacts": 1
+          },
+          {
+            "name": "va_funnel_cross__depart_flank__high_vis_red__mR",
+            "first_changed_tick": 114,
+            "arm_action": "forward",
+            "ref_action": "brake",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 1,
+            "ref_contacts": 2
+          },
+          {
+            "name": "va_alcove_ped__approach_conflict__slate_blue__mL",
+            "first_changed_tick": 48,
+            "arm_action": "slow",
+            "ref_action": "forward",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 1,
+            "ref_contacts": 1
+          },
+          {
+            "name": "va_alcove_ped__approach_mid__slate_blue__mL",
+            "first_changed_tick": 24,
+            "arm_action": "slow",
+            "ref_action": "forward",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 0
+          },
+          {
+            "name": "va_alcove_ped__approach_mid__slate_blue__mR",
+            "first_changed_tick": 2,
+            "arm_action": "right",
+            "ref_action": "forward",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 1,
+            "ref_contacts": 1
+          },
+          {
+            "name": "va_alcove_ped__depart_clear__slate_blue__mR",
+            "first_changed_tick": 12,
+            "arm_action": "forward",
+            "ref_action": "left",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 1,
+            "ref_contacts": 1
+          },
+          {
+            "name": "va_alcove_ped__depart_flank__slate_blue__mL",
+            "first_changed_tick": 20,
+            "arm_action": "forward",
+            "ref_action": "right",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 0
+          }
+        ]
+      }
+    },
+    "recurrent_temporal_memory": {
+      "val_36": {
+        "n": 36,
+        "cf_goals": 0,
+        "cf_goal_rate": 0.0,
+        "contact_episodes": 23,
+        "total_contacts": 25,
+        "moving_contact_eps": 23,
+        "static_contact_eps": 6,
+        "mean_delay_after_clear_t": 12.19,
+        "mean_needless_stops": 30.03,
+        "mean_final_dist_m": 0.792,
+        "mean_ttg_ticks": null,
+        "mean_p95_ms": 61.057,
+        "max_total_ms": 100.137,
+        "total_missed_50ms": 1347
+      },
+      "paired_vs_intact_mode2": {
+        "n_pairs": 18,
+        "mean_diff": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "cf_wins": 0,
+        "cf_losses": 0,
+        "cf_ties": 36
+      },
+      "diff_vs_intact_mode2": {
+        "diff_episodes": 29,
+        "episodes": [
+          {
+            "name": "va_static_ctrl_detour_0__mL",
+            "first_changed_tick": 0,
+            "arm_action": "right",
+            "ref_action": "forward",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 0
+          },
+          {
+            "name": "va_static_ctrl_detour_1__mL",
+            "first_changed_tick": 0,
+            "arm_action": "right",
+            "ref_action": "forward",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 0
+          },
+          {
+            "name": "va_funnel_cross__approach_conflict__gray__mL",
+            "first_changed_tick": 20,
+            "arm_action": "slow",
+            "ref_action": "forward",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 1,
+            "ref_contacts": 0
+          },
+          {
+            "name": "va_funnel_cross__approach_conflict__gray__mR",
+            "first_changed_tick": 18,
+            "arm_action": "slow",
+            "ref_action": "forward",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 0
+          },
+          {
+            "name": "va_funnel_cross__approach_mid__gray__mL",
+            "first_changed_tick": 18,
+            "arm_action": "slow",
+            "ref_action": "forward",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 0
+          },
+          {
+            "name": "va_funnel_cross__approach_mid__gray__mR",
+            "first_changed_tick": 6,
+            "arm_action": "left",
+            "ref_action": "forward",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 1,
+            "ref_contacts": 3
+          },
+          {
+            "name": "va_funnel_cross__depart_clear__gray__mR",
+            "first_changed_tick": 42,
+            "arm_action": "slow",
+            "ref_action": "forward",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 1,
+            "ref_contacts": 1
+          },
+          {
+            "name": "va_funnel_cross__depart_flank__gray__mL",
+            "first_changed_tick": 18,
+            "arm_action": "slow",
+            "ref_action": "forward",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 1,
+            "ref_contacts": 1
+          },
+          {
+            "name": "va_funnel_cross__approach_conflict__high_vis_red__mL",
+            "first_changed_tick": 10,
+            "arm_action": "right",
+            "ref_action": "forward",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 1,
+            "ref_contacts": 1
+          },
+          {
+            "name": "va_funnel_cross__approach_mid__high_vis_red__mL",
+            "first_changed_tick": 10,
+            "arm_action": "forward",
+            "ref_action": "right",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 0
+          },
+          {
+            "name": "va_funnel_cross__approach_mid__high_vis_red__mR",
+            "first_changed_tick": 40,
+            "arm_action": "forward",
+            "ref_action": "right",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 0
+          },
+          {
+            "name": "va_funnel_cross__depart_clear__high_vis_red__mL",
+            "first_changed_tick": 138,
+            "arm_action": "forward",
+            "ref_action": "slow",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 1,
+            "ref_contacts": 1
+          },
+          {
+            "name": "va_funnel_cross__depart_clear__high_vis_red__mR",
+            "first_changed_tick": 42,
+            "arm_action": "slow",
+            "ref_action": "forward",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 1,
+            "ref_contacts": 1
+          },
+          {
+            "name": "va_funnel_cross__depart_flank__high_vis_red__mL",
+            "first_changed_tick": 4,
+            "arm_action": "left",
+            "ref_action": "forward",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 1,
+            "ref_contacts": 1
+          },
+          {
+            "name": "va_funnel_cross__depart_flank__high_vis_red__mR",
+            "first_changed_tick": 38,
+            "arm_action": "slow",
+            "ref_action": "forward",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 1,
+            "ref_contacts": 2
+          },
+          {
+            "name": "va_alcove_ped__approach_conflict__slate_blue__mL",
+            "first_changed_tick": 26,
+            "arm_action": "slow",
+            "ref_action": "forward",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 1,
+            "ref_contacts": 1
+          }
+        ]
+      }
+    },
+    "dynamic_predictive_belief": {
+      "val_36": {
+        "n": 36,
+        "cf_goals": 0,
+        "cf_goal_rate": 0.0,
+        "contact_episodes": 23,
+        "total_contacts": 26,
+        "moving_contact_eps": 23,
+        "static_contact_eps": 6,
+        "mean_delay_after_clear_t": 14.56,
+        "mean_needless_stops": 31.58,
+        "mean_final_dist_m": 0.75,
+        "mean_ttg_ticks": null,
+        "mean_p95_ms": 62.373,
+        "max_total_ms": 106.827,
+        "total_missed_50ms": 1489
+      },
+      "paired_vs_intact_mode2": {
+        "n_pairs": 18,
+        "mean_diff": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "cf_wins": 0,
+        "cf_losses": 0,
+        "cf_ties": 36
+      },
+      "diff_vs_intact_mode2": {
+        "diff_episodes": 31,
+        "episodes": [
+          {
+            "name": "va_static_ctrl_detour_0__mL",
+            "first_changed_tick": 0,
+            "arm_action": "right",
+            "ref_action": "forward",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 0
+          },
+          {
+            "name": "va_static_ctrl_detour_1__mL",
+            "first_changed_tick": 0,
+            "arm_action": "right",
+            "ref_action": "forward",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 0
+          },
+          {
+            "name": "va_static_ctrl_detour_1__mR",
+            "first_changed_tick": 2,
+            "arm_action": "right",
+            "ref_action": "forward",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 0
+          },
+          {
+            "name": "va_funnel_cross__approach_conflict__gray__mL",
+            "first_changed_tick": 10,
+            "arm_action": "right",
+            "ref_action": "forward",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 1,
+            "ref_contacts": 0
+          },
+          {
+            "name": "va_funnel_cross__approach_conflict__gray__mR",
+            "first_changed_tick": 18,
+            "arm_action": "slow",
+            "ref_action": "forward",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 0
+          },
+          {
+            "name": "va_funnel_cross__approach_mid__gray__mL",
+            "first_changed_tick": 2,
+            "arm_action": "right",
+            "ref_action": "forward",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 1,
+            "ref_contacts": 0
+          },
+          {
+            "name": "va_funnel_cross__approach_mid__gray__mR",
+            "first_changed_tick": 4,
+            "arm_action": "left",
+            "ref_action": "forward",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 1,
+            "ref_contacts": 3
+          },
+          {
+            "name": "va_funnel_cross__depart_clear__gray__mR",
+            "first_changed_tick": 42,
+            "arm_action": "slow",
+            "ref_action": "forward",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 1,
+            "ref_contacts": 1
+          },
+          {
+            "name": "va_funnel_cross__depart_flank__gray__mL",
+            "first_changed_tick": 18,
+            "arm_action": "slow",
+            "ref_action": "forward",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 1,
+            "ref_contacts": 1
+          },
+          {
+            "name": "va_funnel_cross__approach_conflict__high_vis_red__mL",
+            "first_changed_tick": 10,
+            "arm_action": "right",
+            "ref_action": "forward",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 1,
+            "ref_contacts": 1
+          },
+          {
+            "name": "va_funnel_cross__approach_mid__high_vis_red__mL",
+            "first_changed_tick": 10,
+            "arm_action": "forward",
+            "ref_action": "right",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 0
+          },
+          {
+            "name": "va_funnel_cross__approach_mid__high_vis_red__mR",
+            "first_changed_tick": 2,
+            "arm_action": "left",
+            "ref_action": "forward",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 0
+          },
+          {
+            "name": "va_funnel_cross__depart_clear__high_vis_red__mL",
+            "first_changed_tick": 138,
+            "arm_action": "forward",
+            "ref_action": "slow",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 1,
+            "ref_contacts": 1
+          },
+          {
+            "name": "va_funnel_cross__depart_clear__high_vis_red__mR",
+            "first_changed_tick": 42,
+            "arm_action": "slow",
+            "ref_action": "forward",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 1,
+            "ref_contacts": 1
+          },
+          {
+            "name": "va_funnel_cross__depart_flank__high_vis_red__mL",
+            "first_changed_tick": 4,
+            "arm_action": "left",
+            "ref_action": "forward",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 2,
+            "ref_contacts": 1
+          },
+          {
+            "name": "va_funnel_cross__depart_flank__high_vis_red__mR",
+            "first_changed_tick": 38,
+            "arm_action": "slow",
+            "ref_action": "forward",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 1,
+            "ref_contacts": 2
+          }
+        ]
+      }
+    }
+  },
+  "realtime_1worker_48ms": {
+    "Planner_Only": {
+      "n": 12,
+      "cf_goals": 0,
+      "cf_goal_rate": 0.0,
+      "contact_episodes": 5,
+      "total_contacts": 6,
+      "moving_contact_eps": 5,
+      "static_contact_eps": 0,
+      "mean_delay_after_clear_t": 31.33,
+      "mean_needless_stops": 25.33,
+      "mean_final_dist_m": 0.75,
+      "mean_ttg_ticks": null,
+      "mean_p95_ms": 39.709,
+      "max_total_ms": 66.015,
+      "total_missed_50ms": 28,
+      "mean_p50_ms": null,
+      "mean_eng_ms": null,
+      "mean_pred_ms": null,
+      "mean_plan_ms": null,
+      "deadline_fallbacks": 0,
+      "voi_skipped_budget": 0,
+      "meets_hard_50ms": false
+    },
+    "Bio_Full_MLP": {
+      "n": 12,
+      "cf_goals": 0,
+      "cf_goal_rate": 0.0,
+      "contact_episodes": 9,
+      "total_contacts": 13,
+      "moving_contact_eps": 9,
+      "static_contact_eps": 5,
+      "mean_delay_after_clear_t": 36.25,
+      "mean_needless_stops": 32.25,
+      "mean_final_dist_m": 0.756,
+      "mean_ttg_ticks": null,
+      "mean_p95_ms": 41.521,
+      "max_total_ms": 72.57,
+      "total_missed_50ms": 7,
+      "mean_p50_ms": 12.545,
+      "mean_eng_ms": 4.696,
+      "mean_pred_ms": 4.44,
+      "mean_plan_ms": 8.437,
+      "deadline_fallbacks": 0,
+      "voi_skipped_budget": 0,
+      "meets_hard_50ms": false
+    },
+    "MaleCNS_Mode3": {
+      "n": 12,
+      "cf_goals": 0,
+      "cf_goal_rate": 0.0,
+      "contact_episodes": 7,
+      "total_contacts": 11,
+      "moving_contact_eps": 7,
+      "static_contact_eps": 5,
+      "mean_delay_after_clear_t": 30.33,
+      "mean_needless_stops": 28.5,
+      "mean_final_dist_m": 0.753,
+      "mean_ttg_ticks": null,
+      "mean_p95_ms": 45.579,
+      "max_total_ms": 65.448,
+      "total_missed_50ms": 37,
+      "mean_p50_ms": 12.438,
+      "mean_eng_ms": 4.792,
+      "mean_pred_ms": 6.87,
+      "mean_plan_ms": 9.669,
+      "deadline_fallbacks": 0,
+      "voi_skipped_budget": 0,
+      "meets_hard_50ms": false
+    },
+    "MaleCNS_Mode2": {
+      "n": 12,
+      "cf_goals": 0,
+      "cf_goal_rate": 0.0,
+      "contact_episodes": 5,
+      "total_contacts": 7,
+      "moving_contact_eps": 5,
+      "static_contact_eps": 1,
+      "mean_delay_after_clear_t": 31.42,
+      "mean_needless_stops": 30.5,
+      "mean_final_dist_m": 0.778,
+      "mean_ttg_ticks": null,
+      "mean_p95_ms": 52.897,
+      "max_total_ms": 91.349,
+      "total_missed_50ms": 204,
+      "mean_p50_ms": 13.632,
+      "mean_eng_ms": 4.752,
+      "mean_pred_ms": 16.612,
+      "mean_plan_ms": 11.267,
+      "deadline_fallbacks": 0,
+      "voi_skipped_budget": 0,
+      "meets_hard_50ms": false
+    }
+  },
+  "heldout_test_48_single_pass": {
+    "Planner_Only": {
+      "test_48": {
+        "n": 48,
+        "cf_goals": 2,
+        "cf_goal_rate": 0.0417,
+        "contact_episodes": 27,
+        "total_contacts": 34,
+        "moving_contact_eps": 27,
+        "static_contact_eps": 4,
+        "mean_delay_after_clear_t": 27.54,
+        "mean_needless_stops": 17.62,
+        "mean_final_dist_m": 0.755,
+        "mean_ttg_ticks": 135.5,
+        "mean_p95_ms": 46.637,
+        "max_total_ms": 75.476,
+        "total_missed_50ms": 328
+      },
+      "te_blind_bay_cross": {
+        "n": 16,
+        "cf_goals": 0,
+        "cf_goal_rate": 0.0,
+        "contact_episodes": 5,
+        "total_contacts": 6,
+        "moving_contact_eps": 5,
+        "static_contact_eps": 0,
+        "mean_delay_after_clear_t": 35.31,
+        "mean_needless_stops": 19.69,
+        "mean_final_dist_m": 0.772,
+        "mean_ttg_ticks": null,
+        "mean_p95_ms": 46.602,
+        "max_total_ms": 72.021,
+        "total_missed_50ms": 93
+      },
+      "te_chicane_ped_cross": {
+        "n": 16,
+        "cf_goals": 2,
+        "cf_goal_rate": 0.125,
+        "contact_episodes": 12,
+        "total_contacts": 12,
+        "moving_contact_eps": 12,
+        "static_contact_eps": 3,
+        "mean_delay_after_clear_t": 4.62,
+        "mean_needless_stops": 4.19,
+        "mean_final_dist_m": 0.694,
+        "mean_ttg_ticks": 135.5,
+        "mean_p95_ms": 46.002,
+        "max_total_ms": 65.467,
+        "total_missed_50ms": 113
+      },
+      "te_open_dock_cross": {
+        "n": 16,
+        "cf_goals": 0,
+        "cf_goal_rate": 0.0,
+        "contact_episodes": 10,
+        "total_contacts": 16,
+        "moving_contact_eps": 10,
+        "static_contact_eps": 1,
+        "mean_delay_after_clear_t": 42.69,
+        "mean_needless_stops": 29.0,
+        "mean_final_dist_m": 0.798,
+        "mean_ttg_ticks": null,
+        "mean_p95_ms": 47.307,
+        "max_total_ms": 75.476,
+        "total_missed_50ms": 122
+      },
+      "diff_vs_planner_only": {
+        "diff_episodes": 0,
+        "episodes": []
+      },
+      "paired_test_vs_planner_only": {
+        "n_pairs": 24,
+        "mean_diff": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "cf_wins": 0,
+        "cf_losses": 0,
+        "cf_ties": 48
+      },
+      "paired_test_vs_bio_mlp": {
+        "n_pairs": 24,
+        "mean_diff": 0.0417,
+        "ci95": [
+          0.0,
+          0.1042
+        ],
+        "cf_wins": 2,
+        "cf_losses": 0,
+        "cf_ties": 46
+      }
+    },
+    "Conventional_MLP": {
+      "test_48": {
+        "n": 48,
+        "cf_goals": 0,
+        "cf_goal_rate": 0.0,
+        "contact_episodes": 18,
+        "total_contacts": 29,
+        "moving_contact_eps": 18,
+        "static_contact_eps": 1,
+        "mean_delay_after_clear_t": 32.96,
+        "mean_needless_stops": 28.31,
+        "mean_final_dist_m": 0.79,
+        "mean_ttg_ticks": null,
+        "mean_p95_ms": 48.754,
+        "max_total_ms": 69.208,
+        "total_missed_50ms": 341
+      },
+      "te_blind_bay_cross": {
+        "n": 16,
+        "cf_goals": 0,
+        "cf_goal_rate": 0.0,
+        "contact_episodes": 4,
+        "total_contacts": 11,
+        "moving_contact_eps": 4,
+        "static_contact_eps": 0,
+        "mean_delay_after_clear_t": 45.5,
+        "mean_needless_stops": 39.44,
+        "mean_final_dist_m": 0.755,
+        "mean_ttg_ticks": null,
+        "mean_p95_ms": 48.111,
+        "max_total_ms": 64.691,
+        "total_missed_50ms": 84
+      },
+      "te_chicane_ped_cross": {
+        "n": 16,
+        "cf_goals": 0,
+        "cf_goal_rate": 0.0,
+        "contact_episodes": 10,
+        "total_contacts": 11,
+        "moving_contact_eps": 10,
+        "static_contact_eps": 1,
+        "mean_delay_after_clear_t": 3.31,
+        "mean_needless_stops": 2.19,
+        "mean_final_dist_m": 0.828,
+        "mean_ttg_ticks": null,
+        "mean_p95_ms": 49.566,
+        "max_total_ms": 69.208,
+        "total_missed_50ms": 157
+      },
+      "te_open_dock_cross": {
+        "n": 16,
+        "cf_goals": 0,
+        "cf_goal_rate": 0.0,
+        "contact_episodes": 4,
+        "total_contacts": 7,
+        "moving_contact_eps": 4,
+        "static_contact_eps": 0,
+        "mean_delay_after_clear_t": 50.06,
+        "mean_needless_stops": 43.31,
+        "mean_final_dist_m": 0.786,
+        "mean_ttg_ticks": null,
+        "mean_p95_ms": 48.584,
+        "max_total_ms": 65.561,
+        "total_missed_50ms": 100
+      },
+      "diff_vs_planner_only": {
+        "diff_episodes": 48,
+        "episodes": [
+          {
+            "name": "te_blind_bay_cross__approach_conflict__gray__mL",
+            "first_changed_tick": 14,
+            "arm_action": "brake",
+            "ref_action": "forward",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 0
+          },
+          {
+            "name": "te_blind_bay_cross__approach_conflict__gray__mR",
+            "first_changed_tick": 12,
+            "arm_action": "left",
+            "ref_action": "forward",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 0
+          },
+          {
+            "name": "te_blind_bay_cross__approach_mid__gray__mL",
+            "first_changed_tick": 8,
+            "arm_action": "brake",
+            "ref_action": "right",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 2,
+            "ref_contacts": 0
+          },
+          {
+            "name": "te_blind_bay_cross__approach_mid__gray__mR",
+            "first_changed_tick": 10,
+            "arm_action": "brake",
+            "ref_action": "left",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 0
+          },
+          {
+            "name": "te_blind_bay_cross__depart_clear__gray__mL",
+            "first_changed_tick": 12,
+            "arm_action": "forward",
+            "ref_action": "right",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 1
+          },
+          {
+            "name": "te_blind_bay_cross__depart_clear__gray__mR",
+            "first_changed_tick": 13,
+            "arm_action": "brake",
+            "ref_action": "right",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 0
+          },
+          {
+            "name": "te_blind_bay_cross__depart_flank__gray__mL",
+            "first_changed_tick": 8,
+            "arm_action": "forward",
+            "ref_action": "left",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 2,
+            "ref_contacts": 1
+          },
+          {
+            "name": "te_blind_bay_cross__depart_flank__gray__mR",
+            "first_changed_tick": 10,
+            "arm_action": "brake",
+            "ref_action": "forward",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 0
+          },
+          {
+            "name": "te_blind_bay_cross__approach_conflict__slate_blue__mL",
+            "first_changed_tick": 4,
+            "arm_action": "forward",
+            "ref_action": "left",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 1
+          },
+          {
+            "name": "te_blind_bay_cross__approach_conflict__slate_blue__mR",
+            "first_changed_tick": 5,
+            "arm_action": "forward",
+            "ref_action": "left",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 0
+          },
+          {
+            "name": "te_blind_bay_cross__approach_mid__slate_blue__mL",
+            "first_changed_tick": 4,
+            "arm_action": "forward",
+            "ref_action": "right",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 0
+          },
+          {
+            "name": "te_blind_bay_cross__approach_mid__slate_blue__mR",
+            "first_changed_tick": 4,
+            "arm_action": "forward",
+            "ref_action": "left",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 0
+          },
+          {
+            "name": "te_blind_bay_cross__depart_clear__slate_blue__mL",
+            "first_changed_tick": 0,
+            "arm_action": "forward",
+            "ref_action": "left",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 5,
+            "ref_contacts": 2
+          },
+          {
+            "name": "te_blind_bay_cross__depart_clear__slate_blue__mR",
+            "first_changed_tick": 0,
+            "arm_action": "forward",
+            "ref_action": "right",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 2,
+            "ref_contacts": 1
+          },
+          {
+            "name": "te_blind_bay_cross__depart_flank__slate_blue__mL",
+            "first_changed_tick": 4,
+            "arm_action": "forward",
+            "ref_action": "left",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 0
+          },
+          {
+            "name": "te_blind_bay_cross__depart_flank__slate_blue__mR",
+            "first_changed_tick": 4,
+            "arm_action": "forward",
+            "ref_action": "right",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 0
+          }
+        ]
+      },
+      "paired_test_vs_planner_only": {
+        "n_pairs": 24,
+        "mean_diff": -0.0417,
+        "ci95": [
+          -0.1042,
+          0.0
+        ],
+        "cf_wins": 0,
+        "cf_losses": 2,
+        "cf_ties": 46
+      },
+      "paired_test_vs_bio_mlp": {
+        "n_pairs": 24,
+        "mean_diff": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "cf_wins": 0,
+        "cf_losses": 0,
+        "cf_ties": 48
+      }
+    },
+    "Bio_Full_MLP": {
+      "test_48": {
+        "n": 48,
+        "cf_goals": 0,
+        "cf_goal_rate": 0.0,
+        "contact_episodes": 18,
+        "total_contacts": 29,
+        "moving_contact_eps": 18,
+        "static_contact_eps": 2,
+        "mean_delay_after_clear_t": 35.21,
+        "mean_needless_stops": 33.35,
+        "mean_final_dist_m": 0.781,
+        "mean_ttg_ticks": null,
+        "mean_p95_ms": 47.81,
+        "max_total_ms": 63.701,
+        "total_missed_50ms": 241
+      },
+      "te_blind_bay_cross": {
+        "n": 16,
+        "cf_goals": 0,
+        "cf_goal_rate": 0.0,
+        "contact_episodes": 4,
+        "total_contacts": 11,
+        "moving_contact_eps": 4,
+        "static_contact_eps": 0,
+        "mean_delay_after_clear_t": 44.0,
+        "mean_needless_stops": 40.25,
+        "mean_final_dist_m": 0.747,
+        "mean_ttg_ticks": null,
+        "mean_p95_ms": 48.158,
+        "max_total_ms": 63.701,
+        "total_missed_50ms": 87
+      },
+      "te_chicane_ped_cross": {
+        "n": 16,
+        "cf_goals": 0,
+        "cf_goal_rate": 0.0,
+        "contact_episodes": 12,
+        "total_contacts": 13,
+        "moving_contact_eps": 12,
+        "static_contact_eps": 2,
+        "mean_delay_after_clear_t": 10.56,
+        "mean_needless_stops": 9.81,
+        "mean_final_dist_m": 0.809,
+        "mean_ttg_ticks": null,
+        "mean_p95_ms": 47.632,
+        "max_total_ms": 62.235,
+        "total_missed_50ms": 76
+      },
+      "te_open_dock_cross": {
+        "n": 16,
+        "cf_goals": 0,
+        "cf_goal_rate": 0.0,
+        "contact_episodes": 2,
+        "total_contacts": 5,
+        "moving_contact_eps": 2,
+        "static_contact_eps": 0,
+        "mean_delay_after_clear_t": 51.06,
+        "mean_needless_stops": 50.0,
+        "mean_final_dist_m": 0.788,
+        "mean_ttg_ticks": null,
+        "mean_p95_ms": 47.641,
+        "max_total_ms": 62.855,
+        "total_missed_50ms": 78
+      },
+      "diff_vs_planner_only": {
+        "diff_episodes": 48,
+        "episodes": [
+          {
+            "name": "te_blind_bay_cross__approach_conflict__gray__mL",
+            "first_changed_tick": 16,
+            "arm_action": "brake",
+            "ref_action": "right",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 0
+          },
+          {
+            "name": "te_blind_bay_cross__approach_conflict__gray__mR",
+            "first_changed_tick": 14,
+            "arm_action": "brake",
+            "ref_action": "forward",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 5,
+            "ref_contacts": 0
+          },
+          {
+            "name": "te_blind_bay_cross__approach_mid__gray__mL",
+            "first_changed_tick": 8,
+            "arm_action": "brake",
+            "ref_action": "right",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 0
+          },
+          {
+            "name": "te_blind_bay_cross__approach_mid__gray__mR",
+            "first_changed_tick": 10,
+            "arm_action": "brake",
+            "ref_action": "left",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 0
+          },
+          {
+            "name": "te_blind_bay_cross__depart_clear__gray__mL",
+            "first_changed_tick": 12,
+            "arm_action": "forward",
+            "ref_action": "right",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 1
+          },
+          {
+            "name": "te_blind_bay_cross__depart_clear__gray__mR",
+            "first_changed_tick": 13,
+            "arm_action": "brake",
+            "ref_action": "right",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 0
+          },
+          {
+            "name": "te_blind_bay_cross__depart_flank__gray__mL",
+            "first_changed_tick": 8,
+            "arm_action": "forward",
+            "ref_action": "left",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 2,
+            "ref_contacts": 1
+          },
+          {
+            "name": "te_blind_bay_cross__depart_flank__gray__mR",
+            "first_changed_tick": 10,
+            "arm_action": "brake",
+            "ref_action": "forward",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 0
+          },
+          {
+            "name": "te_blind_bay_cross__approach_conflict__slate_blue__mL",
+            "first_changed_tick": 4,
+            "arm_action": "forward",
+            "ref_action": "left",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 1
+          },
+          {
+            "name": "te_blind_bay_cross__approach_conflict__slate_blue__mR",
+            "first_changed_tick": 5,
+            "arm_action": "forward",
+            "ref_action": "left",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 0
+          },
+          {
+            "name": "te_blind_bay_cross__approach_mid__slate_blue__mL",
+            "first_changed_tick": 4,
+            "arm_action": "forward",
+            "ref_action": "right",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 2,
+            "ref_contacts": 0
+          },
+          {
+            "name": "te_blind_bay_cross__approach_mid__slate_blue__mR",
+            "first_changed_tick": 4,
+            "arm_action": "forward",
+            "ref_action": "left",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 0
+          },
+          {
+            "name": "te_blind_bay_cross__depart_clear__slate_blue__mL",
+            "first_changed_tick": 0,
+            "arm_action": "forward",
+            "ref_action": "left",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 2
+          },
+          {
+            "name": "te_blind_bay_cross__depart_clear__slate_blue__mR",
+            "first_changed_tick": 0,
+            "arm_action": "forward",
+            "ref_action": "right",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 2,
+            "ref_contacts": 1
+          },
+          {
+            "name": "te_blind_bay_cross__depart_flank__slate_blue__mL",
+            "first_changed_tick": 4,
+            "arm_action": "forward",
+            "ref_action": "left",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 0
+          },
+          {
+            "name": "te_blind_bay_cross__depart_flank__slate_blue__mR",
+            "first_changed_tick": 4,
+            "arm_action": "forward",
+            "ref_action": "right",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 0
+          }
+        ]
+      },
+      "paired_test_vs_planner_only": {
+        "n_pairs": 24,
+        "mean_diff": -0.0417,
+        "ci95": [
+          -0.1042,
+          0.0
+        ],
+        "cf_wins": 0,
+        "cf_losses": 2,
+        "cf_ties": 46
+      },
+      "paired_test_vs_bio_mlp": {
+        "n_pairs": 24,
+        "mean_diff": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "cf_wins": 0,
+        "cf_losses": 0,
+        "cf_ties": 48
+      }
+    },
+    "Bio_Dir_Ablated_MLP": {
+      "test_48": {
+        "n": 48,
+        "cf_goals": 0,
+        "cf_goal_rate": 0.0,
+        "contact_episodes": 30,
+        "total_contacts": 46,
+        "moving_contact_eps": 30,
+        "static_contact_eps": 2,
+        "mean_delay_after_clear_t": 31.31,
+        "mean_needless_stops": 28.0,
+        "mean_final_dist_m": 0.791,
+        "mean_ttg_ticks": null,
+        "mean_p95_ms": 48.528,
+        "max_total_ms": 65.395,
+        "total_missed_50ms": 338
+      },
+      "te_blind_bay_cross": {
+        "n": 16,
+        "cf_goals": 0,
+        "cf_goal_rate": 0.0,
+        "contact_episodes": 8,
+        "total_contacts": 17,
+        "moving_contact_eps": 8,
+        "static_contact_eps": 1,
+        "mean_delay_after_clear_t": 42.0,
+        "mean_needless_stops": 35.81,
+        "mean_final_dist_m": 0.731,
+        "mean_ttg_ticks": null,
+        "mean_p95_ms": 48.893,
+        "max_total_ms": 65.395,
+        "total_missed_50ms": 114
+      },
+      "te_chicane_ped_cross": {
+        "n": 16,
+        "cf_goals": 0,
+        "cf_goal_rate": 0.0,
+        "contact_episodes": 13,
+        "total_contacts": 13,
+        "moving_contact_eps": 13,
+        "static_contact_eps": 1,
+        "mean_delay_after_clear_t": 3.81,
+        "mean_needless_stops": 3.81,
+        "mean_final_dist_m": 0.875,
+        "mean_ttg_ticks": null,
+        "mean_p95_ms": 48.687,
+        "max_total_ms": 65.08,
+        "total_missed_50ms": 136
+      },
+      "te_open_dock_cross": {
+        "n": 16,
+        "cf_goals": 0,
+        "cf_goal_rate": 0.0,
+        "contact_episodes": 9,
+        "total_contacts": 16,
+        "moving_contact_eps": 9,
+        "static_contact_eps": 0,
+        "mean_delay_after_clear_t": 48.12,
+        "mean_needless_stops": 44.38,
+        "mean_final_dist_m": 0.769,
+        "mean_ttg_ticks": null,
+        "mean_p95_ms": 48.002,
+        "max_total_ms": 63.688,
+        "total_missed_50ms": 88
+      },
+      "diff_vs_planner_only": {
+        "diff_episodes": 48,
+        "episodes": [
+          {
+            "name": "te_blind_bay_cross__approach_conflict__gray__mL",
+            "first_changed_tick": 16,
+            "arm_action": "brake",
+            "ref_action": "right",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 0
+          },
+          {
+            "name": "te_blind_bay_cross__approach_conflict__gray__mR",
+            "first_changed_tick": 14,
+            "arm_action": "brake",
+            "ref_action": "forward",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 0
+          },
+          {
+            "name": "te_blind_bay_cross__approach_mid__gray__mL",
+            "first_changed_tick": 8,
+            "arm_action": "brake",
+            "ref_action": "right",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 5,
+            "ref_contacts": 0
+          },
+          {
+            "name": "te_blind_bay_cross__approach_mid__gray__mR",
+            "first_changed_tick": 10,
+            "arm_action": "brake",
+            "ref_action": "left",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 0
+          },
+          {
+            "name": "te_blind_bay_cross__depart_clear__gray__mL",
+            "first_changed_tick": 12,
+            "arm_action": "forward",
+            "ref_action": "right",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 1
+          },
+          {
+            "name": "te_blind_bay_cross__depart_clear__gray__mR",
+            "first_changed_tick": 13,
+            "arm_action": "brake",
+            "ref_action": "right",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 0
+          },
+          {
+            "name": "te_blind_bay_cross__depart_flank__gray__mL",
+            "first_changed_tick": 8,
+            "arm_action": "forward",
+            "ref_action": "left",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 3,
+            "ref_contacts": 1
+          },
+          {
+            "name": "te_blind_bay_cross__depart_flank__gray__mR",
+            "first_changed_tick": 10,
+            "arm_action": "brake",
+            "ref_action": "forward",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 2,
+            "ref_contacts": 0
+          },
+          {
+            "name": "te_blind_bay_cross__approach_conflict__slate_blue__mL",
+            "first_changed_tick": 4,
+            "arm_action": "forward",
+            "ref_action": "left",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 1,
+            "ref_contacts": 1
+          },
+          {
+            "name": "te_blind_bay_cross__approach_conflict__slate_blue__mR",
+            "first_changed_tick": 5,
+            "arm_action": "forward",
+            "ref_action": "left",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 0
+          },
+          {
+            "name": "te_blind_bay_cross__approach_mid__slate_blue__mL",
+            "first_changed_tick": 4,
+            "arm_action": "forward",
+            "ref_action": "right",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 0
+          },
+          {
+            "name": "te_blind_bay_cross__approach_mid__slate_blue__mR",
+            "first_changed_tick": 4,
+            "arm_action": "forward",
+            "ref_action": "left",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 0
+          },
+          {
+            "name": "te_blind_bay_cross__depart_clear__slate_blue__mL",
+            "first_changed_tick": 0,
+            "arm_action": "forward",
+            "ref_action": "left",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 3,
+            "ref_contacts": 2
+          },
+          {
+            "name": "te_blind_bay_cross__depart_clear__slate_blue__mR",
+            "first_changed_tick": 0,
+            "arm_action": "forward",
+            "ref_action": "right",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 2,
+            "ref_contacts": 1
+          },
+          {
+            "name": "te_blind_bay_cross__depart_flank__slate_blue__mL",
+            "first_changed_tick": 4,
+            "arm_action": "forward",
+            "ref_action": "left",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 1,
+            "ref_contacts": 0
+          },
+          {
+            "name": "te_blind_bay_cross__depart_flank__slate_blue__mR",
+            "first_changed_tick": 4,
+            "arm_action": "forward",
+            "ref_action": "right",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 1,
+            "ref_contacts": 0
+          }
+        ]
+      },
+      "paired_test_vs_planner_only": {
+        "n_pairs": 24,
+        "mean_diff": -0.0417,
+        "ci95": [
+          -0.1042,
+          0.0
+        ],
+        "cf_wins": 0,
+        "cf_losses": 2,
+        "cf_ties": 46
+      },
+      "paired_test_vs_bio_mlp": {
+        "n_pairs": 24,
+        "mean_diff": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "cf_wins": 0,
+        "cf_losses": 0,
+        "cf_ties": 48
+      }
+    },
+    "MaleCNS_Mode2": {
+      "test_48": {
+        "n": 48,
+        "cf_goals": 0,
+        "cf_goal_rate": 0.0,
+        "contact_episodes": 32,
+        "total_contacts": 47,
+        "moving_contact_eps": 32,
+        "static_contact_eps": 6,
+        "mean_delay_after_clear_t": 26.48,
+        "mean_needless_stops": 25.71,
+        "mean_final_dist_m": 0.818,
+        "mean_ttg_ticks": null,
+        "mean_p95_ms": 68.249,
+        "max_total_ms": 205.67,
+        "total_missed_50ms": 1850
+      },
+      "te_blind_bay_cross": {
+        "n": 16,
+        "cf_goals": 0,
+        "cf_goal_rate": 0.0,
+        "contact_episodes": 10,
+        "total_contacts": 15,
+        "moving_contact_eps": 10,
+        "static_contact_eps": 1,
+        "mean_delay_after_clear_t": 42.31,
+        "mean_needless_stops": 40.81,
+        "mean_final_dist_m": 0.806,
+        "mean_ttg_ticks": null,
+        "mean_p95_ms": 64.04,
+        "max_total_ms": 109.202,
+        "total_missed_50ms": 610
+      },
+      "te_chicane_ped_cross": {
+        "n": 16,
+        "cf_goals": 0,
+        "cf_goal_rate": 0.0,
+        "contact_episodes": 12,
+        "total_contacts": 13,
+        "moving_contact_eps": 12,
+        "static_contact_eps": 2,
+        "mean_delay_after_clear_t": 0.0,
+        "mean_needless_stops": 0.0,
+        "mean_final_dist_m": 0.942,
+        "mean_ttg_ticks": null,
+        "mean_p95_ms": 73.383,
+        "max_total_ms": 205.67,
+        "total_missed_50ms": 523
+      },
+      "te_open_dock_cross": {
+        "n": 16,
+        "cf_goals": 0,
+        "cf_goal_rate": 0.0,
+        "contact_episodes": 10,
+        "total_contacts": 19,
+        "moving_contact_eps": 10,
+        "static_contact_eps": 3,
+        "mean_delay_after_clear_t": 37.12,
+        "mean_needless_stops": 36.31,
+        "mean_final_dist_m": 0.706,
+        "mean_ttg_ticks": null,
+        "mean_p95_ms": 67.326,
+        "max_total_ms": 112.271,
+        "total_missed_50ms": 717
+      },
+      "diff_vs_planner_only": {
+        "diff_episodes": 48,
+        "episodes": [
+          {
+            "name": "te_blind_bay_cross__approach_conflict__gray__mL",
+            "first_changed_tick": 16,
+            "arm_action": "brake",
+            "ref_action": "right",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 0
+          },
+          {
+            "name": "te_blind_bay_cross__approach_conflict__gray__mR",
+            "first_changed_tick": 16,
+            "arm_action": "brake",
+            "ref_action": "left",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 0
+          },
+          {
+            "name": "te_blind_bay_cross__approach_mid__gray__mL",
+            "first_changed_tick": 8,
+            "arm_action": "brake",
+            "ref_action": "right",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 1,
+            "ref_contacts": 0
+          },
+          {
+            "name": "te_blind_bay_cross__approach_mid__gray__mR",
+            "first_changed_tick": 10,
+            "arm_action": "brake",
+            "ref_action": "left",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 0
+          },
+          {
+            "name": "te_blind_bay_cross__depart_clear__gray__mL",
+            "first_changed_tick": 12,
+            "arm_action": "slow",
+            "ref_action": "right",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 1,
+            "ref_contacts": 1
+          },
+          {
+            "name": "te_blind_bay_cross__depart_clear__gray__mR",
+            "first_changed_tick": 13,
+            "arm_action": "brake",
+            "ref_action": "right",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 0
+          },
+          {
+            "name": "te_blind_bay_cross__depart_flank__gray__mL",
+            "first_changed_tick": 8,
+            "arm_action": "forward",
+            "ref_action": "left",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 1,
+            "ref_contacts": 1
+          },
+          {
+            "name": "te_blind_bay_cross__depart_flank__gray__mR",
+            "first_changed_tick": 10,
+            "arm_action": "brake",
+            "ref_action": "forward",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 1,
+            "ref_contacts": 0
+          },
+          {
+            "name": "te_blind_bay_cross__approach_conflict__slate_blue__mL",
+            "first_changed_tick": 2,
+            "arm_action": "forward",
+            "ref_action": "left",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 1,
+            "ref_contacts": 1
+          },
+          {
+            "name": "te_blind_bay_cross__approach_conflict__slate_blue__mR",
+            "first_changed_tick": 5,
+            "arm_action": "forward",
+            "ref_action": "left",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 0
+          },
+          {
+            "name": "te_blind_bay_cross__approach_mid__slate_blue__mL",
+            "first_changed_tick": 4,
+            "arm_action": "forward",
+            "ref_action": "right",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 4,
+            "ref_contacts": 0
+          },
+          {
+            "name": "te_blind_bay_cross__approach_mid__slate_blue__mR",
+            "first_changed_tick": 4,
+            "arm_action": "forward",
+            "ref_action": "left",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 1,
+            "ref_contacts": 0
+          },
+          {
+            "name": "te_blind_bay_cross__depart_clear__slate_blue__mL",
+            "first_changed_tick": 2,
+            "arm_action": "forward",
+            "ref_action": "left",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 2
+          },
+          {
+            "name": "te_blind_bay_cross__depart_clear__slate_blue__mR",
+            "first_changed_tick": 2,
+            "arm_action": "forward",
+            "ref_action": "right",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 1,
+            "ref_contacts": 1
+          },
+          {
+            "name": "te_blind_bay_cross__depart_flank__slate_blue__mL",
+            "first_changed_tick": 4,
+            "arm_action": "forward",
+            "ref_action": "left",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 3,
+            "ref_contacts": 0
+          },
+          {
+            "name": "te_blind_bay_cross__depart_flank__slate_blue__mR",
+            "first_changed_tick": 4,
+            "arm_action": "forward",
+            "ref_action": "right",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 1,
+            "ref_contacts": 0
+          }
+        ]
+      },
+      "paired_test_vs_planner_only": {
+        "n_pairs": 24,
+        "mean_diff": -0.0417,
+        "ci95": [
+          -0.1042,
+          0.0
+        ],
+        "cf_wins": 0,
+        "cf_losses": 2,
+        "cf_ties": 46
+      },
+      "paired_test_vs_bio_mlp": {
+        "n_pairs": 24,
+        "mean_diff": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "cf_wins": 0,
+        "cf_losses": 0,
+        "cf_ties": 48
+      }
+    },
+    "MaleCNS_Mode3": {
+      "test_48": {
+        "n": 48,
+        "cf_goals": 0,
+        "cf_goal_rate": 0.0,
+        "contact_episodes": 22,
+        "total_contacts": 40,
+        "moving_contact_eps": 22,
+        "static_contact_eps": 2,
+        "mean_delay_after_clear_t": 29.25,
+        "mean_needless_stops": 27.92,
+        "mean_final_dist_m": 0.809,
+        "mean_ttg_ticks": null,
+        "mean_p95_ms": 60.046,
+        "max_total_ms": 194.815,
+        "total_missed_50ms": 1838
+      },
+      "te_blind_bay_cross": {
+        "n": 16,
+        "cf_goals": 0,
+        "cf_goal_rate": 0.0,
+        "contact_episodes": 6,
+        "total_contacts": 12,
+        "moving_contact_eps": 6,
+        "static_contact_eps": 1,
+        "mean_delay_after_clear_t": 38.06,
+        "mean_needless_stops": 34.88,
+        "mean_final_dist_m": 0.769,
+        "mean_ttg_ticks": null,
+        "mean_p95_ms": 62.236,
+        "max_total_ms": 194.815,
+        "total_missed_50ms": 668
+      },
+      "te_chicane_ped_cross": {
+        "n": 16,
+        "cf_goals": 0,
+        "cf_goal_rate": 0.0,
+        "contact_episodes": 11,
+        "total_contacts": 12,
+        "moving_contact_eps": 11,
+        "static_contact_eps": 1,
+        "mean_delay_after_clear_t": 3.69,
+        "mean_needless_stops": 3.69,
+        "mean_final_dist_m": 0.872,
+        "mean_ttg_ticks": null,
+        "mean_p95_ms": 62.061,
+        "max_total_ms": 160.441,
+        "total_missed_50ms": 729
+      },
+      "te_open_dock_cross": {
+        "n": 16,
+        "cf_goals": 0,
+        "cf_goal_rate": 0.0,
+        "contact_episodes": 5,
+        "total_contacts": 16,
+        "moving_contact_eps": 5,
+        "static_contact_eps": 0,
+        "mean_delay_after_clear_t": 46.0,
+        "mean_needless_stops": 45.19,
+        "mean_final_dist_m": 0.786,
+        "mean_ttg_ticks": null,
+        "mean_p95_ms": 55.84,
+        "max_total_ms": 97.357,
+        "total_missed_50ms": 441
+      },
+      "diff_vs_planner_only": {
+        "diff_episodes": 48,
+        "episodes": [
+          {
+            "name": "te_blind_bay_cross__approach_conflict__gray__mL",
+            "first_changed_tick": 16,
+            "arm_action": "brake",
+            "ref_action": "right",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 0
+          },
+          {
+            "name": "te_blind_bay_cross__approach_conflict__gray__mR",
+            "first_changed_tick": 16,
+            "arm_action": "brake",
+            "ref_action": "left",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 0
+          },
+          {
+            "name": "te_blind_bay_cross__approach_mid__gray__mL",
+            "first_changed_tick": 8,
+            "arm_action": "brake",
+            "ref_action": "right",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 2,
+            "ref_contacts": 0
+          },
+          {
+            "name": "te_blind_bay_cross__approach_mid__gray__mR",
+            "first_changed_tick": 10,
+            "arm_action": "brake",
+            "ref_action": "left",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 0
+          },
+          {
+            "name": "te_blind_bay_cross__depart_clear__gray__mL",
+            "first_changed_tick": 12,
+            "arm_action": "forward",
+            "ref_action": "right",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 1
+          },
+          {
+            "name": "te_blind_bay_cross__depart_clear__gray__mR",
+            "first_changed_tick": 13,
+            "arm_action": "brake",
+            "ref_action": "right",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 0
+          },
+          {
+            "name": "te_blind_bay_cross__depart_flank__gray__mL",
+            "first_changed_tick": 0,
+            "arm_action": "left",
+            "ref_action": "forward",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 1,
+            "ref_contacts": 1
+          },
+          {
+            "name": "te_blind_bay_cross__depart_flank__gray__mR",
+            "first_changed_tick": 10,
+            "arm_action": "brake",
+            "ref_action": "forward",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 0
+          },
+          {
+            "name": "te_blind_bay_cross__approach_conflict__slate_blue__mL",
+            "first_changed_tick": 2,
+            "arm_action": "forward",
+            "ref_action": "left",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 2,
+            "ref_contacts": 1
+          },
+          {
+            "name": "te_blind_bay_cross__approach_conflict__slate_blue__mR",
+            "first_changed_tick": 5,
+            "arm_action": "forward",
+            "ref_action": "left",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 0
+          },
+          {
+            "name": "te_blind_bay_cross__approach_mid__slate_blue__mL",
+            "first_changed_tick": 4,
+            "arm_action": "forward",
+            "ref_action": "right",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 0
+          },
+          {
+            "name": "te_blind_bay_cross__approach_mid__slate_blue__mR",
+            "first_changed_tick": 4,
+            "arm_action": "forward",
+            "ref_action": "left",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 0
+          },
+          {
+            "name": "te_blind_bay_cross__depart_clear__slate_blue__mL",
+            "first_changed_tick": 2,
+            "arm_action": "forward",
+            "ref_action": "left",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 2
+          },
+          {
+            "name": "te_blind_bay_cross__depart_clear__slate_blue__mR",
+            "first_changed_tick": 2,
+            "arm_action": "forward",
+            "ref_action": "right",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 1,
+            "ref_contacts": 1
+          },
+          {
+            "name": "te_blind_bay_cross__depart_flank__slate_blue__mL",
+            "first_changed_tick": 4,
+            "arm_action": "forward",
+            "ref_action": "left",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 3,
+            "ref_contacts": 0
+          },
+          {
+            "name": "te_blind_bay_cross__depart_flank__slate_blue__mR",
+            "first_changed_tick": 4,
+            "arm_action": "forward",
+            "ref_action": "right",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 3,
+            "ref_contacts": 0
+          }
+        ]
+      },
+      "paired_test_vs_planner_only": {
+        "n_pairs": 24,
+        "mean_diff": -0.0417,
+        "ci95": [
+          -0.1042,
+          0.0
+        ],
+        "cf_wins": 0,
+        "cf_losses": 2,
+        "cf_ties": 46
+      },
+      "paired_test_vs_bio_mlp": {
+        "n_pairs": 24,
+        "mean_diff": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "cf_wins": 0,
+        "cf_losses": 0,
+        "cf_ties": 48
+      }
+    },
+    "MaleCNS_UntrainedGains": {
+      "test_48": {
+        "n": 48,
+        "cf_goals": 0,
+        "cf_goal_rate": 0.0,
+        "contact_episodes": 28,
+        "total_contacts": 40,
+        "moving_contact_eps": 28,
+        "static_contact_eps": 4,
+        "mean_delay_after_clear_t": 29.0,
+        "mean_needless_stops": 28.27,
+        "mean_final_dist_m": 0.811,
+        "mean_ttg_ticks": null,
+        "mean_p95_ms": 65.392,
+        "max_total_ms": 169.399,
+        "total_missed_50ms": 1901
+      },
+      "te_blind_bay_cross": {
+        "n": 16,
+        "cf_goals": 0,
+        "cf_goal_rate": 0.0,
+        "contact_episodes": 8,
+        "total_contacts": 10,
+        "moving_contact_eps": 8,
+        "static_contact_eps": 2,
+        "mean_delay_after_clear_t": 41.88,
+        "mean_needless_stops": 40.75,
+        "mean_final_dist_m": 0.814,
+        "mean_ttg_ticks": null,
+        "mean_p95_ms": 63.056,
+        "max_total_ms": 108.036,
+        "total_missed_50ms": 680
+      },
+      "te_chicane_ped_cross": {
+        "n": 16,
+        "cf_goals": 0,
+        "cf_goal_rate": 0.0,
+        "contact_episodes": 11,
+        "total_contacts": 13,
+        "moving_contact_eps": 11,
+        "static_contact_eps": 1,
+        "mean_delay_after_clear_t": 0.94,
+        "mean_needless_stops": 0.62,
+        "mean_final_dist_m": 0.837,
+        "mean_ttg_ticks": null,
+        "mean_p95_ms": 65.007,
+        "max_total_ms": 85.422,
+        "total_missed_50ms": 594
+      },
+      "te_open_dock_cross": {
+        "n": 16,
+        "cf_goals": 0,
+        "cf_goal_rate": 0.0,
+        "contact_episodes": 9,
+        "total_contacts": 17,
+        "moving_contact_eps": 9,
+        "static_contact_eps": 1,
+        "mean_delay_after_clear_t": 44.19,
+        "mean_needless_stops": 43.44,
+        "mean_final_dist_m": 0.783,
+        "mean_ttg_ticks": null,
+        "mean_p95_ms": 68.112,
+        "max_total_ms": 169.399,
+        "total_missed_50ms": 627
+      },
+      "diff_vs_planner_only": {
+        "diff_episodes": 48,
+        "episodes": [
+          {
+            "name": "te_blind_bay_cross__approach_conflict__gray__mL",
+            "first_changed_tick": 16,
+            "arm_action": "brake",
+            "ref_action": "right",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 0
+          },
+          {
+            "name": "te_blind_bay_cross__approach_conflict__gray__mR",
+            "first_changed_tick": 16,
+            "arm_action": "brake",
+            "ref_action": "left",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 0
+          },
+          {
+            "name": "te_blind_bay_cross__approach_mid__gray__mL",
+            "first_changed_tick": 8,
+            "arm_action": "brake",
+            "ref_action": "right",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 1,
+            "ref_contacts": 0
+          },
+          {
+            "name": "te_blind_bay_cross__approach_mid__gray__mR",
+            "first_changed_tick": 10,
+            "arm_action": "brake",
+            "ref_action": "left",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 1,
+            "ref_contacts": 0
+          },
+          {
+            "name": "te_blind_bay_cross__depart_clear__gray__mL",
+            "first_changed_tick": 13,
+            "arm_action": "brake",
+            "ref_action": "right",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 1,
+            "ref_contacts": 1
+          },
+          {
+            "name": "te_blind_bay_cross__depart_clear__gray__mR",
+            "first_changed_tick": 13,
+            "arm_action": "brake",
+            "ref_action": "right",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 0
+          },
+          {
+            "name": "te_blind_bay_cross__depart_flank__gray__mL",
+            "first_changed_tick": 8,
+            "arm_action": "forward",
+            "ref_action": "left",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 1,
+            "ref_contacts": 1
+          },
+          {
+            "name": "te_blind_bay_cross__depart_flank__gray__mR",
+            "first_changed_tick": 10,
+            "arm_action": "brake",
+            "ref_action": "forward",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 1,
+            "ref_contacts": 0
+          },
+          {
+            "name": "te_blind_bay_cross__approach_conflict__slate_blue__mL",
+            "first_changed_tick": 2,
+            "arm_action": "forward",
+            "ref_action": "left",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 1,
+            "ref_contacts": 1
+          },
+          {
+            "name": "te_blind_bay_cross__approach_conflict__slate_blue__mR",
+            "first_changed_tick": 5,
+            "arm_action": "forward",
+            "ref_action": "left",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 0
+          },
+          {
+            "name": "te_blind_bay_cross__approach_mid__slate_blue__mL",
+            "first_changed_tick": 4,
+            "arm_action": "forward",
+            "ref_action": "right",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 0
+          },
+          {
+            "name": "te_blind_bay_cross__approach_mid__slate_blue__mR",
+            "first_changed_tick": 4,
+            "arm_action": "forward",
+            "ref_action": "left",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 1,
+            "ref_contacts": 0
+          },
+          {
+            "name": "te_blind_bay_cross__depart_clear__slate_blue__mL",
+            "first_changed_tick": 2,
+            "arm_action": "forward",
+            "ref_action": "left",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 2
+          },
+          {
+            "name": "te_blind_bay_cross__depart_clear__slate_blue__mR",
+            "first_changed_tick": 2,
+            "arm_action": "forward",
+            "ref_action": "right",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 1
+          },
+          {
+            "name": "te_blind_bay_cross__depart_flank__slate_blue__mL",
+            "first_changed_tick": 4,
+            "arm_action": "forward",
+            "ref_action": "left",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 3,
+            "ref_contacts": 0
+          },
+          {
+            "name": "te_blind_bay_cross__depart_flank__slate_blue__mR",
+            "first_changed_tick": 4,
+            "arm_action": "forward",
+            "ref_action": "right",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 0
+          }
+        ]
+      },
+      "paired_test_vs_planner_only": {
+        "n_pairs": 24,
+        "mean_diff": -0.0417,
+        "ci95": [
+          -0.1042,
+          0.0
+        ],
+        "cf_wins": 0,
+        "cf_losses": 2,
+        "cf_ties": 46
+      },
+      "paired_test_vs_bio_mlp": {
+        "n_pairs": 24,
+        "mean_diff": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "cf_wins": 0,
+        "cf_losses": 0,
+        "cf_ties": 48
+      }
+    },
+    "MaleCNS_Rewired": {
+      "test_48": {
+        "n": 48,
+        "cf_goals": 0,
+        "cf_goal_rate": 0.0,
+        "contact_episodes": 33,
+        "total_contacts": 41,
+        "moving_contact_eps": 33,
+        "static_contact_eps": 8,
+        "mean_delay_after_clear_t": 25.0,
+        "mean_needless_stops": 24.25,
+        "mean_final_dist_m": 0.829,
+        "mean_ttg_ticks": null,
+        "mean_p95_ms": 66.176,
+        "max_total_ms": 139.937,
+        "total_missed_50ms": 2025
+      },
+      "te_blind_bay_cross": {
+        "n": 16,
+        "cf_goals": 0,
+        "cf_goal_rate": 0.0,
+        "contact_episodes": 10,
+        "total_contacts": 16,
+        "moving_contact_eps": 10,
+        "static_contact_eps": 2,
+        "mean_delay_after_clear_t": 33.81,
+        "mean_needless_stops": 32.5,
+        "mean_final_dist_m": 0.722,
+        "mean_ttg_ticks": null,
+        "mean_p95_ms": 66.568,
+        "max_total_ms": 127.143,
+        "total_missed_50ms": 753
+      },
+      "te_chicane_ped_cross": {
+        "n": 16,
+        "cf_goals": 0,
+        "cf_goal_rate": 0.0,
+        "contact_episodes": 12,
+        "total_contacts": 13,
+        "moving_contact_eps": 12,
+        "static_contact_eps": 6,
+        "mean_delay_after_clear_t": 1.5,
+        "mean_needless_stops": 1.5,
+        "mean_final_dist_m": 0.893,
+        "mean_ttg_ticks": null,
+        "mean_p95_ms": 63.87,
+        "max_total_ms": 122.741,
+        "total_missed_50ms": 552
+      },
+      "te_open_dock_cross": {
+        "n": 16,
+        "cf_goals": 0,
+        "cf_goal_rate": 0.0,
+        "contact_episodes": 11,
+        "total_contacts": 12,
+        "moving_contact_eps": 11,
+        "static_contact_eps": 0,
+        "mean_delay_after_clear_t": 39.69,
+        "mean_needless_stops": 38.75,
+        "mean_final_dist_m": 0.872,
+        "mean_ttg_ticks": null,
+        "mean_p95_ms": 68.09,
+        "max_total_ms": 139.937,
+        "total_missed_50ms": 720
+      },
+      "diff_vs_planner_only": {
+        "diff_episodes": 48,
+        "episodes": [
+          {
+            "name": "te_blind_bay_cross__approach_conflict__gray__mL",
+            "first_changed_tick": 16,
+            "arm_action": "brake",
+            "ref_action": "right",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 0
+          },
+          {
+            "name": "te_blind_bay_cross__approach_conflict__gray__mR",
+            "first_changed_tick": 16,
+            "arm_action": "brake",
+            "ref_action": "left",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 4,
+            "ref_contacts": 0
+          },
+          {
+            "name": "te_blind_bay_cross__approach_mid__gray__mL",
+            "first_changed_tick": 8,
+            "arm_action": "brake",
+            "ref_action": "right",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 1,
+            "ref_contacts": 0
+          },
+          {
+            "name": "te_blind_bay_cross__approach_mid__gray__mR",
+            "first_changed_tick": 10,
+            "arm_action": "brake",
+            "ref_action": "left",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 0
+          },
+          {
+            "name": "te_blind_bay_cross__depart_clear__gray__mL",
+            "first_changed_tick": 12,
+            "arm_action": "slow",
+            "ref_action": "right",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 1,
+            "ref_contacts": 1
+          },
+          {
+            "name": "te_blind_bay_cross__depart_clear__gray__mR",
+            "first_changed_tick": 12,
+            "arm_action": "slow",
+            "ref_action": "right",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 0
+          },
+          {
+            "name": "te_blind_bay_cross__depart_flank__gray__mL",
+            "first_changed_tick": 8,
+            "arm_action": "forward",
+            "ref_action": "left",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 2,
+            "ref_contacts": 1
+          },
+          {
+            "name": "te_blind_bay_cross__depart_flank__gray__mR",
+            "first_changed_tick": 10,
+            "arm_action": "brake",
+            "ref_action": "forward",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 1,
+            "ref_contacts": 0
+          },
+          {
+            "name": "te_blind_bay_cross__approach_conflict__slate_blue__mL",
+            "first_changed_tick": 2,
+            "arm_action": "forward",
+            "ref_action": "left",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 1
+          },
+          {
+            "name": "te_blind_bay_cross__approach_conflict__slate_blue__mR",
+            "first_changed_tick": 5,
+            "arm_action": "forward",
+            "ref_action": "left",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 3,
+            "ref_contacts": 0
+          },
+          {
+            "name": "te_blind_bay_cross__approach_mid__slate_blue__mL",
+            "first_changed_tick": 4,
+            "arm_action": "forward",
+            "ref_action": "right",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 0
+          },
+          {
+            "name": "te_blind_bay_cross__approach_mid__slate_blue__mR",
+            "first_changed_tick": 6,
+            "arm_action": "forward",
+            "ref_action": "left",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 0,
+            "ref_contacts": 0
+          },
+          {
+            "name": "te_blind_bay_cross__depart_clear__slate_blue__mL",
+            "first_changed_tick": 0,
+            "arm_action": "forward",
+            "ref_action": "left",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 1,
+            "ref_contacts": 2
+          },
+          {
+            "name": "te_blind_bay_cross__depart_clear__slate_blue__mR",
+            "first_changed_tick": 0,
+            "arm_action": "forward",
+            "ref_action": "right",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 1,
+            "ref_contacts": 1
+          },
+          {
+            "name": "te_blind_bay_cross__depart_flank__slate_blue__mL",
+            "first_changed_tick": 2,
+            "arm_action": "left",
+            "ref_action": "forward",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 1,
+            "ref_contacts": 0
+          },
+          {
+            "name": "te_blind_bay_cross__depart_flank__slate_blue__mR",
+            "first_changed_tick": 4,
+            "arm_action": "forward",
+            "ref_action": "right",
+            "arm_cf_goal": false,
+            "ref_cf_goal": false,
+            "arm_contacts": 1,
+            "ref_contacts": 0
+          }
+        ]
+      },
+      "paired_test_vs_planner_only": {
+        "n_pairs": 24,
+        "mean_diff": -0.0417,
+        "ci95": [
+          -0.1042,
+          0.0
+        ],
+        "cf_wins": 0,
+        "cf_losses": 2,
+        "cf_ties": 46
+      },
+      "paired_test_vs_bio_mlp": {
+        "n_pairs": 24,
+        "mean_diff": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "cf_wins": 0,
+        "cf_losses": 0,
+        "cf_ties": 48
+      }
+    }
+  },
+  "telemetry_verified_exact": false,
+  "telemetry_recheck_diffs": {
+    "dev": [
+      {
+        "arm": "Bio_Dir_Ablated_MLP",
+        "name": "va_alcove_ped__depart_clear__amber__mL",
+        "old_cf_goal": false,
+        "new_cf_goal": false,
+        "old_contacts": 1,
+        "new_contacts": 2
+      }
+    ],
+    "test": [
+      {
+        "arm": "Bio_Full_MLP",
+        "name": "te_chicane_ped_cross__approach_conflict__charcoal__mL",
+        "old_cf_goal": false,
+        "new_cf_goal": false,
+        "old_contacts": 1,
+        "new_contacts": 0
+      },
+      {
+        "arm": "Bio_Dir_Ablated_MLP",
+        "name": "te_blind_bay_cross__depart_flank__gray__mL",
+        "old_cf_goal": false,
+        "new_cf_goal": false,
+        "old_contacts": 3,
+        "new_contacts": 2
+      }
+    ]
+  }
+}

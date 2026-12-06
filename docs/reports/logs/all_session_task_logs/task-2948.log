@@ -1,0 +1,13 @@
+pybullet build time: Nov 21 2026 21:40:03
+Traceback (most recent call last):
+  File "D:\rover\VIGIL_NEURO_FINAL\e4_occupancy_write_provenance.py", line 826, in <module>
+    main()
+  File "D:\rover\VIGIL_NEURO_FINAL\e4_occupancy_write_provenance.py", line 778, in main
+    base_res = _run_full_rollout_provenance(spec, use_capture_pose=False, tracked_cells=tracked, archived_report=archived)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\rover\VIGIL_NEURO_FINAL\e4_occupancy_write_provenance.py", line 567, in _run_full_rollout_provenance
+    cell_prov = _shadow_update_with_provenance(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\rover\VIGIL_NEURO_FINAL\e4_occupancy_write_provenance.py", line 325, in _shadow_update_with_provenance
+    raise RuntimeError(f"Write-provenance parity mismatch at t={now_val}: max_err={max_err}")
+RuntimeError: Write-provenance parity mismatch at t=7.2: max_err=0.4500000476837158

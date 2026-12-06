@@ -1,0 +1,106 @@
+pybullet build time: Nov 21 2026 21:40:03
+test_calibration_helpers_and_platt_fit (VIGIL_NEURO_FINAL.test_controlled_cns_cycle.TestControlledCNSCycle.test_calibration_helpers_and_platt_fit) ... ok
+test_freeze_gains_and_acute_ablation_restoration (VIGIL_NEURO_FINAL.test_controlled_cns_cycle.TestControlledCNSCycle.test_freeze_gains_and_acute_ablation_restoration) ... {"epoch": 1, "batches": 4, "train_loss": 1.20901, "val_loss": 1.25363, "val_risk_ap": 0.5731, "val_brier_raw": 0.2891, "val_ece_raw": 0.3249, "val_prog_pearson": -0.4957, "val_util_pearson": 0.1131, "theta_grad_norm": 0.000644, "epoch_s": 0.096}
+{"epoch": 2, "batches": 4, "train_loss": 1.16922, "val_loss": 1.23597, "val_risk_ap": 0.5731, "val_brier_raw": 0.287, "val_ece_raw": 0.3066, "val_prog_pearson": -0.4964, "val_util_pearson": 0.1197, "theta_grad_norm": 0.000849, "epoch_s": 0.092}
+ok
+test_mirror_crossing_batch_involution (VIGIL_NEURO_FINAL.test_controlled_cns_cycle.TestControlledCNSCycle.test_mirror_crossing_batch_involution) ... ok
+test_stage0_whisker_overrides_learned_head (VIGIL_NEURO_FINAL.test_controlled_cns_cycle.TestControlledCNSCycle.test_stage0_whisker_overrides_learned_head) ... ok
+test_bayes_split_preserves_prior_and_out_of_fov_safety (VIGIL_NEURO_FINAL.test_p02_occupancy.TestP02OccupancyMechanisms.test_bayes_split_preserves_prior_and_out_of_fov_safety) ... ok
+test_factor_a_deduplicates_multi_column_hits_per_frame (VIGIL_NEURO_FINAL.test_p02_occupancy.TestP02OccupancyMechanisms.test_factor_a_deduplicates_multi_column_hits_per_frame) ... ok
+test_factor_b_removes_global_clip_cutout_while_keeping_local_margin (VIGIL_NEURO_FINAL.test_p02_occupancy.TestP02OccupancyMechanisms.test_factor_b_removes_global_clip_cutout_while_keeping_local_margin) ... ok
+test_factor_d_static_vs_dynamic_split_preserves_wall_clears_transient (VIGIL_NEURO_FINAL.test_p02_occupancy.TestP02OccupancyMechanisms.test_factor_d_static_vs_dynamic_split_preserves_wall_clears_transient) ... ok
+test_bio_conditioning_damps_static_corner_jitter_without_visual_motion (VIGIL_NEURO_FINAL.test_predictive_belief.TestSharedPredictiveBeliefInterface.test_bio_conditioning_damps_static_corner_jitter_without_visual_motion) ... ok
+test_clean_rollout_helpers_ablation_and_mirror_symmetry (VIGIL_NEURO_FINAL.test_predictive_belief.TestSharedPredictiveBeliefInterface.test_clean_rollout_helpers_ablation_and_mirror_symmetry) ... ok
+test_moving_crossing_track_increases_forward_risk_over_brake (VIGIL_NEURO_FINAL.test_predictive_belief.TestSharedPredictiveBeliefInterface.test_moving_crossing_track_increases_forward_risk_over_brake) ... ok
+test_oracle_keys_rejected_strictly (VIGIL_NEURO_FINAL.test_predictive_belief.TestSharedPredictiveBeliefInterface.test_oracle_keys_rejected_strictly) ... ok
+test_contract_stabilized_vs_chassis_coupled (VIGIL_NEURO_FINAL.test_malecns.TestCameraExtrinsicContract.test_contract_stabilized_vs_chassis_coupled) ... ok
+test_ray_plane_intersection_matches_trig_to_machine_precision (VIGIL_NEURO_FINAL.test_malecns.TestCameraExtrinsicContract.test_ray_plane_intersection_matches_trig_to_machine_precision) ... ok
+test_dale_law_sign_depolarizes_vs_hyperpolarizes (VIGIL_NEURO_FINAL.test_malecns.TestShiuLIFReference.test_dale_law_sign_depolarizes_vs_hyperpolarizes) ... ok
+test_resting_silence_and_analytic_rate_agreement (VIGIL_NEURO_FINAL.test_malecns.TestShiuLIFReference.test_resting_silence_and_analytic_rate_agreement) ... ok
+test_ablation_rewire_oracle_and_motor_adapter (VIGIL_NEURO_FINAL.test_malecns.TestSparseBPTTGradientsAndInterface.test_ablation_rewire_oracle_and_motor_adapter) ... ok
+test_sparse_bptt_gradients_match_central_finite_difference (VIGIL_NEURO_FINAL.test_malecns.TestSparseBPTTGradientsAndInterface.test_sparse_bptt_gradients_match_central_finite_difference) ... ok
+test_shadow_executive_preserves_frozen_actions_with_mode3_cns (VIGIL_NEURO_FINAL.test_malecns.TestStage6ShadowIntegration.test_shadow_executive_preserves_frozen_actions_with_mode3_cns)
+Run a real PyBullet crossing episode under ShadowProtectedExecutive (zero oracle & zero override). ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 2.198s
+
+OK
+pybullet build time: Nov 21 2026 21:40:03
+test_analytical_gradient_matches_central_finite_difference (test_e4_bio_crossing.TestBioCrossingExperiment.test_analytical_gradient_matches_central_finite_difference) ... ok
+test_completed_run_artifacts_and_sha256_integrity (test_e4_bio_crossing.TestBioCrossingExperiment.test_completed_run_artifacts_and_sha256_integrity) ... ok
+test_directional_ablation_and_mirror_equivariance (test_e4_bio_crossing.TestBioCrossingExperiment.test_directional_ablation_and_mirror_equivariance) ... ok
+test_planner_validation_hooks_and_stage0_protection (test_e4_bio_crossing.TestBioCrossingExperiment.test_planner_validation_hooks_and_stage0_protection) ... ok
+test_splits_disjoint_mirrors_paired_and_zero_sealed_seeds (test_e4_bio_crossing.TestBioCrossingExperiment.test_splits_disjoint_mirrors_paired_and_zero_sealed_seeds) ... ok
+test_freeze_blackout_delay_and_same_content (test_e4_delivery.InterventionTests.test_freeze_blackout_delay_and_same_content) ... ok
+test_freeze_does_not_trigger_extra_motion_measurements (test_e4_delivery.InterventionTests.test_freeze_does_not_trigger_extra_motion_measurements) ... ok
+test_mask_sham_duplicate_and_restoration (test_e4_delivery.InterventionTests.test_mask_sham_duplicate_and_restoration) ... ok
+test_progress_alone_cannot_credit_reveal (test_e4_delivery.InterventionTests.test_progress_alone_cannot_credit_reveal) ... ok
+test_new_captures_after_reveal_reach_monitor (test_e4_delivery.ObservationDeliveryTests.test_new_captures_after_reveal_reach_monitor) ... ok
+test_ledger_complete_and_every_replay_verified (test_e4_g1.TestE4G1Diagnosis.test_ledger_complete_and_every_replay_verified) ... ok
+test_matched_branches_preserve_repeat_exact_parity (test_e4_g1.TestE4G1Diagnosis.test_matched_branches_preserve_repeat_exact_parity) ... ok
+test_raw_search_and_g0_counts_match_artifacts (test_e4_g1.TestE4G1Diagnosis.test_raw_search_and_g0_counts_match_artifacts) ... ok
+test_timing_replays_hashes_and_report_agree (test_e4_g1.TestE4G1Diagnosis.test_timing_replays_hashes_and_report_agree) ... ok
+test_artifacts_ledgers_hashes_and_report_agree (test_e4_g2.TestE4G2Semantics.test_artifacts_ledgers_hashes_and_report_agree) ... ok
+test_condition_a_matches_frozen_c_explicit_voi_step_parity (test_e4_g2.TestE4G2Semantics.test_condition_a_matches_frozen_c_explicit_voi_step_parity) ... ok
+test_eff_refresh_4_suppression_when_lc4_high (test_e4_g2.TestE4G2Semantics.test_eff_refresh_4_suppression_when_lc4_high) ... ok
+test_extended_lattice_symmetry_and_unknown_never_free (test_e4_g2.TestE4G2Semantics.test_extended_lattice_symmetry_and_unknown_never_free) ... ok
+test_suppress_periodic_continues_safe_plan_but_immediately_interrupts_unsafe_plan (test_e4_g2.TestE4G2Semantics.test_suppress_periodic_continues_safe_plan_but_immediately_interrupts_unsafe_plan) ... ok
+test_protective_interruption_during_extended_maneuver (test_e4_g41.TestE4G41Contracts.test_protective_interruption_during_extended_maneuver) ... ok
+test_queued_execution_uses_original_commands_and_scores_sum_to_total (test_e4_g41.TestE4G41Contracts.test_queued_execution_uses_original_commands_and_scores_sum_to_total) ... ok
+test_rollout_backend_does_not_truncate_80_ticks (test_e4_g41.TestE4G41Contracts.test_rollout_backend_does_not_truncate_80_ticks) ... ok
+test_run_artifacts_parity_and_sha256_integrity (test_e4_g41.TestE4G41Contracts.test_run_artifacts_parity_and_sha256_integrity) ... ok
+test_missing_capture_missing_output_and_measured_zero (test_e4_g41_evidence.TestMotionEvidence.test_missing_capture_missing_output_and_measured_zero) ... ok
+test_independent_factors (test_e4_g41_protocol.TestG41Protocol.test_independent_factors) ... ok
+test_g4_0_artifacts_far_goal_alignment_and_capability_suite (test_e4_g4_audit.TestE4G4Audit.test_g4_0_artifacts_far_goal_alignment_and_capability_suite) ... ok
+test_recording_and_ranking_swap_catches_unused_vs_active_learned_evaluator (test_e4_g4_audit.TestE4G4Audit.test_recording_and_ranking_swap_catches_unused_vs_active_learned_evaluator) ... ok
+
+----------------------------------------------------------------------
+Ran 27 tests in 6.764s
+
+OK
+.gitignore
+ M .gitignore
+?? VIGIL_NEURO_FINAL/e4_clean_rollout_collector.py
+?? VIGIL_NEURO_FINAL/e4_controlled_cns_cycle.py
+?? VIGIL_NEURO_FINAL/e4_crossing_observability_studio.py
+?? VIGIL_NEURO_FINAL/e4_experiment_p01_camera_pitch.py
+?? VIGIL_NEURO_FINAL/e4_experiment_p02_occupancy.py
+?? VIGIL_NEURO_FINAL/e4_occupancy_write_provenance.py
+?? VIGIL_NEURO_FINAL/e4_p01_camera_geometry_audit.py
+?? VIGIL_NEURO_FINAL/malecns_batch_learn.py
+?? VIGIL_NEURO_FINAL/malecns_data.py
+?? VIGIL_NEURO_FINAL/malecns_fetch.py
+?? VIGIL_NEURO_FINAL/malecns_interface.py
+?? VIGIL_NEURO_FINAL/malecns_lif.py
+?? VIGIL_NEURO_FINAL/predictive_belief_interface.py
+?? VIGIL_NEURO_FINAL/test_controlled_cns_cycle.py
+?? VIGIL_NEURO_FINAL/test_malecns.py
+?? VIGIL_NEURO_FINAL/test_p02_occupancy.py
+?? VIGIL_NEURO_FINAL/test_predictive_belief.py
+?? data/male-cns-v1.0/
+?? docs/reports/FEMALE_TO_MALE_CORRESPONDENCE_AUDIT.md
+?? docs/reports/MALECNS_ARCHITECTURE_AND_PROTOCOL.md
+?? docs/reports/MALECNS_CONTROLLED_CYCLE_REPORT.md
+?? docs/reports/MALECNS_DATA_MANIFEST.json
+?? docs/reports/MALECNS_FUNCTIONAL_PATHWAYS.md
+?? docs/reports/MALECNS_IMPLEMENTATION_AUDIT.md
+?? docs/reports/MALECNS_RTX4050_BENCHMARK.md
+?? docs/reports/P0_1_CAMERA_GEOMETRY_REPORT.md
+?? docs/reports/P0_2_OCCUPANCY_REPORT.md
+?? docs/reports/SHARED_PREDICTIVE_BELIEF_SPEC.md
+?? docs/reports/VIGIL_MATHEMATICAL_REGISTRY.md
+?? malecns-python.ps1
+?? runs/controlled-cns-cycle-v1/
+?? runs/malecns-batch-20261203-215953-463240/
+?? runs/malecns-batch-20261203-220016-122179/
+?? runs/malecns-batch-20261203-220028-188498/
+?? runs/malecns-batch-20261203-220031-442513/
+?? runs/p01-camera-pitch-20261203-201803-069323/
+?? runs/p02-clean-dataset-verified/
+?? runs/p02-occupancy-20261204-004144-910346/
+?? runs/p02-occupancy-20261204-005355-717209/
+?? runs/p02-occupancy-20261204-005921-280302/
+?? runs/p02-occupancy-20261204-010058-582451/
+?? runs/research-studio/crossing-observability.html
+?? runs/write-provenance-20261203-200907-301374/

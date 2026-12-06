@@ -1,0 +1,106 @@
+pybullet build time: Nov 21 2026 21:40:03
+test_all_three_families_produce_byte_identical_endpoints_and_motion_diff (VIGIL_NEURO_FINAL.test_e5_crossing_benchmark.TestE5CrossingBenchmarkBuilder.test_all_three_families_produce_byte_identical_endpoints_and_motion_diff)
+Verify History A and B match byte-for-byte at t=0.80s while differing in earlier motion features. ... ok
+test_cutoff_timeout_diagnostic_preserves_primary_outcome_and_flags_artifact (VIGIL_NEURO_FINAL.test_e5_crossing_benchmark.TestE5CrossingBenchmarkBuilder.test_cutoff_timeout_diagnostic_preserves_primary_outcome_and_flags_artifact)
+Ensure pure episode-cutoff timeouts are flagged out of observable decisive labels cleanly. ... ok
+test_eval_families_produce_byte_identical_endpoints_and_motion_diff (VIGIL_NEURO_FINAL.test_e5_crossing_benchmark.TestE5CrossingBenchmarkBuilder.test_eval_families_produce_byte_identical_endpoints_and_motion_diff)
+Verify disjoint eval pool covers all 3 families with exact t=0.80s parity and distinct seeds. ... ok
+test_frozen_benchmark_manifest_contract_invariants (VIGIL_NEURO_FINAL.test_e5_crossing_benchmark.TestE5CrossingBenchmarkBuilder.test_frozen_benchmark_manifest_contract_invariants)
+Verify generated frozen benchmark directory satisfies pre-training acceptance gate and invariants. ... ok
+test_no_sealed_seeds_in_any_candidate_pool (VIGIL_NEURO_FINAL.test_e5_crossing_benchmark.TestE5CrossingBenchmarkBuilder.test_no_sealed_seeds_in_any_candidate_pool)
+Strictly ensure zero SEALED_SEEDS (871072..871095) appear anywhere in dev/eval/unfiltered pools. ... ok
+test_observability_validator_flags_unseen_actor_and_hidden_reversal (VIGIL_NEURO_FINAL.test_e5_crossing_benchmark.TestE5CrossingBenchmarkBuilder.test_observability_validator_flags_unseen_actor_and_hidden_reversal)
+Confirm unseen_actor and unpredictable_future_reversal probes are strictly rejected. ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 16.968s
+
+OK
+pybullet build time: Nov 21 2026 21:40:03
+test_rewired_backend_preserves_rewired_csr_topology (VIGIL_NEURO_FINAL.test_recovery_v2_gate.TestStage0DeterminismAndRewiredProvenance.test_rewired_backend_preserves_rewired_csr_topology)
+Verify MaleCNSRateBackend applies degree-preserving CSR rewiring when rewired_seed is set. ... ok
+test_track_anchor_uses_monotonic_uid_across_heap_churn (VIGIL_NEURO_FINAL.test_recovery_v2_gate.TestStage0DeterminismAndRewiredProvenance.test_track_anchor_uses_monotonic_uid_across_heap_churn)
+Ensure retired tracks never donate stale anchor coordinates if heap addresses repeat. ... ok
+test_stage1_event_commit_interrupts_on_whisker_and_holds_when_margin_small (VIGIL_NEURO_FINAL.test_recovery_v2_gate.TestStage1AndStage2Executives.test_stage1_event_commit_interrupts_on_whisker_and_holds_when_margin_small)
+Ensure Stage-0 whisker threat overrides any active commitment immediately. ... ok
+test_stage2_progressive_deadline_triggers_validated_reflex_under_zero_budget (VIGIL_NEURO_FINAL.test_recovery_v2_gate.TestStage1AndStage2Executives.test_stage2_progressive_deadline_triggers_validated_reflex_under_zero_budget)
+When tick wall-clock budget is already exhausted, ProgressiveDeadlineExecutive falls back safely. ... ok
+test_sensory_mask_routes_pathways_without_crosstalk (VIGIL_NEURO_FINAL.test_recovery_v2_gate.TestStage4MaleCNSV2Architecture.test_sensory_mask_routes_pathways_without_crosstalk)
+Verify M_sens isolates T4/T5, LC4/LPLC2, CX heading, and spatial channels cleanly. ... ok
+test_sequence_bptt_analytical_gradients_match_central_finite_differences (VIGIL_NEURO_FINAL.test_recovery_v2_gate.TestStage4MaleCNSV2Architecture.test_sequence_bptt_analytical_gradients_match_central_finite_differences)
+Numerically verify exact analytical gradients for theta, b_in, bilinear heads, and auxiliaries. ... ok
+test_sequential_persistence_and_bilinear_state_dependence (VIGIL_NEURO_FINAL.test_recovery_v2_gate.TestStage4MaleCNSV2Architecture.test_sequential_persistence_and_bilinear_state_dependence)
+Ensure true sequential state h_t != h_0 changes candidate scores when d_cand bypass is off. ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.681s
+
+OK
+ M .gitignore
+ D runs/clearance-replay-20261203-180449-511725/SHA256.json
+ D runs/clearance-replay-20261203-180449-511725/cap_5a_moving_pedestrian.json
+ D runs/clearance-replay-20261203-180449-511725/cap_5b_moving_forklift.json
+ D runs/clearance-replay-20261203-180449-511725/summary.txt
+ D runs/clearance-replay-20261203-180522-641780/SHA256.json
+ D runs/clearance-replay-20261203-180522-641780/summary.txt
+ D runs/clearance-replay-20261203-180522-641780/va_funnel_cross__approach_conflict__gray__mL.json
+?? VIGIL_NEURO_FINAL/e4_clean_rollout_collector.py
+?? VIGIL_NEURO_FINAL/e4_controlled_cns_cycle.py
+?? VIGIL_NEURO_FINAL/e4_crossing_observability_studio.py
+?? VIGIL_NEURO_FINAL/e4_experiment_p01_camera_pitch.py
+?? VIGIL_NEURO_FINAL/e4_experiment_p02_occupancy.py
+?? VIGIL_NEURO_FINAL/e4_occupancy_write_provenance.py
+?? VIGIL_NEURO_FINAL/e4_p01_camera_geometry_audit.py
+?? VIGIL_NEURO_FINAL/e4_stage0_determinism_audit.py
+?? VIGIL_NEURO_FINAL/e4_stage1_executive_factorial.py
+?? VIGIL_NEURO_FINAL/e4_stage2_deadline_pruning_audit.py
+?? VIGIL_NEURO_FINAL/e4_stage3_cns_compute_audit.py
+?? VIGIL_NEURO_FINAL/e5_crossing_benchmark_builder.py
+?? VIGIL_NEURO_FINAL/e5_paired_decision_pilot.py
+?? VIGIL_NEURO_FINAL/malecns_batch_learn.py
+?? VIGIL_NEURO_FINAL/malecns_data.py
+?? VIGIL_NEURO_FINAL/malecns_fetch.py
+?? VIGIL_NEURO_FINAL/malecns_interface.py
+?? VIGIL_NEURO_FINAL/malecns_lif.py
+?? VIGIL_NEURO_FINAL/malecns_v2_arch.py
+?? VIGIL_NEURO_FINAL/predictive_belief_interface.py
+?? VIGIL_NEURO_FINAL/test_controlled_cns_cycle.py
+?? VIGIL_NEURO_FINAL/test_e5_crossing_benchmark.py
+?? VIGIL_NEURO_FINAL/test_malecns.py
+?? VIGIL_NEURO_FINAL/test_p02_occupancy.py
+?? VIGIL_NEURO_FINAL/test_predictive_belief.py
+?? VIGIL_NEURO_FINAL/test_recovery_v2_gate.py
+?? data/male-cns-v1.0/
+?? docs/reports/FEMALE_TO_MALE_CORRESPONDENCE_AUDIT.md
+?? docs/reports/MALECNS_ARCHITECTURE_AND_PROTOCOL.md
+?? docs/reports/MALECNS_CONTROLLED_CYCLE_REPORT.md
+?? docs/reports/MALECNS_DATA_MANIFEST.json
+?? docs/reports/MALECNS_FUNCTIONAL_PATHWAYS.md
+?? docs/reports/MALECNS_IMPLEMENTATION_AUDIT.md
+?? docs/reports/MALECNS_RTX4050_BENCHMARK.md
+?? docs/reports/P0_1_CAMERA_GEOMETRY_REPORT.md
+?? docs/reports/P0_2_OCCUPANCY_REPORT.md
+?? docs/reports/SHARED_PREDICTIVE_BELIEF_SPEC.md
+?? docs/reports/STAGE0_DETERMINISM_CLOSURE.md
+?? docs/reports/STAGE1_EXECUTIVE_FACTORIAL_REPORT.md
+?? docs/reports/STAGE2_DEADLINE_ENGINEERING_REPORT.md
+?? docs/reports/STAGE3_MALECNS_COMPUTATION_AUDIT.md
+?? docs/reports/STAGE4_VIGIL_MALECNS_V2_ARCHITECTURE_SPEC.md
+?? docs/reports/VIGIL_MATHEMATICAL_REGISTRY.md
+?? malecns-python.ps1
+?? runs/controlled-cns-cycle-v1/
+?? runs/e5-crossing-benchmark-20261205-014942/
+?? runs/e5-paired-pilot-20261204-182346/
+?? runs/p01-camera-pitch-20261203-201803-069323/
+?? runs/p02-clean-dataset-verified/
+?? runs/p02-occupancy-20261204-004144-910346/
+?? runs/p02-occupancy-20261204-005355-717209/
+?? runs/p02-occupancy-20261204-005921-280302/
+?? runs/p02-occupancy-20261204-010058-582451/
+?? runs/research-studio/crossing-observability.html
+?? runs/stage0-determinism-20261204-031547-613456/
+?? runs/stage0-determinism-20261204-032612-400087/
+?? runs/stage1-executive-factorial-20261204-034624-621669/
+?? runs/stage2-deadline-audit-20261204-035501-581565/
+?? runs/stage3-compute-audit-20261204-032933-137378/
+?? runs/write-provenance-20261203-200907-301374/

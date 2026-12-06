@@ -1,0 +1,19 @@
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+7m corridor hallway vis (A, B): [4, 9]
+=== two_actor_scissors === tested=20 raw_dec=1
+  RAW: A left flags= ['cutoff_only_artifact'] vis= 7 A_wt= ('timed_out', 'none', 140, {'extra_horizon': 260, 'goal': True, 'first_contact': None, 'contact_partner': 'none', 'ticks': 150, 'final_dist_m': 0.0889, 'diagnosis': 'pure_episode_cutoff'}) B_go= ('collided', 'actor_0', 27)
+=== pedestrian_cart_corridor === tested=48 raw_dec=18
+  RAW: A right flags= [] vis= 9 A_wt= ('collided', 'actor_0', 98, None) B_go= ('collided', 'actor_0', 42)
+  RAW: A right flags= [] vis= 9 A_wt= ('collided', 'actor_0', 85, None) B_go= ('collided', 'actor_0', 40)
+  RAW: A left flags= [] vis= 9 A_wt= ('collided', 'actor_0', 75, None) B_go= ('collided', 'actor_0', 41)
+  RAW: A left flags= [] vis= 9 A_wt= ('collided', 'actor_0', 81, None) B_go= ('collided', 'actor_0', 47)
+  RAW: A right flags= [] vis= 9 A_wt= ('collided', 'actor_0', 97, None) B_go= ('collided', 'actor_0', 54)
+  RAW: A left flags= [] vis= 9 A_wt= ('collided', 'actor_0', 84, None) B_go= ('collided', 'actor_0', 49)
+  RAW: A right flags= [] vis= 9 A_wt= ('collided', 'actor_0', 90, None) B_go= ('collided', 'actor_0', 54)
+  RAW: A left flags= [] vis= 9 A_wt= ('collided', 'actor_0', 86, None) B_go= ('collided', 'actor_0', 45)

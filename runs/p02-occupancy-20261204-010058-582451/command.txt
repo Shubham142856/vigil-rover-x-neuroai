@@ -1,0 +1,2 @@
+Set-Location D:\rover
+.\rover-python.ps1 VIGIL_NEURO_FINAL\e4_experiment_p02_occupancy.py --workers 6

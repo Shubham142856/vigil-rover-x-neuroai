@@ -1,0 +1,162 @@
+{
+  "run_dir": "runs/stage2-deadline-audit-20261204-035501-581565",
+  "pruning_coverage": {
+    "full_97_occ_p50_ms": 15.902,
+    "full_97_occ_p95_ms": 18.771,
+    "full_97_occ_max_ms": 20.913,
+    "by_k": {
+      "12": {
+        "snapshots": 124,
+        "best_choice_recall": 0.1452,
+        "any_safe_nonbrake_recall": 0.2581,
+        "mean_j_regret": 0.24952,
+        "max_j_regret": 0.85931,
+        "occ_p50_ms": 4.398,
+        "occ_p95_ms": 5.654,
+        "occ_max_ms": 11.894
+      },
+      "16": {
+        "snapshots": 124,
+        "best_choice_recall": 0.2097,
+        "any_safe_nonbrake_recall": 0.3065,
+        "mean_j_regret": 0.2138,
+        "max_j_regret": 0.73951,
+        "occ_p50_ms": 4.444,
+        "occ_p95_ms": 5.519,
+        "occ_max_ms": 7.659
+      },
+      "20": {
+        "snapshots": 124,
+        "best_choice_recall": 0.2984,
+        "any_safe_nonbrake_recall": 0.4516,
+        "mean_j_regret": 0.18707,
+        "max_j_regret": 0.63606,
+        "occ_p50_ms": 4.655,
+        "occ_p95_ms": 5.958,
+        "occ_max_ms": 6.699
+      },
+      "24": {
+        "snapshots": 124,
+        "best_choice_recall": 0.2984,
+        "any_safe_nonbrake_recall": 0.5323,
+        "mean_j_regret": 0.18267,
+        "max_j_regret": 0.63606,
+        "occ_p50_ms": 4.941,
+        "occ_p95_ms": 6.429,
+        "occ_max_ms": 8.097
+      },
+      "32": {
+        "snapshots": 124,
+        "best_choice_recall": 0.4677,
+        "any_safe_nonbrake_recall": 0.7661,
+        "mean_j_regret": 0.11609,
+        "max_j_regret": 0.4776,
+        "occ_p50_ms": 6.056,
+        "occ_p95_ms": 8.125,
+        "occ_max_ms": 10.017
+      },
+      "48": {
+        "snapshots": 124,
+        "best_choice_recall": 0.6371,
+        "any_safe_nonbrake_recall": 0.9032,
+        "mean_j_regret": 0.06268,
+        "max_j_regret": 0.29845,
+        "occ_p50_ms": 8.792,
+        "occ_p95_ms": 11.481,
+        "occ_max_ms": 13.172
+      }
+    }
+  },
+  "realtime_1worker": {
+    "nominal_Anytime_Geom": {
+      "arm": "None",
+      "overload_ms": 0.0,
+      "episodes": 12,
+      "ticks": 2160,
+      "p50_ms": 27.189,
+      "p95_ms": 47.635,
+      "p99_ms": 52.315,
+      "max_ms": 175.98,
+      "missed_50ms": 47,
+      "fallbacks": 39,
+      "mean_chunks": 3.85,
+      "cf_goals": 0,
+      "total_contacts": 13
+    },
+    "nominal_Bio_Full_MLP": {
+      "arm": "Bio_Full_MLP",
+      "overload_ms": 0.0,
+      "episodes": 12,
+      "ticks": 2160,
+      "p50_ms": 19.892,
+      "p95_ms": 47.775,
+      "p99_ms": 50.451,
+      "max_ms": 77.676,
+      "missed_50ms": 28,
+      "fallbacks": 332,
+      "mean_chunks": 5.48,
+      "cf_goals": 0,
+      "total_contacts": 11
+    },
+    "nominal_MaleCNS_Mode3": {
+      "arm": "MaleCNS_Mode3",
+      "overload_ms": 0.0,
+      "episodes": 12,
+      "ticks": 2160,
+      "p50_ms": 19.769,
+      "p95_ms": 50.345,
+      "p99_ms": 52.156,
+      "max_ms": 53.516,
+      "missed_50ms": 131,
+      "fallbacks": 390,
+      "mean_chunks": 5.99,
+      "cf_goals": 0,
+      "total_contacts": 10
+    },
+    "nominal_MaleCNS_Mode2": {
+      "arm": "MaleCNS_Mode2",
+      "overload_ms": 0.0,
+      "episodes": 12,
+      "ticks": 2160,
+      "p50_ms": 19.742,
+      "p95_ms": 55.927,
+      "p99_ms": 59.301,
+      "max_ms": 79.069,
+      "missed_50ms": 276,
+      "fallbacks": 141,
+      "mean_chunks": 3.63,
+      "cf_goals": 0,
+      "total_contacts": 5
+    },
+    "overload14ms_Bio_Full_MLP": {
+      "arm": "Bio_Full_MLP",
+      "overload_ms": 14.0,
+      "episodes": 12,
+      "ticks": 2160,
+      "p50_ms": 20.974,
+      "p95_ms": 47.868,
+      "p99_ms": 49.242,
+      "max_ms": 50.655,
+      "missed_50ms": 7,
+      "fallbacks": 269,
+      "mean_chunks": 5.73,
+      "cf_goals": 0,
+      "total_contacts": 14
+    },
+    "overload14ms_MaleCNS_Mode3": {
+      "arm": "MaleCNS_Mode3",
+      "overload_ms": 14.0,
+      "episodes": 12,
+      "ticks": 2160,
+      "p50_ms": 20.66,
+      "p95_ms": 50.457,
+      "p99_ms": 52.066,
+      "max_ms": 53.335,
+      "missed_50ms": 144,
+      "fallbacks": 369,
+      "mean_chunks": 5.6,
+      "cf_goals": 0,
+      "total_contacts": 14
+    }
+  }
+}

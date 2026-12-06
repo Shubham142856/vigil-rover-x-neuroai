@@ -1,0 +1,19 @@
+pybullet build time: Nov 21 2026 21:40:03
+Testing 113 structured grid combos...
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+pybullet build time: Nov 21 2026 21:40:03
+=== patrol_reversal_rail     === tested= 51 raw= 9 non_cutoff= 8 vis_ok= 7
+   HIT go=A vis=8 Ago=(True,none,70) Awt=(False,collided,actor_0@58) | Bgo=(False,collided,actor_0@100) Bwt=(True,122) | {'x0': 0.46, 'speed': 0.22, 'span': 0.54, 'end_off': 0.26, 'goal_x': 0.96, 'app_0': 'gray', 'visible_rails': False}
+   HIT go=B vis=8 Ago=(False,collided,45) Awt=(True,none,none@136) | Bgo=(True,none,none@89) Bwt=(False,86) | {'x0': 0.46, 'speed': 0.24, 'span': 0.5, 'end_off': 0.26, 'goal_x': 0.96, 'app_0': 'gray', 'visible_rails': False}
+   HIT go=B vis=6 Ago=(False,collided,43) Awt=(True,none,none@136) | Bgo=(True,none,none@89) Bwt=(False,90) | {'x0': 0.46, 'speed': 0.24, 'span': 0.5, 'end_off': 0.29, 'goal_x': 0.96, 'app_0': 'gray', 'visible_rails': False}
+   HIT go=B vis=9 Ago=(False,collided,54) Awt=(True,none,none@128) | Bgo=(True,none,none@81) Bwt=(False,83) | {'x0': 0.46, 'speed': 0.26, 'span': 0.54, 'end_off': 0.22, 'goal_x': 0.96, 'app_0': 'gray', 'visible_rails': False}
+   HIT go=B vis=7 Ago=(False,collided,43) Awt=(True,none,none@121) | Bgo=(True,none,none@85) Bwt=(False,89) | {'x0': 0.49, 'speed': 0.24, 'span': 0.5, 'end_off': 0.29, 'goal_x': 0.96, 'app_0': 'gray', 'visible_rails': False}
+   HIT go=B vis=9 Ago=(False,collided,55) Awt=(True,none,none@140) | Bgo=(True,none,none@78) Bwt=(False,91) | {'x0': 0.49, 'speed': 0.24, 'span': 0.54, 'end_off': 0.22, 'goal_x': 0.96, 'app_0': 'gray', 'visible_rails': False}
+=== two_actor_scissors       === tested= 20 raw= 2 non_cutoff= 0 vis_ok= 0
+   RAW ONLY: ['cutoff_only_artifact', 'unseen_actor_0'] 2 {'x0': 0.42, 'v0': 0.3, 'off0': 0.34, 'x1': 1.06, 'v1': 0.13, 'off1': 0.66, 'actor1_side': -1.0, 'goal_x': 1.18, 'app_0': 'gray', 'app_1': 'slate_blue'}
+   RAW ONLY: ['cutoff_only_artifact', 'unseen_actor_0'] 2 {'x0': 0.42, 'v0': 0.3, 'off0': 0.34, 'x1': 1.0, 'v1': 0.15, 'off1': 0.7, 'actor1_side': -1.0, 'goal_x': 1.18, 'app_0': 'gray', 'app_1': 'slate_blue'}
+=== pedestrian_cart_corridor === tested= 42 raw= 0 non_cutoff= 0 vis_ok= 0
