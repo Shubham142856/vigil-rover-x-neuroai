@@ -1,0 +1,13 @@
+{
+  "created_at": "2026-12-08T18:17:35",
+  "stage5_dir": "runs/e5-stage5-full-v1",
+  "benchmark_dir": "runs/e5-crossing-benchmark-20261205-014942",
+  "n_boot": 5000,
+  "elapsed_s": 98.2,
+  "inputs_sha256": {
+    "e5_stage5_sequences.npz": "1d7657534c9e3365bc4eff9b95af4285e8e6fd5f7ed94c08a7947722f1feb8be",
+    "decisive_pairs.json": "bce8b5a4aaaaedb4d804a810484eed053957f86c46406b1e2585778b040fc3b1",
+    "unfiltered_panel.json": "f2b3e0e5e031c509384d1a944e9bc44010ed2e1de6bdcf472c6490fa905d1de8",
+    "script": "d9c623af6445715eba45954430e227b0743e071c8d0e425a09b2cb2e874a9a01"
+  }
+}
