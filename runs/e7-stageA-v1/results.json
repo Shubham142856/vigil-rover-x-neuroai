@@ -1,0 +1,2582 @@
+{
+  "analysed_at": "2026-12-09T01:01:56",
+  "preregistration_written_at": "2026-12-09T00:53:48",
+  "n_runs": {
+    "A_RelayDN": 5,
+    "B_RelayDN_FrozenGains": 5,
+    "C_CtrlDN": 5,
+    "D_RelayDN_Rewired": 5,
+    "E_RelayDN_NoEMD": 5,
+    "F_Variant": 5,
+    "G_Mode3": 5,
+    "H_MLP64": 5,
+    "I_DenseRec_ParamMatched": 5
+  },
+  "arm_table": {
+    "A_RelayDN": {
+      "eval_all/intact": {
+        "mean": 0.9971,
+        "per_seed": [
+          1.0,
+          1.0,
+          1.0,
+          0.9853,
+          1.0
+        ]
+      },
+      "eval_all/emd_mean": {
+        "mean": 0.7412,
+        "per_seed": [
+          0.7941,
+          0.7647,
+          0.7206,
+          0.6618,
+          0.7647
+        ]
+      },
+      "eval_all/emd_swap": {
+        "mean": 0.3559,
+        "per_seed": [
+          0.3676,
+          0.3088,
+          0.3088,
+          0.4706,
+          0.3235
+        ]
+      },
+      "eval_all/emd_time_shuffle": {
+        "mean": 0.9853,
+        "per_seed": [
+          1.0,
+          0.9706,
+          0.9853,
+          0.9853,
+          0.9853
+        ]
+      },
+      "eval_all/loom_mean": {
+        "mean": 0.9971,
+        "per_seed": [
+          1.0,
+          0.9853,
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "eval_all/nonmotion_swap": {
+        "mean": 0.6559,
+        "per_seed": [
+          0.6324,
+          0.6912,
+          0.6618,
+          0.6029,
+          0.6912
+        ]
+      },
+      "unfiltered/intact": {
+        "mean": 0.475,
+        "per_seed": [
+          0.4792,
+          0.5,
+          0.4375,
+          0.4792,
+          0.4792
+        ]
+      },
+      "unfiltered/emd_mean": {
+        "mean": 0.4333,
+        "per_seed": [
+          0.4167,
+          0.4583,
+          0.4167,
+          0.3958,
+          0.4792
+        ]
+      },
+      "unfiltered/emd_swap": {
+        "mean": 0.3708,
+        "per_seed": [
+          0.3958,
+          0.375,
+          0.375,
+          0.3333,
+          0.375
+        ]
+      },
+      "unfiltered/emd_time_shuffle": {
+        "mean": 0.4833,
+        "per_seed": [
+          0.5,
+          0.5,
+          0.4583,
+          0.4792,
+          0.4792
+        ]
+      },
+      "unfiltered/loom_mean": {
+        "mean": 0.475,
+        "per_seed": [
+          0.4792,
+          0.5,
+          0.4375,
+          0.4792,
+          0.4792
+        ]
+      },
+      "unfiltered/nonmotion_swap": {
+        "mean": 0.4917,
+        "per_seed": [
+          0.4583,
+          0.5,
+          0.5208,
+          0.4583,
+          0.5208
+        ]
+      },
+      "dev_all/intact": 1.0,
+      "eval_balanced": [
+        1.0,
+        1.0,
+        1.0,
+        0.9773,
+        1.0
+      ],
+      "eval_both_pair_rate_per_seed": [
+        1.0,
+        1.0,
+        1.0,
+        0.9706,
+        1.0
+      ],
+      "emd_swap_flip_rate": 0.6412,
+      "nonmotion_swap_flip_rate": 0.3412,
+      "best_epoch": [
+        30,
+        30,
+        30,
+        30,
+        30
+      ],
+      "trainable_params": 135975
+    },
+    "B_RelayDN_FrozenGains": {
+      "eval_all/intact": {
+        "mean": 0.9971,
+        "per_seed": [
+          1.0,
+          1.0,
+          1.0,
+          0.9853,
+          1.0
+        ]
+      },
+      "eval_all/emd_mean": {
+        "mean": 0.7441,
+        "per_seed": [
+          0.7941,
+          0.7794,
+          0.7353,
+          0.6618,
+          0.75
+        ]
+      },
+      "eval_all/emd_swap": {
+        "mean": 0.3706,
+        "per_seed": [
+          0.4265,
+          0.3088,
+          0.3088,
+          0.4706,
+          0.3382
+        ]
+      },
+      "eval_all/emd_time_shuffle": {
+        "mean": 0.9853,
+        "per_seed": [
+          1.0,
+          0.9706,
+          0.9853,
+          0.9853,
+          0.9853
+        ]
+      },
+      "eval_all/loom_mean": {
+        "mean": 0.9971,
+        "per_seed": [
+          1.0,
+          0.9853,
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "eval_all/nonmotion_swap": {
+        "mean": 0.6529,
+        "per_seed": [
+          0.6176,
+          0.6912,
+          0.6618,
+          0.6029,
+          0.6912
+        ]
+      },
+      "unfiltered/intact": {
+        "mean": 0.4792,
+        "per_seed": [
+          0.5,
+          0.5,
+          0.4375,
+          0.4792,
+          0.4792
+        ]
+      },
+      "unfiltered/emd_mean": {
+        "mean": 0.4417,
+        "per_seed": [
+          0.4167,
+          0.4583,
+          0.4583,
+          0.3958,
+          0.4792
+        ]
+      },
+      "unfiltered/emd_swap": {
+        "mean": 0.375,
+        "per_seed": [
+          0.3958,
+          0.375,
+          0.375,
+          0.3542,
+          0.375
+        ]
+      },
+      "unfiltered/emd_time_shuffle": {
+        "mean": 0.4833,
+        "per_seed": [
+          0.5,
+          0.5,
+          0.4583,
+          0.4792,
+          0.4792
+        ]
+      },
+      "unfiltered/loom_mean": {
+        "mean": 0.475,
+        "per_seed": [
+          0.5,
+          0.4792,
+          0.4375,
+          0.4792,
+          0.4792
+        ]
+      },
+      "unfiltered/nonmotion_swap": {
+        "mean": 0.4833,
+        "per_seed": [
+          0.4583,
+          0.4792,
+          0.5208,
+          0.4583,
+          0.5
+        ]
+      },
+      "dev_all/intact": 1.0,
+      "eval_balanced": [
+        1.0,
+        1.0,
+        1.0,
+        0.9773,
+        1.0
+      ],
+      "eval_both_pair_rate_per_seed": [
+        1.0,
+        1.0,
+        1.0,
+        0.9706,
+        1.0
+      ],
+      "emd_swap_flip_rate": 0.6265,
+      "nonmotion_swap_flip_rate": 0.3441,
+      "best_epoch": [
+        30,
+        30,
+        30,
+        30,
+        30
+      ],
+      "trainable_params": 83574
+    },
+    "C_CtrlDN": {
+      "eval_all/intact": {
+        "mean": 0.9941,
+        "per_seed": [
+          0.9706,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "eval_all/emd_mean": {
+        "mean": 0.7588,
+        "per_seed": [
+          0.7647,
+          0.75,
+          0.7941,
+          0.7059,
+          0.7794
+        ]
+      },
+      "eval_all/emd_swap": {
+        "mean": 0.4676,
+        "per_seed": [
+          0.6029,
+          0.4853,
+          0.3529,
+          0.4853,
+          0.4118
+        ]
+      },
+      "eval_all/emd_time_shuffle": {
+        "mean": 0.9882,
+        "per_seed": [
+          0.9706,
+          0.9853,
+          1.0,
+          0.9853,
+          1.0
+        ]
+      },
+      "eval_all/loom_mean": {
+        "mean": 0.9971,
+        "per_seed": [
+          0.9853,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "eval_all/nonmotion_swap": {
+        "mean": 0.5794,
+        "per_seed": [
+          0.4412,
+          0.5294,
+          0.7353,
+          0.5588,
+          0.6324
+        ]
+      },
+      "unfiltered/intact": {
+        "mean": 0.4667,
+        "per_seed": [
+          0.4792,
+          0.4792,
+          0.4792,
+          0.4583,
+          0.4375
+        ]
+      },
+      "unfiltered/emd_mean": {
+        "mean": 0.4333,
+        "per_seed": [
+          0.4375,
+          0.5208,
+          0.375,
+          0.3958,
+          0.4375
+        ]
+      },
+      "unfiltered/emd_swap": {
+        "mean": 0.3958,
+        "per_seed": [
+          0.375,
+          0.4583,
+          0.3958,
+          0.3333,
+          0.4167
+        ]
+      },
+      "unfiltered/emd_time_shuffle": {
+        "mean": 0.4792,
+        "per_seed": [
+          0.5,
+          0.5,
+          0.4792,
+          0.4792,
+          0.4375
+        ]
+      },
+      "unfiltered/loom_mean": {
+        "mean": 0.475,
+        "per_seed": [
+          0.5,
+          0.4792,
+          0.4792,
+          0.4583,
+          0.4583
+        ]
+      },
+      "unfiltered/nonmotion_swap": {
+        "mean": 0.4375,
+        "per_seed": [
+          0.4167,
+          0.4375,
+          0.4792,
+          0.4167,
+          0.4375
+        ]
+      },
+      "dev_all/intact": 1.0,
+      "eval_balanced": [
+        0.9773,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "eval_both_pair_rate_per_seed": [
+        0.9412,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "emd_swap_flip_rate": 0.5265,
+      "nonmotion_swap_flip_rate": 0.4147,
+      "best_epoch": [
+        30,
+        30,
+        30,
+        30,
+        30
+      ],
+      "trainable_params": 135755
+    },
+    "D_RelayDN_Rewired": {
+      "eval_all/intact": {
+        "mean": 1.0,
+        "per_seed": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "eval_all/emd_mean": {
+        "mean": 0.6912,
+        "per_seed": [
+          0.7059,
+          0.7059,
+          0.6618,
+          0.6618,
+          0.7206
+        ]
+      },
+      "eval_all/emd_swap": {
+        "mean": 0.2824,
+        "per_seed": [
+          0.2794,
+          0.2794,
+          0.2941,
+          0.2794,
+          0.2794
+        ]
+      },
+      "eval_all/emd_time_shuffle": {
+        "mean": 1.0,
+        "per_seed": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "eval_all/loom_mean": {
+        "mean": 1.0,
+        "per_seed": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "eval_all/nonmotion_swap": {
+        "mean": 0.7559,
+        "per_seed": [
+          0.75,
+          0.7647,
+          0.7353,
+          0.7794,
+          0.75
+        ]
+      },
+      "unfiltered/intact": {
+        "mean": 0.4833,
+        "per_seed": [
+          0.4583,
+          0.5,
+          0.4792,
+          0.5,
+          0.4792
+        ]
+      },
+      "unfiltered/emd_mean": {
+        "mean": 0.3958,
+        "per_seed": [
+          0.375,
+          0.375,
+          0.3958,
+          0.4375,
+          0.3958
+        ]
+      },
+      "unfiltered/emd_swap": {
+        "mean": 0.3417,
+        "per_seed": [
+          0.3542,
+          0.3333,
+          0.3333,
+          0.3542,
+          0.3333
+        ]
+      },
+      "unfiltered/emd_time_shuffle": {
+        "mean": 0.45,
+        "per_seed": [
+          0.4375,
+          0.4583,
+          0.4583,
+          0.4375,
+          0.4583
+        ]
+      },
+      "unfiltered/loom_mean": {
+        "mean": 0.4792,
+        "per_seed": [
+          0.4792,
+          0.5,
+          0.4583,
+          0.4792,
+          0.4792
+        ]
+      },
+      "unfiltered/nonmotion_swap": {
+        "mean": 0.5125,
+        "per_seed": [
+          0.5,
+          0.5,
+          0.5625,
+          0.5,
+          0.5
+        ]
+      },
+      "dev_all/intact": 1.0,
+      "eval_balanced": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "eval_both_pair_rate_per_seed": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "emd_swap_flip_rate": 0.7176,
+      "nonmotion_swap_flip_rate": 0.2441,
+      "best_epoch": [
+        30,
+        30,
+        30,
+        30,
+        30
+      ],
+      "trainable_params": 135975
+    },
+    "E_RelayDN_NoEMD": {
+      "eval_all/intact": {
+        "mean": 0.8059,
+        "per_seed": [
+          0.7794,
+          0.7353,
+          0.8529,
+          0.8235,
+          0.8382
+        ]
+      },
+      "eval_all/emd_mean": {
+        "mean": 0.8059,
+        "per_seed": [
+          0.7794,
+          0.7353,
+          0.8529,
+          0.8235,
+          0.8382
+        ]
+      },
+      "eval_all/emd_swap": {
+        "mean": 0.8059,
+        "per_seed": [
+          0.7794,
+          0.7353,
+          0.8529,
+          0.8235,
+          0.8382
+        ]
+      },
+      "eval_all/emd_time_shuffle": {
+        "mean": 0.8059,
+        "per_seed": [
+          0.7794,
+          0.7353,
+          0.8529,
+          0.8235,
+          0.8382
+        ]
+      },
+      "eval_all/loom_mean": {
+        "mean": 0.8,
+        "per_seed": [
+          0.8088,
+          0.75,
+          0.8382,
+          0.7794,
+          0.8235
+        ]
+      },
+      "eval_all/nonmotion_swap": {
+        "mean": 0.2118,
+        "per_seed": [
+          0.2353,
+          0.25,
+          0.2206,
+          0.1765,
+          0.1765
+        ]
+      },
+      "unfiltered/intact": {
+        "mean": 0.4875,
+        "per_seed": [
+          0.4583,
+          0.5,
+          0.5208,
+          0.4792,
+          0.4792
+        ]
+      },
+      "unfiltered/emd_mean": {
+        "mean": 0.4875,
+        "per_seed": [
+          0.4583,
+          0.5,
+          0.5208,
+          0.4792,
+          0.4792
+        ]
+      },
+      "unfiltered/emd_swap": {
+        "mean": 0.4875,
+        "per_seed": [
+          0.4583,
+          0.5,
+          0.5208,
+          0.4792,
+          0.4792
+        ]
+      },
+      "unfiltered/emd_time_shuffle": {
+        "mean": 0.4875,
+        "per_seed": [
+          0.4583,
+          0.5,
+          0.5208,
+          0.4792,
+          0.4792
+        ]
+      },
+      "unfiltered/loom_mean": {
+        "mean": 0.5,
+        "per_seed": [
+          0.4792,
+          0.5208,
+          0.5417,
+          0.4375,
+          0.5208
+        ]
+      },
+      "unfiltered/nonmotion_swap": {
+        "mean": 0.3875,
+        "per_seed": [
+          0.375,
+          0.375,
+          0.3958,
+          0.3958,
+          0.3958
+        ]
+      },
+      "dev_all/intact": 0.9741,
+      "eval_balanced": [
+        0.8182,
+        0.75,
+        0.9091,
+        0.8864,
+        0.9091
+      ],
+      "eval_both_pair_rate_per_seed": [
+        0.5588,
+        0.4706,
+        0.7059,
+        0.6471,
+        0.6765
+      ],
+      "emd_swap_flip_rate": 0.0,
+      "nonmotion_swap_flip_rate": 0.6,
+      "best_epoch": [
+        11,
+        9,
+        21,
+        10,
+        14
+      ],
+      "trainable_params": 135975
+    },
+    "F_Variant": {
+      "eval_all/intact": {
+        "mean": 0.9941,
+        "per_seed": [
+          0.9853,
+          1.0,
+          1.0,
+          1.0,
+          0.9853
+        ]
+      },
+      "eval_all/emd_mean": {
+        "mean": 0.7529,
+        "per_seed": [
+          0.7794,
+          0.7647,
+          0.7353,
+          0.7206,
+          0.7647
+        ]
+      },
+      "eval_all/emd_swap": {
+        "mean": 0.4324,
+        "per_seed": [
+          0.5294,
+          0.3529,
+          0.3676,
+          0.4559,
+          0.4559
+        ]
+      },
+      "eval_all/emd_time_shuffle": {
+        "mean": 1.0,
+        "per_seed": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "eval_all/loom_mean": {
+        "mean": 0.9971,
+        "per_seed": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.9853
+        ]
+      },
+      "eval_all/nonmotion_swap": {
+        "mean": 0.6059,
+        "per_seed": [
+          0.5,
+          0.6912,
+          0.6471,
+          0.6029,
+          0.5882
+        ]
+      },
+      "unfiltered/intact": {
+        "mean": 0.4792,
+        "per_seed": [
+          0.5,
+          0.5,
+          0.4792,
+          0.4583,
+          0.4583
+        ]
+      },
+      "unfiltered/emd_mean": {
+        "mean": 0.4333,
+        "per_seed": [
+          0.4583,
+          0.4167,
+          0.3958,
+          0.3958,
+          0.5
+        ]
+      },
+      "unfiltered/emd_swap": {
+        "mean": 0.4042,
+        "per_seed": [
+          0.3958,
+          0.4375,
+          0.3958,
+          0.375,
+          0.4167
+        ]
+      },
+      "unfiltered/emd_time_shuffle": {
+        "mean": 0.4875,
+        "per_seed": [
+          0.5,
+          0.5208,
+          0.4792,
+          0.4583,
+          0.4792
+        ]
+      },
+      "unfiltered/loom_mean": {
+        "mean": 0.475,
+        "per_seed": [
+          0.5,
+          0.5,
+          0.4792,
+          0.4375,
+          0.4583
+        ]
+      },
+      "unfiltered/nonmotion_swap": {
+        "mean": 0.45,
+        "per_seed": [
+          0.4375,
+          0.4583,
+          0.4792,
+          0.4583,
+          0.4167
+        ]
+      },
+      "dev_all/intact": 1.0,
+      "eval_balanced": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.9773
+      ],
+      "eval_both_pair_rate_per_seed": [
+        0.9706,
+        1.0,
+        1.0,
+        1.0,
+        0.9706
+      ],
+      "emd_swap_flip_rate": 0.5618,
+      "nonmotion_swap_flip_rate": 0.3882,
+      "best_epoch": [
+        30,
+        30,
+        30,
+        30,
+        30
+      ],
+      "trainable_params": 133108
+    },
+    "G_Mode3": {
+      "eval_all/intact": {
+        "mean": 0.7794,
+        "per_seed": [
+          0.7941,
+          0.7059,
+          0.8235,
+          0.7647,
+          0.8088
+        ]
+      },
+      "eval_all/emd_mean": {
+        "mean": 0.8,
+        "per_seed": [
+          0.7941,
+          0.8088,
+          0.8235,
+          0.7794,
+          0.7941
+        ]
+      },
+      "eval_all/emd_swap": {
+        "mean": 0.7588,
+        "per_seed": [
+          0.7941,
+          0.7353,
+          0.8235,
+          0.7206,
+          0.7206
+        ]
+      },
+      "eval_all/emd_time_shuffle": {
+        "mean": 0.7912,
+        "per_seed": [
+          0.8088,
+          0.7353,
+          0.8235,
+          0.7647,
+          0.8235
+        ]
+      },
+      "eval_all/loom_mean": {
+        "mean": 0.7618,
+        "per_seed": [
+          0.7941,
+          0.6618,
+          0.8235,
+          0.75,
+          0.7794
+        ]
+      },
+      "eval_all/nonmotion_swap": {
+        "mean": 0.2882,
+        "per_seed": [
+          0.2647,
+          0.2647,
+          0.25,
+          0.3529,
+          0.3088
+        ]
+      },
+      "unfiltered/intact": {
+        "mean": 0.5,
+        "per_seed": [
+          0.5,
+          0.4583,
+          0.5625,
+          0.4583,
+          0.5208
+        ]
+      },
+      "unfiltered/emd_mean": {
+        "mean": 0.4792,
+        "per_seed": [
+          0.5,
+          0.4167,
+          0.5208,
+          0.4583,
+          0.5
+        ]
+      },
+      "unfiltered/emd_swap": {
+        "mean": 0.4833,
+        "per_seed": [
+          0.5,
+          0.4583,
+          0.5417,
+          0.4167,
+          0.5
+        ]
+      },
+      "unfiltered/emd_time_shuffle": {
+        "mean": 0.4917,
+        "per_seed": [
+          0.5,
+          0.4583,
+          0.5208,
+          0.4583,
+          0.5208
+        ]
+      },
+      "unfiltered/loom_mean": {
+        "mean": 0.5042,
+        "per_seed": [
+          0.5208,
+          0.4583,
+          0.5625,
+          0.4375,
+          0.5417
+        ]
+      },
+      "unfiltered/nonmotion_swap": {
+        "mean": 0.4083,
+        "per_seed": [
+          0.4375,
+          0.3333,
+          0.4375,
+          0.4167,
+          0.4167
+        ]
+      },
+      "dev_all/intact": 0.9879,
+      "eval_balanced": [
+        0.8409,
+        0.7045,
+        0.8864,
+        0.7727,
+        0.8182
+      ],
+      "eval_both_pair_rate_per_seed": [
+        0.5882,
+        0.4118,
+        0.6471,
+        0.5294,
+        0.6176
+      ],
+      "emd_swap_flip_rate": 0.1206,
+      "nonmotion_swap_flip_rate": 0.4912,
+      "best_epoch": [
+        18,
+        30,
+        17,
+        9,
+        23
+      ],
+      "trainable_params": 118631
+    },
+    "H_MLP64": {
+      "eval_all/intact": {
+        "mean": 0.9971,
+        "per_seed": [
+          1.0,
+          1.0,
+          0.9853,
+          1.0,
+          1.0
+        ]
+      },
+      "eval_all/emd_mean": {
+        "mean": 0.6294,
+        "per_seed": [
+          0.6029,
+          0.6765,
+          0.5882,
+          0.7059,
+          0.5735
+        ]
+      },
+      "eval_all/emd_swap": {
+        "mean": 0.1618,
+        "per_seed": [
+          0.1471,
+          0.1765,
+          0.2059,
+          0.2353,
+          0.0441
+        ]
+      },
+      "eval_all/emd_time_shuffle": {
+        "mean": 0.9676,
+        "per_seed": [
+          0.9559,
+          0.9853,
+          0.9559,
+          1.0,
+          0.9412
+        ]
+      },
+      "eval_all/loom_mean": {
+        "mean": 0.9971,
+        "per_seed": [
+          1.0,
+          1.0,
+          0.9853,
+          1.0,
+          1.0
+        ]
+      },
+      "eval_all/nonmotion_swap": {
+        "mean": 0.8912,
+        "per_seed": [
+          0.8971,
+          0.8382,
+          0.8824,
+          0.8382,
+          1.0
+        ]
+      },
+      "unfiltered/intact": {
+        "mean": 0.5333,
+        "per_seed": [
+          0.5417,
+          0.5417,
+          0.5,
+          0.5417,
+          0.5417
+        ]
+      },
+      "unfiltered/emd_mean": {
+        "mean": 0.3875,
+        "per_seed": [
+          0.4167,
+          0.4167,
+          0.3333,
+          0.3958,
+          0.375
+        ]
+      },
+      "unfiltered/emd_swap": {
+        "mean": 0.3167,
+        "per_seed": [
+          0.3125,
+          0.3333,
+          0.3125,
+          0.3333,
+          0.2917
+        ]
+      },
+      "unfiltered/emd_time_shuffle": {
+        "mean": 0.4875,
+        "per_seed": [
+          0.5,
+          0.4583,
+          0.4583,
+          0.5,
+          0.5208
+        ]
+      },
+      "unfiltered/loom_mean": {
+        "mean": 0.5333,
+        "per_seed": [
+          0.5417,
+          0.5417,
+          0.5,
+          0.5417,
+          0.5417
+        ]
+      },
+      "unfiltered/nonmotion_swap": {
+        "mean": 0.5125,
+        "per_seed": [
+          0.5,
+          0.5,
+          0.5208,
+          0.5208,
+          0.5208
+        ]
+      },
+      "dev_all/intact": 1.0,
+      "eval_balanced": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "eval_both_pair_rate_per_seed": [
+        1.0,
+        1.0,
+        0.9706,
+        1.0,
+        1.0
+      ],
+      "emd_swap_flip_rate": 0.8412,
+      "nonmotion_swap_flip_rate": 0.1059,
+      "best_epoch": [
+        23,
+        30,
+        30,
+        30,
+        13
+      ],
+      "trainable_params": 24964
+    },
+    "I_DenseRec_ParamMatched": {
+      "eval_all/intact": {
+        "mean": 1.0,
+        "per_seed": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "eval_all/emd_mean": {
+        "mean": 0.6294,
+        "per_seed": [
+          0.6029,
+          0.6471,
+          0.5735,
+          0.6618,
+          0.6618
+        ]
+      },
+      "eval_all/emd_swap": {
+        "mean": 0.1853,
+        "per_seed": [
+          0.2206,
+          0.1912,
+          0.1324,
+          0.1618,
+          0.2206
+        ]
+      },
+      "eval_all/emd_time_shuffle": {
+        "mean": 0.9882,
+        "per_seed": [
+          0.9853,
+          0.9853,
+          1.0,
+          0.9853,
+          0.9853
+        ]
+      },
+      "eval_all/loom_mean": {
+        "mean": 1.0,
+        "per_seed": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "eval_all/nonmotion_swap": {
+        "mean": 0.8706,
+        "per_seed": [
+          0.8529,
+          0.8676,
+          0.9118,
+          0.8676,
+          0.8529
+        ]
+      },
+      "unfiltered/intact": {
+        "mean": 0.525,
+        "per_seed": [
+          0.5208,
+          0.5417,
+          0.5417,
+          0.5,
+          0.5208
+        ]
+      },
+      "unfiltered/emd_mean": {
+        "mean": 0.4125,
+        "per_seed": [
+          0.4375,
+          0.3958,
+          0.4167,
+          0.4167,
+          0.3958
+        ]
+      },
+      "unfiltered/emd_swap": {
+        "mean": 0.3292,
+        "per_seed": [
+          0.3333,
+          0.2917,
+          0.3125,
+          0.3542,
+          0.3542
+        ]
+      },
+      "unfiltered/emd_time_shuffle": {
+        "mean": 0.5333,
+        "per_seed": [
+          0.5417,
+          0.5417,
+          0.5417,
+          0.5,
+          0.5417
+        ]
+      },
+      "unfiltered/loom_mean": {
+        "mean": 0.5208,
+        "per_seed": [
+          0.5208,
+          0.5208,
+          0.5417,
+          0.5,
+          0.5208
+        ]
+      },
+      "unfiltered/nonmotion_swap": {
+        "mean": 0.5042,
+        "per_seed": [
+          0.5,
+          0.5,
+          0.5208,
+          0.4792,
+          0.5208
+        ]
+      },
+      "dev_all/intact": 1.0,
+      "eval_balanced": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "eval_both_pair_rate_per_seed": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "emd_swap_flip_rate": 0.8147,
+      "nonmotion_swap_flip_rate": 0.1294,
+      "best_epoch": [
+        30,
+        30,
+        30,
+        30,
+        30
+      ],
+      "trainable_params": 135869
+    }
+  },
+  "P1_primary": {
+    "estimate": 0.2559,
+    "ci95": [
+      0.1794,
+      0.3294
+    ],
+    "p_signflip_one_sided": 0.0001,
+    "n_pairs": 34,
+    "per_seed": [
+      0.2059,
+      0.2353,
+      0.2794,
+      0.3235,
+      0.2353
+    ],
+    "pass": true
+  },
+  "P1_unfiltered_reported": {
+    "estimate": 0.0417,
+    "ci95": [
+      -0.025,
+      0.1167
+    ],
+    "p_signflip_one_sided": 0.17078,
+    "n_pairs": 24,
+    "per_seed": [
+      0.0625,
+      0.0417,
+      0.0208,
+      0.0833,
+      0.0
+    ]
+  },
+  "Delta_emd_mean_by_arm": {
+    "A_RelayDN": {
+      "estimate": 0.2559,
+      "ci95": [
+        0.1794,
+        0.3294
+      ],
+      "p_signflip_one_sided": 0.0001,
+      "n_pairs": 34
+    },
+    "B_RelayDN_FrozenGains": {
+      "estimate": 0.2529,
+      "ci95": [
+        0.1794,
+        0.3265
+      ],
+      "p_signflip_one_sided": 0.0001,
+      "n_pairs": 34
+    },
+    "C_CtrlDN": {
+      "estimate": 0.2353,
+      "ci95": [
+        0.1676,
+        0.3029
+      ],
+      "p_signflip_one_sided": 0.0001,
+      "n_pairs": 34
+    },
+    "D_RelayDN_Rewired": {
+      "estimate": 0.3088,
+      "ci95": [
+        0.2265,
+        0.3853
+      ],
+      "p_signflip_one_sided": 0.0001,
+      "n_pairs": 34
+    },
+    "E_RelayDN_NoEMD": {
+      "estimate": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "p_signflip_one_sided": 1.0,
+      "n_pairs": 34
+    },
+    "F_Variant": {
+      "estimate": 0.2412,
+      "ci95": [
+        0.1676,
+        0.3118
+      ],
+      "p_signflip_one_sided": 0.0001,
+      "n_pairs": 34
+    },
+    "G_Mode3": {
+      "estimate": -0.0206,
+      "ci95": [
+        -0.0735,
+        0.0324
+      ],
+      "p_signflip_one_sided": 0.74623,
+      "n_pairs": 34
+    },
+    "H_MLP64": {
+      "estimate": 0.3676,
+      "ci95": [
+        0.3088,
+        0.4235
+      ],
+      "p_signflip_one_sided": 0.0001,
+      "n_pairs": 34
+    },
+    "I_DenseRec_ParamMatched": {
+      "estimate": 0.3706,
+      "ci95": [
+        0.2912,
+        0.45
+      ],
+      "p_signflip_one_sided": 0.0001,
+      "n_pairs": 34
+    }
+  },
+  "secondary": {
+    "S1_Delta_A_minus_C": {
+      "estimate": 0.0206,
+      "ci95": [
+        -0.0147,
+        0.0529
+      ],
+      "p_signflip_one_sided": 0.15758,
+      "n_pairs": 34
+    },
+    "S1_Delta_A_minus_D": {
+      "estimate": -0.0529,
+      "ci95": [
+        -0.1,
+        -0.0118
+      ],
+      "p_signflip_one_sided": 0.9937,
+      "n_pairs": 34
+    },
+    "S1_intact_A_minus_C": {
+      "estimate": 0.0029,
+      "ci95": [
+        -0.0059,
+        0.0147
+      ],
+      "p_signflip_one_sided": 0.49915,
+      "n_pairs": 34
+    },
+    "S1_intact_A_minus_D": {
+      "estimate": -0.0029,
+      "ci95": [
+        -0.0088,
+        0.0
+      ],
+      "p_signflip_one_sided": 1.0,
+      "n_pairs": 34
+    },
+    "S2_Delta_A_minus_G": {
+      "estimate": 0.2765,
+      "ci95": [
+        0.1676,
+        0.3824
+      ],
+      "p_signflip_one_sided": 0.0003,
+      "n_pairs": 34
+    },
+    "S2_Delta_A_minus_F": {
+      "estimate": 0.0147,
+      "ci95": [
+        -0.0176,
+        0.05
+      ],
+      "p_signflip_one_sided": 0.23348,
+      "n_pairs": 34
+    },
+    "S3_Delta_A_minus_B": {
+      "estimate": 0.0029,
+      "ci95": [
+        -0.0118,
+        0.0206
+      ],
+      "p_signflip_one_sided": 0.43696,
+      "n_pairs": 34
+    },
+    "S3_intact_A_minus_B": {
+      "estimate": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "p_signflip_one_sided": 1.0,
+      "n_pairs": 34
+    },
+    "S4_intact_A_minus_E": {
+      "estimate": 0.1912,
+      "ci95": [
+        0.1206,
+        0.2647
+      ],
+      "p_signflip_one_sided": 0.0001,
+      "n_pairs": 34
+    },
+    "S5_swap": {
+      "A_RelayDN": {
+        "emd_swap_flip_rate": 0.6412,
+        "nonmotion_swap_flip_rate": 0.3412,
+        "goal_under_emd_swap": 0.3559
+      },
+      "B_RelayDN_FrozenGains": {
+        "emd_swap_flip_rate": 0.6265,
+        "nonmotion_swap_flip_rate": 0.3441,
+        "goal_under_emd_swap": 0.3706
+      },
+      "C_CtrlDN": {
+        "emd_swap_flip_rate": 0.5265,
+        "nonmotion_swap_flip_rate": 0.4147,
+        "goal_under_emd_swap": 0.4676
+      },
+      "D_RelayDN_Rewired": {
+        "emd_swap_flip_rate": 0.7176,
+        "nonmotion_swap_flip_rate": 0.2441,
+        "goal_under_emd_swap": 0.2824
+      },
+      "E_RelayDN_NoEMD": {
+        "emd_swap_flip_rate": 0.0,
+        "nonmotion_swap_flip_rate": 0.6,
+        "goal_under_emd_swap": 0.8059
+      },
+      "F_Variant": {
+        "emd_swap_flip_rate": 0.5618,
+        "nonmotion_swap_flip_rate": 0.3882,
+        "goal_under_emd_swap": 0.4324
+      },
+      "G_Mode3": {
+        "emd_swap_flip_rate": 0.1206,
+        "nonmotion_swap_flip_rate": 0.4912,
+        "goal_under_emd_swap": 0.7588
+      },
+      "H_MLP64": {
+        "emd_swap_flip_rate": 0.8412,
+        "nonmotion_swap_flip_rate": 0.1059,
+        "goal_under_emd_swap": 0.1618
+      },
+      "I_DenseRec_ParamMatched": {
+        "emd_swap_flip_rate": 0.8147,
+        "nonmotion_swap_flip_rate": 0.1294,
+        "goal_under_emd_swap": 0.1853
+      }
+    },
+    "S5_A_intact_minus_emd_swap": {
+      "estimate": 0.6412,
+      "ci95": [
+        0.5,
+        0.7706
+      ],
+      "p_signflip_one_sided": 0.0001,
+      "n_pairs": 34
+    },
+    "S6_A_intact_minus_time_shuffle": {
+      "estimate": 0.0118,
+      "ci95": [
+        -0.0029,
+        0.0294
+      ],
+      "p_signflip_one_sided": 0.15638,
+      "n_pairs": 34
+    },
+    "S6_time_shuffle_by_arm": {
+      "A_RelayDN": 0.0118,
+      "B_RelayDN_FrozenGains": 0.0118,
+      "C_CtrlDN": 0.0059,
+      "D_RelayDN_Rewired": 0.0,
+      "E_RelayDN_NoEMD": 0.0,
+      "F_Variant": -0.0059,
+      "G_Mode3": -0.0118,
+      "H_MLP64": 0.0294,
+      "I_DenseRec_ParamMatched": 0.0118
+    },
+    "S7_intact_A_minus_H_MLP64": {
+      "estimate": 0.0,
+      "ci95": [
+        -0.0088,
+        0.0088
+      ],
+      "p_signflip_one_sided": 0.75312,
+      "n_pairs": 34
+    },
+    "S7_intact_A_minus_I_DenseRec_ParamMatched": {
+      "estimate": -0.0029,
+      "ci95": [
+        -0.0088,
+        0.0
+      ],
+      "p_signflip_one_sided": 1.0,
+      "n_pairs": 34
+    },
+    "S7_intact_A_minus_G_Mode3": {
+      "estimate": 0.2176,
+      "ci95": [
+        0.1471,
+        0.2882
+      ],
+      "p_signflip_one_sided": 0.0001,
+      "n_pairs": 34
+    },
+    "S7_intact_A_minus_F_Variant": {
+      "estimate": 0.0029,
+      "ci95": [
+        -0.0059,
+        0.0147
+      ],
+      "p_signflip_one_sided": 0.49855,
+      "n_pairs": 34
+    },
+    "S8_unnecessary_wait": {
+      "n_histories_go_succeeds": 25,
+      "A_RelayDN": 0.616,
+      "B_RelayDN_FrozenGains": 0.608,
+      "C_CtrlDN": 0.576,
+      "D_RelayDN_Rewired": 0.616,
+      "E_RelayDN_NoEMD": 0.448,
+      "F_Variant": 0.568,
+      "G_Mode3": 0.384,
+      "H_MLP64": 0.528,
+      "I_DenseRec_ParamMatched": 0.56
+    },
+    "S9_calibration": {
+      "A_RelayDN": {
+        "brier": 0.0843,
+        "brier_skill": 0.6511,
+        "ece10": 0.1125,
+        "brier_skill_per_seed": [
+          0.6283,
+          0.7461,
+          0.6348,
+          0.6193,
+          0.627
+        ]
+      },
+      "B_RelayDN_FrozenGains": {
+        "brier": 0.0858,
+        "brier_skill": 0.645,
+        "ece10": 0.1184,
+        "brier_skill_per_seed": [
+          0.6138,
+          0.7436,
+          0.6346,
+          0.6135,
+          0.6195
+        ]
+      },
+      "C_CtrlDN": {
+        "brier": 0.0924,
+        "brier_skill": 0.6174,
+        "ece10": 0.1347,
+        "brier_skill_per_seed": [
+          0.5353,
+          0.6443,
+          0.6683,
+          0.6241,
+          0.6152
+        ]
+      },
+      "D_RelayDN_Rewired": {
+        "brier": 0.0621,
+        "brier_skill": 0.743,
+        "ece10": 0.0832,
+        "brier_skill_per_seed": [
+          0.741,
+          0.7075,
+          0.7534,
+          0.7488,
+          0.7644
+        ]
+      },
+      "E_RelayDN_NoEMD": {
+        "brier": 0.1363,
+        "brier_skill": 0.4359,
+        "ece10": 0.1231,
+        "brier_skill_per_seed": [
+          0.4655,
+          0.4077,
+          0.3578,
+          0.5035,
+          0.445
+        ]
+      },
+      "F_Variant": {
+        "brier": 0.0903,
+        "brier_skill": 0.6261,
+        "ece10": 0.1161,
+        "brier_skill_per_seed": [
+          0.5839,
+          0.7288,
+          0.6584,
+          0.6249,
+          0.5345
+        ]
+      },
+      "G_Mode3": {
+        "brier": 0.1547,
+        "brier_skill": 0.3598,
+        "ece10": 0.1178,
+        "brier_skill_per_seed": [
+          0.4366,
+          0.3475,
+          0.4053,
+          0.3859,
+          0.2236
+        ]
+      },
+      "H_MLP64": {
+        "brier": 0.0604,
+        "brier_skill": 0.7499,
+        "ece10": 0.0693,
+        "brier_skill_per_seed": [
+          0.7633,
+          0.81,
+          0.7062,
+          0.7598,
+          0.71
+        ]
+      },
+      "I_DenseRec_ParamMatched": {
+        "brier": 0.0516,
+        "brier_skill": 0.7864,
+        "ece10": 0.0794,
+        "brier_skill_per_seed": [
+          0.7703,
+          0.7682,
+          0.7841,
+          0.8004,
+          0.8089
+        ]
+      }
+    },
+    "S10_information_age": {
+      "A_RelayDN": {
+        "emd_grad_by_capture": [
+          0.15648,
+          0.23394,
+          0.23166,
+          0.19476,
+          0.14528,
+          0.098344,
+          0.058908,
+          0.031172,
+          0.0
+        ],
+        "emd_grad_by_history_slot": [
+          0.26644,
+          0.22482,
+          0.31354,
+          0.45748,
+          0.58232,
+          0.70448
+        ],
+        "capture_age_ms_per_seed": [
+          533.2,
+          570.1,
+          563.3,
+          502.9,
+          570.8
+        ],
+        "G_emd_channel_per_seed": [
+          0.12965574684825026,
+          0.11831065957740255,
+          0.11700210453744961,
+          0.1506036370931753,
+          0.12363470717734931
+        ],
+        "G_readout_emd_per_seed": [
+          0.008739816906850448,
+          0.010129399123673546,
+          0.010133003104502908,
+          0.007752698359586811,
+          0.011164230754184067
+        ]
+      },
+      "B_RelayDN_FrozenGains": {
+        "emd_grad_by_capture": [
+          0.152,
+          0.22822,
+          0.22898,
+          0.1948,
+          0.14682,
+          0.10086,
+          0.062048,
+          0.033488,
+          0.0
+        ],
+        "emd_grad_by_history_slot": [
+          0.27516,
+          0.22584,
+          0.31322,
+          0.4573,
+          0.57746,
+          0.69648
+        ],
+        "capture_age_ms_per_seed": [
+          525.0,
+          568.3,
+          558.8,
+          500.1,
+          565.3
+        ],
+        "G_emd_channel_per_seed": [
+          0.12515944016336958,
+          0.11428169592705559,
+          0.11848011708408888,
+          0.15150740608340016,
+          0.12788994058314285
+        ],
+        "G_readout_emd_per_seed": [
+          0.008346878124425082,
+          0.00918839093918283,
+          0.009605827644959172,
+          0.007380041776849346,
+          0.010712149724215747
+        ]
+      },
+      "C_CtrlDN": {
+        "emd_grad_by_capture": [
+          0.1466,
+          0.21522,
+          0.20726,
+          0.16978,
+          0.13166,
+          0.099264,
+          0.068776,
+          0.041942,
+          0.0
+        ],
+        "emd_grad_by_history_slot": [
+          0.32896,
+          0.25452,
+          0.26808,
+          0.39042,
+          0.51968,
+          0.6453
+        ],
+        "capture_age_ms_per_seed": [
+          556.7,
+          533.5,
+          556.0,
+          495.2,
+          547.3
+        ],
+        "G_emd_channel_per_seed": [
+          0.1135815443157755,
+          0.11915064994684224,
+          0.1096278800658941,
+          0.154437013330758,
+          0.10346496430387818
+        ],
+        "G_readout_emd_per_seed": [
+          0.00939077670625047,
+          0.010192524731653918,
+          0.009947046626064654,
+          0.009824931344289509,
+          0.008144712597149125
+        ]
+      },
+      "D_RelayDN_Rewired": {
+        "emd_grad_by_capture": [
+          0.022824,
+          0.043596,
+          0.060612,
+          0.077936,
+          0.095646,
+          0.110348,
+          0.113974,
+          0.092294,
+          0.0
+        ],
+        "emd_grad_by_history_slot": [
+          0.1917,
+          0.23854,
+          0.22148,
+          0.2534,
+          0.29052,
+          0.27658
+        ],
+        "capture_age_ms_per_seed": [
+          375.5,
+          373.9,
+          363.9,
+          361.4,
+          367.6
+        ],
+        "G_emd_channel_per_seed": [
+          0.08298328380761583,
+          0.05961682606024532,
+          0.07797159274511549,
+          0.06539297416652087,
+          0.05695048245515545
+        ],
+        "G_readout_emd_per_seed": [
+          0.01253845811286384,
+          0.01256988856262284,
+          0.01283841705169824,
+          0.012782063828239001,
+          0.012429546942153454
+        ]
+      },
+      "E_RelayDN_NoEMD": {
+        "emd_grad_by_capture": [
+          0.0056794,
+          0.0068166,
+          0.0066696,
+          0.0060922,
+          0.0052434,
+          0.00400046,
+          0.00259596,
+          0.00132252,
+          0.0
+        ],
+        "emd_grad_by_history_slot": [
+          0.0158658,
+          0.00991,
+          0.0200044,
+          0.0154206,
+          0.0133318,
+          0.012987
+        ],
+        "capture_age_ms_per_seed": [
+          516.1,
+          542.8,
+          534.3,
+          504.8,
+          544.3
+        ],
+        "G_emd_channel_per_seed": [
+          0.0039048385710039927,
+          0.009116859102059994,
+          0.0010926035417961977,
+          0.00502234224220851,
+          0.0022073335205700503
+        ],
+        "G_readout_emd_per_seed": [
+          0.0003104790520663235,
+          0.0004835822179250669,
+          8.713801152064566e-05,
+          0.00034227911697834565,
+          0.00018709284224532286
+        ]
+      },
+      "F_Variant": {
+        "emd_grad_by_capture": [
+          0.16732,
+          0.24684,
+          0.2262,
+          0.17754,
+          0.13148,
+          0.095802,
+          0.064042,
+          0.03707,
+          0.0
+        ],
+        "emd_grad_by_history_slot": [
+          0.30344,
+          0.24258,
+          0.28188,
+          0.42914,
+          0.56652,
+          0.70974
+        ],
+        "capture_age_ms_per_seed": [
+          555.4,
+          548.0,
+          562.5,
+          520.8,
+          559.3
+        ],
+        "G_emd_channel_per_seed": [
+          0.1431465391923038,
+          0.11337588195322897,
+          0.1348746129442348,
+          0.13861091611574458,
+          0.10681546573290664
+        ],
+        "G_readout_emd_per_seed": [
+          0.009815282107028811,
+          0.008575696079874996,
+          0.00900652922762774,
+          0.009250180569185066,
+          0.008529735969308448
+        ]
+      },
+      "G_Mode3": {
+        "emd_grad_by_capture": [
+          0.12358,
+          0.11912,
+          0.114254,
+          0.107156,
+          0.097846,
+          0.086658,
+          0.068888,
+          0.042858,
+          0.0
+        ],
+        "emd_grad_by_history_slot": [
+          0.32998,
+          0.20354,
+          0.18549,
+          0.24034,
+          0.33368,
+          0.333038
+        ],
+        "capture_age_ms_per_seed": [
+          506.7,
+          521.8,
+          495.4,
+          495.7,
+          523.6
+        ],
+        "G_emd_channel_per_seed": [
+          0.05709970237799045,
+          0.1088845207824089,
+          0.07874186679623413,
+          0.08865108749992893,
+          0.0890810768117331
+        ],
+        "G_readout_emd_per_seed": [
+          0.010829717476222871,
+          0.01154557972120502,
+          0.010070199669592945,
+          0.009018383575525382,
+          0.010241427937811383
+        ]
+      }
+    },
+    "S11_looming": {
+      "A_RelayDN": {
+        "behaviour_intact_minus_loom_mean": 0.0,
+        "risk_drop_threat": -0.0142,
+        "risk_drop_nonthreat": -0.0071,
+        "risk_drop_threat_per_seed": [
+          -0.0374,
+          -0.0068,
+          0.0032,
+          -0.0287,
+          -0.0012
+        ],
+        "risk_drop_nonthreat_per_seed": [
+          -0.0139,
+          -0.0194,
+          0.0007,
+          -0.0023,
+          -0.0003
+        ],
+        "G_looming_channel_per_seed": [
+          0.06655375776682244,
+          0.031172731375922785,
+          0.007089831828793792,
+          0.026230004789459044,
+          0.004363462984409629
+        ],
+        "G_readout_looming_per_seed": [
+          0.04287982748580841,
+          0.04617454589328132,
+          0.019521231363262056,
+          0.018578123193887894,
+          0.016424541581332677
+        ]
+      },
+      "B_RelayDN_FrozenGains": {
+        "behaviour_intact_minus_loom_mean": 0.0,
+        "risk_drop_threat": -0.0143,
+        "risk_drop_nonthreat": -0.0075,
+        "risk_drop_threat_per_seed": [
+          -0.039,
+          -0.0077,
+          0.0039,
+          -0.0279,
+          -0.0008
+        ],
+        "risk_drop_nonthreat_per_seed": [
+          -0.0156,
+          -0.0204,
+          0.0008,
+          -0.0021,
+          -0.0003
+        ],
+        "G_looming_channel_per_seed": [
+          0.07148364243757244,
+          0.031073444919641605,
+          0.007563532637193313,
+          0.02710602190348386,
+          0.004613620866785488
+        ],
+        "G_readout_looming_per_seed": [
+          0.04096716748816196,
+          0.042736342197496995,
+          0.018282238531954643,
+          0.016598498275619017,
+          0.015667092682917872
+        ]
+      },
+      "C_CtrlDN": {
+        "behaviour_intact_minus_loom_mean": -0.0029,
+        "risk_drop_threat": -0.019,
+        "risk_drop_nonthreat": -0.0042,
+        "risk_drop_threat_per_seed": [
+          -0.0211,
+          -0.0414,
+          -0.0079,
+          -0.0074,
+          -0.017
+        ],
+        "risk_drop_nonthreat_per_seed": [
+          -0.0061,
+          -0.008,
+          -0.0016,
+          -0.0034,
+          -0.002
+        ],
+        "G_looming_channel_per_seed": [
+          0.049101085519662836,
+          0.04856748356912865,
+          0.019205690373423977,
+          0.02412360039097801,
+          0.016246378382192908
+        ],
+        "G_readout_looming_per_seed": [
+          0.0290644032763491,
+          0.03464816487448269,
+          0.03244988428337479,
+          0.017690938809675268,
+          0.019624504831552248
+        ]
+      },
+      "D_RelayDN_Rewired": {
+        "behaviour_intact_minus_loom_mean": 0.0,
+        "risk_drop_threat": -0.0027,
+        "risk_drop_nonthreat": -0.0036,
+        "risk_drop_threat_per_seed": [
+          -0.0011,
+          -0.0095,
+          -0.0006,
+          0.0008,
+          -0.0028
+        ],
+        "risk_drop_nonthreat_per_seed": [
+          -0.0024,
+          -0.0002,
+          -0.0056,
+          -0.0013,
+          -0.0085
+        ],
+        "G_looming_channel_per_seed": [
+          0.040744397403673305,
+          0.027702641495476583,
+          0.03265306287462979,
+          0.03150601032930442,
+          0.024905758292226226
+        ],
+        "G_readout_looming_per_seed": [
+          0.03138184538264974,
+          0.03397242066132219,
+          0.03337007724261732,
+          0.033195777779604266,
+          0.033731224925161285
+        ]
+      },
+      "E_RelayDN_NoEMD": {
+        "behaviour_intact_minus_loom_mean": 0.0059,
+        "risk_drop_threat": 0.0278,
+        "risk_drop_nonthreat": -0.0337,
+        "risk_drop_threat_per_seed": [
+          -0.0035,
+          0.0176,
+          0.0487,
+          0.0432,
+          0.0327
+        ],
+        "risk_drop_nonthreat_per_seed": [
+          -0.0492,
+          -0.0749,
+          -0.015,
+          -0.0259,
+          -0.0035
+        ],
+        "G_looming_channel_per_seed": [
+          0.14696669548436742,
+          0.3762162286296805,
+          0.1406428491249882,
+          0.16675656986996504,
+          0.14024751250140002
+        ],
+        "G_readout_looming_per_seed": [
+          0.06521272459996269,
+          0.06929119312145328,
+          0.05522119780051663,
+          0.032993415409937034,
+          0.04323587713579292
+        ]
+      },
+      "F_Variant": {
+        "behaviour_intact_minus_loom_mean": -0.0029,
+        "risk_drop_threat": -0.0147,
+        "risk_drop_nonthreat": -0.0042,
+        "risk_drop_threat_per_seed": [
+          -0.0233,
+          -0.0253,
+          -0.0114,
+          -0.0216,
+          0.0082
+        ],
+        "risk_drop_nonthreat_per_seed": [
+          -0.0032,
+          -0.013,
+          -0.0014,
+          -0.0039,
+          0.0005
+        ],
+        "G_looming_channel_per_seed": [
+          0.03357936878813169,
+          0.03904607309560906,
+          0.014393990160735544,
+          0.020923976316636728,
+          0.011916108749546777
+        ],
+        "G_readout_looming_per_seed": [
+          0.022776547626049918,
+          0.034469468153416595,
+          0.030239406190639518,
+          0.013885649500071559,
+          0.01353382236941319
+        ]
+      },
+      "G_Mode3": {
+        "behaviour_intact_minus_loom_mean": 0.0176,
+        "risk_drop_threat": 0.0313,
+        "risk_drop_nonthreat": 0.0043,
+        "risk_drop_threat_per_seed": [
+          0.0018,
+          0.0826,
+          0.0122,
+          0.0013,
+          0.0588
+        ],
+        "risk_drop_nonthreat_per_seed": [
+          -0.0172,
+          0.042,
+          -0.0028,
+          -0.0067,
+          0.0061
+        ],
+        "G_looming_channel_per_seed": [
+          0.05571157938374697,
+          0.22567042451660355,
+          0.043949145755961996,
+          0.06276660472716888,
+          0.11893912255758386
+        ],
+        "G_readout_looming_per_seed": [
+          0.04905439115833326,
+          0.09700420362453462,
+          0.05805207413016623,
+          0.03320211471037586,
+          0.05487617398208743
+        ]
+      },
+      "H_MLP64": {
+        "behaviour_intact_minus_loom_mean": 0.0,
+        "risk_drop_threat": 0.0033,
+        "risk_drop_nonthreat": -0.0027,
+        "risk_drop_threat_per_seed": [
+          -0.0051,
+          0.0141,
+          0.0049,
+          0.0083,
+          -0.0055
+        ],
+        "risk_drop_nonthreat_per_seed": [
+          -0.0072,
+          -0.0036,
+          0.0004,
+          -0.0034,
+          0.0002
+        ]
+      },
+      "I_DenseRec_ParamMatched": {
+        "behaviour_intact_minus_loom_mean": 0.0,
+        "risk_drop_threat": 0.0046,
+        "risk_drop_nonthreat": -0.0008,
+        "risk_drop_threat_per_seed": [
+          0.0134,
+          0.0072,
+          0.0012,
+          -0.0027,
+          0.0039
+        ],
+        "risk_drop_nonthreat_per_seed": [
+          -0.0006,
+          -0.0006,
+          0.0002,
+          -0.0025,
+          -0.0008
+        ]
+      },
+      "n_threat_histories": 34,
+      "n_nonthreat_histories": 8,
+      "L1": {
+        "decision_ratio_A_over_G": 0.21,
+        "decision_ratio_per_seed": [
+          1.1946,
+          0.1381,
+          0.1613,
+          0.4179,
+          0.0367
+        ],
+        "readout_ratio_A_over_G": 0.472,
+        "readout_ratio_per_seed": [
+          0.8741,
+          0.476,
+          0.3363,
+          0.5595,
+          0.2993
+        ],
+        "pass": false
+      }
+    },
+    "S12_resources": {
+      "A_RelayDN": {
+        "train_s_mean": 114.7,
+        "job_s_mean": 138.1,
+        "tick_ms_eval_all_p50_p95_p99_max": [
+          2.157,
+          3.59,
+          4.501,
+          18.146
+        ],
+        "peak_working_set_mb_max": 185.2
+      },
+      "B_RelayDN_FrozenGains": {
+        "train_s_mean": 114.2,
+        "job_s_mean": 137.4,
+        "tick_ms_eval_all_p50_p95_p99_max": [
+          2.115,
+          3.651,
+          5.238,
+          27.015
+        ],
+        "peak_working_set_mb_max": 184.4
+      },
+      "C_CtrlDN": {
+        "train_s_mean": 113.2,
+        "job_s_mean": 136.4,
+        "tick_ms_eval_all_p50_p95_p99_max": [
+          2.132,
+          3.643,
+          6.349,
+          22.6
+        ],
+        "peak_working_set_mb_max": 184.4
+      },
+      "D_RelayDN_Rewired": {
+        "train_s_mean": 115.8,
+        "job_s_mean": 139.3,
+        "tick_ms_eval_all_p50_p95_p99_max": [
+          2.067,
+          3.637,
+          7.481,
+          39.046
+        ],
+        "peak_working_set_mb_max": 186.0
+      },
+      "E_RelayDN_NoEMD": {
+        "train_s_mean": 113.6,
+        "job_s_mean": 136.5,
+        "tick_ms_eval_all_p50_p95_p99_max": [
+          2.11,
+          3.028,
+          5.502,
+          32.352
+        ],
+        "peak_working_set_mb_max": 186.0
+      },
+      "F_Variant": {
+        "train_s_mean": 107.4,
+        "job_s_mean": 129.0,
+        "tick_ms_eval_all_p50_p95_p99_max": [
+          2.094,
+          3.071,
+          5.227,
+          28.181
+        ],
+        "peak_working_set_mb_max": 185.2
+      },
+      "G_Mode3": {
+        "train_s_mean": 77.7,
+        "job_s_mean": 92.5,
+        "tick_ms_eval_all_p50_p95_p99_max": [
+          1.475,
+          2.233,
+          3.85,
+          24.099
+        ],
+        "peak_working_set_mb_max": 185.2
+      },
+      "H_MLP64": {
+        "train_s_mean": 2.3,
+        "job_s_mean": 3.0,
+        "tick_ms_eval_all_p50_p95_p99_max": [
+          0.032,
+          0.237,
+          0.42,
+          3.343
+        ],
+        "peak_working_set_mb_max": 183.3
+      },
+      "I_DenseRec_ParamMatched": {
+        "train_s_mean": 7.3,
+        "job_s_mean": 8.7,
+        "tick_ms_eval_all_p50_p95_p99_max": [
+          0.096,
+          0.443,
+          0.728,
+          4.877
+        ],
+        "peak_working_set_mb_max": 183.3
+      }
+    }
+  },
+  "integrity": {
+    "I1_reproduction": {
+      "runs": {
+        "G_Mode3__s71203": {
+          "best_epoch": [
+            18,
+            18
+          ],
+          "eval_goals": [
+            54,
+            54
+          ],
+          "dev_goals": [
+            115,
+            115
+          ],
+          "pass": true
+        },
+        "G_Mode3__s71204": {
+          "best_epoch": [
+            30,
+            30
+          ],
+          "eval_goals": [
+            48,
+            48
+          ],
+          "dev_goals": [
+            114,
+            114
+          ],
+          "pass": true
+        },
+        "G_Mode3__s71205": {
+          "best_epoch": [
+            17,
+            17
+          ],
+          "eval_goals": [
+            56,
+            56
+          ],
+          "dev_goals": [
+            115,
+            115
+          ],
+          "pass": true
+        },
+        "H_MLP64__s71203": {
+          "best_epoch": [
+            23,
+            23
+          ],
+          "eval_goals": [
+            68,
+            68
+          ],
+          "dev_goals": [
+            116,
+            116
+          ],
+          "pass": true
+        },
+        "H_MLP64__s71204": {
+          "best_epoch": [
+            30,
+            30
+          ],
+          "eval_goals": [
+            68,
+            68
+          ],
+          "dev_goals": [
+            116,
+            116
+          ],
+          "pass": true
+        },
+        "H_MLP64__s71205": {
+          "best_epoch": [
+            30,
+            30
+          ],
+          "eval_goals": [
+            67,
+            67
+          ],
+          "dev_goals": [
+            116,
+            116
+          ],
+          "pass": true
+        }
+      },
+      "pass": true
+    },
+    "I2_complete_finite": {
+      "complete": true,
+      "params_finite": true,
+      "info_age_finite": true,
+      "pass": true
+    },
+    "I3_hashes": {
+      "graph_caches": true,
+      "dataset": true,
+      "pass": true
+    },
+    "I4_no_leakage": true,
+    "all_pass": true
+  },
+  "verdict": {
+    "verdict": "HOLD",
+    "claims_permitted": {
+      "relaydn_uses_motion": false,
+      "anatomically_specific": false,
+      "improves_on_mode3_motion_use": true
+    },
+    "stage_B_authorised_by_rule": false
+  },
+  "analysis_script_sha256": "ee1f3760daa12bac4c117232ebafcd6b8d9a92bdef2cbea539e927737cc5316e"
+}

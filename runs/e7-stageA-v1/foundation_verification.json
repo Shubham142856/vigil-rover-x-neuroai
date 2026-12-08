@@ -1,0 +1,384 @@
+{
+  "edge_integrity_vs_whole_cns": {
+    "mode3_ctrldn_v1": {
+      "n_nodes": 3303,
+      "n_edges": 52181,
+      "all_nodes_in_whole_cns": true,
+      "edges_absent_from_whole_cns": 0,
+      "synapse_count_mismatches": 0,
+      "min_synapses": 5.0,
+      "edge_sign_values": [
+        -1.0,
+        0.0,
+        1.0
+      ],
+      "edge_sign_equals_presynaptic_node_sign": true,
+      "self_loops": 1,
+      "n_sensory": 743,
+      "n_readout": 731
+    },
+    "mode3_motion_relay_v1": {
+      "n_nodes": 3147,
+      "n_edges": 49534,
+      "all_nodes_in_whole_cns": true,
+      "edges_absent_from_whole_cns": 0,
+      "synapse_count_mismatches": 0,
+      "min_synapses": 5.0,
+      "edge_sign_values": [
+        -1.0,
+        0.0,
+        1.0
+      ],
+      "edge_sign_equals_presynaptic_node_sign": true,
+      "self_loops": 1,
+      "n_sensory": 743,
+      "n_readout": 731
+    },
+    "mode3_realtime_sub": {
+      "n_nodes": 1674,
+      "n_edges": 35057,
+      "all_nodes_in_whole_cns": true,
+      "edges_absent_from_whole_cns": 0,
+      "synapse_count_mismatches": 0,
+      "min_synapses": 5.0,
+      "edge_sign_values": [
+        -1.0,
+        0.0,
+        1.0
+      ],
+      "edge_sign_equals_presynaptic_node_sign": true,
+      "self_loops": 1,
+      "n_sensory": 743,
+      "n_readout": 731
+    },
+    "mode3_relaydn_v1": {
+      "n_nodes": 3303,
+      "n_edges": 52401,
+      "all_nodes_in_whole_cns": true,
+      "edges_absent_from_whole_cns": 0,
+      "synapse_count_mismatches": 0,
+      "min_synapses": 5.0,
+      "edge_sign_values": [
+        -1.0,
+        0.0,
+        1.0
+      ],
+      "edge_sign_equals_presynaptic_node_sign": true,
+      "self_loops": 2,
+      "n_sensory": 743,
+      "n_readout": 731
+    }
+  },
+  "readout_identity": {
+    "relaydn_readout_equals_variant_minus_ANs_plus_new_DNs": true,
+    "ctrldn_readout_equals_variant_minus_ANs_plus_ctrl_DNs": true,
+    "mode3_and_variant_readout_identical": true,
+    "relay_fed_dn_group_equals_new_DNs": true,
+    "n_new": 156,
+    "n_ctrl": 156,
+    "n_dropped_AN": 156,
+    "dropped_ANs_still_nodes_in_relaydn": true,
+    "new_ctrl_disjoint": true
+  },
+  "initialisation_and_dims": {
+    "seed": 71203,
+    "A_B_E_all_params_identical": true,
+    "nonedge_params_identical_to_A": {
+      "B_RelayDN_FrozenGains": true,
+      "C_CtrlDN": true,
+      "D_RelayDN_Rewired": true,
+      "E_RelayDN_NoEMD": true,
+      "F_Variant": true,
+      "G_Mode3": true
+    },
+    "theta_all_at_init": {
+      "A_RelayDN": true,
+      "B_RelayDN_FrozenGains": true,
+      "C_CtrlDN": true,
+      "D_RelayDN_Rewired": true,
+      "E_RelayDN_NoEMD": true,
+      "F_Variant": true,
+      "G_Mode3": true
+    },
+    "softplus_gain_positive_so_sign_fixed": {
+      "A_RelayDN": true,
+      "B_RelayDN_FrozenGains": true,
+      "C_CtrlDN": true,
+      "D_RelayDN_Rewired": true,
+      "E_RelayDN_NoEMD": true,
+      "F_Variant": true,
+      "G_Mode3": true
+    },
+    "latent_dim": {
+      "A_RelayDN": 32,
+      "B_RelayDN_FrozenGains": 32,
+      "C_CtrlDN": 32,
+      "D_RelayDN_Rewired": 32,
+      "E_RelayDN_NoEMD": 32,
+      "F_Variant": 32,
+      "G_Mode3": 32,
+      "H_MLP64": 32
+    },
+    "w_z_shape": {
+      "A_RelayDN": [
+        731,
+        32
+      ],
+      "B_RelayDN_FrozenGains": [
+        731,
+        32
+      ],
+      "C_CtrlDN": [
+        731,
+        32
+      ],
+      "D_RelayDN_Rewired": [
+        731,
+        32
+      ],
+      "E_RelayDN_NoEMD": [
+        731,
+        32
+      ],
+      "F_Variant": [
+        731,
+        32
+      ],
+      "G_Mode3": [
+        731,
+        32
+      ]
+    },
+    "direct_bypass_disabled": {
+      "A_RelayDN": true,
+      "B_RelayDN_FrozenGains": true,
+      "C_CtrlDN": true,
+      "D_RelayDN_Rewired": true,
+      "E_RelayDN_NoEMD": true,
+      "F_Variant": true,
+      "G_Mode3": true
+    },
+    "param_shapes_A": {
+      "theta": [
+        52401
+      ],
+      "b_in": [
+        171,
+        743
+      ],
+      "h_bias": [
+        743
+      ],
+      "w_z": [
+        731,
+        32
+      ],
+      "w_a": [
+        18,
+        32
+      ],
+      "b_a": [
+        32
+      ],
+      "w_hz": [
+        32,
+        32
+      ],
+      "w_ae": [
+        32,
+        32
+      ],
+      "p_bil": [
+        32,
+        32
+      ],
+      "q_bil": [
+        32,
+        32
+      ],
+      "u_bil": [
+        32,
+        32
+      ],
+      "w_out": [
+        32,
+        8
+      ],
+      "b_out": [
+        8
+      ],
+      "w_obs_pred": [
+        64,
+        24
+      ],
+      "b_obs_pred": [
+        24
+      ],
+      "w_mot_aux": [
+        160,
+        4
+      ],
+      "b_mot_aux": [
+        4
+      ]
+    }
+  },
+  "param_counts": {
+    "trainable": {
+      "A_RelayDN": 135975,
+      "B_RelayDN_FrozenGains": 83574,
+      "C_CtrlDN": 135755,
+      "D_RelayDN_Rewired": 135975,
+      "E_RelayDN_NoEMD": 135975,
+      "F_Variant": 133108,
+      "G_Mode3": 118631,
+      "H_MLP64": 24964,
+      "I_DenseRec_ParamMatched": 135869
+    },
+    "I_n_hidden": 269,
+    "I_vs_A_param_ratio": 0.9992,
+    "note": "b_in counted only on anatomically permitted sensory entries (m_sens_dev); frozen theta excluded for arm B"
+  },
+  "gradient_validation": true,
+  "transmission_reproduction": {
+    "rerun_seconds": 130.7,
+    "max_rel_diff_G_T4T5": 0.0,
+    "identical_within_1e-9": true,
+    "gate_orig": {
+      "R_T4T5_RelayDN_vs_Variant": 1.8936545119002721,
+      "R_T4T5_RelayDN_vs_CtrlDN": 2.135891593504085,
+      "R_looming_channel_RelayDN_vs_Variant": 1.4018925376980738,
+      "per_seed": {
+        "RelayDN/Variant": [
+          2.1027,
+          1.4652,
+          2.2041
+        ],
+        "RelayDN/CtrlDN": [
+          2.5022,
+          1.8658,
+          2.0872
+        ],
+        "loom RelayDN/Variant": [
+          1.0574,
+          1.1546,
+          2.2566
+        ],
+        "RelayDN/Mode3": [
+          7.3203,
+          4.5237,
+          10.5835
+        ]
+      },
+      "integrity": {
+        "build_saved_and_exact": true,
+        "matched_init_all": true,
+        "all_finite": true,
+        "readout_saturation_le_0.10": true,
+        "graph_caches_match_prereg": true
+      },
+      "checks": {
+        "G1": true,
+        "G2": true,
+        "G3": true,
+        "integrity": true
+      },
+      "experiment_pass": true,
+      "R_T4T5_RelayDN_vs_Mode3": 7.050473101837366,
+      "progression_pass": true
+    },
+    "gate_rerun": {
+      "R_T4T5_RelayDN_vs_Variant": 1.8936545119002721,
+      "R_T4T5_RelayDN_vs_CtrlDN": 2.135891593504085,
+      "R_looming_channel_RelayDN_vs_Variant": 1.4018925376980738,
+      "per_seed": {
+        "RelayDN/Variant": [
+          2.1027,
+          1.4652,
+          2.2041
+        ],
+        "RelayDN/CtrlDN": [
+          2.5022,
+          1.8658,
+          2.0872
+        ],
+        "loom RelayDN/Variant": [
+          1.0574,
+          1.1546,
+          2.2566
+        ],
+        "RelayDN/Mode3": [
+          7.3203,
+          4.5237,
+          10.5835
+        ]
+      },
+      "integrity": {
+        "build_saved_and_exact": true,
+        "matched_init_all": true,
+        "all_finite": true,
+        "readout_saturation_le_0.10": true,
+        "graph_caches_match_prereg": true
+      },
+      "checks": {
+        "G1": true,
+        "G2": true,
+        "G3": true,
+        "integrity": true
+      },
+      "experiment_pass": true,
+      "R_T4T5_RelayDN_vs_Mode3": 7.050473101837366,
+      "progression_pass": true
+    },
+    "gates_identical": true,
+    "aggregate_RelayDN_vs_Mode3": 7.05,
+    "per_seed_RelayDN_vs_Mode3": {
+      "71203": 7.32,
+      "71204": 4.524,
+      "71205": 10.583
+    },
+    "per_seed_RelayDN_vs_Variant": {
+      "71203": 2.103,
+      "71204": 1.465,
+      "71205": 2.204
+    },
+    "per_seed_looming_channel_RelayDN_vs_Variant": {
+      "71203": 1.057,
+      "71204": 1.155,
+      "71205": 2.257
+    },
+    "caveats": [
+      "seed 71204 individually fails G1 (RelayDN/Variant 1.47 < 1.5) and the progression gate (4.52 < 5); the 7.05x pass rests on the preregistered geometric mean of three seeds",
+      "looming channel ratio varies by seed (seed 71205 at 2.26x, above the 0.5-1.5 band); decoder-free LC4 readout gain is unchanged (1.006x), so the variation is attributed to random decoder weights",
+      "frozen-weight transmission shows motion is accessible at the readout, not that a trained network uses it"
+    ]
+  },
+  "all_pass": true,
+  "environment": {
+    "platform": "Windows-10-10.0.26200-SP0",
+    "processor": "AMD64 Family 25 Model 116 Stepping 1, AuthenticAMD",
+    "python": "3.11.18",
+    "python_executable": "C:\\Users\\shiva\\Downloads\\rover\\rover\\.tools\\rover-env-20261209\\python.exe",
+    "physical_cores": 8,
+    "logical_cpus": 16,
+    "ram_total_gb": 15.29,
+    "ram_available_gb_at_start": 2.06,
+    "env_threads": {
+      "OPENBLAS_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1"
+    },
+    "packages": {
+      "numpy": "2.4.6",
+      "scipy": "1.17.1",
+      "psutil": "7.2.2"
+    },
+    "cpu_name": "AMD Ryzen 7 7840HS w/ Radeon 780M Graphics     ",
+    "manufacturer": "HP",
+    "model": "OMEN by HP Gaming Laptop 16-xd0xxx",
+    "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU, 6141 MiB, 610.91",
+    "note": "All measurements run on CPU (numpy float64 dynamics; float32 sequential step_observation for timing). GPU unused.",
+    "workers": 12
+  },
+  "elapsed_s": 134.8
+}

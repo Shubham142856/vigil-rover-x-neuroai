@@ -1,0 +1,281 @@
+{
+  "tolerance_rel_err": 0.05,
+  "backward_truncation": "none: backward loop runs t = T-1..0 over all 9 captures (malecns_v2_arch.py)",
+  "arms": {
+    "A_RelayDN": {
+      "flow_audit": {
+        "T4T5->relay": {
+          "n_edges": 1098,
+          "grad_l2": 0.0010404663626104593,
+          "frac_nonzero": 1.0
+        },
+        "relay->relay": {
+          "n_edges": 8967,
+          "grad_l2": 0.00021539308363571763,
+          "frac_nonzero": 0.9807
+        },
+        "relay->relayDN": {
+          "n_edges": 941,
+          "grad_l2": 0.0005594902904704213,
+          "frac_nonzero": 0.9883
+        },
+        "relay->other_readout": {
+          "n_edges": 3053,
+          "grad_l2": 0.00030170378158800304,
+          "frac_nonzero": 0.9951
+        },
+        "other": {
+          "n_edges": 38342,
+          "grad_l2": 0.012454221956431866,
+          "frac_nonzero": 0.9329
+        },
+        "b_in_EMD_rows_l2_by_slot": [
+          0.4036884009838104,
+          0.3858756721019745,
+          0.3612966239452362,
+          0.33124789595603943,
+          0.31257200241088867,
+          0.3020336329936981
+        ]
+      },
+      "loss_gradient_checks": [
+        {
+          "group": "theta T4T5->relay",
+          "param": "theta",
+          "index": 12890,
+          "analytic": 0.00040194980101659894,
+          "finite_diff": 0.00040017068386744015,
+          "rel_err": 0.004426217265586661,
+          "pass": true
+        },
+        {
+          "group": "theta relay->relay",
+          "param": "theta",
+          "index": 12869,
+          "analytic": -8.27895273687318e-05,
+          "finite_diff": -8.188188076463376e-05,
+          "rel_err": 0.01096330215844228,
+          "pass": true
+        },
+        {
+          "group": "theta relay->relayDN",
+          "param": "theta",
+          "index": 32812,
+          "analytic": 0.0003734712954610586,
+          "finite_diff": 0.00037565827369911986,
+          "rel_err": 0.0058217225366181714,
+          "pass": true
+        },
+        {
+          "group": "theta relay->other_readout",
+          "param": "theta",
+          "index": 40188,
+          "analytic": -0.0001256680116057396,
+          "finite_diff": -0.00012762844563418696,
+          "rel_err": 0.015360478760874593,
+          "pass": true
+        },
+        {
+          "group": "theta other",
+          "param": "theta",
+          "index": 35671,
+          "analytic": 0.006003168877214193,
+          "finite_diff": 0.00600114464761603,
+          "rel_err": 0.0003371935122209206,
+          "pass": true
+        },
+        {
+          "group": "b_in EMD slot 0",
+          "param": "b_in",
+          "index": 45865,
+          "analytic": -0.06933442503213882,
+          "finite_diff": -0.06885804235934323,
+          "rel_err": 0.006870795749366569,
+          "pass": true
+        },
+        {
+          "group": "b_in EMD slot 5",
+          "param": "b_in",
+          "index": 104562,
+          "analytic": 0.045802727341651917,
+          "finite_diff": 0.045756325125689834,
+          "rel_err": 0.0010130884917825716,
+          "pass": true
+        },
+        {
+          "group": "h_bias",
+          "param": "h_bias",
+          "index": 475,
+          "analytic": -0.011290168389678001,
+          "finite_diff": -0.01128911972043678,
+          "rel_err": 9.28834012945486e-05,
+          "pass": true
+        },
+        {
+          "group": "w_z",
+          "param": "w_z",
+          "index": 3000,
+          "analytic": -0.024121485650539398,
+          "finite_diff": -0.024118423461927385,
+          "rel_err": 0.00012694859082796757,
+          "pass": true
+        },
+        {
+          "group": "w_out",
+          "param": "w_out",
+          "index": 134,
+          "analytic": -0.4080911874771118,
+          "finite_diff": -0.408095121383667,
+          "rel_err": 9.63968042998817e-06,
+          "pass": true
+        }
+      ],
+      "decision_gradient_checks_float64": [
+        {
+          "capture": 0,
+          "channel": 61,
+          "analytic": 0.00016326679134033868,
+          "finite_diff": 0.00016326679008749068,
+          "rel_err": 7.673624220159717e-09,
+          "pass": true
+        },
+        {
+          "capture": 4,
+          "channel": 82,
+          "analytic": -0.00025766172573192536,
+          "finite_diff": -0.00025766172417895916,
+          "rel_err": 6.027151270009752e-09,
+          "pass": true
+        },
+        {
+          "capture": 6,
+          "channel": 150,
+          "analytic": -0.00021670739978978422,
+          "finite_diff": -0.00021670740035784064,
+          "rel_err": 2.62130607689503e-09,
+          "pass": true
+        }
+      ]
+    },
+    "G_Mode3": {
+      "flow_audit": {
+        "T4T5->relay": {
+          "n_edges": 0,
+          "grad_l2": 0.0,
+          "frac_nonzero": null
+        },
+        "relay->relay": {
+          "n_edges": 0,
+          "grad_l2": 0.0,
+          "frac_nonzero": null
+        },
+        "relay->relayDN": {
+          "n_edges": 0,
+          "grad_l2": 0.0,
+          "frac_nonzero": null
+        },
+        "relay->other_readout": {
+          "n_edges": 0,
+          "grad_l2": 0.0,
+          "frac_nonzero": null
+        },
+        "other": {
+          "n_edges": 35057,
+          "grad_l2": 0.013475452549755573,
+          "frac_nonzero": 0.9311
+        },
+        "b_in_EMD_rows_l2_by_slot": [
+          0.39371752738952637,
+          0.37563085556030273,
+          0.35099631547927856,
+          0.3217858374118805,
+          0.30396679043769836,
+          0.2942188084125519
+        ]
+      },
+      "loss_gradient_checks": [
+        {
+          "group": "theta other",
+          "param": "theta",
+          "index": 21328,
+          "analytic": 0.0060261087492108345,
+          "finite_diff": 0.006024911999702454,
+          "rel_err": 0.00019859407756914668,
+          "pass": true
+        },
+        {
+          "group": "b_in EMD slot 0",
+          "param": "b_in",
+          "index": 45865,
+          "analytic": -0.0665997713804245,
+          "finite_diff": -0.06614059209822942,
+          "rel_err": 0.0068946074840437405,
+          "pass": true
+        },
+        {
+          "group": "b_in EMD slot 5",
+          "param": "b_in",
+          "index": 104562,
+          "analytic": 0.044230829924345016,
+          "finite_diff": 0.04418671131134477,
+          "rel_err": 0.0009974629251973475,
+          "pass": true
+        },
+        {
+          "group": "h_bias",
+          "param": "h_bias",
+          "index": 465,
+          "analytic": -0.01134520024061203,
+          "finite_diff": -0.011344403028501482,
+          "rel_err": 7.026866812755054e-05,
+          "pass": true
+        },
+        {
+          "group": "w_z",
+          "param": "w_z",
+          "index": 3000,
+          "analytic": -0.02763153612613678,
+          "finite_diff": -0.02763837575914252,
+          "rel_err": 0.0002474687031301814,
+          "pass": true
+        },
+        {
+          "group": "w_out",
+          "param": "w_out",
+          "index": 134,
+          "analytic": -0.39721280336380005,
+          "finite_diff": -0.3972136974334628,
+          "rel_err": 2.25085305095462e-06,
+          "pass": true
+        }
+      ],
+      "decision_gradient_checks_float64": [
+        {
+          "capture": 0,
+          "channel": 65,
+          "analytic": -0.0002777374428504858,
+          "finite_diff": -0.0002777374413787115,
+          "rel_err": 5.2991569779843345e-09,
+          "pass": true
+        },
+        {
+          "capture": 4,
+          "channel": 65,
+          "analytic": -0.0002990008004790342,
+          "finite_diff": -0.00029900079745459607,
+          "rel_err": 1.0115150584798925e-08,
+          "pass": true
+        },
+        {
+          "capture": 6,
+          "channel": 150,
+          "analytic": -0.0004418928964100191,
+          "finite_diff": -0.0004418928967186986,
+          "rel_err": 6.985390856539451e-10,
+          "pass": true
+        }
+      ]
+    }
+  },
+  "all_pass": true
+}
