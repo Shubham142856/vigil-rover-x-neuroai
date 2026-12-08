@@ -1,0 +1,16 @@
+{
+ "corridor_pedestrian": {
+  "plan": {
+   "T": 74,
+   "a": 8,
+   "b": 18,
+   "d": 10,
+   "e": 6,
+   "s": -1
+  },
+  "dev20_clean": 3,
+  "heldout40_clean": 3,
+  "heldout40_contact_eps": 0,
+  "note": "hardcoded open-loop script; grid-searched on dev seeds base..base+19, checked on base+100..139"
+ }
+}

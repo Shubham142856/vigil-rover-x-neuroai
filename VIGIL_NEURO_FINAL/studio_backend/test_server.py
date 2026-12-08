@@ -51,6 +51,25 @@ class TestContract(unittest.TestCase):
         self.assertEqual(len(f["quaternion_pb"]) if "quaternion_pb" in f else 4, 4)
 
 
+class TestOracleDemo(unittest.TestCase):
+    def test_corridor_clean_through_studio(self):
+        sess = srv.Session(speed=1e6)
+        sess.scene_id, sess.seed, sess.controller_id = "corridor_pedestrian", 75100, "oracle_dodge_demo"
+        frames = []
+        sess.publish = lambda m: frames.append(m)  # noqa: E731
+        sess._run_oracle()
+        self.assertEqual(sess.status, "completed")
+        last = [m for m in frames if m["type"] == "telemetry_frame"][-1]
+        self.assertTrue(last["goal_reached"])
+        self.assertEqual(last["total_contact_events"], 0)
+
+    def test_reset_cycles_dev_seeds(self):
+        base = srv.SCENES["night_mode"]["seed"]
+        seeds = [(base + (k + 1) % srv.DEV_SEED_SPAN) for k in range(srv.DEV_SEED_SPAN)]
+        self.assertTrue(all(base <= s < base + srv.DEV_SEED_SPAN for s in seeds))
+        self.assertFalse(any(871072 <= s <= 871095 for s in seeds))
+
+
 class TestWebSocket(unittest.TestCase):
     def test_handshake_and_commands(self):
         from fastapi.testclient import TestClient

@@ -1,0 +1,54 @@
+{
+ "corridor_pedestrian": {
+  "params": {
+   "final_x": 0.62,
+   "lane_y": -0.24,
+   "release_tick": 66,
+   "wait_x": 0.4
+  },
+  "dev20_clean": 20,
+  "heldout40_clean_80": 39,
+  "heldout40_contact_eps_80": 0,
+  "heldout40_clean_120": 39,
+  "heldout40_contact_eps_120": 0
+ },
+ "warehouse_forklift_cross": {
+  "params": {
+   "final_x": 0.62,
+   "lane_y": -0.24,
+   "release_tick": 0,
+   "wait_x": 0.4
+  },
+  "dev20_clean": 18,
+  "heldout40_clean_80": 35,
+  "heldout40_contact_eps_80": 0,
+  "heldout40_clean_120": 37,
+  "heldout40_contact_eps_120": 3
+ },
+ "outdoor_pothole": {
+  "params": {
+   "final_x": 0.62,
+   "lane_y": 0.24,
+   "release_tick": 0,
+   "wait_x": 0.4
+  },
+  "dev20_clean": 19,
+  "heldout40_clean_80": 35,
+  "heldout40_contact_eps_80": 0,
+  "heldout40_clean_120": 40,
+  "heldout40_contact_eps_120": 0
+ },
+ "night_mode": {
+  "params": {
+   "final_x": 0.58,
+   "lane_y": 0.24,
+   "release_tick": 0,
+   "wait_x": 0.4
+  },
+  "dev20_clean": 20,
+  "heldout40_clean_80": 39,
+  "heldout40_contact_eps_80": 0,
+  "heldout40_clean_120": 40,
+  "heldout40_contact_eps_120": 0
+ }
+}

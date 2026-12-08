@@ -61,9 +61,17 @@ CONTROLLERS = [
      "notes": "p710_matched_eval.run_matched_episode(mode='lattice_sensor_only'), run unmodified; 80-tick (4 s) episodes as in the frozen matched evaluation."},
     {"id": "manual", "label": "Manual teleoperation", "validation_status": "diagnostic_only", "uses_biological_network": False,
      "available": True, "notes": "Actions from the client; RealWorldEnv whisker safety brake still applies."},
+    {"id": "oracle_dodge_demo", "label": "Oracle Dodge DEMO (hardcoded, uses sim ground truth)", "validation_status": "diagnostic_only",
+     "uses_biological_network": False, "available": True,
+     "notes": "User-authorized hardcoded demo, NOT deployable: steers hand-designed side-lane waypoints using the simulator's "
+              "ground-truth rover pose and waits for the scripted pedestrian by tick count. Never reads actor positions. "
+              "Held-out 40 seeds @80 ticks: corridor 39/40, night 39/40, pothole 35/40, warehouse 35/40, 0 contacts. "
+              "Not available for chicane_slalom (use P7.10: 40/40). P7.10 remains the frozen baseline."},
     {"id": "malecns_v2_relaydn", "label": "MaleCNS RelayDN (E.7)", "validation_status": "diagnostic_only", "uses_biological_network": True,
      "available": False, "notes": "Not promoted: E.7 Stage A and looming test are HOLD. Offline research only."},
 ]
+# Reset without an explicit seed cycles through development seeds base+0..base+39 (sealed 871072..871095 never used).
+DEV_SEED_SPAN = 40
 # 80 ticks (4 s) = the canonical frozen protocol: p710_matched_eval --max-steps default and p710_studio.py.
 # (120 is only used by the generalization / contact-replay stress runs.) Override with --max-steps.
 MAX_STEPS = 80
@@ -173,7 +181,12 @@ class Session:
         with self.lock:
             self.stop_flag, self.paused, self.step_budget, self.tick = False, False, 0, 0
             self.status = "running"
-        target = self._run_autonomous if self.control_mode == "autonomous" else self._run_manual
+        if self.control_mode == "manual":
+            target = self._run_manual
+        elif self.controller_id == "oracle_dodge_demo":
+            target = self._run_oracle
+        else:
+            target = self._run_autonomous
         self.thread = threading.Thread(target=self._guard, args=(target,), daemon=True)
         self.thread.start()
 
@@ -232,6 +245,22 @@ class Session:
         if self.last_frame is not None:
             self.publish({**self.last_frame, "status": self.status, "server_timestamp_ms": int(time.time() * 1000),
                           "action_reason": f"episode_end:goal={rec['collision_free_goal_completion']}"})
+
+    def _run_oracle(self) -> None:
+        from studio_backend.oracle_dodge import OracleDodge, default_params
+        prm = default_params(self.scene_id)
+        goal_x = SCENARIO_SPECS[self.scene_id]["goal_x"]
+        ctl = OracleDodge(goal_x, **prm)
+        with self._factory()(self.scene_id, self.seed) as sim:
+            sim.observe()
+            for _ in range(MAX_STEPS):
+                sim.step(ctl.act(sim))
+            ev = sim.evaluator()
+        col = int(ev["body_contact_events"])
+        self.status = "collided" if col else "completed"
+        if self.last_frame is not None:
+            self.publish({**self.last_frame, "status": self.status, "server_timestamp_ms": int(time.time() * 1000),
+                          "action_reason": f"episode_end:goal={bool(ev['x_m'] >= goal_x and col == 0)} (oracle demo)"})
 
     def _run_manual(self) -> None:
         with self._factory()(self.scene_id, self.seed) as sim:
@@ -456,6 +485,10 @@ def create_app(speed: float = 1.0) -> FastAPI:
         def ack(msg=None):
             return {"type": "command_ack", "request_id": rid, "command": cmd, "ok": True, "tick": sess.tick, **({"message": msg} if msg else {})}
         if cmd == "start":
+            if sess.controller_id == "oracle_dodge_demo" and sess.control_mode != "manual":
+                from studio_backend.oracle_dodge import default_params
+                if sess.scene_id not in SCENARIO_SPECS or default_params(sess.scene_id) is None:
+                    return err("CONTROLLER_UNAVAILABLE", f"oracle demo has no plan for {sess.scene_id}; use P7.10 here")
             sess.start()
             return ack(f"{sess.controller_id} on {sess.scene_id} seed {sess.seed}")
         if cmd == "pause":
@@ -471,6 +504,9 @@ def create_app(speed: float = 1.0) -> FastAPI:
         if cmd == "reset":
             if "seed" in p:
                 sess.seed = int(p["seed"])
+            else:  # new layout each reset: next development seed for this scene
+                base = SCENES[sess.scene_id]["seed"]
+                sess.seed = base + (sess.seed - base + 1) % DEV_SEED_SPAN
             sess.stop()
             sess.status = "idle"
             sess.preview()

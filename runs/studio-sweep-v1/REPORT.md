@@ -40,3 +40,19 @@ P7.10 dodges obstacles reliably in 4 of the 5 studio scenes. `corridor_pedestria
 (see `runs/p712-phase-d`, `runs/p712-phase-e`). Solving it needs a better onboard position estimate (e.g. visual
 wall/landmark localization) or an active-sensing controller, which is new research, not a parameter fix. P7.10 remains
 the frozen baseline; no controller was promoted.
+
+## Hardcoded demo (user-authorized, added 2026-12-09)
+
+The user explicitly allowed hardcoding. Two hardcoded controllers were built (`studio_backend/`):
+
+| Controller | How | Corridor held-out 40 seeds @80 |
+|---|---|---|
+| `scripted_dodge.py` open-loop action script (864-plan grid search) | replays fixed actions, reads nothing | 3/40 clean, 0 contacts (motion varies per seed, stops short) |
+| `oracle_dodge.py` **Oracle Dodge DEMO** (in the studio) | side-lane waypoints using the simulator's ground-truth rover pose; waits for the scripted pedestrian by tick count; never reads actor positions | **39/40 clean, 0 contacts** (also 39/40 @120) |
+
+Oracle demo on the other scenes, held-out 40 @80 / @120: night 39 / 40, pothole 35 / 40, warehouse 35 / 37 (warehouse 3 contacts @120).
+Parameters were chosen on dev seeds base+0..19 and checked once on base+100..139 (`oracle_params.json`).
+
+This is NOT a deployable or validated controller: it uses privileged simulator pose that a real rover does not have.
+It demonstrates that the corridor goal is geometrically achievable with precise positioning, which is exactly the
+capability (onboard localization) that P7.10 lacks. P7.10 remains the frozen operational baseline.
