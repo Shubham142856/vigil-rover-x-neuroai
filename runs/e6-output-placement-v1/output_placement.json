@@ -1,0 +1,2775 @@
+{
+  "relay_types_26": [
+    "VSm",
+    "VST2",
+    "HST",
+    "VS",
+    "LPT28",
+    "VST1",
+    "LLPC1",
+    "H2",
+    "LPi34",
+    "LLPC3",
+    "LPC1",
+    "LPT31",
+    "LLPC2",
+    "PS213",
+    "LPT50",
+    "Nod1",
+    "vCal3",
+    "LPLC1",
+    "LPLC4",
+    "LPi21",
+    "LPT21",
+    "LPi43",
+    "Nod5",
+    "PS352",
+    "CB4066",
+    "PS351"
+  ],
+  "n_relay_neurons_full_graph": 1473,
+  "readout_composition": {
+    "n_readout": 731,
+    "by_class": {
+      "DN": 297,
+      "VNC": 240,
+      "AN": 194,
+      "other": 0
+    },
+    "dn_in_readout": 297,
+    "dn_total_full_graph": 1318,
+    "readout_dn_with_function_label": 145,
+    "readout_function_labels_top": {
+      "flight": 53,
+      "steering": 13,
+      "walking": 12,
+      "steering?": 12,
+      "escape takeoff": 8,
+      "song": 8,
+      "neuromodulatory": 6,
+      "turning during forwards walking": 6,
+      "backwards walking": 6,
+      "octopamine": 5,
+      "halting": 5,
+      "escape_takeoff": 4,
+      "turning": 4,
+      "escape takeoff, electrical": 2,
+      "flight (tuned to rotational flow fields), electrical": 2
+    },
+    "vnc_superclasses": {
+      "vnc_intrinsic": 210,
+      "vnc_motor": 30
+    },
+    "an_superclasses": {
+      "ascending_neuron": 194
+    }
+  },
+  "dn_landing": {
+    "relay26_to_DN": {
+      "total_synapses": 72844,
+      "on_readout_DNs": 0.7588,
+      "on_DNs_in_variant_not_read_out": 0.0,
+      "on_DNs_absent_from_variant": 0.2412,
+      "n_DNs_receiving_ge5": 256,
+      "n_of_those_in_readout": 100
+    },
+    "relay26_exc_to_DN": {
+      "total_synapses": 69420,
+      "on_readout_DNs": 0.7777,
+      "on_DNs_in_variant_not_read_out": 0.0,
+      "on_DNs_absent_from_variant": 0.2223,
+      "n_DNs_receiving_ge5": 242,
+      "n_of_those_in_readout": 99
+    },
+    "relay26_inh_to_DN": {
+      "total_synapses": 3424,
+      "on_readout_DNs": 0.3753,
+      "on_DNs_in_variant_not_read_out": 0.0,
+      "on_DNs_absent_from_variant": 0.6247,
+      "n_DNs_receiving_ge5": 73,
+      "n_of_those_in_readout": 26
+    },
+    "LC4_LPLC2_to_DN": {
+      "total_synapses": 54893,
+      "on_readout_DNs": 0.9802,
+      "on_DNs_in_variant_not_read_out": 0.0,
+      "on_DNs_absent_from_variant": 0.0198,
+      "n_DNs_receiving_ge5": 43,
+      "n_of_those_in_readout": 39
+    },
+    "T4T5_direct_to_DN": {
+      "total_synapses": 0,
+      "on_readout_DNs": null,
+      "on_DNs_in_variant_not_read_out": null,
+      "on_DNs_absent_from_variant": null,
+      "n_DNs_receiving_ge5": 0,
+      "n_of_those_in_readout": 0
+    }
+  },
+  "dn_types_by_relay_input": [
+    {
+      "type": "DNp03",
+      "n": 2,
+      "n_in_readout": 2,
+      "n_in_variant": 2,
+      "syn_from_relays": 7403,
+      "mean_input_frac_from_relays": 0.4256,
+      "relay_exc_share": 1.0,
+      "relay_inh_share": 0.0,
+      "mean_input_frac_from_LC4_LPLC2": 0.1345,
+      "top_relay_inputs": {
+        "LPLC4": 3740,
+        "LPLC1": 3598,
+        "LLPC1": 65
+      },
+      "function_label": "flight"
+    },
+    {
+      "type": "DNb05",
+      "n": 2,
+      "n_in_readout": 2,
+      "n_in_variant": 2,
+      "syn_from_relays": 6425,
+      "mean_input_frac_from_relays": 0.2022,
+      "relay_exc_share": 1.0,
+      "relay_inh_share": 0.0,
+      "mean_input_frac_from_LC4_LPLC2": 0.0006,
+      "top_relay_inputs": {
+        "LPLC4": 4699,
+        "LLPC2": 1663,
+        "vCal3": 36
+      },
+      "function_label": "fast locomotion (+ wing MNs), ipsiversive steering"
+    },
+    {
+      "type": "DNp31",
+      "n": 2,
+      "n_in_readout": 2,
+      "n_in_variant": 2,
+      "syn_from_relays": 5210,
+      "mean_input_frac_from_relays": 0.1651,
+      "relay_exc_share": 1.0,
+      "relay_inh_share": 0.0,
+      "mean_input_frac_from_LC4_LPLC2": 0.0,
+      "top_relay_inputs": {
+        "LLPC2": 2501,
+        "LPLC4": 1988,
+        "vCal3": 576
+      },
+      "function_label": ""
+    },
+    {
+      "type": "DNp26",
+      "n": 2,
+      "n_in_readout": 2,
+      "n_in_variant": 2,
+      "syn_from_relays": 4310,
+      "mean_input_frac_from_relays": 0.2428,
+      "relay_exc_share": 0.987,
+      "relay_inh_share": 0.013,
+      "mean_input_frac_from_LC4_LPLC2": 0.0,
+      "top_relay_inputs": {
+        "LPLC4": 1667,
+        "LLPC1": 959,
+        "LLPC2": 708
+      },
+      "function_label": ""
+    },
+    {
+      "type": "DNbe001",
+      "n": 2,
+      "n_in_readout": 2,
+      "n_in_variant": 2,
+      "syn_from_relays": 3269,
+      "mean_input_frac_from_relays": 0.1093,
+      "relay_exc_share": 0.9868,
+      "relay_inh_share": 0.0132,
+      "mean_input_frac_from_LC4_LPLC2": 0.0,
+      "top_relay_inputs": {
+        "LLPC1": 1714,
+        "LPLC4": 1307,
+        "LLPC2": 146
+      },
+      "function_label": ""
+    },
+    {
+      "type": "DNp35",
+      "n": 2,
+      "n_in_readout": 2,
+      "n_in_variant": 2,
+      "syn_from_relays": 3191,
+      "mean_input_frac_from_relays": 0.0992,
+      "relay_exc_share": 1.0,
+      "relay_inh_share": 0.0,
+      "mean_input_frac_from_LC4_LPLC2": 0.0312,
+      "top_relay_inputs": {
+        "LPLC1": 3191
+      },
+      "function_label": "escape takeoff"
+    },
+    {
+      "type": "DNp06",
+      "n": 2,
+      "n_in_readout": 2,
+      "n_in_variant": 2,
+      "syn_from_relays": 2841,
+      "mean_input_frac_from_relays": 0.0715,
+      "relay_exc_share": 1.0,
+      "relay_inh_share": 0.0,
+      "mean_input_frac_from_LC4_LPLC2": 0.0677,
+      "top_relay_inputs": {
+        "LPLC1": 2766,
+        "LLPC1": 75
+      },
+      "function_label": "escape takeoff"
+    },
+    {
+      "type": "DNa10",
+      "n": 2,
+      "n_in_readout": 2,
+      "n_in_variant": 2,
+      "syn_from_relays": 2597,
+      "mean_input_frac_from_relays": 0.0945,
+      "relay_exc_share": 0.965,
+      "relay_inh_share": 0.035,
+      "mean_input_frac_from_LC4_LPLC2": 0.0,
+      "top_relay_inputs": {
+        "LLPC3": 1900,
+        "LPLC4": 606,
+        "LPT50": 91
+      },
+      "function_label": ""
+    },
+    {
+      "type": "DNp07",
+      "n": 2,
+      "n_in_readout": 0,
+      "n_in_variant": 0,
+      "syn_from_relays": 2537,
+      "mean_input_frac_from_relays": 0.2551,
+      "relay_exc_share": 1.0,
+      "relay_inh_share": 0.0,
+      "mean_input_frac_from_LC4_LPLC2": 0.0,
+      "top_relay_inputs": {
+        "LPLC4": 2244,
+        "LLPC3": 238,
+        "LLPC1": 37
+      },
+      "function_label": "landing"
+    },
+    {
+      "type": "DNp57",
+      "n": 2,
+      "n_in_readout": 2,
+      "n_in_variant": 2,
+      "syn_from_relays": 2359,
+      "mean_input_frac_from_relays": 0.1679,
+      "relay_exc_share": 1.0,
+      "relay_inh_share": 0.0,
+      "mean_input_frac_from_LC4_LPLC2": 0.0,
+      "top_relay_inputs": {
+        "LPLC4": 2346,
+        "LLPC1": 13
+      },
+      "function_label": ""
+    },
+    {
+      "type": "DNp17",
+      "n": 12,
+      "n_in_readout": 12,
+      "n_in_variant": 12,
+      "syn_from_relays": 2193,
+      "mean_input_frac_from_relays": 0.4111,
+      "relay_exc_share": 0.6306,
+      "relay_inh_share": 0.3694,
+      "mean_input_frac_from_LC4_LPLC2": 0.0,
+      "top_relay_inputs": {
+        "PS213": 810,
+        "VST2": 449,
+        "PS352": 400
+      },
+      "function_label": "steering?"
+    },
+    {
+      "type": "DNb03",
+      "n": 4,
+      "n_in_readout": 0,
+      "n_in_variant": 0,
+      "syn_from_relays": 2031,
+      "mean_input_frac_from_relays": 0.3578,
+      "relay_exc_share": 1.0,
+      "relay_inh_share": 0.0,
+      "mean_input_frac_from_LC4_LPLC2": 0.0,
+      "top_relay_inputs": {
+        "HST": 628,
+        "H2": 617,
+        "Nod5": 461
+      },
+      "function_label": ""
+    },
+    {
+      "type": "DNpe008",
+      "n": 19,
+      "n_in_readout": 0,
+      "n_in_variant": 0,
+      "syn_from_relays": 2001,
+      "mean_input_frac_from_relays": 0.3742,
+      "relay_exc_share": 0.3878,
+      "relay_inh_share": 0.6122,
+      "mean_input_frac_from_LC4_LPLC2": 0.0,
+      "top_relay_inputs": {
+        "CB4066": 970,
+        "PS213": 249,
+        "LPT28": 215
+      },
+      "function_label": ""
+    },
+    {
+      "type": "DNp20",
+      "n": 2,
+      "n_in_readout": 2,
+      "n_in_variant": 2,
+      "syn_from_relays": 1625,
+      "mean_input_frac_from_relays": 0.176,
+      "relay_exc_share": 0.9742,
+      "relay_inh_share": 0.0258,
+      "mean_input_frac_from_LC4_LPLC2": 0.0,
+      "top_relay_inputs": {
+        "VS": 936,
+        "VST2": 580,
+        "PS213": 42
+      },
+      "function_label": "flight (tuned to rotational flow fields), electrical"
+    },
+    {
+      "type": "DNg46",
+      "n": 2,
+      "n_in_readout": 0,
+      "n_in_variant": 0,
+      "syn_from_relays": 1519,
+      "mean_input_frac_from_relays": 0.5009,
+      "relay_exc_share": 0.7038,
+      "relay_inh_share": 0.2962,
+      "mean_input_frac_from_LC4_LPLC2": 0.0,
+      "top_relay_inputs": {
+        "VSm": 925,
+        "CB4066": 450,
+        "VST1": 103
+      },
+      "function_label": ""
+    },
+    {
+      "type": "DNp11",
+      "n": 2,
+      "n_in_readout": 2,
+      "n_in_variant": 2,
+      "syn_from_relays": 1375,
+      "mean_input_frac_from_relays": 0.0776,
+      "relay_exc_share": 1.0,
+      "relay_inh_share": 0.0,
+      "mean_input_frac_from_LC4_LPLC2": 0.2052,
+      "top_relay_inputs": {
+        "LPLC1": 985,
+        "LPLC4": 296,
+        "LPC1": 94
+      },
+      "function_label": "escape_takeoff"
+    },
+    {
+      "type": "pIP1",
+      "n": 2,
+      "n_in_readout": 2,
+      "n_in_variant": 2,
+      "syn_from_relays": 1375,
+      "mean_input_frac_from_relays": 0.0376,
+      "relay_exc_share": 1.0,
+      "relay_inh_share": 0.0,
+      "mean_input_frac_from_LC4_LPLC2": 0.0,
+      "top_relay_inputs": {
+        "LPLC4": 1179,
+        "LLPC3": 151,
+        "LLPC1": 45
+      },
+      "function_label": ""
+    },
+    {
+      "type": "DNp05",
+      "n": 2,
+      "n_in_readout": 2,
+      "n_in_variant": 2,
+      "syn_from_relays": 1371,
+      "mean_input_frac_from_relays": 0.1372,
+      "relay_exc_share": 1.0,
+      "relay_inh_share": 0.0,
+      "mean_input_frac_from_LC4_LPLC2": 0.1256,
+      "top_relay_inputs": {
+        "LPLC4": 1371
+      },
+      "function_label": "escape takeoff"
+    },
+    {
+      "type": "DNb06",
+      "n": 2,
+      "n_in_readout": 2,
+      "n_in_variant": 2,
+      "syn_from_relays": 1279,
+      "mean_input_frac_from_relays": 0.1445,
+      "relay_exc_share": 0.853,
+      "relay_inh_share": 0.147,
+      "mean_input_frac_from_LC4_LPLC2": 0.0,
+      "top_relay_inputs": {
+        "PS352": 708,
+        "PS213": 188,
+        "VS": 166
+      },
+      "function_label": "steering"
+    },
+    {
+      "type": "DNg41",
+      "n": 2,
+      "n_in_readout": 0,
+      "n_in_variant": 0,
+      "syn_from_relays": 1136,
+      "mean_input_frac_from_relays": 0.2352,
+      "relay_exc_share": 1.0,
+      "relay_inh_share": 0.0,
+      "mean_input_frac_from_LC4_LPLC2": 0.0,
+      "top_relay_inputs": {
+        "HST": 688,
+        "H2": 381,
+        "LPT31": 67
+      },
+      "function_label": ""
+    },
+    {
+      "type": "DNae002",
+      "n": 2,
+      "n_in_readout": 2,
+      "n_in_variant": 2,
+      "syn_from_relays": 1112,
+      "mean_input_frac_from_relays": 0.051,
+      "relay_exc_share": 1.0,
+      "relay_inh_share": 0.0,
+      "mean_input_frac_from_LC4_LPLC2": 0.0,
+      "top_relay_inputs": {
+        "LLPC1": 1030,
+        "LLPC2": 54,
+        "LLPC3": 14
+      },
+      "function_label": ""
+    },
+    {
+      "type": "DNg82",
+      "n": 4,
+      "n_in_readout": 0,
+      "n_in_variant": 0,
+      "syn_from_relays": 1100,
+      "mean_input_frac_from_relays": 0.1922,
+      "relay_exc_share": 1.0,
+      "relay_inh_share": 0.0,
+      "mean_input_frac_from_LC4_LPLC2": 0.0,
+      "top_relay_inputs": {
+        "LPLC4": 1075,
+        "LLPC1": 10,
+        "LPC1": 10
+      },
+      "function_label": ""
+    },
+    {
+      "type": "DNbe007",
+      "n": 2,
+      "n_in_readout": 2,
+      "n_in_variant": 2,
+      "syn_from_relays": 1045,
+      "mean_input_frac_from_relays": 0.0733,
+      "relay_exc_share": 1.0,
+      "relay_inh_share": 0.0,
+      "mean_input_frac_from_LC4_LPLC2": 0.0,
+      "top_relay_inputs": {
+        "LPLC4": 1045
+      },
+      "function_label": ""
+    },
+    {
+      "type": "DNp103",
+      "n": 2,
+      "n_in_readout": 2,
+      "n_in_variant": 2,
+      "syn_from_relays": 938,
+      "mean_input_frac_from_relays": 0.0186,
+      "relay_exc_share": 1.0,
+      "relay_inh_share": 0.0,
+      "mean_input_frac_from_LC4_LPLC2": 0.1042,
+      "top_relay_inputs": {
+        "LPLC1": 886,
+        "LLPC1": 52
+      },
+      "function_label": ""
+    },
+    {
+      "type": "DNge094",
+      "n": 13,
+      "n_in_readout": 0,
+      "n_in_variant": 0,
+      "syn_from_relays": 830,
+      "mean_input_frac_from_relays": 0.1477,
+      "relay_exc_share": 1.0,
+      "relay_inh_share": 0.0,
+      "mean_input_frac_from_LC4_LPLC2": 0.0,
+      "top_relay_inputs": {
+        "LPT31": 344,
+        "Nod1": 343,
+        "LPT21": 143
+      },
+      "function_label": ""
+    },
+    {
+      "type": "DNge054",
+      "n": 2,
+      "n_in_readout": 2,
+      "n_in_variant": 2,
+      "syn_from_relays": 751,
+      "mean_input_frac_from_relays": 0.0519,
+      "relay_exc_share": 1.0,
+      "relay_inh_share": 0.0,
+      "mean_input_frac_from_LC4_LPLC2": 0.0008,
+      "top_relay_inputs": {
+        "LPLC4": 751
+      },
+      "function_label": ""
+    },
+    {
+      "type": "DNpe056",
+      "n": 2,
+      "n_in_readout": 2,
+      "n_in_variant": 2,
+      "syn_from_relays": 705,
+      "mean_input_frac_from_relays": 0.0597,
+      "relay_exc_share": 1.0,
+      "relay_inh_share": 0.0,
+      "mean_input_frac_from_LC4_LPLC2": 0.1311,
+      "top_relay_inputs": {
+        "LLPC1": 511,
+        "LPLC4": 113,
+        "LPC1": 81
+      },
+      "function_label": ""
+    },
+    {
+      "type": "DNg97",
+      "n": 2,
+      "n_in_readout": 2,
+      "n_in_variant": 2,
+      "syn_from_relays": 675,
+      "mean_input_frac_from_relays": 0.0204,
+      "relay_exc_share": 1.0,
+      "relay_inh_share": 0.0,
+      "mean_input_frac_from_LC4_LPLC2": 0.0,
+      "top_relay_inputs": {
+        "LLPC1": 675
+      },
+      "function_label": "walking"
+    },
+    {
+      "type": "DNp53",
+      "n": 2,
+      "n_in_readout": 0,
+      "n_in_variant": 0,
+      "syn_from_relays": 558,
+      "mean_input_frac_from_relays": 0.0921,
+      "relay_exc_share": 1.0,
+      "relay_inh_share": 0.0,
+      "mean_input_frac_from_LC4_LPLC2": 0.0,
+      "top_relay_inputs": {
+        "VSm": 204,
+        "VS": 195,
+        "VST1": 129
+      },
+      "function_label": ""
+    },
+    {
+      "type": "DNa07",
+      "n": 2,
+      "n_in_readout": 0,
+      "n_in_variant": 0,
+      "syn_from_relays": 550,
+      "mean_input_frac_from_relays": 0.275,
+      "relay_exc_share": 1.0,
+      "relay_inh_share": 0.0,
+      "mean_input_frac_from_LC4_LPLC2": 0.0,
+      "top_relay_inputs": {
+        "LPLC1": 296,
+        "LPC1": 254
+      },
+      "function_label": ""
+    },
+    {
+      "type": "DNg79",
+      "n": 4,
+      "n_in_readout": 0,
+      "n_in_variant": 0,
+      "syn_from_relays": 534,
+      "mean_input_frac_from_relays": 0.1074,
+      "relay_exc_share": 0.9513,
+      "relay_inh_share": 0.0487,
+      "mean_input_frac_from_LC4_LPLC2": 0.0,
+      "top_relay_inputs": {
+        "LPLC4": 508,
+        "LPT50": 26
+      },
+      "function_label": ""
+    },
+    {
+      "type": "DNpe054",
+      "n": 7,
+      "n_in_readout": 0,
+      "n_in_variant": 0,
+      "syn_from_relays": 529,
+      "mean_input_frac_from_relays": 0.2196,
+      "relay_exc_share": 0.7467,
+      "relay_inh_share": 0.2533,
+      "mean_input_frac_from_LC4_LPLC2": 0.0,
+      "top_relay_inputs": {
+        "PS351": 141,
+        "PS213": 129,
+        "VST2": 103
+      },
+      "function_label": ""
+    },
+    {
+      "type": "DNp15",
+      "n": 2,
+      "n_in_readout": 2,
+      "n_in_variant": 2,
+      "syn_from_relays": 521,
+      "mean_input_frac_from_relays": 0.0707,
+      "relay_exc_share": 1.0,
+      "relay_inh_share": 0.0,
+      "mean_input_frac_from_LC4_LPLC2": 0.0,
+      "top_relay_inputs": {
+        "H2": 454,
+        "HST": 42,
+        "LPT31": 25
+      },
+      "function_label": "steering/walking"
+    },
+    {
+      "type": "DNge043",
+      "n": 2,
+      "n_in_readout": 0,
+      "n_in_variant": 0,
+      "syn_from_relays": 518,
+      "mean_input_frac_from_relays": 0.0569,
+      "relay_exc_share": 1.0,
+      "relay_inh_share": 0.0,
+      "mean_input_frac_from_LC4_LPLC2": 0.0,
+      "top_relay_inputs": {
+        "VS": 247,
+        "VST1": 210,
+        "VSm": 61
+      },
+      "function_label": ""
+    },
+    {
+      "type": "DNp22",
+      "n": 2,
+      "n_in_readout": 0,
+      "n_in_variant": 0,
+      "syn_from_relays": 441,
+      "mean_input_frac_from_relays": 0.0587,
+      "relay_exc_share": 1.0,
+      "relay_inh_share": 0.0,
+      "mean_input_frac_from_LC4_LPLC2": 0.0,
+      "top_relay_inputs": {
+        "VSm": 266,
+        "VS": 124,
+        "VST2": 36
+      },
+      "function_label": "ocellar"
+    },
+    {
+      "type": "DNa02",
+      "n": 2,
+      "n_in_readout": 2,
+      "n_in_variant": 2,
+      "syn_from_relays": 433,
+      "mean_input_frac_from_relays": 0.0094,
+      "relay_exc_share": 1.0,
+      "relay_inh_share": 0.0,
+      "mean_input_frac_from_LC4_LPLC2": 0.0,
+      "top_relay_inputs": {
+        "LLPC1": 389,
+        "H2": 44
+      },
+      "function_label": "turning during forwards walking"
+    },
+    {
+      "type": "DNp102",
+      "n": 2,
+      "n_in_readout": 2,
+      "n_in_variant": 2,
+      "syn_from_relays": 423,
+      "mean_input_frac_from_relays": 0.0261,
+      "relay_exc_share": 1.0,
+      "relay_inh_share": 0.0,
+      "mean_input_frac_from_LC4_LPLC2": 0.0,
+      "top_relay_inputs": {
+        "LLPC1": 258,
+        "LLPC2": 165
+      },
+      "function_label": ""
+    },
+    {
+      "type": "DNg94",
+      "n": 2,
+      "n_in_readout": 0,
+      "n_in_variant": 0,
+      "syn_from_relays": 381,
+      "mean_input_frac_from_relays": 0.2027,
+      "relay_exc_share": 0.9449,
+      "relay_inh_share": 0.0551,
+      "mean_input_frac_from_LC4_LPLC2": 0.0,
+      "top_relay_inputs": {
+        "PS351": 170,
+        "VST2": 119,
+        "VST1": 44
+      },
+      "function_label": ""
+    },
+    {
+      "type": "DNge097",
+      "n": 2,
+      "n_in_readout": 0,
+      "n_in_variant": 0,
+      "syn_from_relays": 349,
+      "mean_input_frac_from_relays": 0.1331,
+      "relay_exc_share": 0.9828,
+      "relay_inh_share": 0.0172,
+      "mean_input_frac_from_LC4_LPLC2": 0.0,
+      "top_relay_inputs": {
+        "VSm": 295,
+        "VST1": 35,
+        "H2": 13
+      },
+      "function_label": ""
+    },
+    {
+      "type": "DNa04",
+      "n": 2,
+      "n_in_readout": 2,
+      "n_in_variant": 2,
+      "syn_from_relays": 326,
+      "mean_input_frac_from_relays": 0.0205,
+      "relay_exc_share": 1.0,
+      "relay_inh_share": 0.0,
+      "mean_input_frac_from_LC4_LPLC2": 0.0,
+      "top_relay_inputs": {
+        "LPLC4": 202,
+        "LLPC1": 103,
+        "LLPC3": 16
+      },
+      "function_label": ""
+    }
+  ],
+  "dn_types_receiving_relays_total": 101,
+  "dn_types_by_relay_input_fraction": [
+    {
+      "type": "DNg46",
+      "n": 2,
+      "n_in_readout": 0,
+      "n_in_variant": 0,
+      "syn_from_relays": 1519,
+      "mean_input_frac_from_relays": 0.5009,
+      "relay_exc_share": 0.7038,
+      "relay_inh_share": 0.2962,
+      "mean_input_frac_from_LC4_LPLC2": 0.0,
+      "top_relay_inputs": {
+        "VSm": 925,
+        "CB4066": 450,
+        "VST1": 103
+      },
+      "function_label": ""
+    },
+    {
+      "type": "DNp03",
+      "n": 2,
+      "n_in_readout": 2,
+      "n_in_variant": 2,
+      "syn_from_relays": 7403,
+      "mean_input_frac_from_relays": 0.4256,
+      "relay_exc_share": 1.0,
+      "relay_inh_share": 0.0,
+      "mean_input_frac_from_LC4_LPLC2": 0.1345,
+      "top_relay_inputs": {
+        "LPLC4": 3740,
+        "LPLC1": 3598,
+        "LLPC1": 65
+      },
+      "function_label": "flight"
+    },
+    {
+      "type": "DNp17",
+      "n": 12,
+      "n_in_readout": 12,
+      "n_in_variant": 12,
+      "syn_from_relays": 2193,
+      "mean_input_frac_from_relays": 0.4111,
+      "relay_exc_share": 0.6306,
+      "relay_inh_share": 0.3694,
+      "mean_input_frac_from_LC4_LPLC2": 0.0,
+      "top_relay_inputs": {
+        "PS213": 810,
+        "VST2": 449,
+        "PS352": 400
+      },
+      "function_label": "steering?"
+    },
+    {
+      "type": "DNpe008",
+      "n": 19,
+      "n_in_readout": 0,
+      "n_in_variant": 0,
+      "syn_from_relays": 2001,
+      "mean_input_frac_from_relays": 0.3742,
+      "relay_exc_share": 0.3878,
+      "relay_inh_share": 0.6122,
+      "mean_input_frac_from_LC4_LPLC2": 0.0,
+      "top_relay_inputs": {
+        "CB4066": 970,
+        "PS213": 249,
+        "LPT28": 215
+      },
+      "function_label": ""
+    },
+    {
+      "type": "DNb03",
+      "n": 4,
+      "n_in_readout": 0,
+      "n_in_variant": 0,
+      "syn_from_relays": 2031,
+      "mean_input_frac_from_relays": 0.3578,
+      "relay_exc_share": 1.0,
+      "relay_inh_share": 0.0,
+      "mean_input_frac_from_LC4_LPLC2": 0.0,
+      "top_relay_inputs": {
+        "HST": 628,
+        "H2": 617,
+        "Nod5": 461
+      },
+      "function_label": ""
+    },
+    {
+      "type": "DNa07",
+      "n": 2,
+      "n_in_readout": 0,
+      "n_in_variant": 0,
+      "syn_from_relays": 550,
+      "mean_input_frac_from_relays": 0.275,
+      "relay_exc_share": 1.0,
+      "relay_inh_share": 0.0,
+      "mean_input_frac_from_LC4_LPLC2": 0.0,
+      "top_relay_inputs": {
+        "LPLC1": 296,
+        "LPC1": 254
+      },
+      "function_label": ""
+    },
+    {
+      "type": "DNp07",
+      "n": 2,
+      "n_in_readout": 0,
+      "n_in_variant": 0,
+      "syn_from_relays": 2537,
+      "mean_input_frac_from_relays": 0.2551,
+      "relay_exc_share": 1.0,
+      "relay_inh_share": 0.0,
+      "mean_input_frac_from_LC4_LPLC2": 0.0,
+      "top_relay_inputs": {
+        "LPLC4": 2244,
+        "LLPC3": 238,
+        "LLPC1": 37
+      },
+      "function_label": "landing"
+    },
+    {
+      "type": "DNp26",
+      "n": 2,
+      "n_in_readout": 2,
+      "n_in_variant": 2,
+      "syn_from_relays": 4310,
+      "mean_input_frac_from_relays": 0.2428,
+      "relay_exc_share": 0.987,
+      "relay_inh_share": 0.013,
+      "mean_input_frac_from_LC4_LPLC2": 0.0,
+      "top_relay_inputs": {
+        "LPLC4": 1667,
+        "LLPC1": 959,
+        "LLPC2": 708
+      },
+      "function_label": ""
+    },
+    {
+      "type": "DNg41",
+      "n": 2,
+      "n_in_readout": 0,
+      "n_in_variant": 0,
+      "syn_from_relays": 1136,
+      "mean_input_frac_from_relays": 0.2352,
+      "relay_exc_share": 1.0,
+      "relay_inh_share": 0.0,
+      "mean_input_frac_from_LC4_LPLC2": 0.0,
+      "top_relay_inputs": {
+        "HST": 688,
+        "H2": 381,
+        "LPT31": 67
+      },
+      "function_label": ""
+    },
+    {
+      "type": "DNpe054",
+      "n": 7,
+      "n_in_readout": 0,
+      "n_in_variant": 0,
+      "syn_from_relays": 529,
+      "mean_input_frac_from_relays": 0.2196,
+      "relay_exc_share": 0.7467,
+      "relay_inh_share": 0.2533,
+      "mean_input_frac_from_LC4_LPLC2": 0.0,
+      "top_relay_inputs": {
+        "PS351": 141,
+        "PS213": 129,
+        "VST2": 103
+      },
+      "function_label": ""
+    },
+    {
+      "type": "DNp72",
+      "n": 2,
+      "n_in_readout": 0,
+      "n_in_variant": 0,
+      "syn_from_relays": 298,
+      "mean_input_frac_from_relays": 0.2078,
+      "relay_exc_share": 0.6174,
+      "relay_inh_share": 0.3826,
+      "mean_input_frac_from_LC4_LPLC2": 0.0,
+      "top_relay_inputs": {
+        "PS352": 96,
+        "PS213": 68,
+        "LPT50": 46
+      },
+      "function_label": ""
+    },
+    {
+      "type": "DNg94",
+      "n": 2,
+      "n_in_readout": 0,
+      "n_in_variant": 0,
+      "syn_from_relays": 381,
+      "mean_input_frac_from_relays": 0.2027,
+      "relay_exc_share": 0.9449,
+      "relay_inh_share": 0.0551,
+      "mean_input_frac_from_LC4_LPLC2": 0.0,
+      "top_relay_inputs": {
+        "PS351": 170,
+        "VST2": 119,
+        "VST1": 44
+      },
+      "function_label": ""
+    },
+    {
+      "type": "DNb05",
+      "n": 2,
+      "n_in_readout": 2,
+      "n_in_variant": 2,
+      "syn_from_relays": 6425,
+      "mean_input_frac_from_relays": 0.2022,
+      "relay_exc_share": 1.0,
+      "relay_inh_share": 0.0,
+      "mean_input_frac_from_LC4_LPLC2": 0.0006,
+      "top_relay_inputs": {
+        "LPLC4": 4699,
+        "LLPC2": 1663,
+        "vCal3": 36
+      },
+      "function_label": "fast locomotion (+ wing MNs), ipsiversive steering"
+    },
+    {
+      "type": "DNg82",
+      "n": 4,
+      "n_in_readout": 0,
+      "n_in_variant": 0,
+      "syn_from_relays": 1100,
+      "mean_input_frac_from_relays": 0.1922,
+      "relay_exc_share": 1.0,
+      "relay_inh_share": 0.0,
+      "mean_input_frac_from_LC4_LPLC2": 0.0,
+      "top_relay_inputs": {
+        "LPLC4": 1075,
+        "LLPC1": 10,
+        "LPC1": 10
+      },
+      "function_label": ""
+    },
+    {
+      "type": "DNp20",
+      "n": 2,
+      "n_in_readout": 2,
+      "n_in_variant": 2,
+      "syn_from_relays": 1625,
+      "mean_input_frac_from_relays": 0.176,
+      "relay_exc_share": 0.9742,
+      "relay_inh_share": 0.0258,
+      "mean_input_frac_from_LC4_LPLC2": 0.0,
+      "top_relay_inputs": {
+        "VS": 936,
+        "VST2": 580,
+        "PS213": 42
+      },
+      "function_label": "flight (tuned to rotational flow fields), electrical"
+    },
+    {
+      "type": "DNp57",
+      "n": 2,
+      "n_in_readout": 2,
+      "n_in_variant": 2,
+      "syn_from_relays": 2359,
+      "mean_input_frac_from_relays": 0.1679,
+      "relay_exc_share": 1.0,
+      "relay_inh_share": 0.0,
+      "mean_input_frac_from_LC4_LPLC2": 0.0,
+      "top_relay_inputs": {
+        "LPLC4": 2346,
+        "LLPC1": 13
+      },
+      "function_label": ""
+    },
+    {
+      "type": "DNp31",
+      "n": 2,
+      "n_in_readout": 2,
+      "n_in_variant": 2,
+      "syn_from_relays": 5210,
+      "mean_input_frac_from_relays": 0.1651,
+      "relay_exc_share": 1.0,
+      "relay_inh_share": 0.0,
+      "mean_input_frac_from_LC4_LPLC2": 0.0,
+      "top_relay_inputs": {
+        "LLPC2": 2501,
+        "LPLC4": 1988,
+        "vCal3": 576
+      },
+      "function_label": ""
+    },
+    {
+      "type": "DNge094",
+      "n": 13,
+      "n_in_readout": 0,
+      "n_in_variant": 0,
+      "syn_from_relays": 830,
+      "mean_input_frac_from_relays": 0.1477,
+      "relay_exc_share": 1.0,
+      "relay_inh_share": 0.0,
+      "mean_input_frac_from_LC4_LPLC2": 0.0,
+      "top_relay_inputs": {
+        "LPT31": 344,
+        "Nod1": 343,
+        "LPT21": 143
+      },
+      "function_label": ""
+    },
+    {
+      "type": "DNb06",
+      "n": 2,
+      "n_in_readout": 2,
+      "n_in_variant": 2,
+      "syn_from_relays": 1279,
+      "mean_input_frac_from_relays": 0.1445,
+      "relay_exc_share": 0.853,
+      "relay_inh_share": 0.147,
+      "mean_input_frac_from_LC4_LPLC2": 0.0,
+      "top_relay_inputs": {
+        "PS352": 708,
+        "PS213": 188,
+        "VS": 166
+      },
+      "function_label": "steering"
+    },
+    {
+      "type": "DNp05",
+      "n": 2,
+      "n_in_readout": 2,
+      "n_in_variant": 2,
+      "syn_from_relays": 1371,
+      "mean_input_frac_from_relays": 0.1372,
+      "relay_exc_share": 1.0,
+      "relay_inh_share": 0.0,
+      "mean_input_frac_from_LC4_LPLC2": 0.1256,
+      "top_relay_inputs": {
+        "LPLC4": 1371
+      },
+      "function_label": "escape takeoff"
+    },
+    {
+      "type": "DNge097",
+      "n": 2,
+      "n_in_readout": 0,
+      "n_in_variant": 0,
+      "syn_from_relays": 349,
+      "mean_input_frac_from_relays": 0.1331,
+      "relay_exc_share": 0.9828,
+      "relay_inh_share": 0.0172,
+      "mean_input_frac_from_LC4_LPLC2": 0.0,
+      "top_relay_inputs": {
+        "VSm": 295,
+        "VST1": 35,
+        "H2": 13
+      },
+      "function_label": ""
+    },
+    {
+      "type": "DNbe001",
+      "n": 2,
+      "n_in_readout": 2,
+      "n_in_variant": 2,
+      "syn_from_relays": 3269,
+      "mean_input_frac_from_relays": 0.1093,
+      "relay_exc_share": 0.9868,
+      "relay_inh_share": 0.0132,
+      "mean_input_frac_from_LC4_LPLC2": 0.0,
+      "top_relay_inputs": {
+        "LLPC1": 1714,
+        "LPLC4": 1307,
+        "LLPC2": 146
+      },
+      "function_label": ""
+    },
+    {
+      "type": "DNpe015",
+      "n": 11,
+      "n_in_readout": 0,
+      "n_in_variant": 0,
+      "syn_from_relays": 319,
+      "mean_input_frac_from_relays": 0.1077,
+      "relay_exc_share": 0.9843,
+      "relay_inh_share": 0.0157,
+      "mean_input_frac_from_LC4_LPLC2": 0.0,
+      "top_relay_inputs": {
+        "PS351": 295,
+        "HST": 8,
+        "VSm": 6
+      },
+      "function_label": ""
+    },
+    {
+      "type": "DNg79",
+      "n": 4,
+      "n_in_readout": 0,
+      "n_in_variant": 0,
+      "syn_from_relays": 534,
+      "mean_input_frac_from_relays": 0.1074,
+      "relay_exc_share": 0.9513,
+      "relay_inh_share": 0.0487,
+      "mean_input_frac_from_LC4_LPLC2": 0.0,
+      "top_relay_inputs": {
+        "LPLC4": 508,
+        "LPT50": 26
+      },
+      "function_label": ""
+    },
+    {
+      "type": "DNge088",
+      "n": 2,
+      "n_in_readout": 0,
+      "n_in_variant": 0,
+      "syn_from_relays": 140,
+      "mean_input_frac_from_relays": 0.1031,
+      "relay_exc_share": 1.0,
+      "relay_inh_share": 0.0,
+      "mean_input_frac_from_LC4_LPLC2": 0.0,
+      "top_relay_inputs": {
+        "VSm": 102,
+        "VS": 31,
+        "PS352": 7
+      },
+      "function_label": ""
+    }
+  ],
+  "named_dn": {
+    "DNp01": {
+      "present": true,
+      "n": 2,
+      "in_mode3": 2,
+      "in_readout": 2,
+      "function_label": "escape takeoff, electrical",
+      "reference": "Lima 2005, Kennedy and Broadie 2018",
+      "total_input_synapses_per_neuron": 17864.5,
+      "from_relays": {
+        "synapses": 0,
+        "input_frac": 0.0,
+        "exc_synapses": 0,
+        "inh_synapses": 0,
+        "top_relay_types": {}
+      },
+      "from_LC4_LPLC2": {
+        "synapses": 11198,
+        "input_frac": 0.3134
+      },
+      "from_T4T5_direct": 0,
+      "top_input_types": [
+        {
+          "type": "LC4",
+          "synapses": 6362,
+          "nt": "acetylcholine"
+        },
+        {
+          "type": "LPLC2",
+          "synapses": 4836,
+          "nt": "acetylcholine"
+        },
+        {
+          "type": "DNp70",
+          "synapses": 1416,
+          "nt": "acetylcholine"
+        },
+        {
+          "type": "SAD064",
+          "synapses": 1215,
+          "nt": "acetylcholine"
+        },
+        {
+          "type": "PVLP122",
+          "synapses": 1214,
+          "nt": "acetylcholine"
+        },
+        {
+          "type": "SAD073",
+          "synapses": 1177,
+          "nt": "gaba"
+        }
+      ],
+      "flow_T4T5_160_h1_4": {
+        "full_graph": [
+          0.0,
+          0.000451,
+          0.00026,
+          0.000278
+        ],
+        "within_variant": [
+          0.0,
+          0.000451,
+          0.000117,
+          1.83e-05
+        ],
+        "within_mode3": [
+          0.0,
+          0.000451,
+          7.35e-05,
+          9.39e-06
+        ]
+      },
+      "flow_LC4_LPLC2_311_h1_4": {
+        "full_graph": [
+          0.313,
+          0.0564,
+          0.0177,
+          0.00606
+        ],
+        "within_variant": [
+          0.313,
+          0.0289,
+          0.00352,
+          0.000512
+        ]
+      },
+      "hop_from_T4T5_160": {
+        "within_variant": [
+          2,
+          3
+        ],
+        "within_mode3": [
+          2,
+          3
+        ]
+      }
+    },
+    "DNp02": {
+      "present": true,
+      "n": 2,
+      "in_mode3": 2,
+      "in_readout": 2,
+      "function_label": "escape_takeoff",
+      "reference": "Dombrovski 2023",
+      "total_input_synapses_per_neuron": 7486.5,
+      "from_relays": {
+        "synapses": 0,
+        "input_frac": 0.0,
+        "exc_synapses": 0,
+        "inh_synapses": 0,
+        "top_relay_types": {}
+      },
+      "from_LC4_LPLC2": {
+        "synapses": 4205,
+        "input_frac": 0.2808
+      },
+      "from_T4T5_direct": 0,
+      "top_input_types": [
+        {
+          "type": "LC4",
+          "synapses": 4205,
+          "nt": "acetylcholine"
+        },
+        {
+          "type": "CB2664",
+          "synapses": 601,
+          "nt": "acetylcholine"
+        },
+        {
+          "type": "SAD064",
+          "synapses": 570,
+          "nt": "acetylcholine"
+        },
+        {
+          "type": "CB1280",
+          "synapses": 444,
+          "nt": "acetylcholine"
+        },
+        {
+          "type": "CB1638",
+          "synapses": 396,
+          "nt": "acetylcholine"
+        },
+        {
+          "type": "SAD103",
+          "synapses": 369,
+          "nt": "gaba"
+        }
+      ],
+      "flow_T4T5_160_h1_4": {
+        "full_graph": [
+          0.0,
+          4.54e-05,
+          0.000188,
+          0.000141
+        ],
+        "within_variant": [
+          0.0,
+          4.54e-05,
+          5.84e-05,
+          7.88e-06
+        ],
+        "within_mode3": [
+          0.0,
+          4.54e-05,
+          2.31e-05,
+          3.21e-06
+        ]
+      },
+      "flow_LC4_LPLC2_311_h1_4": {
+        "full_graph": [
+          0.28,
+          0.0345,
+          0.0122,
+          0.00458
+        ],
+        "within_variant": [
+          0.28,
+          0.0173,
+          0.00133,
+          0.000124
+        ]
+      },
+      "hop_from_T4T5_160": {
+        "within_variant": [
+          2,
+          3
+        ],
+        "within_mode3": [
+          2,
+          3
+        ]
+      }
+    },
+    "DNp03": {
+      "present": true,
+      "n": 2,
+      "in_mode3": 2,
+      "in_readout": 2,
+      "function_label": "flight",
+      "reference": "Buchsbaum 2024",
+      "total_input_synapses_per_neuron": 8814.5,
+      "from_relays": {
+        "synapses": 7403,
+        "input_frac": 0.4199,
+        "exc_synapses": 7403,
+        "inh_synapses": 0,
+        "top_relay_types": {
+          "LPLC4": 3740,
+          "LPLC1": 3598,
+          "LLPC1": 65
+        }
+      },
+      "from_LC4_LPLC2": {
+        "synapses": 2492,
+        "input_frac": 0.1414
+      },
+      "from_T4T5_direct": 0,
+      "top_input_types": [
+        {
+          "type": "LPLC4",
+          "synapses": 3740,
+          "nt": "acetylcholine"
+        },
+        {
+          "type": "LPLC1",
+          "synapses": 3598,
+          "nt": "acetylcholine"
+        },
+        {
+          "type": "LC4",
+          "synapses": 2492,
+          "nt": "acetylcholine"
+        },
+        {
+          "type": "GNG385",
+          "synapses": 822,
+          "nt": "gaba"
+        },
+        {
+          "type": "LC22",
+          "synapses": 557,
+          "nt": "acetylcholine"
+        },
+        {
+          "type": "PLP060",
+          "synapses": 510,
+          "nt": "gaba"
+        }
+      ],
+      "flow_T4T5_160_h1_4": {
+        "full_graph": [
+          0.0,
+          0.000245,
+          0.000943,
+          0.000692
+        ],
+        "within_variant": [
+          0.0,
+          0.000245,
+          6.1e-05,
+          1.01e-05
+        ],
+        "within_mode3": [
+          0.0,
+          9.17e-06,
+          3.93e-06,
+          6.02e-07
+        ]
+      },
+      "flow_LC4_LPLC2_311_h1_4": {
+        "full_graph": [
+          0.135,
+          0.0182,
+          0.00551,
+          0.00202
+        ],
+        "within_variant": [
+          0.135,
+          0.0101,
+          0.000912,
+          0.000107
+        ]
+      },
+      "hop_from_T4T5_160": {
+        "within_variant": [
+          2,
+          3
+        ],
+        "within_mode3": [
+          2,
+          4
+        ]
+      }
+    },
+    "DNp04": {
+      "present": true,
+      "n": 2,
+      "in_mode3": 2,
+      "in_readout": 2,
+      "function_label": "escape takeoff",
+      "reference": "Dombrovski 2023",
+      "total_input_synapses_per_neuron": 9970.0,
+      "from_relays": {
+        "synapses": 5,
+        "input_frac": 0.0003,
+        "exc_synapses": 5,
+        "inh_synapses": 0,
+        "top_relay_types": {
+          "LPLC1": 5
+        }
+      },
+      "from_LC4_LPLC2": {
+        "synapses": 14978,
+        "input_frac": 0.7512
+      },
+      "from_T4T5_direct": 0,
+      "top_input_types": [
+        {
+          "type": "LC4",
+          "synapses": 11597,
+          "nt": "acetylcholine"
+        },
+        {
+          "type": "LPLC2",
+          "synapses": 3381,
+          "nt": "acetylcholine"
+        },
+        {
+          "type": "MeVP53",
+          "synapses": 645,
+          "nt": "gaba"
+        },
+        {
+          "type": "PVLP046",
+          "synapses": 611,
+          "nt": "gaba"
+        },
+        {
+          "type": "CB4176",
+          "synapses": 364,
+          "nt": "gaba"
+        },
+        {
+          "type": "PVLP031",
+          "synapses": 168,
+          "nt": "gaba"
+        }
+      ],
+      "flow_T4T5_160_h1_4": {
+        "full_graph": [
+          0.0,
+          0.00137,
+          0.000577,
+          0.000488
+        ],
+        "within_variant": [
+          0.0,
+          0.00137,
+          0.000266,
+          3.66e-05
+        ],
+        "within_mode3": [
+          0.0,
+          0.00137,
+          0.000162,
+          1.68e-05
+        ]
+      },
+      "flow_LC4_LPLC2_311_h1_4": {
+        "full_graph": [
+          0.75,
+          0.0681,
+          0.0138,
+          0.00319
+        ],
+        "within_variant": [
+          0.75,
+          0.0516,
+          0.00506,
+          0.000667
+        ]
+      },
+      "hop_from_T4T5_160": {
+        "within_variant": [
+          2,
+          3
+        ],
+        "within_mode3": [
+          2,
+          4
+        ]
+      }
+    },
+    "DNp05": {
+      "present": true,
+      "n": 2,
+      "in_mode3": 2,
+      "in_readout": 2,
+      "function_label": "escape takeoff",
+      "reference": "Cheong, Eichler, St\u00fcrner 2024",
+      "total_input_synapses_per_neuron": 4988.5,
+      "from_relays": {
+        "synapses": 1371,
+        "input_frac": 0.1374,
+        "exc_synapses": 1371,
+        "inh_synapses": 0,
+        "top_relay_types": {
+          "LPLC4": 1371
+        }
+      },
+      "from_LC4_LPLC2": {
+        "synapses": 1255,
+        "input_frac": 0.1258
+      },
+      "from_T4T5_direct": 0,
+      "top_input_types": [
+        {
+          "type": "LPLC4",
+          "synapses": 1371,
+          "nt": "acetylcholine"
+        },
+        {
+          "type": "LC4",
+          "synapses": 1255,
+          "nt": "acetylcholine"
+        },
+        {
+          "type": "LC22",
+          "synapses": 500,
+          "nt": "acetylcholine"
+        },
+        {
+          "type": "CL067",
+          "synapses": 324,
+          "nt": "acetylcholine"
+        },
+        {
+          "type": "LoVP85",
+          "synapses": 281,
+          "nt": "acetylcholine"
+        },
+        {
+          "type": "SAD055",
+          "synapses": 246,
+          "nt": "acetylcholine"
+        }
+      ],
+      "flow_T4T5_160_h1_4": {
+        "full_graph": [
+          0.0,
+          2.14e-05,
+          0.00029,
+          0.000367
+        ],
+        "within_variant": [
+          0.0,
+          2.14e-05,
+          2.98e-05,
+          6.64e-06
+        ],
+        "within_mode3": [
+          0.0,
+          2.14e-05,
+          7.67e-06,
+          1.04e-06
+        ]
+      },
+      "flow_LC4_LPLC2_311_h1_4": {
+        "full_graph": [
+          0.126,
+          0.0318,
+          0.00648,
+          0.00292
+        ],
+        "within_variant": [
+          0.126,
+          0.00876,
+          0.000792,
+          9.81e-05
+        ]
+      },
+      "hop_from_T4T5_160": {
+        "within_variant": [
+          2,
+          3
+        ],
+        "within_mode3": [
+          2,
+          4
+        ]
+      }
+    },
+    "DNp06": {
+      "present": true,
+      "n": 2,
+      "in_mode3": 2,
+      "in_readout": 2,
+      "function_label": "escape takeoff",
+      "reference": "Kim 2023",
+      "total_input_synapses_per_neuron": 19738.0,
+      "from_relays": {
+        "synapses": 2841,
+        "input_frac": 0.072,
+        "exc_synapses": 2841,
+        "inh_synapses": 0,
+        "top_relay_types": {
+          "LPLC1": 2766,
+          "LLPC1": 75
+        }
+      },
+      "from_LC4_LPLC2": {
+        "synapses": 2679,
+        "input_frac": 0.0679
+      },
+      "from_T4T5_direct": 0,
+      "top_input_types": [
+        {
+          "type": "LPLC1",
+          "synapses": 2766,
+          "nt": "acetylcholine"
+        },
+        {
+          "type": "LPLC2",
+          "synapses": 1581,
+          "nt": "acetylcholine"
+        },
+        {
+          "type": "PVLP123",
+          "synapses": 1527,
+          "nt": "acetylcholine"
+        },
+        {
+          "type": "LC4",
+          "synapses": 1098,
+          "nt": "acetylcholine"
+        },
+        {
+          "type": "PVLP122",
+          "synapses": 1008,
+          "nt": "acetylcholine"
+        },
+        {
+          "type": "LC31a",
+          "synapses": 952,
+          "nt": "acetylcholine"
+        }
+      ],
+      "flow_T4T5_160_h1_4": {
+        "full_graph": [
+          0.0,
+          0.000295,
+          0.000229,
+          0.000229
+        ],
+        "within_variant": [
+          0.0,
+          0.000295,
+          4.34e-05,
+          6.59e-06
+        ],
+        "within_mode3": [
+          0.0,
+          0.000225,
+          3.02e-05,
+          3.27e-06
+        ]
+      },
+      "flow_LC4_LPLC2_311_h1_4": {
+        "full_graph": [
+          0.0677,
+          0.0254,
+          0.0112,
+          0.00502
+        ],
+        "within_variant": [
+          0.0677,
+          0.00757,
+          0.000896,
+          0.000128
+        ]
+      },
+      "hop_from_T4T5_160": {
+        "within_variant": [
+          2,
+          3
+        ],
+        "within_mode3": [
+          2,
+          3
+        ]
+      }
+    },
+    "DNp11": {
+      "present": true,
+      "n": 2,
+      "in_mode3": 2,
+      "in_readout": 2,
+      "function_label": "escape_takeoff",
+      "reference": "Dombrovski 2023",
+      "total_input_synapses_per_neuron": 8869.0,
+      "from_relays": {
+        "synapses": 1375,
+        "input_frac": 0.0775,
+        "exc_synapses": 1375,
+        "inh_synapses": 0,
+        "top_relay_types": {
+          "LPLC1": 985,
+          "LPLC4": 296,
+          "LPC1": 94
+        }
+      },
+      "from_LC4_LPLC2": {
+        "synapses": 3643,
+        "input_frac": 0.2054
+      },
+      "from_T4T5_direct": 0,
+      "top_input_types": [
+        {
+          "type": "LC4",
+          "synapses": 3632,
+          "nt": "acetylcholine"
+        },
+        {
+          "type": "Tm4",
+          "synapses": 1082,
+          "nt": "acetylcholine"
+        },
+        {
+          "type": "LPLC1",
+          "synapses": 985,
+          "nt": "acetylcholine"
+        },
+        {
+          "type": "LC9",
+          "synapses": 929,
+          "nt": "acetylcholine"
+        },
+        {
+          "type": "SAD064",
+          "synapses": 576,
+          "nt": "acetylcholine"
+        },
+        {
+          "type": "TmY15",
+          "synapses": 481,
+          "nt": "gaba"
+        }
+      ],
+      "flow_T4T5_160_h1_4": {
+        "full_graph": [
+          0.0,
+          1.28e-05,
+          0.00015,
+          0.000213
+        ],
+        "within_variant": [
+          0.0,
+          8.43e-06,
+          7.34e-06,
+          2.08e-06
+        ],
+        "within_mode3": [
+          0.0,
+          6.71e-06,
+          2.11e-06,
+          5.54e-07
+        ]
+      },
+      "flow_LC4_LPLC2_311_h1_4": {
+        "full_graph": [
+          0.205,
+          0.035,
+          0.0096,
+          0.00349
+        ],
+        "within_variant": [
+          0.205,
+          0.0119,
+          0.000806,
+          7.61e-05
+        ]
+      },
+      "hop_from_T4T5_160": {
+        "within_variant": [
+          2,
+          3
+        ],
+        "within_mode3": [
+          2,
+          3
+        ]
+      }
+    }
+  },
+  "placement_counterfactual": {
+    "Mode3": {
+      "current_readout_731": {
+        "T4T5": [
+          0.0,
+          0.008369,
+          0.002175,
+          0.0004719
+        ],
+        "LC4": [
+          4.971,
+          1.003,
+          0.1925,
+          0.03277
+        ],
+        "T4T5_over_LC4_sum": 0.0018
+      },
+      "graph_plus_all_DNs__to_current_readout": {
+        "T4T5": [
+          0.0,
+          0.008369,
+          0.002269,
+          0.0005357
+        ],
+        "LC4": [
+          4.971,
+          1.024,
+          0.2171,
+          0.04599
+        ]
+      },
+      "graph_plus_all_DNs__to_DNs_not_read_out": {
+        "n_targets": 1021,
+        "T4T5": [
+          0.0,
+          0.0009096,
+          0.0008228,
+          0.0005941
+        ],
+        "LC4": [
+          0.2363,
+          0.352,
+          0.2282,
+          0.07803
+        ],
+        "T4T5_over_LC4_sum": 0.0026
+      }
+    },
+    "Variant": {
+      "current_readout_731": {
+        "T4T5": [
+          0.0,
+          0.03902,
+          0.01543,
+          0.005795
+        ],
+        "LC4": [
+          4.971,
+          1.038,
+          0.2017,
+          0.0346
+        ],
+        "T4T5_over_LC4_sum": 0.0096
+      },
+      "graph_plus_all_DNs__to_current_readout": {
+        "T4T5": [
+          0.0,
+          0.03902,
+          0.01637,
+          0.006975
+        ],
+        "LC4": [
+          4.971,
+          1.059,
+          0.2275,
+          0.04879
+        ]
+      },
+      "graph_plus_all_DNs__to_DNs_not_read_out": {
+        "n_targets": 1021,
+        "T4T5": [
+          0.0,
+          0.07282,
+          0.05388,
+          0.01947
+        ],
+        "LC4": [
+          0.2363,
+          0.3776,
+          0.2374,
+          0.08098
+        ],
+        "T4T5_over_LC4_sum": 0.1568
+      }
+    },
+    "SizeCtrl": {
+      "current_readout_731": {
+        "T4T5": [
+          0.0,
+          0.008369,
+          0.002214,
+          0.0004851
+        ],
+        "LC4": [
+          4.971,
+          1.011,
+          0.1961,
+          0.03412
+        ],
+        "T4T5_over_LC4_sum": 0.0018
+      },
+      "graph_plus_all_DNs__to_current_readout": {
+        "T4T5": [
+          0.0,
+          0.008369,
+          0.002307,
+          0.0005508
+        ],
+        "LC4": [
+          4.971,
+          1.032,
+          0.221,
+          0.04761
+        ]
+      },
+      "graph_plus_all_DNs__to_DNs_not_read_out": {
+        "n_targets": 1021,
+        "T4T5": [
+          0.0,
+          0.0009096,
+          0.0008347,
+          0.0006021
+        ],
+        "LC4": [
+          0.2363,
+          0.3547,
+          0.2316,
+          0.08035
+        ],
+        "T4T5_over_LC4_sum": 0.0026
+      }
+    }
+  },
+  "readout_flow_concentration_variant": {
+    "readout_with_nonzero_T4T5_flow_h1_4": 721,
+    "n_neurons_for_50pct": 12,
+    "n_neurons_for_90pct": 48,
+    "top_readout_types_by_T4T5_flow": [
+      {
+        "type": "DNp17",
+        "share": 0.2278,
+        "class": "DN"
+      },
+      {
+        "type": "DNp31",
+        "share": 0.0909,
+        "class": "DN"
+      },
+      {
+        "type": "DNp26",
+        "share": 0.0566,
+        "class": "DN"
+      },
+      {
+        "type": "DNp04",
+        "share": 0.0557,
+        "class": "DN"
+      },
+      {
+        "type": "DNae002",
+        "share": 0.0533,
+        "class": "DN"
+      },
+      {
+        "type": "DNg02_a",
+        "share": 0.0493,
+        "class": "DN"
+      },
+      {
+        "type": "DNb05",
+        "share": 0.0416,
+        "class": "DN"
+      },
+      {
+        "type": "DNg97",
+        "share": 0.0397,
+        "class": "DN"
+      },
+      {
+        "type": "DNp12",
+        "share": 0.0388,
+        "class": "DN"
+      },
+      {
+        "type": "DNbe001",
+        "share": 0.0324,
+        "class": "DN"
+      },
+      {
+        "type": "DNpe025",
+        "share": 0.029,
+        "class": "DN"
+      },
+      {
+        "type": "DNp103",
+        "share": 0.0204,
+        "class": "DN"
+      }
+    ],
+    "T4T5_flow_share_by_class": {
+      "DN": 0.9447,
+      "VNC": 0.0284,
+      "AN": 0.0269
+    },
+    "LC4_flow_share_by_class": {
+      "DN": 0.9246,
+      "VNC": 0.0197,
+      "AN": 0.0557
+    }
+  },
+  "followup_design": {
+    "K_new_relay_fed_DNs": 156,
+    "new_dn_types": {
+      "DNpe008": 17,
+      "DNpe015": 11,
+      "DNge094": 10,
+      "DNpe054": 7,
+      "DNg36_b": 6,
+      "DNg06": 6,
+      "DNg79": 4,
+      "DNp51,DNpe019": 4,
+      "DNpe014": 4,
+      "DNb03": 4,
+      "DNg82": 4,
+      "DNge108": 4,
+      "DNge071": 4,
+      "DNge095": 3,
+      "DNge116": 3,
+      "DNpe013": 2,
+      "DNg99": 2,
+      "DNp47": 2,
+      "DNge041": 2,
+      "DNge006": 2,
+      "DNge141": 2,
+      "DNge026": 2,
+      "DNg32": 2,
+      "DNge043": 2,
+      "DNb04": 2,
+      "DNp07": 2,
+      "DNp22": 2,
+      "DNge088": 2,
+      "DNp53": 2,
+      "DNg41": 2,
+      "DNg46": 2,
+      "DNge097": 2,
+      "DNge030": 2,
+      "DNg01_b": 2,
+      "DNg94": 2,
+      "DNa07": 2,
+      "DNp16_a": 2,
+      "DNpe037": 2,
+      "DNge183": 2,
+      "DNp72": 2,
+      "DNg90": 1,
+      "DNg49": 1,
+      "DNpe002": 1,
+      "DNpe022": 1,
+      "DNge148": 1,
+      "DNge086": 1,
+      "DNp21": 1,
+      "DNge013": 1,
+      "DNge092": 1,
+      "DNge015": 1,
+      "DNpe009": 1,
+      "DNge114": 1,
+      "DNa09": 1,
+      "DNpe027": 1,
+      "DNp19": 1
+    },
+    "ctrl_dn_types_top": {
+      "DNg08": 6,
+      "DNg03": 5,
+      "DNge091": 5,
+      "DNg10": 4,
+      "DNge179": 3,
+      "DNge111": 3,
+      "DNg92_b": 3,
+      "DNg18_b": 3,
+      "DNge025": 2,
+      "DNpe057": 2,
+      "DNge009": 2,
+      "DNg05_c": 2,
+      "DNg12_b": 2,
+      "DNge115": 2,
+      "DNge092": 2,
+      "DNge094": 2,
+      "DNg06": 2,
+      "DNg09_a": 2,
+      "DNge096": 2,
+      "DNpe043": 2
+    },
+    "input_synapse_quantiles_new_vs_ctrl": [
+      [
+        184.0,
+        624.0,
+        4557.0
+      ],
+      [
+        188.0,
+        623.0,
+        4570.0
+      ]
+    ],
+    "dropped_AN_body_ids": [
+      10069,
+      10165,
+      10180,
+      10253,
+      10550,
+      10671,
+      10689,
+      10692,
+      10775,
+      10797,
+      10840,
+      10841,
+      11014,
+      11431,
+      11604,
+      12143,
+      12286,
+      12457,
+      12976,
+      13041,
+      13181,
+      13381,
+      13399,
+      13527,
+      13580,
+      13771,
+      13845,
+      14010,
+      14014,
+      14026,
+      14034,
+      14863,
+      14899,
+      14973,
+      15171,
+      15188,
+      15190,
+      15291,
+      15443,
+      15550,
+      15751,
+      15758,
+      15906,
+      16384,
+      16510,
+      16593,
+      16868,
+      17158,
+      17416,
+      17490,
+      17492,
+      17503,
+      17510,
+      17628,
+      17757,
+      18050,
+      18164,
+      18338,
+      18940,
+      18957,
+      19124,
+      19175,
+      19197,
+      19217,
+      19753,
+      20010,
+      20065,
+      20106,
+      20227,
+      20539,
+      21360,
+      21763,
+      21783,
+      21929,
+      22518,
+      22728,
+      22931,
+      23168,
+      23566,
+      23747,
+      24133,
+      24357,
+      24888,
+      26090,
+      26241,
+      26284,
+      26471,
+      27373,
+      27702,
+      28584,
+      30088,
+      30777,
+      31227,
+      31667,
+      32886,
+      33220,
+      33710,
+      35966,
+      36371,
+      36930,
+      37217,
+      37876,
+      39880,
+      40877,
+      41101,
+      42467,
+      45311,
+      46240,
+      46466,
+      51057,
+      56679,
+      58725,
+      66518,
+      70636,
+      73753,
+      78114,
+      78620,
+      79556,
+      81109,
+      82880,
+      90051,
+      98764,
+      124578,
+      154893,
+      222154,
+      342502,
+      512002,
+      512059,
+      512519,
+      512555,
+      513114,
+      514384,
+      515249,
+      517005,
+      518625,
+      519516,
+      519654,
+      519981,
+      520195,
+      522310,
+      522822,
+      522975,
+      523843,
+      524156,
+      524518,
+      524860,
+      526576,
+      530835,
+      532643,
+      534063,
+      555991,
+      556570,
+      558778,
+      558850,
+      800012,
+      903455
+    ],
+    "new_dn_body_ids": [
+      10054,
+      10160,
+      10236,
+      10280,
+      10304,
+      10668,
+      10676,
+      10727,
+      10834,
+      11075,
+      11103,
+      11158,
+      11172,
+      11223,
+      11420,
+      11424,
+      11458,
+      11479,
+      11500,
+      11513,
+      11596,
+      11704,
+      11797,
+      11872,
+      12238,
+      12306,
+      12394,
+      13030,
+      13045,
+      13133,
+      13212,
+      13229,
+      13254,
+      13403,
+      13568,
+      13649,
+      13978,
+      14446,
+      14832,
+      15442,
+      15448,
+      15575,
+      15667,
+      15995,
+      16119,
+      16191,
+      16369,
+      16712,
+      16731,
+      16829,
+      16935,
+      17120,
+      17179,
+      17199,
+      18072,
+      18607,
+      19960,
+      20051,
+      20414,
+      21031,
+      21403,
+      22627,
+      23892,
+      24752,
+      25876,
+      26644,
+      26652,
+      27001,
+      27144,
+      27490,
+      27525,
+      28001,
+      28602,
+      28940,
+      28961,
+      29854,
+      30161,
+      30503,
+      30827,
+      30957,
+      31059,
+      31264,
+      31327,
+      31338,
+      31987,
+      32263,
+      32288,
+      32680,
+      32961,
+      33358,
+      33788,
+      34468,
+      34569,
+      34830,
+      34887,
+      35153,
+      35519,
+      35899,
+      36263,
+      36721,
+      37163,
+      37212,
+      38416,
+      38757,
+      39071,
+      39283,
+      39774,
+      40248,
+      40447,
+      40700,
+      40792,
+      40934,
+      41705,
+      42051,
+      42102,
+      42125,
+      42226,
+      42465,
+      42780,
+      44502,
+      44952,
+      49928,
+      50664,
+      53514,
+      54021,
+      58581,
+      68005,
+      69409,
+      71633,
+      82411,
+      161406,
+      169746,
+      173593,
+      209655,
+      217430,
+      218845,
+      257825,
+      259442,
+      351504,
+      513296,
+      513711,
+      515029,
+      516821,
+      517830,
+      519570,
+      520898,
+      522345,
+      522961,
+      522969,
+      524146,
+      530343,
+      564864,
+      565022,
+      801562,
+      810937,
+      924718
+    ],
+    "ctrl_dn_body_ids": [
+      101889,
+      18556,
+      152243,
+      56214,
+      113166,
+      51024,
+      55370,
+      41951,
+      44650,
+      28414,
+      49210,
+      39735,
+      35469,
+      42002,
+      228714,
+      39014,
+      44826,
+      33851,
+      94838,
+      38731,
+      48949,
+      24666,
+      33116,
+      40701,
+      23819,
+      25046,
+      20515,
+      25249,
+      78641,
+      26743,
+      26587,
+      26182,
+      28152,
+      48924,
+      45757,
+      22087,
+      47102,
+      27615,
+      42206,
+      32832,
+      11756,
+      19573,
+      22158,
+      203146,
+      25802,
+      37683,
+      45906,
+      25205,
+      42792,
+      42178,
+      52770,
+      540462,
+      31298,
+      25461,
+      19994,
+      258513,
+      25283,
+      40623,
+      25844,
+      36260,
+      14801,
+      37071,
+      79892,
+      29310,
+      23953,
+      24043,
+      32413,
+      21428,
+      55546,
+      556793,
+      20531,
+      41319,
+      525812,
+      13508,
+      17727,
+      240034,
+      19749,
+      532787,
+      11369,
+      24058,
+      24540,
+      19570,
+      15988,
+      19441,
+      178516,
+      15939,
+      14964,
+      16245,
+      15063,
+      13034,
+      14793,
+      20129,
+      15811,
+      544361,
+      12393,
+      13443,
+      15072,
+      13625,
+      15825,
+      14141,
+      12516,
+      13410,
+      20234,
+      11036,
+      13525,
+      11251,
+      12707,
+      909612,
+      13104,
+      15454,
+      14686,
+      516680,
+      801976,
+      12894,
+      15347,
+      14096,
+      153028,
+      519538,
+      13507,
+      11657,
+      946718,
+      13795,
+      16536,
+      524225,
+      11246,
+      12493,
+      564865,
+      14306,
+      15326,
+      13096,
+      11298,
+      525595,
+      29242,
+      10873,
+      13295,
+      12219,
+      12885,
+      12000,
+      12039,
+      11259,
+      10068,
+      532050,
+      11304,
+      11554,
+      12647,
+      12169,
+      11955,
+      11111,
+      83661,
+      11742,
+      11411,
+      29086,
+      10460,
+      12386,
+      242405,
+      11881
+    ],
+    "structural_prediction": {
+      "Variant_original_readout": {
+        "n_nodes": 3147,
+        "n_readout": 731,
+        "T4T5_h1_4": [
+          0.0,
+          0.03902,
+          0.01543,
+          0.005795
+        ],
+        "LC4_h1_4": [
+          4.971,
+          1.038,
+          0.2017,
+          0.0346
+        ],
+        "T4T5_sum": 0.06024,
+        "LC4_sum": 6.245,
+        "T4T5_over_LC4": 0.0096
+      },
+      "RelayDN": {
+        "n_nodes": 3303,
+        "n_readout": 731,
+        "T4T5_h1_4": [
+          0.0,
+          0.1109,
+          0.06274,
+          0.01923
+        ],
+        "LC4_h1_4": [
+          4.971,
+          0.85,
+          0.1796,
+          0.03254
+        ],
+        "T4T5_sum": 0.1929,
+        "LC4_sum": 6.033,
+        "T4T5_over_LC4": 0.032,
+        "T4T5_vs_variant": 3.202,
+        "LC4_vs_variant": 0.966
+      },
+      "CtrlDN": {
+        "n_nodes": 3303,
+        "n_readout": 731,
+        "T4T5_h1_4": [
+          0.0,
+          0.03902,
+          0.01485,
+          0.005702
+        ],
+        "LC4_h1_4": [
+          4.971,
+          0.8312,
+          0.1901,
+          0.0357
+        ],
+        "T4T5_sum": 0.05957,
+        "LC4_sum": 6.028,
+        "T4T5_over_LC4": 0.0099,
+        "T4T5_vs_variant": 0.989,
+        "LC4_vs_variant": 0.965
+      },
+      "Mode3_original_readout": {
+        "n_nodes": 1674,
+        "n_readout": 731,
+        "T4T5_h1_4": [
+          0.0,
+          0.008369,
+          0.002175,
+          0.0004719
+        ],
+        "LC4_h1_4": [
+          4.971,
+          1.003,
+          0.1925,
+          0.03277
+        ],
+        "T4T5_sum": 0.01102,
+        "LC4_sum": 6.199,
+        "T4T5_over_LC4": 0.0018
+      }
+    }
+  },
+  "meta": {
+    "created_at": "2026-12-08T23:58:25",
+    "script_sha256": "20fce330f512710d1647273874273d229ab7d410f0156e5665edd56e96cdcfa0",
+    "inputs_sha256": {
+      "mode1_whole_cns_min5.npz": "edfe7a02c04ea05862c117927aba111b73b530422c80bb75a82a519cebce0cd1",
+      "mode1_whole_cns_nodes.npz": "a0250626eb189f41fd7a1f67f990a0a308d215025dc0688666e07356f297df0d",
+      "mode3_realtime_sub.npz": "a75a1ab01de042a793bdf91ce2d18dec7c9319adfebc054904ca79f32c0d125e",
+      "mode3_motion_relay_v1.npz": "903ca8f300338f8046f8f433fce0e1e193d680ada3f7687b482d157037601894",
+      "mode3_size_ctrl_v1.npz": "bea3eefa2351f20e882ea57e3e20985fc0d4ebb376f7b7062aa2016cc8f3df60",
+      "dnan_cluster_function_20260509.csv": "d0d3db8f9d02af61296f9e6f28dc983c364b1937196b94645d8cecf16f5862df"
+    }
+  }
+}

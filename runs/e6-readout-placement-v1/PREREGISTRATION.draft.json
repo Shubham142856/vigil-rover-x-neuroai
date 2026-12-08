@@ -1,0 +1,35 @@
+{
+  "status": "DRAFT - thresholds proposed, not frozen. Freeze only after explicit approval and before any dynamics are run.",
+  "experiment": "E.6 readout placement: relay-fed descending neurons vs matched non-relay DNs",
+  "does_not_change": [
+    "The preregistered 5x T4/T5 gate on mode3_motion_relay_v1 remains FAIL (runs/e6-variant-transmission-v1).",
+    "P7.10 and all frozen MaleCNS checkpoints are untouched.",
+    "No training, no navigation evaluation, no closed-loop promotion."
+  ],
+  "arm_rules_frozen_in": "VIGIL_NEURO_FINAL/e6_output_placement.py section 5 (body ids in runs/e6-output-placement-v1/output_placement.json -> followup_design)",
+  "arms": {
+    "Variant": "mode3_motion_relay_v1, original 731 readout (re-run with identical code as the in-experiment reference)",
+    "RelayDN": "Variant + 156 DNs absent from the variant with >=1 relay edge (>=5 synapses); readout = 731 - 156 ANs (seed-0 draw) + the 156 DNs",
+    "CtrlDN": "Variant + 156 DNs with no relay input, matched on total input synapses; same 156 ANs dropped; same node count"
+  },
+  "construction": "Edges for added DNs taken only from the raw connectome-weights feather (sum over ROIs, >=5 synapses) and verified exactly, as in e6_build_relay_variant.py. No artificial edges. Neuron selection uses no navigation or transmission outcome.",
+  "protocol": "Identical to e6_variant_transmission.py: untrained networks, matched initialisation, seeds [71203, 71204, 71205], eval_all histories, same Stage 5 input normalisation, same decoder size and initialisation (readout dimension 731 in every arm).",
+  "primary_metrics_proposed": {
+    "R_T4T5_RelayDN_vs_Variant": {"definition": "geometric mean over seeds of decision path gain ratio", "pass_if": ">= 1.5"},
+    "R_T4T5_RelayDN_vs_CtrlDN": {"definition": "same, RelayDN over CtrlDN", "pass_if": ">= 1.5"},
+    "R_LC4_RelayDN_vs_Variant": {"definition": "LC4/LPLC2 decision path gain ratio", "pass_if": "0.5 to 1.5"}
+  },
+  "threshold_rationale": "Structural flow predicts 3.20x (RelayDN) vs 0.99x (CtrlDN). The last structural-to-dynamic shrinkage was 5.5x -> 3.72x (factor ~0.68), suggesting ~2.2x dynamically. 1.5x leaves margin for that uncertainty while still requiring a clear, control-specific effect.",
+  "secondary_metrics_reported_not_gated": [
+    "decoder-free readout gain per group",
+    "direction decoding accuracy with and without T4/T5 drive",
+    "temporal propagation table (impulse at capture k)",
+    "spectral radius and saturation (linear diagnostic only, not proof of nonlinear stability)",
+    "step time p50/p95 together with process page faults and system available memory per run",
+    "RelayDN vs Mode 3 combined ratio: descriptive only, never used to re-adjudicate the failed 5x gate"
+  ],
+  "interpretation_rules": [
+    "Pass means placement improves access to relay-carried motion information in untrained networks. It does not show behavioural use of that information.",
+    "Fail is reported as a negative result; no threshold changes after measurement."
+  ]
+}
