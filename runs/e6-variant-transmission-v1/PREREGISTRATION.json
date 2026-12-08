@@ -1,0 +1,22 @@
+{
+  "primary_statistic": "G(group) = mean over captures k=0..8 of decision path gain (RMS per sensory node of dDelta/d drive, Delta = J_go - J_wait at capture 8), on eval_all (68 histories), untrained network",
+  "ratio": "R(group) = geometric mean over init seeds 71203-71205 of G_Variant(group) / G_Mode3(group)",
+  "pass_if": "R(T4T5) >= 5.0 AND 0.5 <= R(LC4_LPLC2) <= 1.5",
+  "secondary_not_gating": [
+    "same ratios on decoder-free readout gain (RMS of dh_readout at the decision per unit-energy drive impulse)",
+    "absolute T4T5 / LC4_LPLC2 gain ratio within each graph",
+    "directional discriminability: leave-one-pair-out ridge decoding (lambda=10, standardized) of actor lateral motion sign from final readout state when only EMD channels differ within each pair (all other channels pair-averaged); floor = same with T4/T5 drive zeroed; ceiling = raw final-capture EMD channels",
+    "SizeCtrl and rewired ratios (anatomical specificity)",
+    "per-channel-group decoder-free input gain (looming, IPM, brightness/contrast, polar memory, EMD, tracker)",
+    "saturation, held-input boundedness, local Jacobian spectral radius",
+    "CPU tick p50/p95 (sequential step_observation) and parameter memory"
+  ],
+  "no_change_after_results": true,
+  "written_at": "2026-12-08T20:02:16",
+  "script_sha256": "acbbafd3b4c90befc881838dda095405d16658fef29a6140f30121d58d11dd93",
+  "graph_cache_sha256": {
+    "mode3_realtime_sub": "a75a1ab01de042a793bdf91ce2d18dec7c9319adfebc054904ca79f32c0d125e",
+    "mode3_motion_relay_v1": "903ca8f300338f8046f8f433fce0e1e193d680ada3f7687b482d157037601894",
+    "mode3_size_ctrl_v1": "bea3eefa2351f20e882ea57e3e20985fc0d4ebb376f7b7062aa2016cc8f3df60"
+  }
+}

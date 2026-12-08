@@ -1,0 +1,22 @@
+{
+  "name": "mode3_motion_relay_v1",
+  "n_nodes": 3147,
+  "n_edges": 49534,
+  "min_syn": 5,
+  "n_sensory": 743,
+  "n_cand_mod": 472,
+  "n_readout": 731,
+  "group_counts": {
+    "t4t5_directional_motion": 160,
+    "lc4_lplc2_looming": 311,
+    "central_complex_heading": 272,
+    "recurrent_temporal_memory": 200,
+    "dynamic_predictive_belief": 472,
+    "causal_active_perception": 432,
+    "descending_command_circuitry": 297,
+    "vnc_ascending_feedback": 434,
+    "lobula_plate_relay": 1473
+  },
+  "derived_from": "mode3_realtime_sub",
+  "rule": "Mode3 + all neurons of relay types with full-graph <=3-hop T4/T5->DN knockout drop >= 1% (frozen in runs/e6-relay-audit-v1)"
+}

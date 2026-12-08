@@ -147,8 +147,11 @@ class Dyn:
     def decision_substep(self, fw: dict) -> int:
         return fw["m"] * fw["T"] - 1
 
-    def jvp(self, fw: dict, d_ext_by_cap: Dict[int, np.ndarray]) -> List[np.ndarray]:
-        """Forward tangent: d_ext_by_cap[ci] = [n, B] added to ext during capture interval ci."""
+    def jvp(self, fw: dict, d_ext_by_cap: Dict[int, np.ndarray], only_step: Optional[int] = None):
+        """Forward tangent: d_ext_by_cap[ci] = [n, B] added to ext during capture interval ci.
+
+        Returns the list of tangents for every substep, or only the tangent at `only_step`.
+        """
         a = fw["a"]
         dh = np.zeros_like(fw["h"][0])
         out = []
@@ -157,7 +160,10 @@ class Dyn:
             if int(ci) in d_ext_by_cap:
                 pre = pre + d_ext_by_cap[int(ci)]
             dh = (1.0 - a) * dh + a * (1.0 - z * z) * pre
-            out.append(dh)
+            if only_step is None:
+                out.append(dh)
+            elif s == only_step:
+                return dh
         return out
 
     def vjp_to_ext(self, fw: dict, g_final: np.ndarray, s_final: int) -> List[np.ndarray]:
