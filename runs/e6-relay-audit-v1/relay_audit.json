@@ -1,0 +1,1292 @@
+{
+  "graph": {
+    "neurons": 165122,
+    "edges_ge5": 6235682,
+    "mode2_neurons": 5177,
+    "mode3_neurons": 1674
+  },
+  "source_sizes": {
+    "all_T4T5": 13581,
+    "mode3_T4T5_160": 160,
+    "mode2_T4T5": 800
+  },
+  "target_sizes": {
+    "readout_class_DN_VNC_AN": 17654,
+    "descending_neurons": 1318,
+    "mode3_readout_731": 731
+  },
+  "hops": {
+    "all_T4T5 -> readout_class_DN_VNC_AN": {
+      "full_graph": [
+        0,
+        302,
+        8946,
+        17271,
+        17547,
+        17551
+      ],
+      "within_mode2_nodes": [
+        0,
+        43,
+        949,
+        2247,
+        2266,
+        2266
+      ],
+      "within_mode3_nodes": [
+        0,
+        16,
+        212,
+        703,
+        722,
+        723
+      ],
+      "n_targets": 17654,
+      "n_targets_in_mode3": 731
+    },
+    "all_T4T5 -> descending_neurons": {
+      "full_graph": [
+        0,
+        297,
+        1192,
+        1317,
+        1317,
+        1317
+      ],
+      "within_mode2_nodes": [
+        0,
+        43,
+        372,
+        556,
+        561,
+        561
+      ],
+      "within_mode3_nodes": [
+        0,
+        16,
+        118,
+        275,
+        288,
+        289
+      ],
+      "n_targets": 1318,
+      "n_targets_in_mode3": 297
+    },
+    "all_T4T5 -> mode3_readout_731": {
+      "full_graph": [
+        0,
+        129,
+        654,
+        731,
+        731,
+        731
+      ],
+      "within_mode2_nodes": [
+        0,
+        39,
+        396,
+        722,
+        729,
+        729
+      ],
+      "within_mode3_nodes": [
+        0,
+        16,
+        212,
+        703,
+        722,
+        723
+      ],
+      "n_targets": 731,
+      "n_targets_in_mode3": 731
+    },
+    "mode3_T4T5_160 -> readout_class_DN_VNC_AN": {
+      "full_graph": [
+        0,
+        149,
+        6141,
+        16960,
+        17541,
+        17551
+      ],
+      "within_mode2_nodes": [
+        0,
+        15,
+        560,
+        2218,
+        2265,
+        2266
+      ],
+      "within_mode3_nodes": [
+        0,
+        16,
+        212,
+        703,
+        722,
+        723
+      ],
+      "n_targets": 17654,
+      "n_targets_in_mode3": 731
+    },
+    "mode3_T4T5_160 -> descending_neurons": {
+      "full_graph": [
+        0,
+        148,
+        1049,
+        1312,
+        1317,
+        1317
+      ],
+      "within_mode2_nodes": [
+        0,
+        15,
+        253,
+        546,
+        561,
+        561
+      ],
+      "within_mode3_nodes": [
+        0,
+        16,
+        118,
+        275,
+        288,
+        289
+      ],
+      "n_targets": 1318,
+      "n_targets_in_mode3": 297
+    },
+    "mode3_T4T5_160 -> mode3_readout_731": {
+      "full_graph": [
+        0,
+        60,
+        561,
+        731,
+        731,
+        731
+      ],
+      "within_mode2_nodes": [
+        0,
+        13,
+        259,
+        712,
+        729,
+        729
+      ],
+      "within_mode3_nodes": [
+        0,
+        16,
+        212,
+        703,
+        722,
+        723
+      ],
+      "n_targets": 731,
+      "n_targets_in_mode3": 731
+    }
+  },
+  "flow": {
+    "all_T4T5 -> readout_class_DN_VNC_AN": {
+      "full": [
+        0.0,
+        10.4097,
+        27.7114,
+        44.0554
+      ],
+      "mode2_retained_frac": [
+        null,
+        0.004,
+        0.0009,
+        0.0003
+      ],
+      "mode3_retained_frac": [
+        null,
+        0.0008,
+        0.0001,
+        0.0
+      ]
+    },
+    "all_T4T5 -> descending_neurons": {
+      "full": [
+        0.0,
+        10.3393,
+        12.0592,
+        12.5077
+      ],
+      "mode2_retained_frac": [
+        null,
+        0.004,
+        0.0014,
+        0.0004
+      ],
+      "mode3_retained_frac": [
+        null,
+        0.0008,
+        0.0001,
+        0.0
+      ]
+    },
+    "mode3_T4T5_160 -> readout_class_DN_VNC_AN": {
+      "full": [
+        0.0,
+        0.11898,
+        0.365048,
+        0.643084
+      ],
+      "mode2_retained_frac": [
+        null,
+        0.0099,
+        0.0016,
+        0.0004
+      ],
+      "mode3_retained_frac": [
+        null,
+        0.0703,
+        0.006,
+        0.0007
+      ]
+    },
+    "mode3_T4T5_160 -> descending_neurons": {
+      "full": [
+        0.0,
+        0.118882,
+        0.156247,
+        0.197893
+      ],
+      "mode2_retained_frac": [
+        null,
+        0.0099,
+        0.0023,
+        0.0006
+      ],
+      "mode3_retained_frac": [
+        null,
+        0.0704,
+        0.0098,
+        0.0014
+      ]
+    },
+    "LC4_LPLC2 -> descending_neurons": {
+      "full": [
+        5.20703,
+        2.32916,
+        1.88961,
+        1.71718
+      ],
+      "mode3_retained_frac": [
+        0.9546,
+        0.2764,
+        0.0533,
+        0.0088
+      ]
+    }
+  },
+  "relay_types_top": [
+    {
+      "type": "VSm",
+      "n": 4,
+      "flow": 4.0408397475,
+      "in_mode2": 0,
+      "in_mode3": 0,
+      "syn_from_t4t5": 15907.0,
+      "syn_to_dn": 2199.0,
+      "superclass": "visual_projection",
+      "nt": "acetylcholine",
+      "sign": 1.0,
+      "is_src": false,
+      "is_tgt": false,
+      "share_of_le3hop_flow": 0.1804071715,
+      "ko_le3_drop": 0.1803,
+      "ko_le4_drop": 0.1643
+    },
+    {
+      "type": "VST2",
+      "n": 7,
+      "flow": 2.5096562673,
+      "in_mode2": 0,
+      "in_mode3": 0,
+      "syn_from_t4t5": 5584.0,
+      "syn_to_dn": 1697.0,
+      "superclass": "visual_projection",
+      "nt": "acetylcholine",
+      "sign": 1.0,
+      "is_src": false,
+      "is_tgt": false,
+      "share_of_le3hop_flow": 0.1120460144,
+      "ko_le3_drop": 0.112,
+      "ko_le4_drop": 0.0999
+    },
+    {
+      "type": "HST",
+      "n": 2,
+      "flow": 1.6614898347,
+      "in_mode2": 0,
+      "in_mode3": 0,
+      "syn_from_t4t5": 1823.0,
+      "syn_to_dn": 1829.0,
+      "superclass": "visual_projection",
+      "nt": "acetylcholine",
+      "sign": 1.0,
+      "is_src": false,
+      "is_tgt": false,
+      "share_of_le3hop_flow": 0.0741788094,
+      "ko_le3_drop": 0.0742,
+      "ko_le4_drop": 0.0621
+    },
+    {
+      "type": "VS",
+      "n": 18,
+      "flow": 1.4511132679,
+      "in_mode2": 0,
+      "in_mode3": 0,
+      "syn_from_t4t5": 146315.0,
+      "syn_to_dn": 2214.0,
+      "superclass": "visual_projection",
+      "nt": "acetylcholine",
+      "sign": 1.0,
+      "is_src": false,
+      "is_tgt": false,
+      "share_of_le3hop_flow": 0.0647863455,
+      "ko_le3_drop": 0.0648,
+      "ko_le4_drop": 0.0579
+    },
+    {
+      "type": "LPT28",
+      "n": 2,
+      "flow": 1.2520149617,
+      "in_mode2": 0,
+      "in_mode3": 0,
+      "syn_from_t4t5": 1933.0,
+      "syn_to_dn": 488.0,
+      "superclass": "visual_projection",
+      "nt": "acetylcholine",
+      "sign": 1.0,
+      "is_src": false,
+      "is_tgt": false,
+      "share_of_le3hop_flow": 0.0558974104,
+      "ko_le3_drop": 0.0559,
+      "ko_le4_drop": 0.0476
+    },
+    {
+      "type": "VST1",
+      "n": 5,
+      "flow": 1.1715624925,
+      "in_mode2": 0,
+      "in_mode3": 0,
+      "syn_from_t4t5": 2365.0,
+      "syn_to_dn": 788.0,
+      "superclass": "visual_projection",
+      "nt": "acetylcholine",
+      "sign": 1.0,
+      "is_src": false,
+      "is_tgt": false,
+      "share_of_le3hop_flow": 0.0523055327,
+      "ko_le3_drop": 0.0522,
+      "ko_le4_drop": 0.0456
+    },
+    {
+      "type": "LLPC1",
+      "n": 285,
+      "flow": 1.1388057435,
+      "in_mode2": 0,
+      "in_mode3": 0,
+      "syn_from_t4t5": 75250.0,
+      "syn_to_dn": 6078.0,
+      "superclass": "visual_projection",
+      "nt": "acetylcholine",
+      "sign": 1.0,
+      "is_src": false,
+      "is_tgt": false,
+      "share_of_le3hop_flow": 0.0508430762,
+      "ko_le3_drop": 0.0504,
+      "ko_le4_drop": 0.0644
+    },
+    {
+      "type": "LPLC2",
+      "n": 185,
+      "flow": 1.0705791246,
+      "in_mode2": 185,
+      "in_mode3": 185,
+      "syn_from_t4t5": 58949.0,
+      "syn_to_dn": 22664.0,
+      "superclass": "visual_projection",
+      "nt": "acetylcholine",
+      "sign": 1.0,
+      "is_src": false,
+      "is_tgt": false,
+      "share_of_le3hop_flow": 0.0477970332,
+      "ko_le3_drop": 0.0445,
+      "ko_le4_drop": 0.0421
+    },
+    {
+      "type": "H2",
+      "n": 2,
+      "flow": 1.0598182706,
+      "in_mode2": 0,
+      "in_mode3": 0,
+      "syn_from_t4t5": 51876.0,
+      "syn_to_dn": 1795.0,
+      "superclass": "visual_projection",
+      "nt": "acetylcholine",
+      "sign": 1.0,
+      "is_src": false,
+      "is_tgt": false,
+      "share_of_le3hop_flow": 0.0473166046,
+      "ko_le3_drop": 0.0473,
+      "ko_le4_drop": 0.0402
+    },
+    {
+      "type": "LPi34",
+      "n": 119,
+      "flow": 0.8103445868,
+      "in_mode2": 0,
+      "in_mode3": 0,
+      "syn_from_t4t5": 164477.0,
+      "syn_to_dn": 0.0,
+      "superclass": "ol_intrinsic",
+      "nt": "glutamate",
+      "sign": -1.0,
+      "is_src": false,
+      "is_tgt": false,
+      "share_of_le3hop_flow": 0.0361786124,
+      "ko_le3_drop": 0.0362,
+      "ko_le4_drop": 0.0481
+    },
+    {
+      "type": "LLPC3",
+      "n": 219,
+      "flow": 0.793565152,
+      "in_mode2": 0,
+      "in_mode3": 0,
+      "syn_from_t4t5": 65958.0,
+      "syn_to_dn": 2626.0,
+      "superclass": "visual_projection",
+      "nt": "acetylcholine",
+      "sign": 1.0,
+      "is_src": false,
+      "is_tgt": false,
+      "share_of_le3hop_flow": 0.0354294784,
+      "ko_le3_drop": 0.0354,
+      "ko_le4_drop": 0.0532
+    },
+    {
+      "type": "LPC1",
+      "n": 224,
+      "flow": 0.7917668948,
+      "in_mode2": 0,
+      "in_mode3": 0,
+      "syn_from_t4t5": 44102.0,
+      "syn_to_dn": 647.0,
+      "superclass": "visual_projection",
+      "nt": "acetylcholine",
+      "sign": 1.0,
+      "is_src": false,
+      "is_tgt": false,
+      "share_of_le3hop_flow": 0.0353491935,
+      "ko_le3_drop": 0.035,
+      "ko_le4_drop": 0.0449
+    },
+    {
+      "type": "LPT31",
+      "n": 8,
+      "flow": 0.6623523492,
+      "in_mode2": 0,
+      "in_mode3": 0,
+      "syn_from_t4t5": 1698.0,
+      "syn_to_dn": 873.0,
+      "superclass": "visual_projection",
+      "nt": "acetylcholine",
+      "sign": 1.0,
+      "is_src": false,
+      "is_tgt": false,
+      "share_of_le3hop_flow": 0.0295713568,
+      "ko_le3_drop": 0.0294,
+      "ko_le4_drop": 0.0271
+    },
+    {
+      "type": "LLPC2",
+      "n": 250,
+      "flow": 0.6515394231,
+      "in_mode2": 0,
+      "in_mode3": 0,
+      "syn_from_t4t5": 62837.0,
+      "syn_to_dn": 5554.0,
+      "superclass": "visual_projection",
+      "nt": "acetylcholine",
+      "sign": 1.0,
+      "is_src": false,
+      "is_tgt": false,
+      "share_of_le3hop_flow": 0.0290886033,
+      "ko_le3_drop": 0.0287,
+      "ko_le4_drop": 0.036
+    },
+    {
+      "type": "PS213",
+      "n": 2,
+      "flow": 0.5642988673,
+      "in_mode2": 0,
+      "in_mode3": 0,
+      "syn_from_t4t5": 0.0,
+      "syn_to_dn": 1498.0,
+      "superclass": "cb_intrinsic",
+      "nt": "glutamate",
+      "sign": -1.0,
+      "is_src": false,
+      "is_tgt": false,
+      "share_of_le3hop_flow": 0.0251936649,
+      "ko_le3_drop": 0.0252,
+      "ko_le4_drop": 0.0284
+    },
+    {
+      "type": "LPT50",
+      "n": 2,
+      "flow": 0.5129378374,
+      "in_mode2": 0,
+      "in_mode3": 0,
+      "syn_from_t4t5": 26162.0,
+      "syn_to_dn": 375.0,
+      "superclass": "visual_projection",
+      "nt": "gaba",
+      "sign": -1.0,
+      "is_src": false,
+      "is_tgt": false,
+      "share_of_le3hop_flow": 0.0229006024,
+      "ko_le3_drop": 0.0229,
+      "ko_le4_drop": 0.0232
+    },
+    {
+      "type": "Nod1",
+      "n": 4,
+      "flow": 0.4805967829,
+      "in_mode2": 0,
+      "in_mode3": 0,
+      "syn_from_t4t5": 1265.0,
+      "syn_to_dn": 928.0,
+      "superclass": "visual_projection",
+      "nt": "acetylcholine",
+      "sign": 1.0,
+      "is_src": false,
+      "is_tgt": false,
+      "share_of_le3hop_flow": 0.021456705,
+      "ko_le3_drop": 0.0214,
+      "ko_le4_drop": 0.0252
+    },
+    {
+      "type": "vCal3",
+      "n": 2,
+      "flow": 0.4389596619,
+      "in_mode2": 0,
+      "in_mode3": 0,
+      "syn_from_t4t5": 4711.0,
+      "syn_to_dn": 834.0,
+      "superclass": "visual_projection",
+      "nt": "acetylcholine",
+      "sign": 1.0,
+      "is_src": false,
+      "is_tgt": false,
+      "share_of_le3hop_flow": 0.0195977757,
+      "ko_le3_drop": 0.0196,
+      "ko_le4_drop": 0.0217
+    },
+    {
+      "type": "DNg46",
+      "n": 2,
+      "flow": 0.3995514367,
+      "in_mode2": 0,
+      "in_mode3": 0,
+      "syn_from_t4t5": 0.0,
+      "syn_to_dn": 776.0,
+      "superclass": "descending_neuron",
+      "nt": "glutamate",
+      "sign": -1.0,
+      "is_src": false,
+      "is_tgt": true,
+      "share_of_le3hop_flow": 0.0178383576,
+      "ko_le3_drop": null,
+      "ko_le4_drop": null
+    },
+    {
+      "type": "LPLC1",
+      "n": 134,
+      "flow": 0.3938577683,
+      "in_mode2": 119,
+      "in_mode3": 0,
+      "syn_from_t4t5": 29746.0,
+      "syn_to_dn": 11912.0,
+      "superclass": "visual_projection",
+      "nt": "acetylcholine",
+      "sign": 1.0,
+      "is_src": false,
+      "is_tgt": false,
+      "share_of_le3hop_flow": 0.0175841583,
+      "ko_le3_drop": 0.0173,
+      "ko_le4_drop": 0.0187
+    },
+    {
+      "type": "LPLC4",
+      "n": 97,
+      "flow": 0.3879061,
+      "in_mode2": 84,
+      "in_mode3": 0,
+      "syn_from_t4t5": 188.0,
+      "syn_to_dn": 25938.0,
+      "superclass": "visual_projection",
+      "nt": "acetylcholine",
+      "sign": 1.0,
+      "is_src": false,
+      "is_tgt": false,
+      "share_of_le3hop_flow": 0.0173184404,
+      "ko_le3_drop": 0.0173,
+      "ko_le4_drop": 0.0237
+    },
+    {
+      "type": "LPi21",
+      "n": 2,
+      "flow": 0.3654813677,
+      "in_mode2": 2,
+      "in_mode3": 0,
+      "syn_from_t4t5": 120138.0,
+      "syn_to_dn": 0.0,
+      "superclass": "ol_intrinsic",
+      "nt": "gaba",
+      "sign": -1.0,
+      "is_src": false,
+      "is_tgt": false,
+      "share_of_le3hop_flow": 0.0163172667,
+      "ko_le3_drop": 0.0163,
+      "ko_le4_drop": 0.0213
+    },
+    {
+      "type": "LPT21",
+      "n": 2,
+      "flow": 0.3451407212,
+      "in_mode2": 0,
+      "in_mode3": 0,
+      "syn_from_t4t5": 8570.0,
+      "syn_to_dn": 225.0,
+      "superclass": "visual_projection",
+      "nt": "acetylcholine",
+      "sign": 1.0,
+      "is_src": false,
+      "is_tgt": false,
+      "share_of_le3hop_flow": 0.015409139,
+      "ko_le3_drop": 0.0154,
+      "ko_le4_drop": 0.0154
+    },
+    {
+      "type": "LPi43",
+      "n": 61,
+      "flow": 0.3164071066,
+      "in_mode2": 0,
+      "in_mode3": 0,
+      "syn_from_t4t5": 77867.0,
+      "syn_to_dn": 0.0,
+      "superclass": "ol_intrinsic",
+      "nt": "glutamate",
+      "sign": -1.0,
+      "is_src": false,
+      "is_tgt": false,
+      "share_of_le3hop_flow": 0.0141262992,
+      "ko_le3_drop": 0.0141,
+      "ko_le4_drop": 0.0191
+    },
+    {
+      "type": "Nod5",
+      "n": 2,
+      "flow": 0.267210549,
+      "in_mode2": 0,
+      "in_mode3": 0,
+      "syn_from_t4t5": 1483.0,
+      "syn_to_dn": 474.0,
+      "superclass": "visual_projection",
+      "nt": "acetylcholine",
+      "sign": 1.0,
+      "is_src": false,
+      "is_tgt": false,
+      "share_of_le3hop_flow": 0.0119298716,
+      "ko_le3_drop": 0.0119,
+      "ko_le4_drop": 0.0111
+    },
+    {
+      "type": "PS352",
+      "n": 2,
+      "flow": 0.2520772717,
+      "in_mode2": 0,
+      "in_mode3": 0,
+      "syn_from_t4t5": 0.0,
+      "syn_to_dn": 1283.0,
+      "superclass": "cb_intrinsic",
+      "nt": "acetylcholine",
+      "sign": 1.0,
+      "is_src": false,
+      "is_tgt": false,
+      "share_of_le3hop_flow": 0.0112542319,
+      "ko_le3_drop": 0.0113,
+      "ko_le4_drop": 0.0155
+    },
+    {
+      "type": "CB4066",
+      "n": 14,
+      "flow": 0.2392095279,
+      "in_mode2": 0,
+      "in_mode3": 0,
+      "syn_from_t4t5": 0.0,
+      "syn_to_dn": 1551.0,
+      "superclass": "cb_intrinsic",
+      "nt": "gaba",
+      "sign": -1.0,
+      "is_src": false,
+      "is_tgt": false,
+      "share_of_le3hop_flow": 0.0106797391,
+      "ko_le3_drop": 0.0107,
+      "ko_le4_drop": 0.0128
+    },
+    {
+      "type": "PS351",
+      "n": 4,
+      "flow": 0.238958003,
+      "in_mode2": 0,
+      "in_mode3": 0,
+      "syn_from_t4t5": 0.0,
+      "syn_to_dn": 1038.0,
+      "superclass": "cb_intrinsic",
+      "nt": "acetylcholine",
+      "sign": 1.0,
+      "is_src": false,
+      "is_tgt": false,
+      "share_of_le3hop_flow": 0.0106685095,
+      "ko_le3_drop": 0.0107,
+      "ko_le4_drop": 0.0136
+    },
+    {
+      "type": "DNge097",
+      "n": 2,
+      "flow": 0.2140042512,
+      "in_mode2": 0,
+      "in_mode3": 0,
+      "syn_from_t4t5": 0.0,
+      "syn_to_dn": 1544.0,
+      "superclass": "descending_neuron",
+      "nt": "glutamate",
+      "sign": -1.0,
+      "is_src": false,
+      "is_tgt": true,
+      "share_of_le3hop_flow": 0.0095544253,
+      "ko_le3_drop": null,
+      "ko_le4_drop": null
+    },
+    {
+      "type": "Nod4",
+      "n": 2,
+      "flow": 0.2126869702,
+      "in_mode2": 0,
+      "in_mode3": 0,
+      "syn_from_t4t5": 4502.0,
+      "syn_to_dn": 267.0,
+      "superclass": "visual_projection",
+      "nt": "acetylcholine",
+      "sign": 1.0,
+      "is_src": false,
+      "is_tgt": false,
+      "share_of_le3hop_flow": 0.0094956141,
+      "ko_le3_drop": 0.0095,
+      "ko_le4_drop": 0.0132
+    }
+  ],
+  "le3_total_flow_T4T5_to_DN": 22.398443003249756,
+  "lobula_plate_inventory": {
+    "HS": {
+      "n_full": 8,
+      "n_mode2": 0,
+      "n_mode3": 0,
+      "syn_from_t4t5": 87875,
+      "syn_to_dn": 2928,
+      "share_le3hop_flow_T4T5_to_DN": 0.0881,
+      "types": [
+        "HSE",
+        "HSN",
+        "HSS",
+        "HST"
+      ]
+    },
+    "VS": {
+      "n_full": 34,
+      "n_mode2": 0,
+      "n_mode3": 0,
+      "syn_from_t4t5": 170171,
+      "syn_to_dn": 6898,
+      "share_le3hop_flow_T4T5_to_DN": 0.4095,
+      "types": [
+        "VS",
+        "VST1",
+        "VST2",
+        "VSm"
+      ]
+    },
+    "H1/H2": {
+      "n_full": 4,
+      "n_mode2": 0,
+      "n_mode3": 0,
+      "syn_from_t4t5": 61007,
+      "syn_to_dn": 1795,
+      "share_le3hop_flow_T4T5_to_DN": 0.0487,
+      "types": [
+        "H1",
+        "H2"
+      ]
+    },
+    "LPLC": {
+      "n_full": 417,
+      "n_mode2": 388,
+      "n_mode3": 185,
+      "syn_from_t4t5": 89060,
+      "syn_to_dn": 60527,
+      "share_le3hop_flow_T4T5_to_DN": 0.0829,
+      "types": [
+        "LPLC1",
+        "LPLC2",
+        "LPLC4",
+        "LPLC_unclear"
+      ]
+    },
+    "LLPC": {
+      "n_full": 761,
+      "n_mode2": 0,
+      "n_mode3": 0,
+      "syn_from_t4t5": 204116,
+      "syn_to_dn": 14502,
+      "share_le3hop_flow_T4T5_to_DN": 0.1155,
+      "types": [
+        "LLPC1",
+        "LLPC2",
+        "LLPC3",
+        "LLPC4",
+        "LLPC_unclear"
+      ]
+    },
+    "LPC": {
+      "n_full": 380,
+      "n_mode2": 0,
+      "n_mode3": 0,
+      "syn_from_t4t5": 93188,
+      "syn_to_dn": 1347,
+      "share_le3hop_flow_T4T5_to_DN": 0.0455,
+      "types": [
+        "LPC1",
+        "LPC2",
+        "LPC_unclear"
+      ]
+    },
+    "LPi": {
+      "n_full": 755,
+      "n_mode2": 5,
+      "n_mode3": 0,
+      "syn_from_t4t5": 821469,
+      "syn_to_dn": 0,
+      "share_le3hop_flow_T4T5_to_DN": 0.1131,
+      "types": [
+        "LPi12",
+        "LPi14",
+        "LPi21",
+        "LPi2b",
+        "LPi2c",
+        "LPi2d",
+        "LPi2e",
+        "LPi34",
+        "LPi3412",
+        "LPi3a",
+        "LPi3b",
+        "LPi3c",
+        "LPi43",
+        "LPi4a",
+        "LPi4b",
+        "LPi_unclear"
+      ]
+    },
+    "Y": {
+      "n_full": 1367,
+      "n_mode2": 0,
+      "n_mode3": 0,
+      "syn_from_t4t5": 256988,
+      "syn_to_dn": 276,
+      "share_le3hop_flow_T4T5_to_DN": 0.009,
+      "types": [
+        "Y11",
+        "Y12",
+        "Y13",
+        "Y14",
+        "Y3"
+      ]
+    },
+    "LPT": {
+      "n_full": 302,
+      "n_mode2": 0,
+      "n_mode3": 0,
+      "syn_from_t4t5": 103458,
+      "syn_to_dn": 6372,
+      "share_le3hop_flow_T4T5_to_DN": 0.1624,
+      "types": [
+        "LPT100",
+        "LPT101",
+        "LPT110",
+        "LPT111",
+        "LPT112",
+        "LPT113",
+        "LPT114",
+        "LPT115",
+        "LPT116",
+        "LPT21",
+        "LPT22",
+        "LPT23",
+        "LPT26",
+        "LPT27",
+        "LPT28",
+        "LPT29",
+        "LPT30",
+        "LPT31",
+        "LPT49",
+        "LPT50"
+      ]
+    }
+  },
+  "mode3_T4T5_first_hop_outputs": {
+    "total_output_synapses_full": 62543,
+    "retained_in_mode3_frac": 0.0283,
+    "retained_in_mode2_frac": 0.0641,
+    "top_post_types": [
+      {
+        "type": "LPi34",
+        "synapses": 5740,
+        "frac": 0.0918
+      },
+      {
+        "type": "Tlp14",
+        "synapses": 3983,
+        "frac": 0.0637
+      },
+      {
+        "type": "LLPC1",
+        "synapses": 3939,
+        "frac": 0.063
+      },
+      {
+        "type": "Y11",
+        "synapses": 3937,
+        "frac": 0.0629
+      },
+      {
+        "type": "Tlp13",
+        "synapses": 3350,
+        "frac": 0.0536
+      },
+      {
+        "type": "LLPC2",
+        "synapses": 3252,
+        "frac": 0.052
+      },
+      {
+        "type": "LPi12",
+        "synapses": 3180,
+        "frac": 0.0508
+      },
+      {
+        "type": "TmY20",
+        "synapses": 3096,
+        "frac": 0.0495
+      },
+      {
+        "type": "LPi3412",
+        "synapses": 2623,
+        "frac": 0.0419
+      },
+      {
+        "type": "Y13",
+        "synapses": 2374,
+        "frac": 0.038
+      },
+      {
+        "type": "LPC2",
+        "synapses": 2127,
+        "frac": 0.034
+      },
+      {
+        "type": "VCH",
+        "synapses": 1821,
+        "frac": 0.0291
+      },
+      {
+        "type": "LPi3a",
+        "synapses": 1654,
+        "frac": 0.0264
+      },
+      {
+        "type": "Y12",
+        "synapses": 1350,
+        "frac": 0.0216
+      },
+      {
+        "type": "HSS",
+        "synapses": 1254,
+        "frac": 0.0201
+      }
+    ]
+  },
+  "proposed_variant": {
+    "rule": "Mode3 U all neurons of non-source/non-target types whose knockout drops full-graph <=3-hop T4/T5->DN flow by >= 1%",
+    "relay_types": [
+      {
+        "type": "VSm",
+        "ko_le3_drop": 0.1803,
+        "n": 4,
+        "nt": "acetylcholine",
+        "already_in_mode3": 0
+      },
+      {
+        "type": "VST2",
+        "ko_le3_drop": 0.112,
+        "n": 7,
+        "nt": "acetylcholine",
+        "already_in_mode3": 0
+      },
+      {
+        "type": "HST",
+        "ko_le3_drop": 0.0742,
+        "n": 2,
+        "nt": "acetylcholine",
+        "already_in_mode3": 0
+      },
+      {
+        "type": "VS",
+        "ko_le3_drop": 0.0648,
+        "n": 18,
+        "nt": "acetylcholine",
+        "already_in_mode3": 0
+      },
+      {
+        "type": "LPT28",
+        "ko_le3_drop": 0.0559,
+        "n": 2,
+        "nt": "acetylcholine",
+        "already_in_mode3": 0
+      },
+      {
+        "type": "VST1",
+        "ko_le3_drop": 0.0522,
+        "n": 5,
+        "nt": "acetylcholine",
+        "already_in_mode3": 0
+      },
+      {
+        "type": "LLPC1",
+        "ko_le3_drop": 0.0504,
+        "n": 285,
+        "nt": "acetylcholine",
+        "already_in_mode3": 0
+      },
+      {
+        "type": "H2",
+        "ko_le3_drop": 0.0473,
+        "n": 2,
+        "nt": "acetylcholine",
+        "already_in_mode3": 0
+      },
+      {
+        "type": "LPLC2",
+        "ko_le3_drop": 0.0445,
+        "n": 185,
+        "nt": "acetylcholine",
+        "already_in_mode3": 185
+      },
+      {
+        "type": "LPi34",
+        "ko_le3_drop": 0.0362,
+        "n": 119,
+        "nt": "glutamate",
+        "already_in_mode3": 0
+      },
+      {
+        "type": "LLPC3",
+        "ko_le3_drop": 0.0354,
+        "n": 219,
+        "nt": "acetylcholine",
+        "already_in_mode3": 0
+      },
+      {
+        "type": "LPC1",
+        "ko_le3_drop": 0.035,
+        "n": 224,
+        "nt": "acetylcholine",
+        "already_in_mode3": 0
+      },
+      {
+        "type": "LPT31",
+        "ko_le3_drop": 0.0294,
+        "n": 8,
+        "nt": "acetylcholine",
+        "already_in_mode3": 0
+      },
+      {
+        "type": "LLPC2",
+        "ko_le3_drop": 0.0287,
+        "n": 250,
+        "nt": "acetylcholine",
+        "already_in_mode3": 0
+      },
+      {
+        "type": "PS213",
+        "ko_le3_drop": 0.0252,
+        "n": 2,
+        "nt": "glutamate",
+        "already_in_mode3": 0
+      },
+      {
+        "type": "LPT50",
+        "ko_le3_drop": 0.0229,
+        "n": 2,
+        "nt": "gaba",
+        "already_in_mode3": 0
+      },
+      {
+        "type": "Nod1",
+        "ko_le3_drop": 0.0214,
+        "n": 4,
+        "nt": "acetylcholine",
+        "already_in_mode3": 0
+      },
+      {
+        "type": "vCal3",
+        "ko_le3_drop": 0.0196,
+        "n": 2,
+        "nt": "acetylcholine",
+        "already_in_mode3": 0
+      },
+      {
+        "type": "LPLC1",
+        "ko_le3_drop": 0.0173,
+        "n": 134,
+        "nt": "acetylcholine",
+        "already_in_mode3": 0
+      },
+      {
+        "type": "LPLC4",
+        "ko_le3_drop": 0.0173,
+        "n": 97,
+        "nt": "acetylcholine",
+        "already_in_mode3": 0
+      },
+      {
+        "type": "LPi21",
+        "ko_le3_drop": 0.0163,
+        "n": 2,
+        "nt": "gaba",
+        "already_in_mode3": 0
+      },
+      {
+        "type": "LPT21",
+        "ko_le3_drop": 0.0154,
+        "n": 2,
+        "nt": "acetylcholine",
+        "already_in_mode3": 0
+      },
+      {
+        "type": "LPi43",
+        "ko_le3_drop": 0.0141,
+        "n": 61,
+        "nt": "glutamate",
+        "already_in_mode3": 0
+      },
+      {
+        "type": "Nod5",
+        "ko_le3_drop": 0.0119,
+        "n": 2,
+        "nt": "acetylcholine",
+        "already_in_mode3": 0
+      },
+      {
+        "type": "PS352",
+        "ko_le3_drop": 0.0113,
+        "n": 2,
+        "nt": "acetylcholine",
+        "already_in_mode3": 0
+      },
+      {
+        "type": "CB4066",
+        "ko_le3_drop": 0.0107,
+        "n": 14,
+        "nt": "gaba",
+        "already_in_mode3": 0
+      },
+      {
+        "type": "PS351",
+        "ko_le3_drop": 0.0107,
+        "n": 4,
+        "nt": "acetylcholine",
+        "already_in_mode3": 0
+      }
+    ],
+    "n_neurons": 3147,
+    "n_added": 1473,
+    "edges_ge5_within": 49534,
+    "edges_ge5_within_mode3": 35057,
+    "flow_mode3T4T5_to_mode3readout": {
+      "full": [
+        0.0,
+        0.0438526,
+        0.047994,
+        0.0647628
+      ],
+      "mode3_retained_frac": [
+        null,
+        0.1908,
+        0.0453,
+        0.0073
+      ],
+      "variant_retained_frac": [
+        null,
+        0.8898,
+        0.3215,
+        0.0895
+      ]
+    },
+    "flow_LC4LPLC2_to_mode3readout": {
+      "mode3_retained_frac": [
+        1.0,
+        0.5775,
+        0.1641,
+        0.0333
+      ],
+      "variant_retained_frac": [
+        1.0,
+        0.5979,
+        0.1719,
+        0.0351
+      ]
+    },
+    "hops_mode3T4T5_to_mode3readout_within_variant": [
+      0,
+      58,
+      423,
+      721,
+      727,
+      727
+    ],
+    "hops_mode3T4T5_to_mode3readout_within_mode3": [
+      0,
+      16,
+      212,
+      703,
+      722,
+      723
+    ]
+  },
+  "meta": {
+    "created_at": "2026-12-08T19:41:47",
+    "inputs_sha256": {
+      "mode1_whole_cns_min5.npz": "edfe7a02c04ea05862c117927aba111b73b530422c80bb75a82a519cebce0cd1",
+      "mode1_whole_cns_nodes.npz": "a0250626eb189f41fd7a1f67f990a0a308d215025dc0688666e07356f297df0d",
+      "mode2_functional_reduced.npz": "7f3c113a41a256509ef1f39c7a0977f655c5eaf153b7fd85a3a32edf87501070",
+      "mode3_realtime_sub.npz": "a75a1ab01de042a793bdf91ce2d18dec7c9319adfebc054904ca79f32c0d125e"
+    },
+    "script_sha256": "be1e05e9d2f6f01acc6f15c07718c486c4b9244deaa8efbdc0af26b88e0b6e32"
+  }
+}

@@ -1,0 +1,1481 @@
+{
+  "MaleCNS_V2_Full__s71203": {
+    "channel_swaps": {
+      "ipm": {
+        "transfer": 0.0131,
+        "flips": 0,
+        "goal_rate": 0.7941
+      },
+      "brightness_contrast": {
+        "transfer": 0.071,
+        "flips": 2,
+        "goal_rate": 0.7647
+      },
+      "looming": {
+        "transfer": -0.0001,
+        "flips": 5,
+        "goal_rate": 0.75
+      },
+      "polar_memory": {
+        "transfer": 0.8024,
+        "flips": 29,
+        "goal_rate": 0.3676
+      },
+      "polar_occupancy": {
+        "transfer": 0.7073,
+        "flips": 23,
+        "goal_rate": 0.4559
+      },
+      "polar_knownness": {
+        "transfer": 0.0419,
+        "flips": 3,
+        "goal_rate": 0.7794
+      },
+      "polar_memory+looming": {
+        "transfer": 0.911,
+        "flips": 38,
+        "goal_rate": 0.2353
+      },
+      "non_motion": {
+        "transfer": 0.9638,
+        "flips": 36,
+        "goal_rate": 0.2647
+      },
+      "emd_motion": {
+        "transfer": 0.0071,
+        "flips": 4,
+        "goal_rate": 0.7941
+      },
+      "tracker": {
+        "transfer": 0.043,
+        "flips": 3,
+        "goal_rate": 0.8088
+      }
+    },
+    "channel_x_node_swaps": {
+      "polar_memory -> T4T5": {
+        "transfer": 0.0003,
+        "flips": 0,
+        "routed_weight_fro": 7.2044
+      },
+      "polar_memory -> LC4_LPLC2": {
+        "transfer": 0.0,
+        "flips": 0,
+        "routed_weight_fro": 0.0
+      },
+      "polar_memory -> heading_belief_shared": {
+        "transfer": 0.801,
+        "flips": 29,
+        "routed_weight_fro": 7.5641
+      },
+      "looming -> T4T5": {
+        "transfer": 0.0,
+        "flips": 0,
+        "routed_weight_fro": 0.0
+      },
+      "looming -> LC4_LPLC2": {
+        "transfer": -0.0001,
+        "flips": 5,
+        "routed_weight_fro": 3.5229
+      },
+      "looming -> heading_belief_shared": {
+        "transfer": 0.0,
+        "flips": 0,
+        "routed_weight_fro": 0.0
+      },
+      "ipm -> T4T5": {
+        "transfer": 0.0,
+        "flips": 0,
+        "routed_weight_fro": 0.0
+      },
+      "ipm -> LC4_LPLC2": {
+        "transfer": 0.0025,
+        "flips": 0,
+        "routed_weight_fro": 2.3823
+      },
+      "ipm -> heading_belief_shared": {
+        "transfer": 0.0113,
+        "flips": 0,
+        "routed_weight_fro": 2.1169
+      },
+      "brightness_contrast -> T4T5": {
+        "transfer": 0.0,
+        "flips": 0,
+        "routed_weight_fro": 0.0
+      },
+      "brightness_contrast -> LC4_LPLC2": {
+        "transfer": 0.0204,
+        "flips": 1,
+        "routed_weight_fro": 2.5307
+      },
+      "brightness_contrast -> heading_belief_shared": {
+        "transfer": 0.0438,
+        "flips": 0,
+        "routed_weight_fro": 1.7073
+      },
+      "emd_motion -> T4T5": {
+        "transfer": 0.0036,
+        "flips": 0,
+        "routed_weight_fro": 10.4025
+      },
+      "emd_motion -> LC4_LPLC2": {
+        "transfer": 0.0043,
+        "flips": 3,
+        "routed_weight_fro": 4.2273
+      },
+      "emd_motion -> heading_belief_shared": {
+        "transfer": 0.0,
+        "flips": 0,
+        "routed_weight_fro": 0.0
+      },
+      "tracker -> T4T5": {
+        "transfer": 0.0,
+        "flips": 0,
+        "routed_weight_fro": 0.0
+      },
+      "tracker -> LC4_LPLC2": {
+        "transfer": 0.0,
+        "flips": 0,
+        "routed_weight_fro": 0.0
+      },
+      "tracker -> heading_belief_shared": {
+        "transfer": 0.043,
+        "flips": 3,
+        "routed_weight_fro": 4.5885
+      }
+    }
+  },
+  "MaleCNS_V2_Full__s71204": {
+    "channel_swaps": {
+      "ipm": {
+        "transfer": 0.3034,
+        "flips": 13,
+        "goal_rate": 0.5441
+      },
+      "brightness_contrast": {
+        "transfer": 0.2189,
+        "flips": 10,
+        "goal_rate": 0.5882
+      },
+      "looming": {
+        "transfer": 0.1371,
+        "flips": 5,
+        "goal_rate": 0.6618
+      },
+      "polar_memory": {
+        "transfer": 0.0304,
+        "flips": 6,
+        "goal_rate": 0.6471
+      },
+      "polar_occupancy": {
+        "transfer": 0.0223,
+        "flips": 2,
+        "goal_rate": 0.7059
+      },
+      "polar_knownness": {
+        "transfer": 0.0008,
+        "flips": 2,
+        "goal_rate": 0.7059
+      },
+      "polar_memory+looming": {
+        "transfer": 0.2179,
+        "flips": 7,
+        "goal_rate": 0.6324
+      },
+      "non_motion": {
+        "transfer": 0.8902,
+        "flips": 30,
+        "goal_rate": 0.2647
+      },
+      "emd_motion": {
+        "transfer": -0.0004,
+        "flips": 12,
+        "goal_rate": 0.7353
+      },
+      "tracker": {
+        "transfer": 0.001,
+        "flips": 2,
+        "goal_rate": 0.7353
+      }
+    },
+    "channel_x_node_swaps": {
+      "polar_memory -> T4T5": {
+        "transfer": 0.0002,
+        "flips": 0,
+        "routed_weight_fro": 7.1135
+      },
+      "polar_memory -> LC4_LPLC2": {
+        "transfer": 0.0,
+        "flips": 0,
+        "routed_weight_fro": 0.0
+      },
+      "polar_memory -> heading_belief_shared": {
+        "transfer": 0.0307,
+        "flips": 6,
+        "routed_weight_fro": 6.122
+      },
+      "looming -> T4T5": {
+        "transfer": 0.0,
+        "flips": 0,
+        "routed_weight_fro": 0.0
+      },
+      "looming -> LC4_LPLC2": {
+        "transfer": 0.1371,
+        "flips": 5,
+        "routed_weight_fro": 3.6179
+      },
+      "looming -> heading_belief_shared": {
+        "transfer": 0.0,
+        "flips": 0,
+        "routed_weight_fro": 0.0
+      },
+      "ipm -> T4T5": {
+        "transfer": 0.0,
+        "flips": 0,
+        "routed_weight_fro": 0.0
+      },
+      "ipm -> LC4_LPLC2": {
+        "transfer": 0.302,
+        "flips": 10,
+        "routed_weight_fro": 2.8791
+      },
+      "ipm -> heading_belief_shared": {
+        "transfer": 0.0001,
+        "flips": 2,
+        "routed_weight_fro": 1.4205
+      },
+      "brightness_contrast -> T4T5": {
+        "transfer": 0.0,
+        "flips": 0,
+        "routed_weight_fro": 0.0
+      },
+      "brightness_contrast -> LC4_LPLC2": {
+        "transfer": 0.2075,
+        "flips": 10,
+        "routed_weight_fro": 2.5743
+      },
+      "brightness_contrast -> heading_belief_shared": {
+        "transfer": 0.0007,
+        "flips": 1,
+        "routed_weight_fro": 1.6748
+      },
+      "emd_motion -> T4T5": {
+        "transfer": 0.0007,
+        "flips": 0,
+        "routed_weight_fro": 10.0741
+      },
+      "emd_motion -> LC4_LPLC2": {
+        "transfer": -0.0013,
+        "flips": 12,
+        "routed_weight_fro": 4.0974
+      },
+      "emd_motion -> heading_belief_shared": {
+        "transfer": 0.0,
+        "flips": 0,
+        "routed_weight_fro": 0.0
+      },
+      "tracker -> T4T5": {
+        "transfer": 0.0,
+        "flips": 0,
+        "routed_weight_fro": 0.0
+      },
+      "tracker -> LC4_LPLC2": {
+        "transfer": 0.0,
+        "flips": 0,
+        "routed_weight_fro": 0.0
+      },
+      "tracker -> heading_belief_shared": {
+        "transfer": 0.001,
+        "flips": 2,
+        "routed_weight_fro": 3.9373
+      }
+    }
+  },
+  "MaleCNS_V2_Full__s71205": {
+    "channel_swaps": {
+      "ipm": {
+        "transfer": 0.0234,
+        "flips": 0,
+        "goal_rate": 0.8235
+      },
+      "brightness_contrast": {
+        "transfer": 0.0733,
+        "flips": 4,
+        "goal_rate": 0.7647
+      },
+      "looming": {
+        "transfer": 0.0005,
+        "flips": 1,
+        "goal_rate": 0.8088
+      },
+      "polar_memory": {
+        "transfer": 0.7829,
+        "flips": 29,
+        "goal_rate": 0.3971
+      },
+      "polar_occupancy": {
+        "transfer": 0.6837,
+        "flips": 25,
+        "goal_rate": 0.4559
+      },
+      "polar_knownness": {
+        "transfer": 0.0373,
+        "flips": 1,
+        "goal_rate": 0.8088
+      },
+      "polar_memory+looming": {
+        "transfer": 0.8508,
+        "flips": 37,
+        "goal_rate": 0.2794
+      },
+      "non_motion": {
+        "transfer": 0.9785,
+        "flips": 39,
+        "goal_rate": 0.25
+      },
+      "emd_motion": {
+        "transfer": 0.0077,
+        "flips": 4,
+        "goal_rate": 0.8235
+      },
+      "tracker": {
+        "transfer": 0.0037,
+        "flips": 8,
+        "goal_rate": 0.8529
+      }
+    },
+    "channel_x_node_swaps": {
+      "polar_memory -> T4T5": {
+        "transfer": 0.0009,
+        "flips": 0,
+        "routed_weight_fro": 7.161
+      },
+      "polar_memory -> LC4_LPLC2": {
+        "transfer": 0.0,
+        "flips": 0,
+        "routed_weight_fro": 0.0
+      },
+      "polar_memory -> heading_belief_shared": {
+        "transfer": 0.781,
+        "flips": 28,
+        "routed_weight_fro": 7.8302
+      },
+      "looming -> T4T5": {
+        "transfer": 0.0,
+        "flips": 0,
+        "routed_weight_fro": 0.0
+      },
+      "looming -> LC4_LPLC2": {
+        "transfer": 0.0005,
+        "flips": 1,
+        "routed_weight_fro": 3.4479
+      },
+      "looming -> heading_belief_shared": {
+        "transfer": 0.0,
+        "flips": 0,
+        "routed_weight_fro": 0.0
+      },
+      "ipm -> T4T5": {
+        "transfer": 0.0,
+        "flips": 0,
+        "routed_weight_fro": 0.0
+      },
+      "ipm -> LC4_LPLC2": {
+        "transfer": 0.0113,
+        "flips": 0,
+        "routed_weight_fro": 2.5984
+      },
+      "ipm -> heading_belief_shared": {
+        "transfer": 0.007,
+        "flips": 0,
+        "routed_weight_fro": 2.3099
+      },
+      "brightness_contrast -> T4T5": {
+        "transfer": 0.0,
+        "flips": 0,
+        "routed_weight_fro": 0.0
+      },
+      "brightness_contrast -> LC4_LPLC2": {
+        "transfer": 0.0568,
+        "flips": 1,
+        "routed_weight_fro": 2.6212
+      },
+      "brightness_contrast -> heading_belief_shared": {
+        "transfer": 0.0121,
+        "flips": 0,
+        "routed_weight_fro": 1.9386
+      },
+      "emd_motion -> T4T5": {
+        "transfer": 0.0071,
+        "flips": 0,
+        "routed_weight_fro": 10.4645
+      },
+      "emd_motion -> LC4_LPLC2": {
+        "transfer": 0.0076,
+        "flips": 4,
+        "routed_weight_fro": 4.1705
+      },
+      "emd_motion -> heading_belief_shared": {
+        "transfer": 0.0,
+        "flips": 0,
+        "routed_weight_fro": 0.0
+      },
+      "tracker -> T4T5": {
+        "transfer": 0.0,
+        "flips": 0,
+        "routed_weight_fro": 0.0
+      },
+      "tracker -> LC4_LPLC2": {
+        "transfer": 0.0,
+        "flips": 0,
+        "routed_weight_fro": 0.0
+      },
+      "tracker -> heading_belief_shared": {
+        "transfer": 0.0037,
+        "flips": 8,
+        "routed_weight_fro": 4.5769
+      }
+    }
+  },
+  "MaleCNS_V2_Rewired__s71203": {
+    "channel_swaps": {
+      "ipm": {
+        "transfer": 0.0007,
+        "flips": 0,
+        "goal_rate": 1.0
+      },
+      "brightness_contrast": {
+        "transfer": 0.0131,
+        "flips": 0,
+        "goal_rate": 1.0
+      },
+      "looming": {
+        "transfer": -0.0051,
+        "flips": 6,
+        "goal_rate": 0.9118
+      },
+      "polar_memory": {
+        "transfer": 0.2414,
+        "flips": 17,
+        "goal_rate": 0.75
+      },
+      "polar_occupancy": {
+        "transfer": 0.1736,
+        "flips": 15,
+        "goal_rate": 0.7794
+      },
+      "polar_knownness": {
+        "transfer": 0.0049,
+        "flips": 2,
+        "goal_rate": 0.9706
+      },
+      "polar_memory+looming": {
+        "transfer": 0.2322,
+        "flips": 21,
+        "goal_rate": 0.6912
+      },
+      "non_motion": {
+        "transfer": 0.2928,
+        "flips": 23,
+        "goal_rate": 0.6618
+      },
+      "emd_motion": {
+        "transfer": 0.7027,
+        "flips": 44,
+        "goal_rate": 0.3529
+      },
+      "tracker": {
+        "transfer": 0.0071,
+        "flips": 1,
+        "goal_rate": 0.9853
+      }
+    },
+    "channel_x_node_swaps": {
+      "polar_memory -> T4T5": {
+        "transfer": 0.0085,
+        "flips": 0,
+        "routed_weight_fro": 7.0504
+      },
+      "polar_memory -> LC4_LPLC2": {
+        "transfer": 0.0,
+        "flips": 0,
+        "routed_weight_fro": 0.0
+      },
+      "polar_memory -> heading_belief_shared": {
+        "transfer": 0.2057,
+        "flips": 13,
+        "routed_weight_fro": 9.2559
+      },
+      "looming -> T4T5": {
+        "transfer": 0.0,
+        "flips": 0,
+        "routed_weight_fro": 0.0
+      },
+      "looming -> LC4_LPLC2": {
+        "transfer": -0.0051,
+        "flips": 6,
+        "routed_weight_fro": 2.8116
+      },
+      "looming -> heading_belief_shared": {
+        "transfer": 0.0,
+        "flips": 0,
+        "routed_weight_fro": 0.0
+      },
+      "ipm -> T4T5": {
+        "transfer": 0.0,
+        "flips": 0,
+        "routed_weight_fro": 0.0
+      },
+      "ipm -> LC4_LPLC2": {
+        "transfer": 0.0008,
+        "flips": 0,
+        "routed_weight_fro": 2.316
+      },
+      "ipm -> heading_belief_shared": {
+        "transfer": 0.0001,
+        "flips": 0,
+        "routed_weight_fro": 1.8864
+      },
+      "brightness_contrast -> T4T5": {
+        "transfer": 0.0,
+        "flips": 0,
+        "routed_weight_fro": 0.0
+      },
+      "brightness_contrast -> LC4_LPLC2": {
+        "transfer": 0.0156,
+        "flips": 0,
+        "routed_weight_fro": 2.4778
+      },
+      "brightness_contrast -> heading_belief_shared": {
+        "transfer": 0.0021,
+        "flips": 0,
+        "routed_weight_fro": 1.8561
+      },
+      "emd_motion -> T4T5": {
+        "transfer": 0.7295,
+        "flips": 44,
+        "routed_weight_fro": 10.5097
+      },
+      "emd_motion -> LC4_LPLC2": {
+        "transfer": 0.0003,
+        "flips": 6,
+        "routed_weight_fro": 4.0434
+      },
+      "emd_motion -> heading_belief_shared": {
+        "transfer": 0.0,
+        "flips": 0,
+        "routed_weight_fro": 0.0
+      },
+      "tracker -> T4T5": {
+        "transfer": 0.0,
+        "flips": 0,
+        "routed_weight_fro": 0.0
+      },
+      "tracker -> LC4_LPLC2": {
+        "transfer": 0.0,
+        "flips": 0,
+        "routed_weight_fro": 0.0
+      },
+      "tracker -> heading_belief_shared": {
+        "transfer": 0.0071,
+        "flips": 1,
+        "routed_weight_fro": 5.5319
+      }
+    }
+  },
+  "MaleCNS_V2_Rewired__s71204": {
+    "channel_swaps": {
+      "ipm": {
+        "transfer": 0.0025,
+        "flips": 0,
+        "goal_rate": 1.0
+      },
+      "brightness_contrast": {
+        "transfer": 0.0015,
+        "flips": 0,
+        "goal_rate": 1.0
+      },
+      "looming": {
+        "transfer": -0.0017,
+        "flips": 2,
+        "goal_rate": 0.9706
+      },
+      "polar_memory": {
+        "transfer": 0.2434,
+        "flips": 15,
+        "goal_rate": 0.7794
+      },
+      "polar_occupancy": {
+        "transfer": 0.1916,
+        "flips": 13,
+        "goal_rate": 0.8088
+      },
+      "polar_knownness": {
+        "transfer": 0.0048,
+        "flips": 2,
+        "goal_rate": 0.9706
+      },
+      "polar_memory+looming": {
+        "transfer": 0.2426,
+        "flips": 21,
+        "goal_rate": 0.6912
+      },
+      "non_motion": {
+        "transfer": 0.2851,
+        "flips": 18,
+        "goal_rate": 0.7353
+      },
+      "emd_motion": {
+        "transfer": 0.7113,
+        "flips": 45,
+        "goal_rate": 0.3382
+      },
+      "tracker": {
+        "transfer": -0.0021,
+        "flips": 2,
+        "goal_rate": 0.9706
+      }
+    },
+    "channel_x_node_swaps": {
+      "polar_memory -> T4T5": {
+        "transfer": 0.0073,
+        "flips": 1,
+        "routed_weight_fro": 7.1461
+      },
+      "polar_memory -> LC4_LPLC2": {
+        "transfer": 0.0,
+        "flips": 0,
+        "routed_weight_fro": 0.0
+      },
+      "polar_memory -> heading_belief_shared": {
+        "transfer": 0.2353,
+        "flips": 14,
+        "routed_weight_fro": 9.529
+      },
+      "looming -> T4T5": {
+        "transfer": 0.0,
+        "flips": 0,
+        "routed_weight_fro": 0.0
+      },
+      "looming -> LC4_LPLC2": {
+        "transfer": -0.0017,
+        "flips": 2,
+        "routed_weight_fro": 2.6613
+      },
+      "looming -> heading_belief_shared": {
+        "transfer": 0.0,
+        "flips": 0,
+        "routed_weight_fro": 0.0
+      },
+      "ipm -> T4T5": {
+        "transfer": 0.0,
+        "flips": 0,
+        "routed_weight_fro": 0.0
+      },
+      "ipm -> LC4_LPLC2": {
+        "transfer": 0.0008,
+        "flips": 0,
+        "routed_weight_fro": 2.2943
+      },
+      "ipm -> heading_belief_shared": {
+        "transfer": 0.0017,
+        "flips": 0,
+        "routed_weight_fro": 1.8524
+      },
+      "brightness_contrast -> T4T5": {
+        "transfer": 0.0,
+        "flips": 0,
+        "routed_weight_fro": 0.0
+      },
+      "brightness_contrast -> LC4_LPLC2": {
+        "transfer": 0.0003,
+        "flips": 0,
+        "routed_weight_fro": 2.41
+      },
+      "brightness_contrast -> heading_belief_shared": {
+        "transfer": 0.0012,
+        "flips": 0,
+        "routed_weight_fro": 1.9955
+      },
+      "emd_motion -> T4T5": {
+        "transfer": 0.7004,
+        "flips": 47,
+        "routed_weight_fro": 10.475
+      },
+      "emd_motion -> LC4_LPLC2": {
+        "transfer": 0.0005,
+        "flips": 4,
+        "routed_weight_fro": 3.8598
+      },
+      "emd_motion -> heading_belief_shared": {
+        "transfer": 0.0,
+        "flips": 0,
+        "routed_weight_fro": 0.0
+      },
+      "tracker -> T4T5": {
+        "transfer": 0.0,
+        "flips": 0,
+        "routed_weight_fro": 0.0
+      },
+      "tracker -> LC4_LPLC2": {
+        "transfer": 0.0,
+        "flips": 0,
+        "routed_weight_fro": 0.0
+      },
+      "tracker -> heading_belief_shared": {
+        "transfer": -0.0021,
+        "flips": 2,
+        "routed_weight_fro": 5.4863
+      }
+    }
+  },
+  "MaleCNS_V2_Rewired__s71205": {
+    "channel_swaps": {
+      "ipm": {
+        "transfer": 0.0005,
+        "flips": 0,
+        "goal_rate": 1.0
+      },
+      "brightness_contrast": {
+        "transfer": 0.0089,
+        "flips": 0,
+        "goal_rate": 1.0
+      },
+      "looming": {
+        "transfer": -0.0018,
+        "flips": 3,
+        "goal_rate": 0.9559
+      },
+      "polar_memory": {
+        "transfer": 0.2147,
+        "flips": 22,
+        "goal_rate": 0.6765
+      },
+      "polar_occupancy": {
+        "transfer": 0.1593,
+        "flips": 16,
+        "goal_rate": 0.7647
+      },
+      "polar_knownness": {
+        "transfer": 0.0028,
+        "flips": 3,
+        "goal_rate": 0.9559
+      },
+      "polar_memory+looming": {
+        "transfer": 0.2088,
+        "flips": 22,
+        "goal_rate": 0.6765
+      },
+      "non_motion": {
+        "transfer": 0.2524,
+        "flips": 23,
+        "goal_rate": 0.6618
+      },
+      "emd_motion": {
+        "transfer": 0.77,
+        "flips": 44,
+        "goal_rate": 0.3529
+      },
+      "tracker": {
+        "transfer": -0.0089,
+        "flips": 1,
+        "goal_rate": 0.9853
+      }
+    },
+    "channel_x_node_swaps": {
+      "polar_memory -> T4T5": {
+        "transfer": 0.0092,
+        "flips": 2,
+        "routed_weight_fro": 7.0888
+      },
+      "polar_memory -> LC4_LPLC2": {
+        "transfer": 0.0,
+        "flips": 0,
+        "routed_weight_fro": 0.0
+      },
+      "polar_memory -> heading_belief_shared": {
+        "transfer": 0.1779,
+        "flips": 17,
+        "routed_weight_fro": 9.4617
+      },
+      "looming -> T4T5": {
+        "transfer": 0.0,
+        "flips": 0,
+        "routed_weight_fro": 0.0
+      },
+      "looming -> LC4_LPLC2": {
+        "transfer": -0.0018,
+        "flips": 3,
+        "routed_weight_fro": 2.7365
+      },
+      "looming -> heading_belief_shared": {
+        "transfer": 0.0,
+        "flips": 0,
+        "routed_weight_fro": 0.0
+      },
+      "ipm -> T4T5": {
+        "transfer": 0.0,
+        "flips": 0,
+        "routed_weight_fro": 0.0
+      },
+      "ipm -> LC4_LPLC2": {
+        "transfer": 0.0004,
+        "flips": 0,
+        "routed_weight_fro": 2.3129
+      },
+      "ipm -> heading_belief_shared": {
+        "transfer": 0.0002,
+        "flips": 0,
+        "routed_weight_fro": 1.9312
+      },
+      "brightness_contrast -> T4T5": {
+        "transfer": 0.0,
+        "flips": 0,
+        "routed_weight_fro": 0.0
+      },
+      "brightness_contrast -> LC4_LPLC2": {
+        "transfer": 0.0017,
+        "flips": 0,
+        "routed_weight_fro": 2.3748
+      },
+      "brightness_contrast -> heading_belief_shared": {
+        "transfer": 0.0076,
+        "flips": 0,
+        "routed_weight_fro": 1.9694
+      },
+      "emd_motion -> T4T5": {
+        "transfer": 0.7696,
+        "flips": 45,
+        "routed_weight_fro": 10.6973
+      },
+      "emd_motion -> LC4_LPLC2": {
+        "transfer": 0.001,
+        "flips": 4,
+        "routed_weight_fro": 4.0859
+      },
+      "emd_motion -> heading_belief_shared": {
+        "transfer": 0.0,
+        "flips": 0,
+        "routed_weight_fro": 0.0
+      },
+      "tracker -> T4T5": {
+        "transfer": 0.0,
+        "flips": 0,
+        "routed_weight_fro": 0.0
+      },
+      "tracker -> LC4_LPLC2": {
+        "transfer": 0.0,
+        "flips": 0,
+        "routed_weight_fro": 0.0
+      },
+      "tracker -> heading_belief_shared": {
+        "transfer": -0.0089,
+        "flips": 1,
+        "routed_weight_fro": 5.5493
+      }
+    }
+  },
+  "MLP_V2_Matched__s71203": {
+    "channel_swaps": {
+      "ipm": {
+        "transfer": 0.0003,
+        "flips": 0,
+        "goal_rate": 1.0
+      },
+      "brightness_contrast": {
+        "transfer": -0.0013,
+        "flips": 0,
+        "goal_rate": 1.0
+      },
+      "looming": {
+        "transfer": -0.0004,
+        "flips": 4,
+        "goal_rate": 0.9412
+      },
+      "polar_memory": {
+        "transfer": 0.0192,
+        "flips": 4,
+        "goal_rate": 0.9412
+      },
+      "polar_occupancy": {
+        "transfer": 0.0156,
+        "flips": 2,
+        "goal_rate": 0.9706
+      },
+      "polar_knownness": {
+        "transfer": 0.0025,
+        "flips": 0,
+        "goal_rate": 1.0
+      },
+      "polar_memory+looming": {
+        "transfer": 0.0167,
+        "flips": 7,
+        "goal_rate": 0.8971
+      },
+      "non_motion": {
+        "transfer": 0.0139,
+        "flips": 7,
+        "goal_rate": 0.8971
+      },
+      "emd_motion": {
+        "transfer": 0.9668,
+        "flips": 58,
+        "goal_rate": 0.1471
+      },
+      "tracker": {
+        "transfer": 0.0067,
+        "flips": 1,
+        "goal_rate": 0.9853
+      }
+    },
+    "channel_x_node_swaps": {}
+  },
+  "MLP_V2_Matched__s71204": {
+    "channel_swaps": {
+      "ipm": {
+        "transfer": 0.0007,
+        "flips": 0,
+        "goal_rate": 1.0
+      },
+      "brightness_contrast": {
+        "transfer": -0.0006,
+        "flips": 0,
+        "goal_rate": 1.0
+      },
+      "looming": {
+        "transfer": -0.0007,
+        "flips": 1,
+        "goal_rate": 0.9853
+      },
+      "polar_memory": {
+        "transfer": 0.0261,
+        "flips": 6,
+        "goal_rate": 0.9118
+      },
+      "polar_occupancy": {
+        "transfer": 0.0368,
+        "flips": 1,
+        "goal_rate": 0.9853
+      },
+      "polar_knownness": {
+        "transfer": -0.0014,
+        "flips": 0,
+        "goal_rate": 1.0
+      },
+      "polar_memory+looming": {
+        "transfer": 0.0239,
+        "flips": 11,
+        "goal_rate": 0.8382
+      },
+      "non_motion": {
+        "transfer": 0.0242,
+        "flips": 11,
+        "goal_rate": 0.8382
+      },
+      "emd_motion": {
+        "transfer": 0.9565,
+        "flips": 56,
+        "goal_rate": 0.1765
+      },
+      "tracker": {
+        "transfer": 0.0066,
+        "flips": 0,
+        "goal_rate": 1.0
+      }
+    },
+    "channel_x_node_swaps": {}
+  },
+  "MLP_V2_Matched__s71205": {
+    "channel_swaps": {
+      "ipm": {
+        "transfer": 0.0005,
+        "flips": 0,
+        "goal_rate": 0.9853
+      },
+      "brightness_contrast": {
+        "transfer": -0.0019,
+        "flips": 0,
+        "goal_rate": 0.9853
+      },
+      "looming": {
+        "transfer": -0.0003,
+        "flips": 0,
+        "goal_rate": 0.9853
+      },
+      "polar_memory": {
+        "transfer": 0.0149,
+        "flips": 1,
+        "goal_rate": 0.9706
+      },
+      "polar_occupancy": {
+        "transfer": 0.0225,
+        "flips": 1,
+        "goal_rate": 0.9706
+      },
+      "polar_knownness": {
+        "transfer": -0.0002,
+        "flips": 0,
+        "goal_rate": 0.9853
+      },
+      "polar_memory+looming": {
+        "transfer": 0.0129,
+        "flips": 7,
+        "goal_rate": 0.8824
+      },
+      "non_motion": {
+        "transfer": 0.01,
+        "flips": 7,
+        "goal_rate": 0.8824
+      },
+      "emd_motion": {
+        "transfer": 0.9809,
+        "flips": 55,
+        "goal_rate": 0.2059
+      },
+      "tracker": {
+        "transfer": 0.0087,
+        "flips": 1,
+        "goal_rate": 0.9706
+      }
+    },
+    "channel_x_node_swaps": {}
+  },
+  "MaleCNS_V2_T4T5_Ablated__s71203": {
+    "channel_swaps": {
+      "ipm": {
+        "transfer": 0.0119,
+        "flips": 1,
+        "goal_rate": 0.8235
+      },
+      "brightness_contrast": {
+        "transfer": 0.0318,
+        "flips": 4,
+        "goal_rate": 0.7794
+      },
+      "looming": {
+        "transfer": -0.0009,
+        "flips": 3,
+        "goal_rate": 0.7941
+      },
+      "polar_memory": {
+        "transfer": 0.8572,
+        "flips": 31,
+        "goal_rate": 0.3824
+      },
+      "polar_occupancy": {
+        "transfer": 0.778,
+        "flips": 25,
+        "goal_rate": 0.4706
+      },
+      "polar_knownness": {
+        "transfer": 0.0339,
+        "flips": 2,
+        "goal_rate": 0.8088
+      },
+      "polar_memory+looming": {
+        "transfer": 0.904,
+        "flips": 41,
+        "goal_rate": 0.2353
+      },
+      "non_motion": {
+        "transfer": 0.9609,
+        "flips": 41,
+        "goal_rate": 0.2353
+      },
+      "emd_motion": {
+        "transfer": 0.0027,
+        "flips": 4,
+        "goal_rate": 0.8382
+      },
+      "tracker": {
+        "transfer": 0.0465,
+        "flips": 3,
+        "goal_rate": 0.8235
+      }
+    },
+    "channel_x_node_swaps": {
+      "polar_memory -> T4T5": {
+        "transfer": 0.0,
+        "flips": 0,
+        "routed_weight_fro": 7.8722
+      },
+      "polar_memory -> LC4_LPLC2": {
+        "transfer": 0.0,
+        "flips": 0,
+        "routed_weight_fro": 0.0
+      },
+      "polar_memory -> heading_belief_shared": {
+        "transfer": 0.8572,
+        "flips": 31,
+        "routed_weight_fro": 7.7883
+      },
+      "looming -> T4T5": {
+        "transfer": 0.0,
+        "flips": 0,
+        "routed_weight_fro": 0.0
+      },
+      "looming -> LC4_LPLC2": {
+        "transfer": -0.0009,
+        "flips": 3,
+        "routed_weight_fro": 3.5406
+      },
+      "looming -> heading_belief_shared": {
+        "transfer": 0.0,
+        "flips": 0,
+        "routed_weight_fro": 0.0
+      },
+      "ipm -> T4T5": {
+        "transfer": 0.0,
+        "flips": 0,
+        "routed_weight_fro": 0.0
+      },
+      "ipm -> LC4_LPLC2": {
+        "transfer": 0.0045,
+        "flips": 0,
+        "routed_weight_fro": 2.4478
+      },
+      "ipm -> heading_belief_shared": {
+        "transfer": 0.0091,
+        "flips": 0,
+        "routed_weight_fro": 2.1319
+      },
+      "brightness_contrast -> T4T5": {
+        "transfer": 0.0,
+        "flips": 0,
+        "routed_weight_fro": 0.0
+      },
+      "brightness_contrast -> LC4_LPLC2": {
+        "transfer": 0.0133,
+        "flips": 3,
+        "routed_weight_fro": 2.4891
+      },
+      "brightness_contrast -> heading_belief_shared": {
+        "transfer": 0.0191,
+        "flips": 3,
+        "routed_weight_fro": 1.6557
+      },
+      "emd_motion -> T4T5": {
+        "transfer": 0.0,
+        "flips": 0,
+        "routed_weight_fro": 6.0734
+      },
+      "emd_motion -> LC4_LPLC2": {
+        "transfer": 0.0027,
+        "flips": 4,
+        "routed_weight_fro": 4.1861
+      },
+      "emd_motion -> heading_belief_shared": {
+        "transfer": 0.0,
+        "flips": 0,
+        "routed_weight_fro": 0.0
+      },
+      "tracker -> T4T5": {
+        "transfer": 0.0,
+        "flips": 0,
+        "routed_weight_fro": 0.0
+      },
+      "tracker -> LC4_LPLC2": {
+        "transfer": 0.0,
+        "flips": 0,
+        "routed_weight_fro": 0.0
+      },
+      "tracker -> heading_belief_shared": {
+        "transfer": 0.0465,
+        "flips": 3,
+        "routed_weight_fro": 4.1324
+      }
+    }
+  },
+  "MaleCNS_V2_T4T5_Ablated__s71204": {
+    "channel_swaps": {
+      "ipm": {
+        "transfer": 0.2611,
+        "flips": 14,
+        "goal_rate": 0.5882
+      },
+      "brightness_contrast": {
+        "transfer": 0.1494,
+        "flips": 11,
+        "goal_rate": 0.6029
+      },
+      "looming": {
+        "transfer": 0.1207,
+        "flips": 7,
+        "goal_rate": 0.6912
+      },
+      "polar_memory": {
+        "transfer": 0.0591,
+        "flips": 10,
+        "goal_rate": 0.6176
+      },
+      "polar_occupancy": {
+        "transfer": 0.0322,
+        "flips": 10,
+        "goal_rate": 0.6176
+      },
+      "polar_knownness": {
+        "transfer": 0.0049,
+        "flips": 1,
+        "goal_rate": 0.75
+      },
+      "polar_memory+looming": {
+        "transfer": 0.2738,
+        "flips": 12,
+        "goal_rate": 0.5882
+      },
+      "non_motion": {
+        "transfer": 0.9605,
+        "flips": 34,
+        "goal_rate": 0.2647
+      },
+      "emd_motion": {
+        "transfer": -0.0053,
+        "flips": 10,
+        "goal_rate": 0.7353
+      },
+      "tracker": {
+        "transfer": -0.0047,
+        "flips": 3,
+        "goal_rate": 0.7794
+      }
+    },
+    "channel_x_node_swaps": {
+      "polar_memory -> T4T5": {
+        "transfer": 0.0,
+        "flips": 0,
+        "routed_weight_fro": 7.9703
+      },
+      "polar_memory -> LC4_LPLC2": {
+        "transfer": 0.0,
+        "flips": 0,
+        "routed_weight_fro": 0.0
+      },
+      "polar_memory -> heading_belief_shared": {
+        "transfer": 0.0591,
+        "flips": 10,
+        "routed_weight_fro": 6.6353
+      },
+      "looming -> T4T5": {
+        "transfer": 0.0,
+        "flips": 0,
+        "routed_weight_fro": 0.0
+      },
+      "looming -> LC4_LPLC2": {
+        "transfer": 0.1207,
+        "flips": 7,
+        "routed_weight_fro": 3.6559
+      },
+      "looming -> heading_belief_shared": {
+        "transfer": 0.0,
+        "flips": 0,
+        "routed_weight_fro": 0.0
+      },
+      "ipm -> T4T5": {
+        "transfer": 0.0,
+        "flips": 0,
+        "routed_weight_fro": 0.0
+      },
+      "ipm -> LC4_LPLC2": {
+        "transfer": 0.2419,
+        "flips": 13,
+        "routed_weight_fro": 2.912
+      },
+      "ipm -> heading_belief_shared": {
+        "transfer": -0.0008,
+        "flips": 2,
+        "routed_weight_fro": 1.348
+      },
+      "brightness_contrast -> T4T5": {
+        "transfer": 0.0,
+        "flips": 0,
+        "routed_weight_fro": 0.0
+      },
+      "brightness_contrast -> LC4_LPLC2": {
+        "transfer": 0.1504,
+        "flips": 11,
+        "routed_weight_fro": 2.5425
+      },
+      "brightness_contrast -> heading_belief_shared": {
+        "transfer": 0.0011,
+        "flips": 0,
+        "routed_weight_fro": 1.4934
+      },
+      "emd_motion -> T4T5": {
+        "transfer": 0.0,
+        "flips": 0,
+        "routed_weight_fro": 6.0823
+      },
+      "emd_motion -> LC4_LPLC2": {
+        "transfer": -0.0053,
+        "flips": 10,
+        "routed_weight_fro": 4.1277
+      },
+      "emd_motion -> heading_belief_shared": {
+        "transfer": 0.0,
+        "flips": 0,
+        "routed_weight_fro": 0.0
+      },
+      "tracker -> T4T5": {
+        "transfer": 0.0,
+        "flips": 0,
+        "routed_weight_fro": 0.0
+      },
+      "tracker -> LC4_LPLC2": {
+        "transfer": 0.0,
+        "flips": 0,
+        "routed_weight_fro": 0.0
+      },
+      "tracker -> heading_belief_shared": {
+        "transfer": -0.0047,
+        "flips": 3,
+        "routed_weight_fro": 3.3654
+      }
+    }
+  },
+  "MaleCNS_V2_T4T5_Ablated__s71205": {
+    "channel_swaps": {
+      "ipm": {
+        "transfer": 0.0153,
+        "flips": 1,
+        "goal_rate": 0.8676
+      },
+      "brightness_contrast": {
+        "transfer": 0.0954,
+        "flips": 7,
+        "goal_rate": 0.7794
+      },
+      "looming": {
+        "transfer": -0.0058,
+        "flips": 1,
+        "goal_rate": 0.8676
+      },
+      "polar_memory": {
+        "transfer": 0.7905,
+        "flips": 36,
+        "goal_rate": 0.3529
+      },
+      "polar_occupancy": {
+        "transfer": 0.715,
+        "flips": 31,
+        "goal_rate": 0.4265
+      },
+      "polar_knownness": {
+        "transfer": 0.0305,
+        "flips": 2,
+        "goal_rate": 0.8529
+      },
+      "polar_memory+looming": {
+        "transfer": 0.8412,
+        "flips": 47,
+        "goal_rate": 0.1912
+      },
+      "non_motion": {
+        "transfer": 0.9061,
+        "flips": 45,
+        "goal_rate": 0.2206
+      },
+      "emd_motion": {
+        "transfer": 0.0205,
+        "flips": 4,
+        "goal_rate": 0.8529
+      },
+      "tracker": {
+        "transfer": 0.0318,
+        "flips": 6,
+        "goal_rate": 0.8529
+      }
+    },
+    "channel_x_node_swaps": {
+      "polar_memory -> T4T5": {
+        "transfer": 0.0,
+        "flips": 0,
+        "routed_weight_fro": 7.7608
+      },
+      "polar_memory -> LC4_LPLC2": {
+        "transfer": 0.0,
+        "flips": 0,
+        "routed_weight_fro": 0.0
+      },
+      "polar_memory -> heading_belief_shared": {
+        "transfer": 0.7905,
+        "flips": 36,
+        "routed_weight_fro": 7.9749
+      },
+      "looming -> T4T5": {
+        "transfer": 0.0,
+        "flips": 0,
+        "routed_weight_fro": 0.0
+      },
+      "looming -> LC4_LPLC2": {
+        "transfer": -0.0058,
+        "flips": 1,
+        "routed_weight_fro": 3.3347
+      },
+      "looming -> heading_belief_shared": {
+        "transfer": 0.0,
+        "flips": 0,
+        "routed_weight_fro": 0.0
+      },
+      "ipm -> T4T5": {
+        "transfer": 0.0,
+        "flips": 0,
+        "routed_weight_fro": 0.0
+      },
+      "ipm -> LC4_LPLC2": {
+        "transfer": 0.0061,
+        "flips": 1,
+        "routed_weight_fro": 2.5571
+      },
+      "ipm -> heading_belief_shared": {
+        "transfer": 0.0101,
+        "flips": 1,
+        "routed_weight_fro": 2.2469
+      },
+      "brightness_contrast -> T4T5": {
+        "transfer": 0.0,
+        "flips": 0,
+        "routed_weight_fro": 0.0
+      },
+      "brightness_contrast -> LC4_LPLC2": {
+        "transfer": 0.0513,
+        "flips": 3,
+        "routed_weight_fro": 2.5201
+      },
+      "brightness_contrast -> heading_belief_shared": {
+        "transfer": 0.0337,
+        "flips": 2,
+        "routed_weight_fro": 1.9278
+      },
+      "emd_motion -> T4T5": {
+        "transfer": 0.0,
+        "flips": 0,
+        "routed_weight_fro": 6.0029
+      },
+      "emd_motion -> LC4_LPLC2": {
+        "transfer": 0.0205,
+        "flips": 4,
+        "routed_weight_fro": 4.2513
+      },
+      "emd_motion -> heading_belief_shared": {
+        "transfer": 0.0,
+        "flips": 0,
+        "routed_weight_fro": 0.0
+      },
+      "tracker -> T4T5": {
+        "transfer": 0.0,
+        "flips": 0,
+        "routed_weight_fro": 0.0
+      },
+      "tracker -> LC4_LPLC2": {
+        "transfer": 0.0,
+        "flips": 0,
+        "routed_weight_fro": 0.0
+      },
+      "tracker -> heading_belief_shared": {
+        "transfer": 0.0318,
+        "flips": 6,
+        "routed_weight_fro": 4.1829
+      }
+    }
+  }
+}

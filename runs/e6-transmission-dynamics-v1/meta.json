@@ -1,0 +1,9 @@
+{
+  "created_at": "2026-12-08T19:41:25",
+  "elapsed_s": 293.5,
+  "inputs_sha256": {
+    "e5_stage5_sequences.npz": "1d7657534c9e3365bc4eff9b95af4285e8e6fd5f7ed94c08a7947722f1feb8be",
+    "script": "24c5a2438e1507f7ffe3b4956db6280706b3061de22aae405c340d7e74259277",
+    "e6_module": "d9c623af6445715eba45954430e227b0743e071c8d0e425a09b2cb2e874a9a01"
+  }
+}
