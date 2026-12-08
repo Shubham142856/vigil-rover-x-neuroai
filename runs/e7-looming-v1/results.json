@@ -1,0 +1,691 @@
+{
+  "analysed_at": "2026-12-09T01:41:49",
+  "preregistration_written_at": "2026-12-09T01:31:55",
+  "n_runs": {
+    "A_RelayDN": 5,
+    "A_RelayDN_NoLoom": 5,
+    "C_CtrlDN": 5,
+    "F_Variant": 5,
+    "G_Mode3": 5,
+    "H_MLP64": 5,
+    "I_DenseRec_ParamMatched": 5
+  },
+  "arms": {
+    "A_RelayDN": {
+      "loom_eval/intact": 0.9795,
+      "loom_eval/loom_mean": 0.8909,
+      "loom_eval/emd_mean": 0.9682,
+      "loom_eval/loom_emd_mean": 0.7386,
+      "loom_eval/loom_swap": 0.7227,
+      "loom_eval/emd_swap": 0.7773,
+      "eval_all/intact": 0.9735,
+      "eval_all/emd_mean": 0.8265,
+      "eval_all/loom_mean": 0.7853,
+      "dev_all/intact": 0.9983,
+      "loom_eval/intact_per_seed": [
+        0.9659,
+        0.9773,
+        0.9886,
+        0.9659,
+        1.0
+      ],
+      "Dloom_loom_eval": {
+        "estimate": 0.0886,
+        "ci95": [
+          0.0432,
+          0.1409
+        ],
+        "p_signflip_one_sided": 0.0002,
+        "n_pairs": 44
+      },
+      "Demd_loom_eval": {
+        "estimate": 0.0114,
+        "ci95": [
+          -0.0023,
+          0.0341
+        ],
+        "p_signflip_one_sided": 0.25147,
+        "n_pairs": 44
+      },
+      "Dboth_loom_eval": {
+        "estimate": 0.2409,
+        "ci95": [
+          0.1591,
+          0.3273
+        ],
+        "p_signflip_one_sided": 0.0001,
+        "n_pairs": 44
+      },
+      "Demd_eval_all": {
+        "estimate": 0.1471,
+        "ci95": [
+          0.0794,
+          0.2176
+        ],
+        "p_signflip_one_sided": 0.0002,
+        "n_pairs": 34
+      },
+      "Dloom_eval_all": {
+        "estimate": 0.1882,
+        "ci95": [
+          0.1324,
+          0.2441
+        ],
+        "p_signflip_one_sided": 0.0001,
+        "n_pairs": 34
+      },
+      "loom_swap_flip_rate": 0.2568,
+      "emd_swap_flip_rate_loom_eval": 0.2023,
+      "best_epoch": [
+        30,
+        7,
+        9,
+        11,
+        6
+      ],
+      "train_s_mean": 238.6,
+      "G_looming_decision_per_seed": [
+        0.05994583724893664,
+        0.1010310245911933,
+        0.09133038214030928,
+        0.1029362733528767,
+        0.06866649743578764
+      ],
+      "G_looming_readout_per_seed": [
+        0.06197705412306318,
+        0.05962117611567863,
+        0.07279969198624053,
+        0.06910362210613585,
+        0.06220801920078554
+      ]
+    },
+    "A_RelayDN_NoLoom": {
+      "loom_eval/intact": 0.975,
+      "loom_eval/loom_mean": 0.975,
+      "loom_eval/emd_mean": 0.8136,
+      "loom_eval/loom_emd_mean": 0.8136,
+      "loom_eval/loom_swap": 0.975,
+      "loom_eval/emd_swap": 0.1159,
+      "eval_all/intact": 0.9676,
+      "eval_all/emd_mean": 0.7971,
+      "eval_all/loom_mean": 0.9676,
+      "dev_all/intact": 0.9991,
+      "loom_eval/intact_per_seed": [
+        0.9773,
+        0.9659,
+        0.9773,
+        0.9773,
+        0.9773
+      ],
+      "Dloom_loom_eval": {
+        "estimate": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "p_signflip_one_sided": 1.0,
+        "n_pairs": 44
+      },
+      "Demd_loom_eval": {
+        "estimate": 0.1614,
+        "ci95": [
+          0.1045,
+          0.2227
+        ],
+        "p_signflip_one_sided": 0.0001,
+        "n_pairs": 44
+      },
+      "Dboth_loom_eval": {
+        "estimate": 0.1614,
+        "ci95": [
+          0.1045,
+          0.2227
+        ],
+        "p_signflip_one_sided": 0.0001,
+        "n_pairs": 44
+      },
+      "Demd_eval_all": {
+        "estimate": 0.1706,
+        "ci95": [
+          0.0912,
+          0.25
+        ],
+        "p_signflip_one_sided": 0.0002,
+        "n_pairs": 34
+      },
+      "Dloom_eval_all": {
+        "estimate": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "p_signflip_one_sided": 1.0,
+        "n_pairs": 34
+      },
+      "loom_swap_flip_rate": 0.0,
+      "emd_swap_flip_rate_loom_eval": 0.8591,
+      "best_epoch": [
+        30,
+        30,
+        30,
+        29,
+        10
+      ],
+      "train_s_mean": 239.5,
+      "G_looming_decision_per_seed": [
+        1.0076541871343085e-07,
+        8.19219493671181e-07,
+        3.2434859201132755e-08,
+        3.867259589732785e-09,
+        3.087023959378731e-05
+      ],
+      "G_looming_readout_per_seed": [
+        2.8347782170949076e-07,
+        2.0310983542601586e-06,
+        9.629088361258951e-08,
+        1.4169825531539063e-08,
+        6.802390107854077e-05
+      ]
+    },
+    "C_CtrlDN": {
+      "loom_eval/intact": 0.9773,
+      "loom_eval/loom_mean": 0.8205,
+      "loom_eval/emd_mean": 0.9636,
+      "loom_eval/loom_emd_mean": 0.7614,
+      "loom_eval/loom_swap": 0.6318,
+      "loom_eval/emd_swap": 0.8773,
+      "eval_all/intact": 0.9382,
+      "eval_all/emd_mean": 0.8324,
+      "eval_all/loom_mean": 0.75,
+      "dev_all/intact": 0.9966,
+      "loom_eval/intact_per_seed": [
+        0.9773,
+        0.9659,
+        0.9773,
+        0.9886,
+        0.9773
+      ],
+      "Dloom_loom_eval": {
+        "estimate": 0.1568,
+        "ci95": [
+          0.0977,
+          0.2227
+        ],
+        "p_signflip_one_sided": 0.0001,
+        "n_pairs": 44
+      },
+      "Demd_loom_eval": {
+        "estimate": 0.0136,
+        "ci95": [
+          -0.0068,
+          0.0386
+        ],
+        "p_signflip_one_sided": 0.18778,
+        "n_pairs": 44
+      },
+      "Dboth_loom_eval": {
+        "estimate": 0.2159,
+        "ci95": [
+          0.1523,
+          0.2841
+        ],
+        "p_signflip_one_sided": 0.0001,
+        "n_pairs": 44
+      },
+      "Demd_eval_all": {
+        "estimate": 0.1059,
+        "ci95": [
+          0.05,
+          0.1676
+        ],
+        "p_signflip_one_sided": 0.0008,
+        "n_pairs": 34
+      },
+      "Dloom_eval_all": {
+        "estimate": 0.1882,
+        "ci95": [
+          0.1088,
+          0.2647
+        ],
+        "p_signflip_one_sided": 0.0001,
+        "n_pairs": 34
+      },
+      "loom_swap_flip_rate": 0.3455,
+      "emd_swap_flip_rate_loom_eval": 0.1045,
+      "best_epoch": [
+        30,
+        30,
+        13,
+        30,
+        30
+      ],
+      "train_s_mean": 234.1,
+      "G_looming_decision_per_seed": [
+        0.10533567635763659,
+        0.10779210609028873,
+        0.15406486236676986,
+        0.06509179617879944,
+        0.14605153423534942
+      ],
+      "G_looming_readout_per_seed": [
+        0.08457152155284775,
+        0.08240458078236905,
+        0.06807311542071975,
+        0.06199523596612553,
+        0.07726515953003883
+      ]
+    },
+    "F_Variant": {
+      "loom_eval/intact": 0.9614,
+      "loom_eval/loom_mean": 0.8318,
+      "loom_eval/emd_mean": 0.9545,
+      "loom_eval/loom_emd_mean": 0.7159,
+      "loom_eval/loom_swap": 0.6841,
+      "loom_eval/emd_swap": 0.8068,
+      "eval_all/intact": 0.9647,
+      "eval_all/emd_mean": 0.8324,
+      "eval_all/loom_mean": 0.8,
+      "dev_all/intact": 0.9974,
+      "loom_eval/intact_per_seed": [
+        0.9659,
+        0.9659,
+        0.9659,
+        0.9545,
+        0.9545
+      ],
+      "Dloom_loom_eval": {
+        "estimate": 0.1295,
+        "ci95": [
+          0.0727,
+          0.1932
+        ],
+        "p_signflip_one_sided": 0.0002,
+        "n_pairs": 44
+      },
+      "Demd_loom_eval": {
+        "estimate": 0.0068,
+        "ci95": [
+          -0.0182,
+          0.0364
+        ],
+        "p_signflip_one_sided": 0.37506,
+        "n_pairs": 44
+      },
+      "Dboth_loom_eval": {
+        "estimate": 0.2455,
+        "ci95": [
+          0.1864,
+          0.3068
+        ],
+        "p_signflip_one_sided": 0.0001,
+        "n_pairs": 44
+      },
+      "Demd_eval_all": {
+        "estimate": 0.1324,
+        "ci95": [
+          0.0676,
+          0.2029
+        ],
+        "p_signflip_one_sided": 0.0007,
+        "n_pairs": 34
+      },
+      "Dloom_eval_all": {
+        "estimate": 0.1647,
+        "ci95": [
+          0.0971,
+          0.2353
+        ],
+        "p_signflip_one_sided": 0.0001,
+        "n_pairs": 34
+      },
+      "loom_swap_flip_rate": 0.2773,
+      "emd_swap_flip_rate_loom_eval": 0.1727,
+      "best_epoch": [
+        30,
+        30,
+        30,
+        22,
+        30
+      ],
+      "train_s_mean": 223.9,
+      "G_looming_decision_per_seed": [
+        0.11636226831946495,
+        0.13055853575192708,
+        0.14562792609773703,
+        0.1258593429814961,
+        0.08349361582277871
+      ],
+      "G_looming_readout_per_seed": [
+        0.08642875190173908,
+        0.07033276785629693,
+        0.06769690532054472,
+        0.0723748976210143,
+        0.06889475101303737
+      ]
+    },
+    "G_Mode3": {
+      "loom_eval/intact": 0.9182,
+      "loom_eval/loom_mean": 0.6682,
+      "loom_eval/emd_mean": 0.9455,
+      "loom_eval/loom_emd_mean": 0.7091,
+      "loom_eval/loom_swap": 0.5364,
+      "loom_eval/emd_swap": 0.9136,
+      "eval_all/intact": 0.8647,
+      "eval_all/emd_mean": 0.8441,
+      "eval_all/loom_mean": 0.6971,
+      "dev_all/intact": 0.9897,
+      "loom_eval/intact_per_seed": [
+        0.9205,
+        0.8523,
+        0.8864,
+        0.9432,
+        0.9886
+      ],
+      "Dloom_loom_eval": {
+        "estimate": 0.25,
+        "ci95": [
+          0.1886,
+          0.3159
+        ],
+        "p_signflip_one_sided": 0.0001,
+        "n_pairs": 44
+      },
+      "Demd_loom_eval": {
+        "estimate": -0.0273,
+        "ci95": [
+          -0.0455,
+          -0.0114
+        ],
+        "p_signflip_one_sided": 1.0,
+        "n_pairs": 44
+      },
+      "Dboth_loom_eval": {
+        "estimate": 0.2091,
+        "ci95": [
+          0.1477,
+          0.2773
+        ],
+        "p_signflip_one_sided": 0.0001,
+        "n_pairs": 44
+      },
+      "Demd_eval_all": {
+        "estimate": 0.0206,
+        "ci95": [
+          -0.0176,
+          0.0618
+        ],
+        "p_signflip_one_sided": 0.19728,
+        "n_pairs": 34
+      },
+      "Dloom_eval_all": {
+        "estimate": 0.1676,
+        "ci95": [
+          0.0971,
+          0.2353
+        ],
+        "p_signflip_one_sided": 0.0003,
+        "n_pairs": 34
+      },
+      "loom_swap_flip_rate": 0.3818,
+      "emd_swap_flip_rate_loom_eval": 0.0091,
+      "best_epoch": [
+        30,
+        8,
+        13,
+        30,
+        14
+      ],
+      "train_s_mean": 149.3,
+      "G_looming_decision_per_seed": [
+        0.24646959727043694,
+        0.2562390514795389,
+        0.27971879894741886,
+        0.2101268454212173,
+        0.15645143795708638
+      ],
+      "G_looming_readout_per_seed": [
+        0.1173507143167533,
+        0.09211169000905921,
+        0.0882791221454081,
+        0.10942003281998891,
+        0.10129277408913913
+      ]
+    },
+    "H_MLP64": {
+      "loom_eval/intact": 1.0,
+      "loom_eval/loom_mean": 1.0,
+      "loom_eval/emd_mean": 0.8386,
+      "loom_eval/loom_emd_mean": 0.6773,
+      "loom_eval/loom_swap": 0.9841,
+      "loom_eval/emd_swap": 0.1023,
+      "eval_all/intact": 0.9853,
+      "eval_all/emd_mean": 0.6824,
+      "eval_all/loom_mean": 0.9853,
+      "dev_all/intact": 1.0,
+      "loom_eval/intact_per_seed": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "Dloom_loom_eval": {
+        "estimate": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "p_signflip_one_sided": 1.0,
+        "n_pairs": 44
+      },
+      "Demd_loom_eval": {
+        "estimate": 0.1614,
+        "ci95": [
+          0.1091,
+          0.2182
+        ],
+        "p_signflip_one_sided": 0.0001,
+        "n_pairs": 44
+      },
+      "Dboth_loom_eval": {
+        "estimate": 0.3227,
+        "ci95": [
+          0.2295,
+          0.4227
+        ],
+        "p_signflip_one_sided": 0.0001,
+        "n_pairs": 44
+      },
+      "Demd_eval_all": {
+        "estimate": 0.3029,
+        "ci95": [
+          0.2618,
+          0.3471
+        ],
+        "p_signflip_one_sided": 0.0001,
+        "n_pairs": 34
+      },
+      "Dloom_eval_all": {
+        "estimate": 0.0,
+        "ci95": [
+          -0.0118,
+          0.0118
+        ],
+        "p_signflip_one_sided": 0.68823,
+        "n_pairs": 34
+      },
+      "loom_swap_flip_rate": 0.0159,
+      "emd_swap_flip_rate_loom_eval": 0.8977,
+      "best_epoch": [
+        2,
+        5,
+        12,
+        6,
+        6
+      ],
+      "train_s_mean": 4.1
+    },
+    "I_DenseRec_ParamMatched": {
+      "loom_eval/intact": 0.9955,
+      "loom_eval/loom_mean": 0.9955,
+      "loom_eval/emd_mean": 0.8705,
+      "loom_eval/loom_emd_mean": 0.6795,
+      "loom_eval/loom_swap": 0.9886,
+      "loom_eval/emd_swap": 0.175,
+      "eval_all/intact": 0.9941,
+      "eval_all/emd_mean": 0.7088,
+      "eval_all/loom_mean": 0.9941,
+      "dev_all/intact": 1.0,
+      "loom_eval/intact_per_seed": [
+        0.9773,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "Dloom_loom_eval": {
+        "estimate": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "p_signflip_one_sided": 1.0,
+        "n_pairs": 44
+      },
+      "Demd_loom_eval": {
+        "estimate": 0.125,
+        "ci95": [
+          0.0727,
+          0.1818
+        ],
+        "p_signflip_one_sided": 0.0002,
+        "n_pairs": 44
+      },
+      "Dboth_loom_eval": {
+        "estimate": 0.3159,
+        "ci95": [
+          0.2045,
+          0.4318
+        ],
+        "p_signflip_one_sided": 0.0001,
+        "n_pairs": 44
+      },
+      "Demd_eval_all": {
+        "estimate": 0.2853,
+        "ci95": [
+          0.2294,
+          0.3412
+        ],
+        "p_signflip_one_sided": 0.0001,
+        "n_pairs": 34
+      },
+      "Dloom_eval_all": {
+        "estimate": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "p_signflip_one_sided": 1.0,
+        "n_pairs": 34
+      },
+      "loom_swap_flip_rate": 0.0068,
+      "emd_swap_flip_rate_loom_eval": 0.8205,
+      "best_epoch": [
+        17,
+        2,
+        29,
+        30,
+        14
+      ],
+      "train_s_mean": 11.9
+    }
+  },
+  "primary": {
+    "P1_looming_use": {
+      "estimate": 0.0886,
+      "ci95": [
+        0.0432,
+        0.1409
+      ],
+      "p_signflip_one_sided": 0.0002,
+      "n_pairs": 44,
+      "pass": true
+    },
+    "P2_noninferior_to_mode3": {
+      "estimate": -0.1614,
+      "ci95": [
+        -0.2091,
+        -0.1136
+      ],
+      "p_signflip_one_sided": 1.0,
+      "n_pairs": 44,
+      "pass": false
+    },
+    "P3_motion_retained": {
+      "estimate": 0.1471,
+      "ci95": [
+        0.0794,
+        0.2176
+      ],
+      "p_signflip_one_sided": 0.0002,
+      "n_pairs": 34,
+      "pass": true
+    }
+  },
+  "secondary": {
+    "A_minus_C_Dloom": {
+      "estimate": -0.0682,
+      "ci95": [
+        -0.1091,
+        -0.0295
+      ],
+      "p_signflip_one_sided": 0.9996,
+      "n_pairs": 44
+    },
+    "A_minus_NoLoom_intact_loom_eval": {
+      "estimate": 0.0045,
+      "ci95": [
+        -0.0159,
+        0.0227
+      ],
+      "p_signflip_one_sided": 0.43016,
+      "n_pairs": 44
+    },
+    "A_intact_minus_G_intact_loom_eval": {
+      "estimate": 0.0614,
+      "ci95": [
+        0.0273,
+        0.1
+      ],
+      "p_signflip_one_sided": 0.0009,
+      "n_pairs": 44
+    },
+    "gain_ratio_A_over_G": {
+      "decision": 0.3678,
+      "decision_per_seed": [
+        0.243,
+        0.394,
+        0.327,
+        0.49,
+        0.439
+      ],
+      "readout": 0.6423,
+      "readout_per_seed": [
+        0.528,
+        0.647,
+        0.825,
+        0.632,
+        0.614
+      ]
+    }
+  },
+  "integrity": {
+    "complete": true,
+    "finite": true,
+    "inputs_unchanged": true,
+    "dev_eval_disjoint": true,
+    "pass": true
+  },
+  "verdict": "HOLD",
+  "analysis_script_sha256": "d37ffe248c5692663dca7bf3cddb4b2f5b255f80c71f54acca9ceb402d2e8d06"
+}

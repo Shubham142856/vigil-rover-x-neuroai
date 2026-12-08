@@ -1,0 +1,204 @@
+{
+  "written_at": "2026-12-09T01:31:55",
+  "experiment": "E.7 looming test: does trained RelayDN use looming when looming decides go/wait?",
+  "motivation": "E.7 Stage A verdict HOLD: looming gate L1 failed (A/Mode3 0.21 decision, 0.47 readout). The Stage 5 task never required looming. This test supplies a task where it does.",
+  "status_rules": [
+    "no unrestricted reinforcement learning",
+    "trained controllers are not promoted; P7.10 remains the frozen operational baseline",
+    "the failed relay-variant experiment and all historical thresholds are preserved unchanged",
+    "criteria are not altered after any confirmation result is inspected",
+    "no direct T4/T5-to-decision shortcut (allow_direct_bypass=False); learning changes only gains on existing anatomical edges",
+    "no reward or loss term for using T4/T5 beyond the historical Stage 5 auxiliary motion head (kept for comparability)",
+    "no architecture, checkpoint or threshold is selected on eval_all, unfiltered or uncertainty outcomes",
+    "no tuning toward known failure seeds; seeds fixed in advance",
+    "successful motion transmission or use is not claimed as learned intelligence",
+    "Stage A verdict (HOLD) is not re-adjudicated by this experiment",
+    "GPU not used: the training loop is CPU/NumPy only (CuPy path supports inference only; a 2-epoch GPU attempt raised on implicit host conversion)"
+  ],
+  "benchmark": {
+    "family": "radial_rail: cart patrols along the rover's line of sight; final frame identical within a pair; approaching history -> wait-only, receding -> go-only (determined physically, E5 audit rules)",
+    "dev_pairs": 58,
+    "eval_pairs": 44,
+    "polarity": "all 102 decisive pairs: receding = go-only (A=approach is wait-only)",
+    "input_check": {
+      "looming_dims_mean_wait_correct": [
+        0.06809999793767929,
+        0.066600002348423,
+        0.21529999375343323
+      ],
+      "looming_dims_mean_go_correct": [
+        0.003800000064074993,
+        0.0038999998942017555,
+        0.006899999920278788
+      ],
+      "emd_mean_abs_pair_diff": 0.3527,
+      "loom_mean_abs_pair_diff": 0.1136
+    },
+    "note": "approach also produces EMD (edge expansion) differences, so looming-specific use is tested by ablation and swap"
+  },
+  "arms": {
+    "A_RelayDN": {
+      "kind": "malecns",
+      "sub": "mode3_relaydn_v1"
+    },
+    "A_RelayDN_NoLoom": {
+      "kind": "malecns",
+      "sub": "mode3_relaydn_v1",
+      "train_ablate": "loom"
+    },
+    "C_CtrlDN": {
+      "kind": "malecns",
+      "sub": "mode3_ctrldn_v1"
+    },
+    "F_Variant": {
+      "kind": "malecns",
+      "sub": "mode3_motion_relay_v1"
+    },
+    "G_Mode3": {
+      "kind": "malecns",
+      "sub": "mode3_realtime_sub"
+    },
+    "H_MLP64": {
+      "kind": "dense",
+      "n_hidden": 64
+    },
+    "I_DenseRec_ParamMatched": {
+      "kind": "dense",
+      "n_hidden": null
+    }
+  },
+  "I_n_hidden": 269,
+  "seeds": [
+    71203,
+    71204,
+    71205,
+    71206,
+    71207
+  ],
+  "training": {
+    "protocol": "verbatim copy of e5_stage5_experiment._train_and_eval_arm (validated by the reproduction gate I1)",
+    "standardisation": "fit pairs only",
+    "augmentation": "left/right mirror of fit rows (s5.mirror_sequence_sample_batch)",
+    "loss_lambdas": [
+      0.45,
+      0.2,
+      1.0,
+      0.5,
+      1.4
+    ],
+    "optimizer": "Adam(0.9, 0.999, 1e-8)",
+    "lr": 0.0025,
+    "lr_schedule": "lr*(0.15+0.85*0.5*(1+cos(pi*(ep-1)/30)))",
+    "epochs": 30,
+    "batch_size": 32,
+    "grad_clip_per_tensor": 5.0,
+    "weight_decay": 0.0001,
+    "theta_pull_to_init": 1e-05,
+    "bptt": "full, all 9 captures (no truncation; verified in gradient_validation.json)",
+    "hyperparameter_selection": "none: all hyperparameters inherited unchanged from Stage 5",
+    "checkpoint_selection": "best epoch by (dev-selection both-pair rate, dev-selection goal rate, -train loss); ties keep the earlier epoch",
+    "device": "CPU, 12 worker processes x 1 BLAS thread; GPU not used (no parity-verified speed benefit at this scale)",
+    "dataset": "Stage 5 dev_all (58 pairs) + radial_rail dev (58 pairs), family id 3 for radial_rail",
+    "selection_pairs": [
+      48,
+      49,
+      57,
+      58,
+      153,
+      156,
+      160,
+      163,
+      253,
+      255,
+      256,
+      259,
+      260,
+      262,
+      5124,
+      5125,
+      5129,
+      5130,
+      5132,
+      5133,
+      5139,
+      5142,
+      5145,
+      5148,
+      5152,
+      5153,
+      5154,
+      5155
+    ],
+    "n_fit_histories": 176,
+    "n_selection_histories": 56,
+    "budget": "7 arms x 5 seeds = 35 runs x 30 epochs, CPU 12 workers; no extra runs"
+  },
+  "evaluation": {
+    "loom_eval (44 radial pairs)": [
+      "intact",
+      "loom_mean",
+      "emd_mean",
+      "loom_emd_mean",
+      "loom_swap",
+      "emd_swap"
+    ],
+    "eval_all (Stage 5, 34 pairs)": [
+      "intact",
+      "emd_mean",
+      "loom_mean"
+    ],
+    "definitions": "standardised channels set to 0 (= fit mean) or swapped with the pair partner at every capture; LOOM = obs dims 4-6, EMD = 78 history EMD dims (as Stage A)"
+  },
+  "statistics": {
+    "unit": "pair (both histories of a pair resampled together)",
+    "seed_handling": "per-history outcomes averaged over the 5 seeds, then averaged within pair",
+    "ci": "95% percentile pair-cluster bootstrap, 10000 resamples, numpy default_rng(20261209)",
+    "permutation": "sign-flip permutation on per-pair seed-averaged differences, 10000 flips, one-sided (reported)",
+    "seed_level": "every endpoint also reported per seed; no seed is excluded",
+    "ratios": "geometric mean over seeds of same-seed ratios"
+  },
+  "primary_endpoints": {
+    "P1_looming_use": "Dloom_A = goal(intact) - goal(loom_mean) on loom_eval, arm A; pass if >= 0.05 and 95% CI lower > 0",
+    "P2_noninferior_to_mode3": "Dloom_A - Dloom_G on loom_eval; pass if 95% CI lower bound > -0.05",
+    "P3_motion_retained": "Demd_A = goal(intact) - goal(emd_mean) on Stage 5 eval_all, arm A; pass if >= 0.05 and CI lower > 0"
+  },
+  "secondary": [
+    "loom_emd_mean and emd_mean on loom_eval (redundancy of motion and looming)",
+    "loom_swap flip rate vs emd_swap",
+    "A_RelayDN_NoLoom (looming removed in training): intact loom_eval and A - NoLoom",
+    "Dloom for C, F, H, I; A - C (specificity)",
+    "decision/readout looming gains on loom_eval (A/G ratio, seed level)",
+    "intact accuracies on both panels; resources"
+  ],
+  "integrity": [
+    "all runs complete and finite",
+    "inputs unchanged (hashes)",
+    "dev and eval pair ids disjoint",
+    "selection uses dev pairs only; loom_eval and eval_all never read in training"
+  ],
+  "verdict_rules": {
+    "PASS": "P1 and P2 and P3 pass and integrity passes",
+    "FAIL": "Dloom_A < 0.05",
+    "HOLD": "otherwise (e.g. Dloom_A >= 0.05 but CI includes 0, or P2/P3/integrity fails)",
+    "consequence": "a PASS here lifts the looming concern behind the Stage A HOLD only as evidence; it does not convert Stage A to PASS or authorise Stage B without explicit approval"
+  },
+  "dev_eval_pair_overlap": 0,
+  "input_sha256": {
+    "runs/e7-looming-benchmark-v1/looming_sequences.npz": "b0cc92f2aa78f5fd55f8c2242d651847519a64407fc0ca0f767e1de0554fd405",
+    "runs/e7-looming-benchmark-v1/looming_pairs.json": "78d9874f16258aba7798ee074fa0554192255590fa78f683ee1ea6d6827e64a5",
+    "runs/e5-stage5-full-v1/e5_stage5_sequences.npz": "1d7657534c9e3365bc4eff9b95af4285e8e6fd5f7ed94c08a7947722f1feb8be",
+    "data/male-cns-v1.0/cache/mode3_relaydn_v1.npz": "a311ff10febc61d9b44c5abb4167120e6aa5ab8414f66883b58eb458d2cb84d0",
+    "data/male-cns-v1.0/cache/mode3_ctrldn_v1.npz": "1b18e924ee7eeac3bfcbb8133edb2f40fe0ab8c611700c0c28ff13bb4c064de7",
+    "data/male-cns-v1.0/cache/mode3_motion_relay_v1.npz": "903ca8f300338f8046f8f433fce0e1e193d680ada3f7687b482d157037601894",
+    "data/male-cns-v1.0/cache/mode3_realtime_sub.npz": "a75a1ab01de042a793bdf91ce2d18dec7c9319adfebc054904ca79f32c0d125e"
+  },
+  "code_sha256": {
+    "e7_looming_benchmark.py": "3e4a340ab87969d6c2d7219e75dceda09b81b98132c362da22c207ba7da542c7",
+    "e7_looming_experiment.py": "1e42d7aebbd31086437226eb35e34e3ace278de64482066037095aa50c8120a4",
+    "e7_looming_prereg.py": "bf31b647512bf1b8be42935e3a346042ad923a9c93b5137c94c08839d094f369",
+    "e7_stageA.py": "6e2dca24584b1a047a61adf07ddc37fb4d90a2f4ce6e81cfabd074c9029d285f",
+    "e5_stage5_experiment.py": "db9fafc8dbfcd5e0ecaed3846b4120ead21027d31381c92830d71c33a8769b5b",
+    "e5_crossing_benchmark_builder.py": "193942303c5192813609d00713833a1c921ae57786a55b118457dde793c069c1",
+    "malecns_v2_arch.py": "6256292d4e42666b7a1220dd3d04af444e6fbf993b9da8aba0107f7b2e6b238b"
+  }
+}
