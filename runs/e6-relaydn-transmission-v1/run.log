@@ -1,0 +1,66 @@
+﻿python.exe : pybullet build time: Nov 21 2026 21:40:03
+At line:1 char:805
++ ... Thru; try { & "$rt\python.exe" -B VIGIL_NEURO_FINAL\e6_relaydn_transm ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (pybullet build ...1 2026 21:40:03:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+[RelayDN] Mode3 s71203: G_T4T5=4.378e-06 G_loom_ch=3.904e-04 dir=0.696 tick p50/p99/max=0.798/1.402/2.247 ms (4.9s)
+[RelayDN] Variant s71203: G_T4T5=1.524e-05 G_loom_ch=2.468e-04 dir=0.951 tick p50/p99/max=1.002/1.583/2.571 ms (11.9s)
+[RelayDN] DNexp s71203: G_T4T5=1.421e-05 G_loom_ch=2.431e-04 dir=0.951 tick p50/p99/max=1.036/1.637/2.307 ms (12.2s)
+[RelayDN] RelayDN s71203: G_T4T5=3.205e-05 G_loom_ch=2.609e-04 dir=0.973 tick p50/p99/max=1.011/1.662/2.362 ms (12.7s)
+[RelayDN] CtrlDN s71203: G_T4T5=1.281e-05 G_loom_ch=2.011e-04 dir=0.951 tick p50/p99/max=1.003/1.62/1.738 ms (11.3s)
+[RelayDN] Mode3 s71204: G_T4T5=5.718e-06 G_loom_ch=2.643e-04 dir=0.745 tick p50/p99/max=0.775/1.221/2.048 ms (4.6s)
+[RelayDN] Variant s71204: G_T4T5=1.765e-05 G_loom_ch=1.873e-04 dir=0.973 tick p50/p99/max=1.05/1.683/2.299 ms (10.8s)
+[RelayDN] DNexp s71204: G_T4T5=1.650e-05 G_loom_ch=1.846e-04 dir=0.973 tick p50/p99/max=1.125/1.767/2.073 ms (14.8s)
+[RelayDN] RelayDN s71204: G_T4T5=2.587e-05 G_loom_ch=2.163e-04 dir=0.973 tick p50/p99/max=0.56/1.116/2.353 ms (13.9s)
+[RelayDN] CtrlDN s71204: G_T4T5=1.386e-05 G_loom_ch=3.321e-04 dir=0.973 tick p50/p99/max=0.551/1.119/2.303 ms (8.9s)
+[RelayDN] Mode3 s71205: G_T4T5=4.457e-06 G_loom_ch=3.133e-04 dir=0.859 tick p50/p99/max=0.416/0.929/1.975 ms (3.1s)
+[RelayDN] Variant s71205: G_T4T5=2.140e-05 G_loom_ch=2.260e-04 dir=0.978 tick p50/p99/max=0.542/1.181/1.354 ms (7.8s)
+[RelayDN] DNexp s71205: G_T4T5=1.995e-05 G_loom_ch=2.270e-04 dir=0.973 tick p50/p99/max=0.59/1.36/2.041 ms (8.1s)
+[RelayDN] RelayDN s71205: G_T4T5=4.717e-05 G_loom_ch=5.099e-04 dir=0.984 tick p50/p99/max=0.759/1.586/2.469 ms (8.4s)
+[RelayDN] CtrlDN s71205: G_T4T5=2.260e-05 G_loom_ch=2.239e-04 dir=0.978 tick p50/p99/max=0.964/1.544/1.734 ms (14.6s)
+{
+ "R_T4T5_RelayDN_vs_Variant": 1.8936545119002721,
+ "R_T4T5_RelayDN_vs_CtrlDN": 2.135891593504085,
+ "R_looming_channel_RelayDN_vs_Variant": 1.4018925376980738,
+ "per_seed": {
+  "RelayDN/Variant": [
+   2.1027,
+   1.4652,
+   2.2041
+  ],
+  "RelayDN/CtrlDN": [
+   2.5022,
+   1.8658,
+   2.0872
+  ],
+  "loom RelayDN/Variant": [
+   1.0574,
+   1.1546,
+   2.2566
+  ],
+  "RelayDN/Mode3": [
+   7.3203,
+   4.5237,
+   10.5835
+  ]
+ },
+ "integrity": {
+  "build_saved_and_exact": true,
+  "matched_init_all": true,
+  "all_finite": true,
+  "readout_saturation_le_0.10": true,
+  "graph_caches_match_prereg": true
+ },
+ "checks": {
+  "G1": true,
+  "G2": true,
+  "G3": true,
+  "integrity": true
+ },
+ "experiment_pass": true,
+ "R_T4T5_RelayDN_vs_Mode3": 7.050473101837366,
+ "progression_pass": true
+}
+[RelayDN] EXPERIMENT PASS; progression PASS (150.1s)

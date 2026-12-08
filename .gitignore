@@ -21,3 +21,6 @@ __pycache__/
 Thumbs.db
 *.tmp
 *.bak
+
+# Rebuilt conda-forge runtime (2026-12-09), recreate with micromamba from environment-rover-env.yml
+.tools/rover-env-20261209/

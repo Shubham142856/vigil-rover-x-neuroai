@@ -1,0 +1,92 @@
+﻿{
+ "saved": true,
+ "checks": {
+  "new_dn_rederived_exactly": true,
+  "ctrl_dn_have_zero_relay_input": true,
+  "new_and_ctrl_are_DNs": true,
+  "new_and_ctrl_absent_from_variant": true,
+  "new_ctrl_disjoint": true,
+  "dropped_are_readout_ANs": true,
+  "sizes": [
+   156,
+   156,
+   156
+  ],
+  "DNexp_sensory_bodies_same_order": true,
+  "DNexp_cand_mod_bodies_same": true,
+  "DNexp_readout_size": 731,
+  "DNexp_dropped_ANs_kept_as_nodes": true,
+  "DNexp_variant_nodes_all_kept": true,
+  "RelayDN_sensory_bodies_same_order": true,
+  "RelayDN_cand_mod_bodies_same": true,
+  "RelayDN_readout_size": 731,
+  "RelayDN_dropped_ANs_kept_as_nodes": true,
+  "RelayDN_variant_nodes_all_kept": true,
+  "CtrlDN_sensory_bodies_same_order": true,
+  "CtrlDN_cand_mod_bodies_same": true,
+  "CtrlDN_readout_size": 731,
+  "CtrlDN_dropped_ANs_kept_as_nodes": true,
+  "CtrlDN_variant_nodes_all_kept": true,
+  "RelayDN_readout_excludes_dropped_ANs": true,
+  "DNexp_RelayDN_identical_graph": true
+ },
+ "raw_feather_verification": {
+  "DNexp": {
+   "raw_edges": 52401,
+   "built_edges": 52401,
+   "missing_in_built": 0,
+   "not_in_raw": 0,
+   "synapse_count_mismatches": 0,
+   "exact_match": true
+  },
+  "RelayDN": {
+   "raw_edges": 52401,
+   "built_edges": 52401,
+   "missing_in_built": 0,
+   "not_in_raw": 0,
+   "synapse_count_mismatches": 0,
+   "exact_match": true
+  },
+  "CtrlDN": {
+   "raw_edges": 52181,
+   "built_edges": 52181,
+   "missing_in_built": 0,
+   "not_in_raw": 0,
+   "synapse_count_mismatches": 0,
+   "exact_match": true
+  }
+ },
+ "structural_flow_prediction": {
+  "Mode3": {
+   "T4T5_sum_h1_4": 0.011016,
+   "LC4_sum_h1_4": 6.1987,
+   "T4T5_vs_Mode3": 1.0,
+   "T4T5_vs_Variant": 0.183
+  },
+  "Variant": {
+   "T4T5_sum_h1_4": 0.060244,
+   "LC4_sum_h1_4": 6.2452,
+   "T4T5_vs_Mode3": 5.469,
+   "T4T5_vs_Variant": 1.0
+  },
+  "DNexp": {
+   "T4T5_sum_h1_4": 0.062102,
+   "LC4_sum_h1_4": 6.2473,
+   "T4T5_vs_Mode3": 5.637,
+   "T4T5_vs_Variant": 1.031
+  },
+  "RelayDN": {
+   "T4T5_sum_h1_4": 0.19289,
+   "LC4_sum_h1_4": 6.0328,
+   "T4T5_vs_Mode3": 17.51,
+   "T4T5_vs_Variant": 3.202
+  },
+  "CtrlDN": {
+   "T4T5_sum_h1_4": 0.059566,
+   "LC4_sum_h1_4": 6.0277,
+   "T4T5_vs_Mode3": 5.407,
+   "T4T5_vs_Variant": 0.989
+  }
+ }
+}
+{"DNexp": [3303, 52401], "RelayDN": [3303, 52401], "CtrlDN": [3303, 52181]}

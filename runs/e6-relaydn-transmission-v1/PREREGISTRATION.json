@@ -1,0 +1,43 @@
+{
+  "experiment": "E.6 RelayDN readout placement, frozen-weight transmission (untrained networks)",
+  "arms": {
+    "Mode3": "mode3_realtime_sub",
+    "Variant": "mode3_motion_relay_v1",
+    "DNexp": "mode3_relay_dnexp_v1",
+    "RelayDN": "mode3_relaydn_v1",
+    "CtrlDN": "mode3_ctrldn_v1"
+  },
+  "per_run_statistics": {
+    "G_T4T5": "mean over captures k=0..8 of decision path gain for the T4/T5 sensory node group: per history b, sqrt(sum over T4/T5 nodes of (dDelta/d ext_k)^2 / n_nodes), averaged over the 68 eval_all histories; Delta = J_go - J_wait at capture 8 through the seed-matched decoder (identical to e6-variant-transmission-v1 'G')",
+    "G_looming_channel": "genuine looming input channel, decision level: mean over k=0..8 of the history-mean L2 norm of dDelta/do_k restricted to the looming channel indices, with dDelta/do_k = b_eff @ dDelta/d ext_k[sensory] (same definition as e6-transmission-dynamics-v1 input gain)"
+  },
+  "ratio_semantics": "R(stat, X vs Y) = exp(mean over seeds s in {71203, 71204, 71205} of log(stat_X,s / stat_Y,s)); numerator and denominator always use the same seed; no pooling across seeds before the ratio",
+  "experiment_gate_pass_if_all": [
+    "R(G_T4T5, RelayDN vs Variant) >= 1.5",
+    "R(G_T4T5, RelayDN vs CtrlDN) >= 1.5",
+    "0.5 <= R(G_looming_channel, RelayDN vs Variant) <= 1.5",
+    "integrity: every edge verified against the raw feather (build.json saved=true, exact_match for all three graphs), zero artificial edges, matched non-edge initialisation in every run, no NaN/Inf, readout saturation fraction (|tanh| > 0.95) <= 0.10 in every run"
+  ],
+  "progression_gate": "R(G_T4T5, RelayDN vs Mode3) >= 5.0, measured in this run with this protocol. Required in addition to the experiment gate before a controlled training specification is proposed. It does not re-adjudicate the failed 5x gate of mode3_motion_relay_v1 (runs/e6-variant-transmission-v1), which stays FAIL.",
+  "reported_not_gating": [
+    "factorial decomposition: DNexp vs Variant (graph effect), RelayDN vs DNexp (readout effect), CtrlDN vs Variant",
+    "LC4/LPLC2 node-group decision gain ratios; all six input-channel decision gains",
+    "decoder-free readout gain (node groups, per capture) and per-channel Hutchinson readout gain",
+    "T4/T5 / LC4 within-graph ratio; directional decoding accuracy with and without T4/T5 drive (as v1)",
+    "saturation, held-input boundedness, local Jacobian spectral radius (linear diagnostic only)",
+    "structural flow prediction vs measured ratio",
+    "runtime per tick: wall p50/p95/p99/max, process CPU time, page faults, wall-minus-CPU gap, system available memory; spike = tick wall > 5x run median",
+    "reproduction of v1 Mode3 and Variant G values under the current Python environment"
+  ],
+  "no_change_after_results": true,
+  "written_at": "2026-12-09T00:25:56",
+  "script_sha256": "cc057f6e3ed93c5ac8ba827c00098bb0acb5eca905b6978db902c3f8953f75f2",
+  "graph_cache_sha256": {
+    "mode3_realtime_sub": "a75a1ab01de042a793bdf91ce2d18dec7c9319adfebc054904ca79f32c0d125e",
+    "mode3_motion_relay_v1": "903ca8f300338f8046f8f433fce0e1e193d680ada3f7687b482d157037601894",
+    "mode3_relay_dnexp_v1": "e4b6bc93bd3b8b98cdf39b760e05a6bfdfedb6759d2e247b80314b9ed8b0c6e7",
+    "mode3_relaydn_v1": "a311ff10febc61d9b44c5abb4167120e6aa5ab8414f66883b58eb458d2cb84d0",
+    "mode3_ctrldn_v1": "1b18e924ee7eeac3bfcbb8133edb2f40fe0ab8c611700c0c28ff13bb4c064de7"
+  },
+  "build_json_sha256": "9445fe8410cfd4e203b607378bdfff98723b8294755f357f029495d1105f5dda"
+}
