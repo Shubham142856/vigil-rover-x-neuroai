@@ -58,13 +58,15 @@ SCENES: Dict[str, dict] = {
 CONTROLLERS = [
     {"id": "p710_baseline", "label": "P7.10 Frozen Operational Baseline (sensor-only lattice)", "validation_status": "frozen_validated",
      "uses_biological_network": False, "available": WEIGHTS.exists(),
-     "notes": "p710_matched_eval.run_matched_episode(mode='lattice_sensor_only'), run unmodified; 120-tick (6 s) episodes."},
+     "notes": "p710_matched_eval.run_matched_episode(mode='lattice_sensor_only'), run unmodified; 80-tick (4 s) episodes as in the frozen matched evaluation."},
     {"id": "manual", "label": "Manual teleoperation", "validation_status": "diagnostic_only", "uses_biological_network": False,
      "available": True, "notes": "Actions from the client; RealWorldEnv whisker safety brake still applies."},
     {"id": "malecns_v2_relaydn", "label": "MaleCNS RelayDN (E.7)", "validation_status": "diagnostic_only", "uses_biological_network": True,
      "available": False, "notes": "Not promoted: E.7 Stage A and looming test are HOLD. Offline research only."},
 ]
-MAX_STEPS = 120
+# 80 ticks (4 s) = the canonical frozen protocol: p710_matched_eval --max-steps default and p710_studio.py.
+# (120 is only used by the generalization / contact-replay stress runs.) Override with --max-steps.
+MAX_STEPS = 80
 
 
 class StopEpisode(Exception):
@@ -571,7 +573,10 @@ def main() -> int:
     ap.add_argument("--host", default="127.0.0.1")
     ap.add_argument("--port", type=int, default=8765)
     ap.add_argument("--speed", type=float, default=1.0, help="1.0 = real time (20 Hz control)")
+    ap.add_argument("--max-steps", type=int, default=MAX_STEPS,
+                    help="episode length in ticks (80 = frozen P7.10 protocol; 120 = stress runs)")
     args = ap.parse_args()
+    globals()["MAX_STEPS"] = args.max_steps
     import uvicorn
     uvicorn.run(create_app(args.speed), host=args.host, port=args.port, log_level="warning")
     return 0
