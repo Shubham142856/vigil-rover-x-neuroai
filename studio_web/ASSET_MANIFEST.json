@@ -1,0 +1,431 @@
+{
+  "generated_at": "2026-12-08T19:03:53.289Z",
+  "notes": "All assets cached locally under studio_web/public/assets/ for zero-network offline 4K execution.",
+  "hdris": [
+    {
+      "slug": "belfast_sunset_puresky",
+      "resolution": "2k",
+      "role": "Primary golden-hour university campus sky & reflections HDRI",
+      "license": "CC0-1.0 (Poly Haven)",
+      "source_url": "https://polyhaven.com/a/belfast_sunset_puresky",
+      "download_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/belfast_sunset_puresky_2k.hdr",
+      "local_path": "assets/hdri/belfast_sunset_puresky_2k.hdr",
+      "bytes": 4563204,
+      "sha256": "273003109ca1cfb798ce6b96e09ac8440f763d0ef0c376bbe77492613540b4a3"
+    },
+    {
+      "slug": "urban_courtyard",
+      "resolution": "1k",
+      "role": "Balanced overcast/daylight campus HDRI environment",
+      "license": "CC0-1.0 (Poly Haven)",
+      "source_url": "https://polyhaven.com/a/urban_courtyard",
+      "download_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/urban_courtyard_1k.hdr",
+      "local_path": "assets/hdri/urban_courtyard_1k.hdr",
+      "bytes": 1651460,
+      "sha256": "3b6f830575bde91b549e854be39fdefe635787d0477d2a1fc3039fb1e60ba1c7"
+    },
+    {
+      "slug": "courtyard_night",
+      "resolution": "1k",
+      "role": "Night urban campus lighting and reflections HDRI",
+      "license": "CC0-1.0 (Poly Haven)",
+      "source_url": "https://polyhaven.com/a/courtyard_night",
+      "download_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/courtyard_night_1k.hdr",
+      "local_path": "assets/hdri/courtyard_night_1k.hdr",
+      "bytes": 1636188,
+      "sha256": "24043fd71946e528705c7516b4f9684daf48de7ba23ead204ee08c980e7a5c42"
+    },
+    {
+      "slug": "empty_warehouse_01",
+      "resolution": "1k",
+      "role": "Secondary industrial warehouse interior HDRI",
+      "license": "CC0-1.0 (Poly Haven)",
+      "source_url": "https://polyhaven.com/a/empty_warehouse_01",
+      "download_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/empty_warehouse_01_1k.hdr",
+      "local_path": "assets/hdri/empty_warehouse_01_1k.hdr",
+      "bytes": 1672140,
+      "sha256": "9b3d611cadc32c3a0c7e084ce5611c0650293881c4a041e7fa13748fe0dc6451"
+    }
+  ],
+  "textures": [
+    {
+      "slug": "concrete_tiles",
+      "resolution": "1k",
+      "role": "Campus plaza rectangular stone tiles with mortar joints",
+      "license": "CC0-1.0 (Poly Haven)",
+      "source_url": "https://polyhaven.com/a/concrete_tiles",
+      "channels": {
+        "diffuse": {
+          "local_path": "assets/textures/concrete_tiles/diffuse.jpg",
+          "download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_tiles/concrete_tiles_diff_1k.jpg",
+          "bytes": 868831,
+          "sha256": "9a27af696bf55f65dca0c99c1add9c6c785b7d74fa9e6ec81013218776edef9d"
+        },
+        "normal": {
+          "local_path": "assets/textures/concrete_tiles/normal.jpg",
+          "download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_tiles/concrete_tiles_nor_gl_1k.jpg",
+          "bytes": 917948,
+          "sha256": "c2abce5a979e77540dd954f07cee7f577b4ff1d481563ebcb5bb9541ef24e33f"
+        },
+        "roughness": {
+          "local_path": "assets/textures/concrete_tiles/roughness.jpg",
+          "download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_tiles/concrete_tiles_rough_1k.jpg",
+          "bytes": 470959,
+          "sha256": "63533c6837bf2e53c14be2a25c4353970821b70b6ad9c26287a9fd6fb7b9c252"
+        }
+      }
+    },
+    {
+      "slug": "concrete_tile_facade",
+      "resolution": "1k",
+      "role": "Modern university concrete/stone facade cladding",
+      "license": "CC0-1.0 (Poly Haven)",
+      "source_url": "https://polyhaven.com/a/concrete_tile_facade",
+      "channels": {
+        "diffuse": {
+          "local_path": "assets/textures/concrete_tile_facade/diffuse.jpg",
+          "download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_tile_facade/concrete_tile_facade_diff_1k.jpg",
+          "bytes": 625160,
+          "sha256": "5ee9dbcaf3351b3d8193a5bd9e024adb484a078a60acf90eb240f7aaae1b53cd"
+        },
+        "normal": {
+          "local_path": "assets/textures/concrete_tile_facade/normal.jpg",
+          "download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_tile_facade/concrete_tile_facade_nor_gl_1k.jpg",
+          "bytes": 936569,
+          "sha256": "a11ac18036dac0a5a548552a3d859ddec778d4f1eb82e051b5169379125fd987"
+        },
+        "roughness": {
+          "local_path": "assets/textures/concrete_tile_facade/roughness.jpg",
+          "download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_tile_facade/concrete_tile_facade_rough_1k.jpg",
+          "bytes": 336419,
+          "sha256": "4b59a6267c5301b61ad9c4498a9a09eaced6d448f1e503164f8b9cbf2408a62e"
+        }
+      }
+    },
+    {
+      "slug": "asphalt_02",
+      "resolution": "1k",
+      "role": "Campus roadway weathered asphalt PBR set",
+      "license": "CC0-1.0 (Poly Haven)",
+      "source_url": "https://polyhaven.com/a/asphalt_02",
+      "channels": {
+        "diffuse": {
+          "local_path": "assets/textures/asphalt_02/diffuse.jpg",
+          "download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/asphalt_02/asphalt_02_diff_1k.jpg",
+          "bytes": 731707,
+          "sha256": "1aa5ce99f58a625c71d48cfc3e68b65ca85ccb00f39e045c0a928608a0ea25ed"
+        },
+        "normal": {
+          "local_path": "assets/textures/asphalt_02/normal.jpg",
+          "download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/asphalt_02/asphalt_02_nor_gl_1k.jpg",
+          "bytes": 1240122,
+          "sha256": "42a1c381b53204e83a982db2864479a30bc127bbdeebb1006f8ee51bff099df3"
+        },
+        "roughness": {
+          "local_path": "assets/textures/asphalt_02/roughness.jpg",
+          "download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/asphalt_02/asphalt_02_rough_1k.jpg",
+          "bytes": 544032,
+          "sha256": "70ba3edc65525eb4dc366cf010ca7ae0bd34e0251ff0225c2dad627a873d0712"
+        }
+      }
+    },
+    {
+      "slug": "brick_pavement_02",
+      "resolution": "1k",
+      "role": "Campus brick walkways & raised planter walls PBR set",
+      "license": "CC0-1.0 (Poly Haven)",
+      "source_url": "https://polyhaven.com/a/brick_pavement_02",
+      "channels": {
+        "diffuse": {
+          "local_path": "assets/textures/brick_pavement_02/diffuse.jpg",
+          "download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/brick_pavement_02/brick_pavement_02_diff_1k.jpg",
+          "bytes": 961154,
+          "sha256": "fa1ce4c6da38bc75e488557420a03cb94e696c651075d36a7363cdc61c1b3944"
+        },
+        "normal": {
+          "local_path": "assets/textures/brick_pavement_02/normal.jpg",
+          "download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/brick_pavement_02/brick_pavement_02_nor_gl_1k.jpg",
+          "bytes": 1050532,
+          "sha256": "b254abe7a04223339c59bfe3ba0a3eea865b61de8b2561ed56620db2190675e1"
+        },
+        "roughness": {
+          "local_path": "assets/textures/brick_pavement_02/roughness.jpg",
+          "download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/brick_pavement_02/brick_pavement_02_rough_1k.jpg",
+          "bytes": 466345,
+          "sha256": "c0e0446a2067317226b8296b425f2fb6a00390cb895918b8f5cbb14342d92dbf"
+        }
+      }
+    },
+    {
+      "slug": "concrete_floor_02",
+      "resolution": "1k",
+      "role": "Sidewalks, architectural plinths & warehouse floor slab PBR set",
+      "license": "CC0-1.0 (Poly Haven)",
+      "source_url": "https://polyhaven.com/a/concrete_floor_02",
+      "channels": {
+        "diffuse": {
+          "local_path": "assets/textures/concrete_floor_02/diffuse.jpg",
+          "download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_floor_02/concrete_floor_02_diff_1k.jpg",
+          "bytes": 776097,
+          "sha256": "6db84a6d87dc50508b9d134d6fbd2b7e876b8081a5f43a118a249ca18de73af5"
+        },
+        "normal": {
+          "local_path": "assets/textures/concrete_floor_02/normal.jpg",
+          "download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_floor_02/concrete_floor_02_nor_gl_1k.jpg",
+          "bytes": 192757,
+          "sha256": "fcda391b57a816d646ae15544688be53790478da5cd48dbe514b3c6901415e61"
+        },
+        "roughness": {
+          "local_path": "assets/textures/concrete_floor_02/roughness.jpg",
+          "download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_floor_02/concrete_floor_02_rough_1k.jpg",
+          "bytes": 318550,
+          "sha256": "c7f026a611b7859903c61ec7fd4574944157223e9e7796413dd6e2a66eaeac7a"
+        }
+      }
+    },
+    {
+      "slug": "grass_path_3",
+      "resolution": "1k",
+      "role": "Campus planter beds & outer lawn ground PBR set",
+      "license": "CC0-1.0 (Poly Haven)",
+      "source_url": "https://polyhaven.com/a/grass_path_3",
+      "channels": {
+        "diffuse": {
+          "local_path": "assets/textures/grass_path_3/diffuse.jpg",
+          "download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/grass_path_3/grass_path_3_diff_1k.jpg",
+          "bytes": 646551,
+          "sha256": "71b0a514bbb65a0ec2731e82b6bad0bb3a1e089cb671cf697bfe53f75f5da943"
+        },
+        "normal": {
+          "local_path": "assets/textures/grass_path_3/normal.jpg",
+          "download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/grass_path_3/grass_path_3_nor_gl_1k.jpg",
+          "bytes": 829401,
+          "sha256": "473bf439c266ffe357409fb0fb4758ed6cd1d6889df588f42e174b7cb6481cc5"
+        },
+        "roughness": {
+          "local_path": "assets/textures/grass_path_3/roughness.jpg",
+          "download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/grass_path_3/grass_path_3_rough_1k.jpg",
+          "bytes": 589060,
+          "sha256": "660682fb61634be28416f2a45adb54329d2e8ce743ef225e40ee9a7a999c17e7"
+        }
+      }
+    },
+    {
+      "slug": "metal_plate",
+      "resolution": "1k",
+      "role": "VIGIL X rover anodized chassis & dark architectural mullions PBR set",
+      "license": "CC0-1.0 (Poly Haven)",
+      "source_url": "https://polyhaven.com/a/metal_plate",
+      "channels": {
+        "diffuse": {
+          "local_path": "assets/textures/metal_plate/diffuse.jpg",
+          "download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/metal_plate/metal_plate_diff_1k.jpg",
+          "bytes": 692234,
+          "sha256": "c6b6739eac2c75ccc898e753d7833df24eafbdb9aa92fb6eabfb92abd1a680a5"
+        },
+        "normal": {
+          "local_path": "assets/textures/metal_plate/normal.jpg",
+          "download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/metal_plate/metal_plate_nor_gl_1k.jpg",
+          "bytes": 770307,
+          "sha256": "994f851a84d52b51e97906021a1b7070ee6eac9a789fef041132268de47d8e6b"
+        },
+        "roughness": {
+          "local_path": "assets/textures/metal_plate/roughness.jpg",
+          "download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/metal_plate/metal_plate_rough_1k.jpg",
+          "bytes": 775206,
+          "sha256": "756308485ce742a52831453c296452f48cf0adead7d85adfffd34c08dce23ec1"
+        }
+      }
+    },
+    {
+      "slug": "wood_planks",
+      "resolution": "1k",
+      "role": "Slatted benches, warehouse pallets, and crates PBR set",
+      "license": "CC0-1.0 (Poly Haven)",
+      "source_url": "https://polyhaven.com/a/wood_planks",
+      "channels": {
+        "diffuse": {
+          "local_path": "assets/textures/wood_planks/diffuse.jpg",
+          "download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wood_planks/wood_planks_diff_1k.jpg",
+          "bytes": 609525,
+          "sha256": "3b0669f683e4bf10f5a55a381cfa9669a7b8dfd921901829daa3b35acc2bbdec"
+        },
+        "normal": {
+          "local_path": "assets/textures/wood_planks/normal.jpg",
+          "download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wood_planks/wood_planks_nor_gl_1k.jpg",
+          "bytes": 652441,
+          "sha256": "d02abf113e17a8abe97e1be3e9d6d88add242e8c2291e2200d37aa8c68909f25"
+        },
+        "roughness": {
+          "local_path": "assets/textures/wood_planks/roughness.jpg",
+          "download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wood_planks/wood_planks_rough_1k.jpg",
+          "bytes": 299757,
+          "sha256": "1b7f115bfa25619b0a2db554eb1ab88a6fc5ef0b74ba4890611eae04d00b9829"
+        }
+      }
+    }
+  ],
+  "models": [
+    {
+      "slug": "painted_wooden_bench",
+      "role": "Campus promenade bench",
+      "license": "CC0-1.0 (Poly Haven)",
+      "source_url": "https://polyhaven.com/a/painted_wooden_bench",
+      "local_path": "assets/models/painted_wooden_bench/painted_wooden_bench_1k.gltf",
+      "physical_scale": "~1.6m width",
+      "texture_resolution": "1k",
+      "collision_correspondence": "decorative_outside_arena",
+      "total_bytes": 1989639,
+      "include_count": 4
+    },
+    {
+      "slug": "modular_street_seating",
+      "role": "Modern concrete & timber campus quad seating",
+      "license": "CC0-1.0 (Poly Haven)",
+      "source_url": "https://polyhaven.com/a/modular_street_seating",
+      "local_path": "assets/models/modular_street_seating/modular_street_seating_1k.gltf",
+      "physical_scale": "~2.0m bench",
+      "texture_resolution": "1k",
+      "collision_correspondence": "decorative_outside_arena",
+      "total_bytes": 7617972,
+      "include_count": 13
+    },
+    {
+      "slug": "street_lamp_01",
+      "role": "Campus avenue lamppost",
+      "license": "CC0-1.0 (Poly Haven)",
+      "source_url": "https://polyhaven.com/a/street_lamp_01",
+      "local_path": "assets/models/street_lamp_01/street_lamp_01_1k.gltf",
+      "physical_scale": "~4.2m height",
+      "texture_resolution": "1k",
+      "collision_correspondence": "decorative_outside_arena",
+      "total_bytes": 2166163,
+      "include_count": 4
+    },
+    {
+      "slug": "planter_box_01",
+      "role": "Concrete/wood campus planter box",
+      "license": "CC0-1.0 (Poly Haven)",
+      "source_url": "https://polyhaven.com/a/planter_box_01",
+      "local_path": "assets/models/planter_box_01/planter_box_01_1k.gltf",
+      "physical_scale": "~1.2m box",
+      "texture_resolution": "1k",
+      "collision_correspondence": "decorative_outside_arena",
+      "total_bytes": 2339417,
+      "include_count": 4
+    },
+    {
+      "slug": "planter_box_02",
+      "role": "Rectangular architectural campus planter",
+      "license": "CC0-1.0 (Poly Haven)",
+      "source_url": "https://polyhaven.com/a/planter_box_02",
+      "local_path": "assets/models/planter_box_02/planter_box_02_1k.gltf",
+      "physical_scale": "~1.4m planter",
+      "texture_resolution": "1k",
+      "collision_correspondence": "decorative_outside_arena",
+      "total_bytes": 2468360,
+      "include_count": 4
+    },
+    {
+      "slug": "periwinkle_plant",
+      "role": "Flowering planter foliage cluster",
+      "license": "CC0-1.0 (Poly Haven)",
+      "source_url": "https://polyhaven.com/a/periwinkle_plant",
+      "local_path": "assets/models/periwinkle_plant/periwinkle_plant_1k.gltf",
+      "physical_scale": "~0.5m bush",
+      "texture_resolution": "1k",
+      "collision_correspondence": "decorative_only",
+      "total_bytes": 2924921,
+      "include_count": 4
+    },
+    {
+      "slug": "nettle_plant",
+      "role": "Detailed botanical planter shrub foliage",
+      "license": "CC0-1.0 (Poly Haven)",
+      "source_url": "https://polyhaven.com/a/nettle_plant",
+      "local_path": "assets/models/nettle_plant/nettle_plant_1k.gltf",
+      "physical_scale": "~0.5m shrub",
+      "texture_resolution": "1k",
+      "collision_correspondence": "decorative_only",
+      "total_bytes": 2477565,
+      "include_count": 4
+    },
+    {
+      "slug": "dry_quiver_leaf",
+      "role": "Fallen autumn leaves for wet plaza scattering",
+      "license": "CC0-1.0 (Poly Haven)",
+      "source_url": "https://polyhaven.com/a/dry_quiver_leaf",
+      "local_path": "assets/models/dry_quiver_leaf/dry_quiver_leaf_1k.gltf",
+      "physical_scale": "~0.08m leaf",
+      "texture_resolution": "1k",
+      "collision_correspondence": "decorative_only",
+      "total_bytes": 4488942,
+      "include_count": 4
+    },
+    {
+      "slug": "wooden_crate_01",
+      "role": "Industrial crate / navigation obstacle",
+      "license": "CC0-1.0 (Poly Haven)",
+      "source_url": "https://polyhaven.com/a/wooden_crate_01",
+      "local_path": "assets/models/wooden_crate_01/wooden_crate_01_1k.gltf",
+      "physical_scale": "~0.6m cube",
+      "texture_resolution": "1k",
+      "collision_correspondence": "matches_pybullet_box_when_spawned",
+      "total_bytes": 2277087,
+      "include_count": 4
+    },
+    {
+      "slug": "Barrel_01",
+      "role": "Warehouse drum prop",
+      "license": "CC0-1.0 (Poly Haven)",
+      "source_url": "https://polyhaven.com/a/Barrel_01",
+      "local_path": "assets/models/Barrel_01/Barrel_01_1k.gltf",
+      "physical_scale": "~0.9m drum",
+      "texture_resolution": "1k",
+      "collision_correspondence": "decorative_only",
+      "total_bytes": 692947,
+      "include_count": 4
+    }
+  ],
+  "characters": [
+    {
+      "slug": "Soldier",
+      "role": "Rigged articulated walking pedestrian",
+      "license": "CC0 / Three.js MIT Examples (Mixamo source)",
+      "source_url": "https://raw.githubusercontent.com/mrdoob/three.js/dev/examples/models/gltf/Soldier.glb",
+      "local_path": "assets/characters/Soldier.glb",
+      "animations": [
+        "Idle",
+        "Run",
+        "TPose",
+        "Walk"
+      ],
+      "bytes": 2160468,
+      "sha256": "dfb230fc1f942f259dd00281a1186953ad602fc5d69067ce63e24b2aa439736b"
+    },
+    {
+      "slug": "Michelle",
+      "role": "Rigged civilian campus pedestrian",
+      "license": "Three.js MIT Examples (Mixamo source)",
+      "source_url": "https://raw.githubusercontent.com/mrdoob/three.js/dev/examples/models/gltf/Michelle.glb",
+      "local_path": "assets/characters/Michelle.glb",
+      "animations": [
+        "Samba/Walk clip embedded in GLB"
+      ],
+      "bytes": 3276888,
+      "sha256": "7a87e15a99ccbc5e5877be66e1e4ecae0a581adcafa0cce1a5569f49909e968e"
+    },
+    {
+      "slug": "CesiumMan",
+      "role": "Rigged walking human pedestrian (campus crossing)",
+      "license": "CC-BY-4.0 / Khronos glTF Sample Assets",
+      "source_url": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/CesiumMan/glTF-Binary/CesiumMan.glb",
+      "local_path": "assets/characters/CesiumMan.glb",
+      "animations": [
+        "Walk cycle clip"
+      ],
+      "bytes": 438044,
+      "sha256": "b7001eaeea8254bd44773bcd247e78696d94169388fbb2a1800fc69434e777d9"
+    }
+  ]
+}

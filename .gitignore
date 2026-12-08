@@ -24,3 +24,8 @@ Thumbs.db
 
 # Rebuilt conda-forge runtime (2026-12-09), recreate with micromamba from environment-rover-env.yml
 .tools/rover-env-20261209/
+
+# Studio Web Node dependencies, Vite build outputs, and TS incremental cache
+studio_web/node_modules/
+studio_web/dist/
+studio_web/*.tsbuildinfo
