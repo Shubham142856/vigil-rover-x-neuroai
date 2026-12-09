@@ -1,4 +1,5 @@
 import React, { useEffect, useRef, useState } from 'react';
+import { ZoomIn, ZoomOut } from 'lucide-react';
 import * as THREE from 'three';
 import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
 import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
@@ -43,6 +44,7 @@ const _mastWorldPos = new THREE.Vector3();
 const _mastWorldDir = new THREE.Vector3();
 const _raycaster = new THREE.Raycaster();
 const _pointerNdc = new THREE.Vector2();
+const _orbitOffset = new THREE.Vector3();
 
 export interface SimulationControlsProps {
   scenarioId: ScenarioId;
@@ -100,6 +102,7 @@ export const RoverSimulationCanvas: React.FC<SimulationControlsProps> = ({
   const mountRef = useRef<HTMLDivElement | null>(null);
   const [contextLost, setContextLost] = useState(false);
   const [rendererEpoch, setRendererEpoch] = useState(0);
+  const [zoomDisplay, setZoomDisplay] = useState('1.0×');
 
   // Store reactive React props in refs so WebGLRenderer is initialized ONCE and never torn down
   const propsRef = useRef({
@@ -147,6 +150,8 @@ export const RoverSimulationCanvas: React.FC<SimulationControlsProps> = ({
     ((tool: 'drop_boulder' | 'drop_barrier' | 'spawn_looming') => void) | null
   >(null);
   const clearHurdlesTriggerRef = useRef<(() => void) | null>(null);
+  const zoomStepTriggerRef = useRef<((factor: number) => void) | null>(null);
+  const zoomResetTriggerRef = useRef<(() => void) | null>(null);
 
   useEffect(() => {
     if (rebuildTriggerRef.current) {
@@ -246,15 +251,16 @@ export const RoverSimulationCanvas: React.FC<SimulationControlsProps> = ({
     scene.environmentIntensity = 0.55;
     pmremGenerator.dispose();
 
-    const camera = new THREE.PerspectiveCamera(48, width / height, 0.15, 320);
+    const camera = new THREE.PerspectiveCamera(48, width / height, 0.15, 480);
     camera.position.set(-14, 12, 34);
 
     const controls = new OrbitControls(camera, renderer.domElement);
     controls.enableDamping = !isSoftwareGl;
     controls.dampingFactor = 0.07;
     controls.maxPolarAngle = Math.PI * 0.475;
-    controls.minDistance = 4.5;
-    controls.maxDistance = 95;
+    controls.minDistance = 3.0;
+    controls.maxDistance = 155;
+    controls.zoomSpeed = 1.25;
 
     let userInteractingWithOrbit = false;
     controls.addEventListener('start', () => {
@@ -268,12 +274,13 @@ export const RoverSimulationCanvas: React.FC<SimulationControlsProps> = ({
     const hemiLight = new THREE.HemisphereLight(0x88b4dc, 0x6b3a28, 0.72);
     scene.add(hemiLight);
 
+    const sunOffset = new THREE.Vector3(42, 38, 28);
     const sunLight = new THREE.DirectionalLight(0xffdfba, 2.35);
-    sunLight.position.set(42, 38, 28);
+    sunLight.position.copy(sunOffset);
     sunLight.castShadow = !isSoftwareGl;
     sunLight.shadow.mapSize.set(1024, 1024);
     sunLight.shadow.camera.near = 2;
-    sunLight.shadow.camera.far = 150;
+    sunLight.shadow.camera.far = 160;
     const shadowBound = 48;
     sunLight.shadow.camera.left = -shadowBound;
     sunLight.shadow.camera.right = shadowBound;
@@ -288,8 +295,8 @@ export const RoverSimulationCanvas: React.FC<SimulationControlsProps> = ({
     rimLight.position.set(-38, 18, -32);
     scene.add(rimLight);
 
-    // 5. Procedural Sky Dome (rebuilt tint per scenario)
-    const skyGeo = new THREE.SphereGeometry(210, 32, 18);
+    // 5. Procedural Sky Dome (large radius so zooming all the way out never clips sky)
+    const skyGeo = new THREE.SphereGeometry(340, 32, 18);
     const skyMat = new THREE.ShaderMaterial({
       side: THREE.BackSide,
       depthWrite: false,
@@ -415,6 +422,10 @@ export const RoverSimulationCanvas: React.FC<SimulationControlsProps> = ({
       replayIdxFloat: 0,
       lastReplayId: null as string | null,
       lastReplayEmitIdx: -1,
+      // Smooth zoom state across all camera modes (0.35 = close-up, 1.0 = default, 4.0 = wide arena)
+      cameraZoomTarget: 1.0,
+      cameraZoomCurrent: 1.0,
+      lastZoomLabel: '1.0×',
       keys: {
         forward: false,
         backward: false,
@@ -519,7 +530,8 @@ export const RoverSimulationCanvas: React.FC<SimulationControlsProps> = ({
         skyMat.uniforms.horizonColor.value.set('#0c172b');
         sunLight.color.setHex(0x6c8cc7);
         sunLight.intensity = 0.34;
-        sunLight.position.set(-28, 34, -36);
+        sunOffset.set(-28, 34, -36);
+        sunLight.position.set(simState.x + sunOffset.x, simState.y + sunOffset.y, simState.z + sunOffset.z);
         hemiLight.color.setHex(0x1e3a5f);
         hemiLight.groundColor.setHex(0x0b101a);
         hemiLight.intensity = 0.24;
@@ -540,7 +552,8 @@ export const RoverSimulationCanvas: React.FC<SimulationControlsProps> = ({
         sunLight.color.setHex(0xffd291);
         sunLight.intensity = 3.8;
         const az = simState.headingRad;
-        sunLight.position.set(Math.sin(az) * sunDist, 9.5, Math.cos(az) * sunDist);
+        sunOffset.set(Math.sin(az) * sunDist, 9.5, Math.cos(az) * sunDist);
+        sunLight.position.set(simState.x + sunOffset.x, simState.y + sunOffset.y, simState.z + sunOffset.z);
         hemiLight.color.setHex(0xffc994);
         hemiLight.groundColor.setHex(0x7c4427);
         hemiLight.intensity = 0.95;
@@ -560,7 +573,8 @@ export const RoverSimulationCanvas: React.FC<SimulationControlsProps> = ({
         skyMat.uniforms.horizonColor.value.set('#7a4b34');
         sunLight.color.setHex(0xdca072);
         sunLight.intensity = 1.25;
-        sunLight.position.set(34, 24, 28);
+        sunOffset.set(34, 24, 28);
+        sunLight.position.set(simState.x + sunOffset.x, simState.y + sunOffset.y, simState.z + sunOffset.z);
         hemiLight.color.setHex(0x9a6549);
         hemiLight.groundColor.setHex(0x4a2a1d);
         hemiLight.intensity = 0.62;
@@ -582,11 +596,12 @@ export const RoverSimulationCanvas: React.FC<SimulationControlsProps> = ({
         const azim = THREE.MathUtils.degToRad(activeScenario.sunAzimuthDeg);
         sunLight.color.setHex(0xffdfba);
         sunLight.intensity = 2.35;
-        sunLight.position.set(
+        sunOffset.set(
           Math.cos(elev) * Math.sin(azim) * sunDist,
           Math.sin(elev) * sunDist,
           Math.cos(elev) * Math.cos(azim) * sunDist,
         );
+        sunLight.position.set(simState.x + sunOffset.x, simState.y + sunOffset.y, simState.z + sunOffset.z);
         hemiLight.color.setHex(0x88b4dc);
         hemiLight.groundColor.setHex(0x6b3a28);
         hemiLight.intensity = 0.72;
@@ -655,6 +670,8 @@ export const RoverSimulationCanvas: React.FC<SimulationControlsProps> = ({
       }
 
       // Place camera cleanly behind/quartering rover on new scenario load
+      simState.cameraZoomTarget = 1.0;
+      simState.cameraZoomCurrent = 1.0;
       const backX = simState.x - Math.sin(simState.headingRad) * 14 + Math.cos(simState.headingRad) * 8;
       const backZ = simState.z - Math.cos(simState.headingRad) * 14 - Math.sin(simState.headingRad) * 8;
       camera.position.set(backX, simState.y + 9.5, backZ);
@@ -664,23 +681,63 @@ export const RoverSimulationCanvas: React.FC<SimulationControlsProps> = ({
       propsRef.current.onCustomWaypointSet?.(null);
     };
 
+    // Unified zoom controller across all camera modes (Chase, Orbit, Aerial/Top, Mast)
+    const applyCameraZoomStep = (factor: number) => {
+      if (propsRef.current.cameraMode === 'orbit') {
+        _orbitOffset.subVectors(camera.position, controls.target);
+        const curDist = _orbitOffset.length();
+        if (curDist > 0.05) {
+          const nextDist = THREE.MathUtils.clamp(
+            curDist * factor,
+            controls.minDistance,
+            controls.maxDistance,
+          );
+          _orbitOffset.multiplyScalar(nextDist / curDist);
+          camera.position.copy(controls.target).add(_orbitOffset);
+          controls.update();
+        }
+      } else {
+        simState.cameraZoomTarget = THREE.MathUtils.clamp(
+          simState.cameraZoomTarget * factor,
+          0.35,
+          4.0,
+        );
+      }
+    };
+
+    const resetCameraZoom = () => {
+      simState.cameraZoomTarget = 1.0;
+      if (propsRef.current.cameraMode === 'orbit') {
+        _orbitOffset.subVectors(camera.position, controls.target);
+        const curDist = _orbitOffset.length();
+        if (curDist > 0.05) {
+          _orbitOffset.multiplyScalar(17.5 / curDist);
+          camera.position.copy(controls.target).add(_orbitOffset);
+          controls.update();
+        }
+      }
+    };
+
     // Initialize first scenario atmosphere & path
     applyScenarioEnvironment(activeScenario.id);
     rebuildTriggerRef.current = applyScenarioEnvironment;
     envConditionTriggerRef.current = applyEnvironmentCondition;
     spawnAheadTriggerRef.current = spawnHurdleAheadOfRover;
     clearHurdlesTriggerRef.current = clearAllCustomHurdles;
+    zoomStepTriggerRef.current = applyCameraZoomStep;
+    zoomResetTriggerRef.current = resetCameraZoom;
 
     // Pre-warm shaders once on hardware GPUs
     if (!isSoftwareGl) {
       renderer.compile(scene, camera);
     }
 
-    // 7. Keyboard teleoperation listeners
+    // 7. Keyboard teleoperation & zoom shortcuts (+ / - / 0)
     const onKeyDown = (e: KeyboardEvent) => {
       if (
         document.activeElement?.tagName === 'INPUT' ||
-        document.activeElement?.tagName === 'TEXTAREA'
+        document.activeElement?.tagName === 'TEXTAREA' ||
+        document.activeElement?.tagName === 'SELECT'
       ) {
         return;
       }
@@ -689,6 +746,15 @@ export const RoverSimulationCanvas: React.FC<SimulationControlsProps> = ({
       if (k === 's' || k === 'arrowdown') simState.keys.backward = true;
       if (k === 'a' || k === 'arrowleft') simState.keys.left = true;
       if (k === 'd' || k === 'arrowright') simState.keys.right = true;
+      if (e.key === '+' || e.key === '=') {
+        e.preventDefault();
+        applyCameraZoomStep(0.82);
+      } else if (e.key === '-' || e.key === '_') {
+        e.preventDefault();
+        applyCameraZoomStep(1.22);
+      } else if (e.key === '0') {
+        resetCameraZoom();
+      }
     };
     const onKeyUp = (e: KeyboardEvent) => {
       const k = e.key.toLowerCase();
@@ -699,6 +765,49 @@ export const RoverSimulationCanvas: React.FC<SimulationControlsProps> = ({
     };
     window.addEventListener('keydown', onKeyDown);
     window.addEventListener('keyup', onKeyUp);
+
+    // 7B. Mouse-wheel & two-finger pinch zoom for Chase, Aerial/Top, and Mast camera modes
+    const onWheel = (e: WheelEvent) => {
+      if (propsRef.current.cameraMode === 'orbit') return; // OrbitControls handles smooth wheel zoom natively
+      e.preventDefault();
+      const clampedDelta = THREE.MathUtils.clamp(e.deltaY, -220, 220);
+      const factor = Math.exp(clampedDelta * 0.00145);
+      simState.cameraZoomTarget = THREE.MathUtils.clamp(
+        simState.cameraZoomTarget * factor,
+        0.35,
+        4.0,
+      );
+    };
+    let lastPinchDist = 0;
+    const onTouchStart = (e: TouchEvent) => {
+      if (propsRef.current.cameraMode === 'orbit') return;
+      if (e.touches.length === 2) {
+        const dx = e.touches[0].clientX - e.touches[1].clientX;
+        const dy = e.touches[0].clientY - e.touches[1].clientY;
+        lastPinchDist = Math.hypot(dx, dy);
+      }
+    };
+    const onTouchMove = (e: TouchEvent) => {
+      if (propsRef.current.cameraMode === 'orbit') return;
+      if (e.touches.length === 2 && lastPinchDist > 5) {
+        e.preventDefault();
+        const dx = e.touches[0].clientX - e.touches[1].clientX;
+        const dy = e.touches[0].clientY - e.touches[1].clientY;
+        const dist = Math.hypot(dx, dy);
+        if (dist > 5) {
+          const factor = lastPinchDist / dist;
+          simState.cameraZoomTarget = THREE.MathUtils.clamp(
+            simState.cameraZoomTarget * factor,
+            0.35,
+            4.0,
+          );
+          lastPinchDist = dist;
+        }
+      }
+    };
+    renderer.domElement.addEventListener('wheel', onWheel, { passive: false });
+    renderer.domElement.addEventListener('touchstart', onTouchStart, { passive: true });
+    renderer.domElement.addEventListener('touchmove', onTouchMove, { passive: false });
 
     // 8. Click-to-Navigate Terrain Raycasting (distinguish clean clicks from Orbit drags)
     let pointerDownX = 0;
@@ -778,12 +887,16 @@ export const RoverSimulationCanvas: React.FC<SimulationControlsProps> = ({
     let lastTimestamp = performance.now();
 
     function afterDraw(cb: () => void) {
-      const gl = renderer.getContext() as WebGL2RenderingContext;
+      const gl = renderer.getContext() as WebGL2RenderingContext | null;
+      if (!gl || gl.isContextLost() || typeof gl.fenceSync !== 'function') {
+        frameId = window.setTimeout(cb, 80);
+        return;
+      }
       const sync = gl.fenceSync(gl.SYNC_GPU_COMMANDS_COMPLETE, 0);
       gl.flush();
       const poll = () => {
-        if (disposed) {
-          if (sync) gl.deleteSync(sync);
+        if (disposed || gl.isContextLost()) {
+          if (sync && !gl.isContextLost()) gl.deleteSync(sync);
           return;
         }
         const state = sync ? gl.getSyncParameter(sync, gl.SYNC_STATUS) : gl.SIGNALED;
@@ -1257,6 +1370,11 @@ export const RoverSimulationCanvas: React.FC<SimulationControlsProps> = ({
 
       // Update shadow frustum to stay centered tightly around rover for crisp shadows
       sunLight.target.position.set(simState.x, simState.y, simState.z);
+      sunLight.position.set(
+        simState.x + sunOffset.x,
+        simState.y + sunOffset.y,
+        simState.z + sunOffset.z,
+      );
 
       // Run 48-beam LiDAR, 3D Object Detection, LPLC2 threat fusion, and visual overlays
       const vpW = mountEl.clientWidth || window.innerWidth;
@@ -1407,27 +1525,45 @@ export const RoverSimulationCanvas: React.FC<SimulationControlsProps> = ({
         environmentCondition: curEnvCond,
       });
 
-      // Smooth Camera Choreography (releases immediately if user drags OrbitControls)
+      // Smooth Camera Choreography with full Zoom In / Zoom Out in every camera mode
+      simState.cameraZoomCurrent = THREE.MathUtils.damp(
+        simState.cameraZoomCurrent,
+        simState.cameraZoomTarget,
+        8.5,
+        realDt,
+      );
+      const zoomFactor = simState.cameraZoomCurrent;
+
       if (curCamMode === 'chase') {
         controls.enabled = false;
-        const backDist = 9.2 + Math.abs(simState.speedMps) * 0.45;
+        if (Math.abs(camera.fov - 48) > 0.05) {
+          camera.fov = THREE.MathUtils.damp(camera.fov, 48, 8, realDt);
+          camera.updateProjectionMatrix();
+        }
+        const backDist = (9.2 + Math.abs(simState.speedMps) * 0.45) * zoomFactor;
+        const heightOffset = 1.2 + 3.6 * zoomFactor;
         _camGoalPos.set(
           simState.x - Math.sin(simState.headingRad) * backDist,
-          simState.y + 4.8,
+          simState.y + heightOffset,
           simState.z - Math.cos(simState.headingRad) * backDist,
         );
         _camGoalLook.set(
-          simState.x + Math.sin(simState.headingRad) * 4.5,
-          simState.y + 1.4,
-          simState.z + Math.cos(simState.headingRad) * 4.5,
+          simState.x + Math.sin(simState.headingRad) * (4.5 * Math.min(1.4, zoomFactor)),
+          simState.y + 1.35,
+          simState.z + Math.cos(simState.headingRad) * (4.5 * Math.min(1.4, zoomFactor)),
         );
-        camera.position.x = THREE.MathUtils.damp(camera.position.x, _camGoalPos.x, 4.5, realDt);
-        camera.position.y = THREE.MathUtils.damp(camera.position.y, _camGoalPos.y, 4.5, realDt);
-        camera.position.z = THREE.MathUtils.damp(camera.position.z, _camGoalPos.z, 4.5, realDt);
+        camera.position.x = THREE.MathUtils.damp(camera.position.x, _camGoalPos.x, 5.5, realDt);
+        camera.position.y = THREE.MathUtils.damp(camera.position.y, _camGoalPos.y, 5.5, realDt);
+        camera.position.z = THREE.MathUtils.damp(camera.position.z, _camGoalPos.z, 5.5, realDt);
         controls.target.lerp(_camGoalLook, Math.min(1, realDt * 6));
         camera.lookAt(controls.target);
       } else if (curCamMode === 'mast') {
         controls.enabled = false;
+        const targetFov = THREE.MathUtils.clamp(48 * zoomFactor, 20, 78);
+        if (Math.abs(camera.fov - targetFov) > 0.05) {
+          camera.fov = THREE.MathUtils.damp(camera.fov, targetFov, 9, realDt);
+          camera.updateProjectionMatrix();
+        }
         roverRig.mastCameraAnchor.getWorldPosition(_mastWorldPos);
         roverRig.mastHead.getWorldDirection(_mastWorldDir);
         camera.position.copy(_mastWorldPos);
@@ -1436,19 +1572,29 @@ export const RoverSimulationCanvas: React.FC<SimulationControlsProps> = ({
         camera.lookAt(_camGoalLook);
       } else if (curCamMode === 'aerial') {
         controls.enabled = true;
+        controls.enableZoom = false;
+        if (Math.abs(camera.fov - 48) > 0.05) {
+          camera.fov = THREE.MathUtils.damp(camera.fov, 48, 8, realDt);
+          camera.updateProjectionMatrix();
+        }
         if (!userInteractingWithOrbit) {
-          _camGoalPos.set(simState.x, simState.y + 44, simState.z + 14);
-          camera.position.x = THREE.MathUtils.damp(camera.position.x, _camGoalPos.x, 3.8, realDt);
-          camera.position.y = THREE.MathUtils.damp(camera.position.y, _camGoalPos.y, 3.8, realDt);
-          camera.position.z = THREE.MathUtils.damp(camera.position.z, _camGoalPos.z, 3.8, realDt);
-          controls.target.x = THREE.MathUtils.damp(controls.target.x, simState.x, 4.2, realDt);
-          controls.target.y = THREE.MathUtils.damp(controls.target.y, simState.y, 4.2, realDt);
-          controls.target.z = THREE.MathUtils.damp(controls.target.z, simState.z, 4.2, realDt);
+          _camGoalPos.set(simState.x, simState.y + 44 * zoomFactor, simState.z + 14 * zoomFactor);
+          camera.position.x = THREE.MathUtils.damp(camera.position.x, _camGoalPos.x, 4.8, realDt);
+          camera.position.y = THREE.MathUtils.damp(camera.position.y, _camGoalPos.y, 4.8, realDt);
+          camera.position.z = THREE.MathUtils.damp(camera.position.z, _camGoalPos.z, 4.8, realDt);
+          controls.target.x = THREE.MathUtils.damp(controls.target.x, simState.x, 4.5, realDt);
+          controls.target.y = THREE.MathUtils.damp(controls.target.y, simState.y, 4.5, realDt);
+          controls.target.z = THREE.MathUtils.damp(controls.target.z, simState.z, 4.5, realDt);
         }
         controls.update();
       } else {
-        // Orbit mode: smoothly follows rover as center target while giving full user orbit freedom
+        // Orbit mode: smoothly follows rover as center target while giving full user orbit + wheel zoom freedom
         controls.enabled = true;
+        controls.enableZoom = true;
+        if (Math.abs(camera.fov - 48) > 0.05) {
+          camera.fov = THREE.MathUtils.damp(camera.fov, 48, 8, realDt);
+          camera.updateProjectionMatrix();
+        }
         if (!userInteractingWithOrbit) {
           const dx = simState.x - controls.target.x;
           const dz = simState.z - controls.target.z;
@@ -1462,9 +1608,24 @@ export const RoverSimulationCanvas: React.FC<SimulationControlsProps> = ({
         controls.update();
       }
 
+      // Update zoom magnification readout only when visible text changes (zero extra React re-renders)
+      const effectiveMagnification =
+        curCamMode === 'orbit'
+          ? 17.5 / Math.max(controls.minDistance, camera.position.distanceTo(controls.target))
+          : 1 / Math.max(0.25, zoomFactor);
+      const nextZoomLabel = `${effectiveMagnification.toFixed(1)}×`;
+      if (nextZoomLabel !== simState.lastZoomLabel) {
+        simState.lastZoomLabel = nextZoomLabel;
+        setZoomDisplay(nextZoomLabel);
+      }
+
       // Render WebGL frame only when context is healthy
       if (!glLost) {
-        renderer.render(scene, camera);
+        try {
+          renderer.render(scene, camera);
+        } catch {
+          // Guard transient driver errors during resize or context switch
+        }
       }
 
       // Emit throttled telemetry snapshot (~10 Hz) to React HUD & backend sync
@@ -1614,6 +1775,9 @@ export const RoverSimulationCanvas: React.FC<SimulationControlsProps> = ({
       window.removeEventListener('keyup', onKeyUp);
       renderer.domElement.removeEventListener('pointerdown', onPointerDown);
       renderer.domElement.removeEventListener('pointerup', onPointerUp);
+      renderer.domElement.removeEventListener('wheel', onWheel);
+      renderer.domElement.removeEventListener('touchstart', onTouchStart);
+      renderer.domElement.removeEventListener('touchmove', onTouchMove);
       renderer.domElement.removeEventListener('webglcontextlost', handleContextLost);
       renderer.domElement.removeEventListener('webglcontextrestored', handleContextRestored);
 
@@ -1655,6 +1819,42 @@ export const RoverSimulationCanvas: React.FC<SimulationControlsProps> = ({
               'radial-gradient(ellipse 68% 48% at 50% 18%, rgba(255, 224, 150, 0.42) 0%, rgba(245, 158, 66, 0.16) 44%, rgba(0, 0, 0, 0) 78%)',
           }}
         />
+      )}
+
+      {/* Compact On-Canvas Zoom In / Zoom Out Controls (Scroll, Pinch, +, -, or Click) */}
+      {!contextLost && (
+        <div
+          className="absolute right-3 bottom-3 z-20 flex flex-col border border-slate-700/90 bg-[#0a0f18]/95 text-slate-200 select-none"
+          aria-label="3D Viewport Zoom Controls"
+        >
+          <button
+            type="button"
+            onClick={() => zoomStepTriggerRef.current?.(0.78)}
+            title="Zoom In (+ or Scroll Up)"
+            aria-label="Zoom In"
+            className="flex h-8 w-8 items-center justify-center border-b border-slate-800 text-slate-300 hover:bg-cyan-950/60 hover:text-cyan-300 transition-colors"
+          >
+            <ZoomIn className="h-3.5 w-3.5" />
+          </button>
+          <button
+            type="button"
+            onClick={() => zoomResetTriggerRef.current?.()}
+            title="Reset Zoom (Press 0)"
+            aria-label="Reset Zoom"
+            className="flex h-6 w-8 items-center justify-center border-b border-slate-800 font-mono-tabular text-[9.5px] font-medium text-cyan-300 hover:bg-slate-800/80 hover:text-white transition-colors"
+          >
+            {zoomDisplay}
+          </button>
+          <button
+            type="button"
+            onClick={() => zoomStepTriggerRef.current?.(1.28)}
+            title="Zoom Out (- or Scroll Down)"
+            aria-label="Zoom Out"
+            className="flex h-8 w-8 items-center justify-center text-slate-300 hover:bg-cyan-950/60 hover:text-cyan-300 transition-colors"
+          >
+            <ZoomOut className="h-3.5 w-3.5" />
+          </button>
+        </div>
       )}
 
       {contextLost && (
