@@ -1,0 +1,34 @@
+{
+  "device": "cuda",
+  "cuda_name": "Tesla T4",
+  "elapsed_s": 194.2,
+  "train_n": 6056,
+  "val_n": 757,
+  "test_n": 757,
+  "seeds": {
+    "s7": {
+      "best_val_loss": 0.57361,
+      "test_risk_acc": 0.996,
+      "test_risk_brier": 0.00358,
+      "test_cum04_mae": 0.02105,
+      "test_prog_mae": 0.02218,
+      "test_du_mae": 0.02879
+    },
+    "s17": {
+      "best_val_loss": 0.58004,
+      "test_risk_acc": 0.996,
+      "test_risk_brier": 0.00342,
+      "test_cum04_mae": 0.0222,
+      "test_prog_mae": 0.02373,
+      "test_du_mae": 0.02989
+    },
+    "s27": {
+      "best_val_loss": 0.57517,
+      "test_risk_acc": 0.996,
+      "test_risk_brier": 0.00381,
+      "test_cum04_mae": 0.0227,
+      "test_prog_mae": 0.0225,
+      "test_du_mae": 0.02643
+    }
+  }
+}

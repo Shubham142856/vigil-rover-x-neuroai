@@ -1,0 +1,105 @@
+{
+  "device": "Tesla T4",
+  "cuda": "13.0",
+  "epochs": 40,
+  "lr": 0.0003,
+  "train_rows": {
+    "closed_loop": 5155,
+    "prior": 300
+  },
+  "val_rows": {
+    "closed_loop": 1320,
+    "prior": 75
+  },
+  "seeds": {
+    "7": {
+      "before": {
+        "closed_loop_mae": [
+          0.07496503740549088,
+          0.2460373044013977
+        ],
+        "fwd_minus_brake_mae": 0.07914930582046509,
+        "fwd_vs_brake_sign_agree": 0.625,
+        "prior_mae": [
+          0.009657763876020908,
+          0.032799866050481796
+        ]
+      },
+      "best": {
+        "epoch": 38,
+        "closed_loop_mae": [
+          0.013476110063493252,
+          0.029787668958306313
+        ],
+        "fwd_minus_brake_mae": 0.016056004911661148,
+        "fwd_vs_brake_sign_agree": 0.9848484992980957,
+        "prior_mae": [
+          0.026331743225455284,
+          0.039091404527425766
+        ]
+      }
+    },
+    "17": {
+      "before": {
+        "closed_loop_mae": [
+          0.04510553181171417,
+          0.0697125568985939
+        ],
+        "fwd_minus_brake_mae": 0.029786260798573494,
+        "fwd_vs_brake_sign_agree": 0.9810606241226196,
+        "prior_mae": [
+          0.007417567539960146,
+          0.028875399380922318
+        ]
+      },
+      "best": {
+        "epoch": 35,
+        "closed_loop_mae": [
+          0.005470502655953169,
+          0.023069437593221664
+        ],
+        "fwd_minus_brake_mae": 0.009321038611233234,
+        "fwd_vs_brake_sign_agree": 1.0,
+        "prior_mae": [
+          0.013447968289256096,
+          0.030732978135347366
+        ]
+      }
+    },
+    "27": {
+      "before": {
+        "closed_loop_mae": [
+          0.0999605655670166,
+          0.07956252247095108
+        ],
+        "fwd_minus_brake_mae": 0.03338770568370819,
+        "fwd_vs_brake_sign_agree": 0.9128788113594055,
+        "prior_mae": [
+          0.006485539022833109,
+          0.033335693180561066
+        ]
+      },
+      "best": {
+        "epoch": 30,
+        "closed_loop_mae": [
+          0.009443264454603195,
+          0.03201931342482567
+        ],
+        "fwd_minus_brake_mae": 0.011236792430281639,
+        "fwd_vs_brake_sign_agree": 1.0,
+        "prior_mae": [
+          0.01578500121831894,
+          0.03371521458029747
+        ]
+      }
+    }
+  },
+  "inputs": {
+    "frozen.npz": "6113d3907a9259f9a0d76fb655ef99440e8bdde086f6ad778a93c6cb1f25fad9",
+    "prior_train.npz": "a2d97bb464bfcff05d486e94d966b574dc9287287807745491ac933e5b7a7a60",
+    "prior_val.npz": "4e9a5b1e671374a4ad8d3d51f9d6c35c3392e07d3458621e0fa2bb249a32241d",
+    "train.npz": "3ce01501f7188524d7a32402585910bd4ce45c86aafba5480b2876dc98600741",
+    "train_p69_gpu.py": "483e283044870b07e1eb44f796e3fd9b92e2ac6c54c92b51c38de0a4f7240d5d",
+    "val.npz": "0f0903a9d78f4ad5566ec4955b9f33ea0ba9f2adc78d5ff2723849609b8570de"
+  }
+}

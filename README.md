@@ -1,39 +1,28 @@
-# VIGIL-ROVER X
+# VIGIL Rover-X — 3D NeuroAI Autonomous Rover Studio
 
-VIGIL-ROVER X is a PyBullet rover simulation for testing whether fruit-fly visual and heading circuits help a robot avoid collisions and recover its view around obstacles.
+Interactive 3D planetary rover simulation and live neural inference studio powered by the trained `.npz` weights, FAFB-v783 Drosophila connectome RNN, and recorded PyBullet Phase E.3 replay traces from `shubham142856/vigil-rover-x-neuroai`.
 
-**Current result.** The P7.0 controller reached 8 of 18 goals on the original panel with zero body collisions. On 16 held-out chicanes it reached zero goals, made zero contacts and stalled permanently on 13 layouts. Simulator replay found a local bypass on every layout. The open question is whether the rover can select and complete a bypass using its onboard sensors within the episode time limit. [Project record and next experiment](VIGIL_NEURO_FINAL/PROJECT_RECORD.md)
+## Included Components
+- **3D WebGL Rover & Planetary Simulation (`src/sim/`)**: 6-wheel rocker-bogie articulated rover with pan-tilt sensor mast, 4 planetary scenarios, 48-beam 360° LiDAR, 3D object detection, swept-footprint trajectory arcs, and camera modes (`Orbit`, `Chase`, `Mast`, `Aerial`).
+- **Live Trained Neural Inference Backend (`server.ts`, `src/server/`)**: Pure Node.js `.npz` loader and forward-pass runtime executing:
+  - `data/neuroai/p710_weights.npz` (P7.10 3-seed 316-neuron FAFB-v783 Dale-Law Connectome RNN)
+  - `data/neuroai/weights_e3_relational.npz` (Phase E.3 `E_learned_relational`)
+  - `data/neuroai/weights_e3_conv.npz` (Phase E.3 `F_control_conventional`)
+  - `data/neuroai/weights_e3_rand_enc.npz` (Phase E.3 `F_control_random_enc`)
+- **Recorded PyBullet Replays & Benchmarks (`data/neuroai/`)**: 4 closed-loop Phase E.3 `*_trace.json` replays with 13-channel T4/T5 `bio13` vectors, plus GPU evaluation reports and FAFB-v783 connectome SHA-256 audit data.
 
-## Find what you need
+## Run Locally
 
-| I want to… | Start here |
-| --- | --- |
-| See which phases are complete and what comes next | [Development roadmap](ROADMAP.md) |
-| Understand the design and biological sources | [Research plan](docs/design/NEURO_RESEARCH_PLAN.md) · [Source catalog](docs/design/Research_Resources.csv) |
-| Find the simulator, perception code or controller | [Source guide](VIGIL_NEURO_FINAL/README.md) |
-| See the rover encounter a chicane | Open the [interactive replay](runs/research-studio/chicane-75004.html) in a local browser |
-| Find an experiment, its weights or its scores | [Results guide](runs/README.md) |
-| Trace the latest GPU training run | [Kaggle training code](VIGIL_NEURO_FINAL/kaggle-p700-utility/train_p700.py) · [Pipeline script](run_p700_pipeline.ps1) · [Training log](runs/p700-threat-loop/gpu/training.json) |
-| Review milestones and development decisions | [Project record](VIGIL_NEURO_FINAL/PROJECT_RECORD.md) · [Gate tracker](VIGIL_NEURO_FINAL/Implementation_Acceptance_Gates.csv) |
-
-## Run a first check
-
-For Antigravity work on this project, launch `.\rover-antigravity.ps1` from
-`D:\rover`. This opens a separate IDE profile with its user data, extension
-directory and process home under `D:\rover\.tools\antigravity`. Project
-temporary files and Python library caches use `D:\rover\.cache` when run
-through `rover-python.ps1`. Existing IDE sessions keep their original profiles.
-
-From the configured Windows workspace, run the simulator tests. The PowerShell wrapper uses the local Python environment at `.tools/rover-env`.
-
-On a fresh machine, pull LFS data files and recreate both local environments (`.tools/rover-env` and `.venv`) from the pinned specs:
-
-```powershell
-git lfs pull
-.\setup-env.ps1
-.\rover-python.ps1 -m unittest discover -s VIGIL_NEURO_FINAL -p "test_rover_sim.py" -v
+```bash
+npm install
+npm run dev
 ```
 
-For Linux/macOS, recreate `.tools/rover-env` and `.venv` with `micromamba env create -f environment-rover-env.yml -p .tools/rover-env` and `uv pip install -r requirements-venv.txt`.
+Open `http://localhost:3000`.
 
-Use `-p "test_*.py"` for the full regression suite. To inspect an existing run without submitting a Kaggle job, open the saved [paired evaluation](runs/p700-threat-loop/report.json).
+### Production Build
+
+```bash
+npm run build
+npm start
+```
