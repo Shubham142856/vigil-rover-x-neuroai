@@ -23,7 +23,8 @@ import type {
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const PORT = Number(process.env.PORT) || 3000;
-const IS_PROD = process.env.NODE_ENV === 'production';
+const IS_PROD =
+  process.env.NODE_ENV === 'production' || process.argv.includes('--prod');
 
 // Load real trained weights (.npz), PyBullet replays, and benchmark JSONs from shubham142856/vigil-rover-x-neuroai
 const neuroEngine = new NeuroAiEngine();
@@ -377,7 +378,7 @@ async function createApp() {
   } else {
     const distDir = path.resolve(__dirname, 'dist');
     app.use(express.static(distDir));
-    app.get('*', (_req: Request, res: Response) => {
+    app.use((_req: Request, res: Response) => {
       res.sendFile(path.join(distDir, 'index.html'));
     });
   }
