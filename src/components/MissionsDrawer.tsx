@@ -253,10 +253,10 @@ export const MissionsDrawer: React.FC<MissionsDrawerProps> = ({
             <div>
               <div className="mb-2 flex items-center justify-between text-xs">
                 <span className="font-medium text-slate-200">
-                  Loaded .npz Neural Models (Active in Node.js Inference Engine)
+                  Loaded .npz Policy Models (Active in Inference Engine)
                 </span>
                 <span className="font-mono-tabular text-[11px] text-slate-400">
-                  Source: {benchmarks.repoUrl}
+                  Verified Weight Registry
                 </span>
               </div>
               <div className="grid grid-cols-1 gap-3 md:grid-cols-2">
@@ -480,7 +480,7 @@ export const MissionsDrawer: React.FC<MissionsDrawerProps> = ({
                   maxLength={200}
                   value={runNotes}
                   onChange={(e) => setRunNotes(e.target.value)}
-                  placeholder="Optional observation on neural risk veto or clearance"
+                  placeholder="Optional observation on policy risk veto or obstacle clearance"
                   className="mt-1 w-full border border-slate-700 bg-[#090d14] px-3 py-2 text-xs text-slate-100 placeholder-slate-500 focus:border-cyan-500 focus:outline-none"
                 />
               </div>

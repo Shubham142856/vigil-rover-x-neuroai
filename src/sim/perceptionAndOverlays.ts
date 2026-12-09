@@ -27,6 +27,8 @@ export interface OverlayVisibility {
   detections: boolean;
   path: boolean;
   footprint: boolean;
+  whiskers: boolean;
+  visionCone: boolean;
 }
 
 export interface PerceptionRig {
@@ -55,6 +57,9 @@ export interface PerceptionRig {
     detections: DetectedObject[];
     lidarSamples: LidarRaySample[];
     peakLplc2Threat: number;
+    whiskerLeft: boolean;
+    whiskerRight: boolean;
+    spatialMemoryGrid: number[];
   };
   appendTrailPoint: (x: number, y: number, z: number) => void;
   clearTrail: () => void;
@@ -166,6 +171,38 @@ export function createPerceptionRig(): PerceptionRig {
   group.add(trailLine);
 
   let trailCount = 0;
+
+  // === 3B. GLOWING GREEN DIRECTIONAL CHEVRON RIBBON ALONG SELECTED PATH ===
+  const chevronShape = new THREE.Shape();
+  chevronShape.moveTo(0, 0.42);
+  chevronShape.lineTo(0.46, -0.18);
+  chevronShape.lineTo(0.28, -0.34);
+  chevronShape.lineTo(0, 0.06);
+  chevronShape.lineTo(-0.28, -0.34);
+  chevronShape.lineTo(-0.46, -0.18);
+  chevronShape.closePath();
+  const chevronGeo = new THREE.ShapeGeometry(chevronShape);
+  chevronGeo.rotateX(-Math.PI / 2);
+  geometries.push(chevronGeo);
+
+  const chevronMat = new THREE.MeshBasicMaterial({
+    color: 0x34d399,
+    transparent: true,
+    opacity: 0.72,
+    depthWrite: false,
+    side: THREE.DoubleSide,
+  });
+  materials.push(chevronMat);
+
+  const MAX_CHEVRONS = 14;
+  const chevronPool: THREE.Mesh[] = [];
+  for (let i = 0; i < MAX_CHEVRONS; i++) {
+    const m = new THREE.Mesh(chevronGeo, chevronMat);
+    m.visible = false;
+    m.frustumCulled = false;
+    group.add(m);
+    chevronPool.push(m);
+  }
 
   // === 4. SWEPT-FOOTPRINT CANDIDATE TRAJECTORY ARCS (3 FORWARD CORRIDORS) ===
   const arcConfigs: Array<{ action: CandidateActionName; speed: number; yawRate: number }> = [
@@ -510,7 +547,7 @@ export function createPerceptionRig(): PerceptionRig {
         }
       }
 
-      // --- C. UPDATE A* GLOBAL PATH SPLINE ---
+      // --- C. UPDATE A* GLOBAL PATH SPLINE + GLOWING GREEN CHEVRONS ---
       pathLine.visible = visibility.path && pathPoints.length > 1;
       trailLine.visible = visibility.path && trailCount > 1;
       if (pathLine.visible) {
@@ -524,6 +561,38 @@ export function createPerceptionRig(): PerceptionRig {
         }
         pathGeo.setDrawRange(0, count);
         (pathGeo.attributes.position as THREE.BufferAttribute).needsUpdate = true;
+
+        // Place directional chevrons evenly along forward path
+        let placed = 0;
+        let accumDist = 0;
+        let nextEmitDist = 1.6;
+        for (let i = 1; i < count && placed < MAX_CHEVRONS; i++) {
+          const p0 = pathPoints[i - 1];
+          const p1 = pathPoints[i];
+          const seg = Math.hypot(p1.x - p0.x, p1.z - p0.z);
+          if (seg < 0.01) continue;
+          while (accumDist + seg >= nextEmitDist && placed < MAX_CHEVRONS) {
+            const frac = (nextEmitDist - accumDist) / seg;
+            const cx = p0.x + (p1.x - p0.x) * frac;
+            const cz = p0.z + (p1.z - p0.z) * frac;
+            const cy = groundHeightAt(cx, cz, scenario) + 0.18;
+            const yaw = Math.atan2(p1.x - p0.x, p1.z - p0.z);
+            const chev = chevronPool[placed];
+            chev.visible = true;
+            chev.position.set(cx, cy, cz);
+            chev.rotation.set(0, yaw, 0);
+            placed++;
+            nextEmitDist += 2.35;
+          }
+          accumDist += seg;
+        }
+        for (let i = placed; i < MAX_CHEVRONS; i++) {
+          chevronPool[i].visible = false;
+        }
+      } else {
+        for (let i = 0; i < MAX_CHEVRONS; i++) {
+          chevronPool[i].visible = false;
+        }
       }
 
       // --- D. UPDATE SWEPT-FOOTPRINT CORRIDOR ARCS ---
@@ -572,10 +641,90 @@ export function createPerceptionRig(): PerceptionRig {
         customTargetRing.visible = false;
       }
 
+      // --- F. TACTILE WHISKER TRIGGERS & LIVE 16x16 EGO-CENTRIC SPATIAL MEMORY GRID ---
+      let whiskerLeft = false;
+      let whiskerRight = false;
+      for (const ray of lidarSamples) {
+        let rel = ray.angleRad;
+        if (rel > Math.PI) rel -= Math.PI * 2;
+        if (ray.hit && ray.distanceM < 2.55) {
+          if (rel > 0.12 && rel < 1.15) whiskerLeft = true;
+          if (rel < -0.12 && rel > -1.15) whiskerRight = true;
+        }
+      }
+
+      // 16x16 ego-centric grid covering x in [-16m, +16m] (left->right) and forward z in [0m, 24m]
+      // Values: -1 = occluded/unknown, 0 = observed free, 0.2..1.0 = static occupied, 1.2..2.0 = moving/looming threat
+      const GRID_N = 16;
+      const spatialMemoryGrid = new Array<number>(GRID_N * GRID_N).fill(-1);
+      const cellW = 2.0; // 32m lateral span
+      const cellD = 1.5; // 24m forward depth
+
+      // Mark free cells along LiDAR rays and occupied cells at hit points
+      for (const ray of lidarSamples) {
+        let rel = ray.angleRad;
+        if (rel > Math.PI) rel -= Math.PI * 2;
+        if (Math.abs(rel) > 1.38) continue;
+        const lxDir = -Math.sin(rel); // +X on grid = right of rover, -X = left of rover
+        const lzDir = Math.cos(rel);
+        const maxD = Math.min(23.5, ray.distanceM);
+
+        for (let step = 1.0; step < maxD - 0.6; step += 1.1) {
+          const gx = Math.floor((lxDir * step + 16) / cellW);
+          const gz = Math.floor((lzDir * step) / cellD);
+          if (gx >= 0 && gx < GRID_N && gz >= 0 && gz < GRID_N) {
+            const idx = gz * GRID_N + gx;
+            if (spatialMemoryGrid[idx] < 0) spatialMemoryGrid[idx] = 0;
+          }
+        }
+
+        if (ray.hit && ray.distanceM <= 23.5) {
+          const gx = Math.floor((lxDir * ray.distanceM + 16) / cellW);
+          const gz = Math.floor((lzDir * ray.distanceM) / cellD);
+          if (gx >= 0 && gx < GRID_N && gz >= 0 && gz < GRID_N) {
+            const idx = gz * GRID_N + gx;
+            const isThreat = ray.hitKind === 'moving_hazard' || ray.distanceM < 5.5;
+            spatialMemoryGrid[idx] = Math.max(
+              spatialMemoryGrid[idx],
+              isThreat ? 1.55 : 0.72,
+            );
+          }
+        }
+      }
+
+      // Stamp detected obstacle footprints & looming threats cleanly onto spatial memory
+      for (const det of detections) {
+        if (det.kind === 'waypoint_beacon' || det.distanceM > 23) continue;
+        const rad = THREE.MathUtils.degToRad(det.bearingDeg);
+        const lx = -Math.sin(rad) * det.distanceM;
+        const lz = Math.cos(rad) * det.distanceM;
+        if (lz < 0 || lz > 23.5) continue;
+        const rCells = Math.max(1, Math.round(det.radius / 1.4));
+        const cx = Math.floor((lx + 16) / cellW);
+        const cz = Math.floor(lz / cellD);
+        const cellVal =
+          det.threatLevel === 'critical' || det.kind === 'moving_hazard'
+            ? Number((1.35 + det.lplc2Threat * 0.65).toFixed(2))
+            : Number((0.55 + Math.min(0.45, det.height * 0.14)).toFixed(2));
+        for (let dz = -rCells; dz <= rCells; dz++) {
+          for (let dx = -rCells; dx <= rCells; dx++) {
+            const gx = cx + dx;
+            const gz = cz + dz;
+            if (gx >= 0 && gx < GRID_N && gz >= 0 && gz < GRID_N && dx * dx + dz * dz <= rCells * rCells + 0.5) {
+              const idx = gz * GRID_N + gx;
+              spatialMemoryGrid[idx] = Math.max(spatialMemoryGrid[idx], cellVal);
+            }
+          }
+        }
+      }
+
       return {
         detections,
         lidarSamples,
         peakLplc2Threat: Number(peakLplc2Threat.toFixed(3)),
+        whiskerLeft,
+        whiskerRight,
+        spatialMemoryGrid,
       };
     },
     appendTrailPoint(x: number, y: number, z: number) {

@@ -72,15 +72,15 @@ export const TelemetryDrawer: React.FC<TelemetryDrawerProps> = ({
     <div
       className="fixed inset-x-4 top-16 bottom-24 z-30 mx-auto flex max-w-6xl flex-col border border-slate-800 bg-[#0b0f17] text-slate-100 shadow-2xl"
       role="dialog"
-      aria-label="NeuroAI Inference, Telemetry and Kinematics"
+      aria-label="SYNAPSE Live Weights, Connectome Firing and Kinematics"
     >
       <div className="flex items-center justify-between border-b border-slate-800 px-6 py-4">
         <div>
           <h2 className="font-display text-lg font-semibold tracking-tight text-slate-100">
-            NeuroAI Live Weights, Connectome Firing & Kinematics
+            SYNAPSE Live Weights, Connectome Firing &amp; Kinematics
           </h2>
           <p className="mt-0.5 text-xs text-slate-400">
-            Real-time forward passes on loaded .npz weights from shubham142856/vigil-rover-x-neuroai alongside rover kinematics
+            Real-time forward passes on loaded .npz policy weights alongside live rover kinematics and footprint checks
           </p>
         </div>
         <div className="flex items-center gap-3">
@@ -105,14 +105,14 @@ export const TelemetryDrawer: React.FC<TelemetryDrawerProps> = ({
       </div>
 
       <div className="flex-1 space-y-6 overflow-y-auto p-6">
-        {/* === LIVE TRAINED NEUROAI INFERENCE PANEL === */}
+        {/* === LIVE TRAINED POLICY INFERENCE PANEL === */}
         <section className="border border-slate-800 bg-[#090d14] p-4">
           <div className="flex flex-wrap items-center justify-between gap-3 border-b border-slate-800 pb-3">
             <div className="flex items-center gap-2">
               <Cpu className="h-4 w-4 text-cyan-400 shrink-0" />
               <div>
                 <div className="text-xs font-semibold text-slate-100">
-                  Live Trained Neural Policy Inference (POST /api/neuroai/infer)
+                  Live Trained Policy Inference (POST /api/neuroai/infer)
                 </div>
                 <div className="font-mono-tabular text-[11px] text-slate-400">
                   Weights: {neuroInference?.weightFile ?? activeModelMeta?.weightFile ?? 'loading...'}
@@ -254,7 +254,7 @@ export const TelemetryDrawer: React.FC<TelemetryDrawerProps> = ({
                     {!neuroInference && (
                       <tr>
                         <td colSpan={6} className="px-3 py-5 text-center font-sans text-slate-500">
-                          Waiting for live neural forward pass from backend...
+                          Waiting for live policy forward pass from backend...
                         </td>
                       </tr>
                     )}

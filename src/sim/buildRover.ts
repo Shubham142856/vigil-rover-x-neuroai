@@ -1,6 +1,8 @@
 import * as THREE from 'three';
 import type { ProceduralTextureSet } from './textures.ts';
 
+import type { EnvironmentCondition } from '../shared/types.ts';
+
 export interface RoverRig {
   root: THREE.Group;
   bodyGroup: THREE.Group;
@@ -19,6 +21,11 @@ export interface RoverRig {
     targetYawLocalRad: number;
     threatLevel: number;
     isEvading: boolean;
+    whiskerLeft?: boolean;
+    whiskerRight?: boolean;
+    showWhiskers?: boolean;
+    showVisionCone?: boolean;
+    environmentCondition?: EnvironmentCondition;
   }) => void;
   dispose: () => void;
 }
@@ -221,24 +228,145 @@ export function buildRoverRig(textures: ProceduralTextureSet): RoverRig {
     bodyGroup.add(hazcam);
   }
 
-  // Subtle Volumetric Forward Headlight Cones
+  // Real Forward SpotLights + Volumetric Headlight Cones (intensify in Night Ops & Dust Storm)
   const headlightConeMat = trackMat(
     new THREE.MeshBasicMaterial({
       color: 0xfef3c7,
       transparent: true,
-      opacity: 0.075,
+      opacity: 0.06,
       depthWrite: false,
       blending: THREE.AdditiveBlending,
       side: THREE.DoubleSide,
     }),
   );
-  const coneGeo = trackGeo(new THREE.ConeGeometry(0.75, 4.6, 14, 1, true));
+  const coneGeo = trackGeo(new THREE.ConeGeometry(1.15, 6.2, 14, 1, true));
+  const headSpotLights: THREE.SpotLight[] = [];
   for (const side of [-1, 1]) {
     const cone = new THREE.Mesh(coneGeo, headlightConeMat);
-    cone.rotation.x = -Math.PI / 2 + 0.18;
-    cone.position.set(side * 0.38, 0.54, 3.32);
+    cone.rotation.x = -Math.PI / 2 + 0.16;
+    cone.position.set(side * 0.38, 0.48, 4.1);
     bodyGroup.add(cone);
+
+    const spot = new THREE.SpotLight(0xfff5d6, 0.8, 28, Math.PI * 0.24, 0.45, 1.4);
+    spot.position.set(side * 0.38, 0.92, 1.12);
+    spot.castShadow = false;
+    const spotTarget = new THREE.Object3D();
+    spotTarget.position.set(side * 0.6, -0.3, 12.5);
+    bodyGroup.add(spotTarget);
+    spot.target = spotTarget;
+    bodyGroup.add(spot);
+    headSpotLights.push(spot);
   }
+
+  // === 1B. DUAL TACTILE / OPTICAL WHISKERS (feat_v3[6] whisker_left & feat_v3[7] whisker_right) ===
+  const whiskerLeftTipMat = trackMat(
+    new THREE.MeshStandardMaterial({
+      color: 0x22d3ee,
+      emissive: 0x22d3ee,
+      emissiveIntensity: 1.8,
+      roughness: 0.2,
+    }),
+  );
+  const whiskerRightTipMat = trackMat(
+    new THREE.MeshStandardMaterial({
+      color: 0x22d3ee,
+      emissive: 0x22d3ee,
+      emissiveIntensity: 1.8,
+      roughness: 0.2,
+    }),
+  );
+  const whiskerLeftBeamMat = trackMat(
+    new THREE.MeshBasicMaterial({
+      color: 0x38bdf8,
+      transparent: true,
+      opacity: 0.65,
+    }),
+  );
+  const whiskerRightBeamMat = trackMat(
+    new THREE.MeshBasicMaterial({
+      color: 0x38bdf8,
+      transparent: true,
+      opacity: 0.65,
+    }),
+  );
+
+  const buildWhisker = (
+    side: 1 | -1,
+    tipMat: THREE.MeshStandardMaterial,
+    beamMat: THREE.MeshBasicMaterial,
+  ): THREE.Group => {
+    const wg = new THREE.Group();
+    wg.position.set(side * 0.56, 0.62, 0.94);
+
+    // Flexible spring mount hub
+    const hub = new THREE.Mesh(trackGeo(new THREE.CylinderGeometry(0.04, 0.048, 0.08, 10)), titaniumMat);
+    hub.rotation.z = Math.PI / 2;
+    wg.add(hub);
+
+    // Primary tactile feeler filament angled outward + forward
+    const rod = new THREE.Mesh(trackGeo(new THREE.CylinderGeometry(0.011, 0.018, 1.15, 8)), darkCarbonMat);
+    rod.rotation.x = Math.PI / 2;
+    rod.rotation.z = -side * 0.38;
+    rod.position.set(side * 0.21, -0.06, 0.52);
+    wg.add(rod);
+
+    // Secondary lower feeler bristle
+    const rod2 = new THREE.Mesh(trackGeo(new THREE.CylinderGeometry(0.008, 0.013, 0.88, 8)), beamMat);
+    rod2.rotation.x = Math.PI / 2;
+    rod2.rotation.z = -side * 0.54;
+    rod2.position.set(side * 0.23, -0.14, 0.37);
+    wg.add(rod2);
+
+    // Glowing tactile contact sensor tip
+    const tip = new THREE.Mesh(trackGeo(new THREE.SphereGeometry(0.036, 10, 10)), tipMat);
+    tip.position.set(side * 0.42, -0.09, 1.04);
+    wg.add(tip);
+
+    return wg;
+  };
+
+  // Note: Local +X is rover-left, -X is rover-right
+  const whiskerLeftGroup = buildWhisker(1, whiskerLeftTipMat, whiskerLeftBeamMat);
+  const whiskerRightGroup = buildWhisker(-1, whiskerRightTipMat, whiskerRightBeamMat);
+  bodyGroup.add(whiskerLeftGroup);
+  bodyGroup.add(whiskerRightGroup);
+
+  // === 1C. STEREO / LPLC2 LOOMING VISION FRUSTUM CONE ===
+  const visionConeMat = trackMat(
+    new THREE.MeshBasicMaterial({
+      color: 0x06b6d4,
+      transparent: true,
+      opacity: 0.13,
+      depthWrite: false,
+      blending: THREE.AdditiveBlending,
+      side: THREE.DoubleSide,
+    }),
+  );
+  const visionConeWireMat = trackMat(
+    new THREE.LineBasicMaterial({
+      color: 0x22d3ee,
+      transparent: true,
+      opacity: 0.42,
+      depthWrite: false,
+    }),
+  );
+  const visionFrustumGeo = trackGeo(new THREE.ConeGeometry(3.4, 8.2, 4, 1, true));
+  visionFrustumGeo.rotateY(Math.PI / 4);
+  const visionConeGroup = new THREE.Group();
+  visionConeGroup.position.set(0, 1.42, 0.72);
+  const visionConeMesh = new THREE.Mesh(visionFrustumGeo, visionConeMat);
+  visionConeMesh.rotation.x = -Math.PI / 2 + 0.18;
+  visionConeMesh.scale.set(1.25, 1.0, 0.48);
+  visionConeMesh.position.set(0, -0.45, 4.1);
+  visionConeGroup.add(visionConeMesh);
+
+  const visionEdgesGeo = trackGeo(new THREE.EdgesGeometry(visionFrustumGeo));
+  const visionWire = new THREE.LineSegments(visionEdgesGeo, visionConeWireMat);
+  visionWire.rotation.copy(visionConeMesh.rotation);
+  visionWire.scale.copy(visionConeMesh.scale);
+  visionWire.position.copy(visionConeMesh.position);
+  visionConeGroup.add(visionWire);
+  bodyGroup.add(visionConeGroup);
 
   // === 2. REAR MMRTG RADIOISOTOPE POWER GENERATOR ===
   const rtgGroup = new THREE.Group();
@@ -473,7 +601,19 @@ export function buildRoverRig(textures: ProceduralTextureSet): RoverRig {
     mastCameraAnchor,
     statusBeaconMat,
     headlightConeMat,
-    update({ dt, speedMps, steeringRad, targetYawLocalRad, threatLevel, isEvading }) {
+    update({
+      dt,
+      speedMps,
+      steeringRad,
+      targetYawLocalRad,
+      threatLevel,
+      isEvading,
+      whiskerLeft = false,
+      whiskerRight = false,
+      showWhiskers = true,
+      showVisionCone = true,
+      environmentCondition = 'daylight',
+    }) {
       // Spin wheels accurately by linear displacement / wheelRadius
       const dAngle = (speedMps * dt) / wheelRadius;
       for (let i = 0; i < wheels.length; i++) {
@@ -510,6 +650,66 @@ export function buildRoverRig(textures: ProceduralTextureSet): RoverRig {
       // Subtle suspension body heave & pitch under acceleration
       const targetBodyY = Math.sin(performance.now() * 0.008) * Math.min(0.014, Math.abs(speedMps) * 0.004);
       bodyGroup.position.y = THREE.MathUtils.damp(bodyGroup.position.y, targetBodyY, 12, dt);
+
+      // Animate tactile whiskers: flex backward & shift glow to red/amber on obstacle contact
+      whiskerLeftGroup.visible = showWhiskers;
+      whiskerRightGroup.visible = showWhiskers;
+      const targetLeftFlex = whiskerLeft ? 0.42 : Math.sin(performance.now() * 0.006) * 0.03;
+      const targetRightFlex = whiskerRight ? -0.42 : -Math.sin(performance.now() * 0.006) * 0.03;
+      whiskerLeftGroup.rotation.y = THREE.MathUtils.damp(whiskerLeftGroup.rotation.y, targetLeftFlex, 14, dt);
+      whiskerRightGroup.rotation.y = THREE.MathUtils.damp(whiskerRightGroup.rotation.y, targetRightFlex, 14, dt);
+
+      const leftHex = whiskerLeft ? 0xef4444 : 0x22d3ee;
+      const rightHex = whiskerRight ? 0xef4444 : 0x22d3ee;
+      whiskerLeftTipMat.color.setHex(leftHex);
+      whiskerLeftTipMat.emissive.setHex(leftHex);
+      whiskerLeftBeamMat.color.setHex(leftHex);
+      whiskerRightTipMat.color.setHex(rightHex);
+      whiskerRightTipMat.emissive.setHex(rightHex);
+      whiskerRightBeamMat.color.setHex(rightHex);
+
+      // Looming Vision Cone tracks mast yaw slightly & shifts color with live neural looming threat
+      visionConeGroup.visible = showVisionCone;
+      visionConeGroup.rotation.y = currentMastYaw * 0.35;
+      if (isEvading || threatLevel >= 0.55) {
+        visionConeMat.color.setHex(0xef4444);
+        visionConeMat.opacity = 0.2;
+        visionConeWireMat.color.setHex(0xf87171);
+      } else if (threatLevel >= 0.28) {
+        visionConeMat.color.setHex(0xf59e0b);
+        visionConeMat.opacity = 0.16;
+        visionConeWireMat.color.setHex(0xfbbf24);
+      } else {
+        visionConeMat.color.setHex(0x06b6d4);
+        visionConeMat.opacity = 0.13;
+        visionConeWireMat.color.setHex(0x22d3ee);
+      }
+
+      // Adapt real SpotLight headlight intensity & volumetric cone opacity to lighting condition
+      const targetSpotIntensity =
+        environmentCondition === 'night'
+          ? 24.0
+          : environmentCondition === 'dust'
+            ? 14.0
+            : environmentCondition === 'glare'
+              ? 3.0
+              : 1.5;
+      const targetConeOpacity =
+        environmentCondition === 'night'
+          ? 0.22
+          : environmentCondition === 'dust'
+            ? 0.17
+            : 0.055;
+      headlightConeMat.opacity = THREE.MathUtils.damp(headlightConeMat.opacity, targetConeOpacity, 6, dt);
+      headlightLensMat.emissiveIntensity = environmentCondition === 'night' ? 4.2 : 2.6;
+      for (let i = 0; i < headSpotLights.length; i++) {
+        headSpotLights[i].intensity = THREE.MathUtils.damp(
+          headSpotLights[i].intensity,
+          targetSpotIntensity,
+          6,
+          dt,
+        );
+      }
 
       // Update status beacon color (static solid indicator: emerald nominal, amber caution, crimson evading)
       if (isEvading || threatLevel >= 0.65) {

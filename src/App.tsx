@@ -1,20 +1,34 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import {
-  ChevronDown,
-  ChevronUp,
   RotateCcw,
   Play,
   Pause,
-  Camera,
-  Navigation,
-  Radar,
   Square,
+  Maximize2,
+  Minimize2,
+  Activity,
+  Network,
+  BarChart3,
+  Compass,
+  SlidersHorizontal,
   Cpu,
+  Eye,
+  Mountain,
+  Sun,
+  Moon,
+  Sparkles,
+  Wind,
+  Plus,
+  Trash2,
+  AlertTriangle,
 } from 'lucide-react';
 import { SCENARIOS, SCENARIO_LIST } from './shared/scenarios.ts';
 import type {
   CameraMode,
   DriveMode,
+  EnvironmentCondition,
+  InteractionTool,
+  MaleCnsPayload,
   MissionRunSummary,
   NeuroBenchmarksPayload,
   NeuroInferResponse,
@@ -31,57 +45,63 @@ import type {
 import { RoverSimulationCanvas } from './sim/RoverSimulationCanvas.tsx';
 import type { OverlayVisibility } from './sim/perceptionAndOverlays.ts';
 import { DetectionOverlay } from './components/DetectionOverlay.tsx';
-import { PerceptionDrawer } from './components/PerceptionDrawer.tsx';
 import { TelemetryDrawer } from './components/TelemetryDrawer.tsx';
 import { MissionsDrawer } from './components/MissionsDrawer.tsx';
+import { NeuralActivityPanel } from './components/NeuralActivityPanel.tsx';
+import { MaleCnsPanel, MaleCnsDrawer } from './components/MaleCnsPanel.tsx';
+import { SpatialMemoryPanel } from './components/SpatialMemoryPanel.tsx';
+import { RightInstrumentRail } from './components/RightInstrumentRail.tsx';
+import { SynapseLogo } from './components/SynapseLogo.tsx';
 
-type ActiveSection = 'simulation' | 'perception' | 'telemetry' | 'missions';
+type ActiveSection = 'simulation' | 'neural' | 'connectome' | 'analysis';
 
-const NAV_STATE_LABELS: Record<TelemetryFrame['navState'], { text: string; tone: string }> = {
-  autonomous_cruise: { text: 'Autonomous Cruise', tone: 'text-emerald-400' },
-  evading_looming_threat: { text: 'LPLC2 Threat Evasion', tone: 'text-red-400' },
-  chicane_precision: { text: 'Chicane Precision', tone: 'text-amber-300' },
-  replanning_path: { text: 'Replanning Route', tone: 'text-cyan-300' },
-  manual_override: { text: 'Manual Teleop (WASD)', tone: 'text-cyan-300' },
-  mission_complete: { text: 'Mission Complete', tone: 'text-emerald-400' },
-  paused: { text: 'Simulation Paused', tone: 'text-slate-400' },
+const SCENARIO_LABELS: Record<ScenarioId, { title: string; subtitle: string }> = {
+  'olympus-threat-loop': { title: 'Looming Threat Loop', subtitle: 'Moving Drones (LC4/LPLC2)' },
+  'habitat-outpost': { title: 'Ares Outpost', subtitle: 'Habitat & Base Obstacles' },
+  'jezero-chicane': { title: 'Narrow Chicane', subtitle: 'Swept-Footprint Gates' },
+  'gale-crater-survey': { title: 'Crater Survey', subtitle: 'Long-Range Waypoints' },
 };
 
-const SCENARIO_SHORT_NAMES: Record<ScenarioId, string> = {
-  'habitat-outpost': 'Ares Outpost',
-  'jezero-chicane': 'Jezero Chicane',
-  'olympus-threat-loop': 'Threat Loop',
-  'gale-crater-survey': 'Gale Crater',
-};
-
-const MODEL_SHORT_LABELS: Record<NeuroModelId, string> = {
-  p710_bio_modular: 'P7.10 316n',
-  e3_relational: 'E3 Rel.',
-  e3_conventional: 'E3 Conv.',
-  e3_random_enc: 'E3 Rand',
-};
+const MODEL_OPTIONS: Array<{ id: NeuroModelId; label: string; desc: string }> = [
+  { id: 'p710_bio_modular', label: 'P7.10 Connectome (316n)', desc: 'FAFB-v783 3-seed RNN' },
+  { id: 'e3_relational', label: 'P7.12 Relational Memory', desc: 'T4/T5 + Ego-Polar Memory' },
+  { id: 'e3_conventional', label: 'P7.12 Conventional Control', desc: 'Ablated baseline' },
+  { id: 'e3_random_enc', label: 'P7.12 Random Encoder', desc: 'Frozen random encoder' },
+];
 
 export function App() {
   const [activeSection, setActiveSection] = useState<ActiveSection>('simulation');
-  const [scenarioId, setScenarioId] = useState<ScenarioId>('habitat-outpost');
+  const [scenarioId, setScenarioId] = useState<ScenarioId>('olympus-threat-loop');
   const [driveMode, setDriveMode] = useState<DriveMode>('autonomous');
-  const [cameraMode, setCameraMode] = useState<CameraMode>('orbit');
+  const [cameraMode, setCameraMode] = useState<CameraMode>('chase');
+  const [environmentCondition, setEnvironmentCondition] =
+    useState<EnvironmentCondition>('daylight');
+  const [interactionTool, setInteractionTool] = useState<InteractionTool>('navigate');
+  const [spawnAheadRequest, setSpawnAheadRequest] = useState<{
+    tool: 'drop_boulder' | 'drop_barrier' | 'spawn_looming';
+    nonce: number;
+  } | null>(null);
+  const [clearHurdlesNonce, setClearHurdlesNonce] = useState(0);
+  const [customHurdleCount, setCustomHurdleCount] = useState(0);
   const [running, setRunning] = useState(true);
   const [simSpeed, setSimSpeed] = useState<number>(1);
   const [resetCounter, setResetCounter] = useState(0);
-  const [dockCollapsed, setDockCollapsed] = useState(false);
+  const [zenMode, setZenMode] = useState(false);
 
   const [overlays, setOverlays] = useState<OverlayVisibility>({
     lidar: true,
     detections: true,
     path: true,
     footprint: true,
+    whiskers: true,
+    visionCone: true,
   });
 
-  // Real Trained NeuroAI Model & PyBullet Replay State
+  // Real Trained NeuroAI Model, MaleCNS v1.0 Graph & PyBullet Replay State
   const [activeNeuroModel, setActiveNeuroModel] = useState<NeuroModelId>('p710_bio_modular');
   const [neuroInference, setNeuroInference] = useState<NeuroInferResponse | null>(null);
   const [benchmarks, setBenchmarks] = useState<NeuroBenchmarksPayload | null>(null);
+  const [maleCns, setMaleCns] = useState<MaleCnsPayload | null>(null);
   const [replays, setReplays] = useState<PyBulletReplaySummary[]>([]);
   const [activeReplay, setActiveReplay] = useState<PyBulletReplayDetail | null>(null);
   const [replayCursor, setReplayCursor] = useState<{
@@ -127,7 +147,7 @@ export function App() {
     }
   }, []);
 
-  // Load saved missions + real trained NeuroAI benchmarks + real PyBullet replay catalog on mount
+  // Load real trained benchmarks, real MaleCNS v1.0 graph, and real PyBullet replay catalog on mount
   useEffect(() => {
     fetchMissions();
 
@@ -136,31 +156,35 @@ export function App() {
       .then((data) => {
         if (data) setBenchmarks(data);
       })
-      .catch(() => {
-        // Non-fatal
-      });
+      .catch(() => {});
+
+    fetch('/api/neuroai/malecns')
+      .then((r) => (r.ok ? (r.json() as Promise<MaleCnsPayload>) : null))
+      .then((data) => {
+        if (data) setMaleCns(data);
+      })
+      .catch(() => {});
 
     fetch('/api/neuroai/replays')
       .then((r) => (r.ok ? (r.json() as Promise<{ replays: PyBulletReplaySummary[] }>) : null))
       .then((data) => {
         if (data?.replays) setReplays(data.replays);
       })
-      .catch(() => {
-        // Non-fatal
-      });
+      .catch(() => {});
   }, [fetchMissions]);
 
-  // Keyboard shortcut H to toggle Cinema / Zen mode (collapse bottom dock)
+  // Keyboard shortcuts: H toggles Full 3D (Zen) mode; Esc returns to Simulation
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
       if (
         document.activeElement?.tagName === 'INPUT' ||
-        document.activeElement?.tagName === 'TEXTAREA'
+        document.activeElement?.tagName === 'TEXTAREA' ||
+        document.activeElement?.tagName === 'SELECT'
       ) {
         return;
       }
       if (e.key.toLowerCase() === 'h') {
-        setDockCollapsed((prev) => !prev);
+        setZenMode((prev) => !prev);
       } else if (e.key === 'Escape' && activeSection !== 'simulation') {
         setActiveSection('simulation');
       }
@@ -239,6 +263,10 @@ export function App() {
         clearance: frame.minClearanceM,
         threat: frame.lplc2PeakThreat,
         powerW: frame.powerDrawW,
+        t4t5: frame.t4t5MotionActivity,
+        looming: frame.loomingActivity,
+        cxHeading: frame.cxHeadingActivity,
+        dnReadout: frame.dnReadoutActivity,
       };
       if (prev.length >= 90) {
         return [...prev.slice(1), next];
@@ -269,9 +297,7 @@ export function App() {
           waypointsCompleted: frame.waypointsCompleted,
           totalWaypoints: frame.totalWaypoints,
         }),
-      }).catch(() => {
-        // Ignore transient sync interruptions
-      });
+      }).catch(() => {});
     }
   }, []);
 
@@ -371,486 +397,574 @@ export function App() {
     setOverlays((prev) => ({ ...prev, [key]: !prev[key] }));
   };
 
-  const navInfo = telemetry
-    ? NAV_STATE_LABELS[telemetry.navState]
-    : { text: 'Initializing Simulation', tone: 'text-slate-300' };
-
-  const activeScenario = SCENARIOS[scenarioId];
-  const recommendedNeuroScore = neuroInference?.actions.find(
-    (a) => a.action === neuroInference.recommendedAction,
-  );
-
   return (
-    <div className="relative flex h-screen w-screen flex-col overflow-hidden bg-[#090C12] text-slate-100">
-      {/* Strict 3-Zone Top Navigation Bar */}
-      <header className="z-40 flex h-12 shrink-0 items-center justify-between gap-8 border-b border-slate-800 bg-[#0b0f17] px-5">
-        {/* Zone 1: Single-Element Brand Wordmark */}
+    <div className="flex h-screen w-screen flex-col overflow-hidden bg-[#070a10] text-slate-100">
+      {/* === TOP SCIENTIFIC WORKSTATION HEADER (Strict 3-Zone) === */}
+      <header className="z-40 flex h-12 shrink-0 items-center justify-between border-b border-slate-800/90 bg-[#0a0f18] px-4">
+        {/* Zone 1: SYNAPSE Brand Wordmark & Vector Logo */}
         <button
           type="button"
           onClick={() => setActiveSection('simulation')}
-          className="font-display text-base font-bold tracking-tight text-slate-100 whitespace-nowrap shrink-0 hover:text-cyan-300 transition-colors"
+          className="flex items-center text-left shrink-0 hover:opacity-90 transition-opacity"
         >
-          VIGIL Rover-X
+          <SynapseLogo />
         </button>
 
-        {/* Zone 2: 4 Clean Single-Line Navigation Links */}
-        <nav className="flex items-center gap-6 text-xs font-medium">
+        {/* Zone 2: Ordered Workspace Navigation Tabs */}
+        <nav className="flex items-center gap-1 sm:gap-2 text-xs font-medium">
           {(
             [
-              { id: 'simulation', label: 'Simulation' },
-              { id: 'perception', label: 'Perception' },
-              { id: 'telemetry', label: 'NeuroAI & Telemetry' },
-              { id: 'missions', label: 'Replays & Benchmarks' },
+              { id: 'simulation', label: 'Simulation', icon: Compass },
+              { id: 'neural', label: 'Circuit Activity', icon: Activity },
+              { id: 'connectome', label: 'Connectome', icon: Network },
+              { id: 'analysis', label: 'Analysis & Replays', icon: BarChart3 },
             ] as const
           ).map((item) => {
+            const Icon = item.icon;
             const active = activeSection === item.id;
             return (
               <button
                 key={item.id}
                 type="button"
                 onClick={() => setActiveSection(item.id)}
-                className={`relative py-3.5 transition-colors whitespace-nowrap shrink-0 ${
+                className={`inline-flex items-center gap-1.5 px-3 py-1.5 transition-colors whitespace-nowrap shrink-0 border-b-2 ${
                   active
-                    ? 'text-cyan-300 after:absolute after:inset-x-0 after:bottom-0 after:h-0.5 after:bg-cyan-400'
-                    : 'text-slate-400 hover:text-slate-100'
+                    ? 'border-cyan-400 bg-cyan-950/35 text-cyan-300'
+                    : 'border-transparent text-slate-400 hover:text-slate-100'
                 }`}
               >
-                {item.label}
+                <Icon className="h-3.5 w-3.5 shrink-0" />
+                <span>{item.label}</span>
               </button>
             );
           })}
         </nav>
 
-        {/* Zone 3: Single Primary Action CTA */}
-        <div className="flex items-center shrink-0">
+        {/* Zone 3: Viewport Mode & Primary Run Toggle */}
+        <div className="flex items-center gap-2 shrink-0">
+          <button
+            type="button"
+            onClick={() => setZenMode((z) => !z)}
+            title="Toggle Full 3D Viewport (H)"
+            className="inline-flex items-center gap-1.5 border border-slate-700/90 bg-slate-900/90 px-2.5 py-1.5 text-[11px] font-medium text-slate-300 hover:border-slate-500 hover:text-white whitespace-nowrap"
+          >
+            {zenMode ? (
+              <>
+                <Minimize2 className="h-3.5 w-3.5" />
+                Panels
+              </>
+            ) : (
+              <>
+                <Maximize2 className="h-3.5 w-3.5" />
+                Full 3D
+              </>
+            )}
+          </button>
           <button
             type="button"
             onClick={() => setRunning((r) => !r)}
-            className="inline-flex items-center gap-1.5 bg-cyan-500 px-3.5 py-1.5 text-xs font-semibold text-slate-950 transition-colors hover:bg-cyan-400 whitespace-nowrap shrink-0"
+            className="inline-flex items-center gap-1.5 bg-cyan-500 px-3 py-1.5 text-xs font-semibold text-slate-950 transition-colors hover:bg-cyan-400 whitespace-nowrap"
           >
             {running ? (
               <>
                 <Pause className="h-3.5 w-3.5" />
-                Pause Mission
+                Pause
               </>
             ) : (
               <>
                 <Play className="h-3.5 w-3.5" />
-                Resume Mission
+                Run
               </>
             )}
           </button>
         </div>
       </header>
 
-      {/* Main 100% Full-Viewport 3D Stage */}
-      <main className="relative flex-1 overflow-hidden">
-        <RoverSimulationCanvas
-          scenarioId={scenarioId}
-          driveMode={driveMode}
-          cameraMode={cameraMode}
-          running={running}
-          simSpeed={simSpeed}
-          resetCounter={resetCounter}
-          overlays={overlays}
-          activeNeuroModel={activeNeuroModel}
-          activeReplay={activeReplay}
-          onTelemetry={handleTelemetry}
-          onNeuroInference={setNeuroInference}
-          onReplayFrameUpdate={setReplayCursor}
-          onCustomWaypointSet={setCustomTarget}
-          onBackendPlannerSync={callBackendPlanner}
-        />
-
-        {/* Projected 3D Object Detection Brackets (only when viewing 3D scene) */}
-        {activeSection === 'simulation' && (
-          <DetectionOverlay
-            detections={telemetry?.detections ?? []}
-            visible={overlays.detections}
-          />
-        )}
-
-        {/* Quiet Top-Left Unboxed Telemetry & Live Trained Model Readout (Zero Pills, Zero Pulsing Dots) */}
-        <div
-          className="pointer-events-none absolute top-3.5 left-4 z-20 max-w-[min(920px,94vw)] border border-slate-800/90 px-3.5 py-2"
-          style={{ backgroundColor: 'rgba(11, 15, 23, 0.88)' }}
-        >
-          <div className="flex flex-wrap items-center gap-x-2.5 gap-y-1 text-xs">
-            <span className="font-display font-semibold text-slate-100">
-              {activeReplay ? `PyBullet: ${activeReplay.summary.family}` : activeScenario.name}
-            </span>
-            <span className="text-slate-600" aria-hidden="true">·</span>
-            <span className={`font-medium ${navInfo.tone}`}>{navInfo.text}</span>
-            <span className="text-slate-600" aria-hidden="true">·</span>
-            <span className="font-mono-tabular text-cyan-300">
-              {activeReplay
-                ? `${activeReplay.summary.model} (${activeReplay.summary.cf_arm})`
-                : MODEL_SHORT_LABELS[activeNeuroModel]}
-            </span>
-            {!activeReplay && neuroInference && (
-              <>
-                <span className="text-slate-600" aria-hidden="true">·</span>
-                <span className="font-mono-tabular text-slate-200">
-                  Policy <strong className="text-cyan-300">{neuroInference.recommendedAction}</strong>
-                </span>
-                <span className="text-slate-600" aria-hidden="true">·</span>
-                <span className="font-mono-tabular text-slate-300">
-                  p_risk{' '}
-                  <strong
-                    className={
-                      (recommendedNeuroScore?.pRisk ?? 0) >= 0.45
-                        ? 'text-red-400'
-                        : (recommendedNeuroScore?.pRisk ?? 0) >= 0.2
-                          ? 'text-amber-300'
-                          : 'text-emerald-400'
-                    }
-                  >
-                    {(recommendedNeuroScore?.pRisk ?? 0).toFixed(3)}
-                  </strong>
-                </span>
-                <span className="text-slate-600" aria-hidden="true">·</span>
-                <span className="font-mono-tabular text-slate-400">
-                  {neuroInference.inferenceMs.toFixed(1)} ms
-                </span>
-              </>
-            )}
-            <span className="text-slate-600" aria-hidden="true">·</span>
-            <span className="font-mono-tabular text-slate-200">
-              {telemetry ? `${telemetry.speedMps.toFixed(2)} m/s` : '0.00 m/s'}
-            </span>
-            <span className="text-slate-600" aria-hidden="true">·</span>
-            <span className="font-mono-tabular text-slate-300">
-              Clearance{' '}
-              <strong
-                className={
-                  telemetry && telemetry.minClearanceM < 1.0
-                    ? 'text-red-400'
-                    : telemetry && telemetry.minClearanceM < 2.0
-                      ? 'text-amber-300'
-                      : 'text-emerald-400'
-                }
-              >
-                {telemetry ? `${telemetry.minClearanceM.toFixed(2)}m` : '—'}
-              </strong>
-            </span>
-          </div>
-          <div className="mt-1 flex flex-wrap items-center gap-x-2.5 text-[11px] text-slate-400">
-            <span>
-              {activeReplay
-                ? `Recorded Trace seed ${activeReplay.summary.seed} · collisions: ${activeReplay.summary.collisions} · along_goal: ${activeReplay.summary.along_goal_m.toFixed(3)}m`
-                : `Weights: ${neuroInference?.weightFile ?? 'p710_weights.npz'} · ${activeScenario.region}`}
-            </span>
-            <span className="text-slate-600" aria-hidden="true">·</span>
-            <span>
-              {activeReplay
-                ? 'Live 3D playback of recorded PyBullet Phase E.3 run'
-                : driveMode === 'manual'
-                  ? 'Use W A S D or Arrow keys to drive'
-                  : 'Click terrain anywhere to set a custom autonomous waypoint · Drag to orbit'}
-            </span>
-          </div>
-        </div>
-
-        {/* Live PyBullet Replay Transport & 13-Channel T4/T5 bio13 Strip (Only when replay is active) */}
-        {activeSection === 'simulation' && activeReplay && replayCursor && (
-          <div
-            className="fixed bottom-24 left-1/2 z-20 w-[min(860px,94vw)] -translate-x-1/2 border border-cyan-700/70 px-4 py-2.5"
-            style={{ backgroundColor: 'rgba(11, 15, 23, 0.92)' }}
-          >
-            <div className="flex flex-wrap items-center justify-between gap-3 text-xs">
-              <div className="flex flex-wrap items-center gap-x-3 gap-y-1 font-mono-tabular">
-                <span className="font-sans font-semibold text-cyan-300">
-                  PyBullet Trace Tick {replayCursor.frame.tick} ({replayCursor.index + 1}/{replayCursor.total})
-                </span>
-                <span className="text-slate-300">
-                  plan: <strong className="text-slate-100">{replayCursor.frame.plan}</strong>
-                </span>
-                <span className="text-slate-300">
-                  action: <strong className="text-emerald-400">{replayCursor.frame.action}</strong>
-                </span>
-                <span className="text-slate-300">
-                  u_roi: <strong className="text-amber-300">{replayCursor.frame.u_roi.toFixed(3)}</strong>
-                </span>
-                <span className="font-sans text-[11px] text-slate-400">
-                  {replayCursor.frame.reason}
-                </span>
+      {/* === MIDDLE WORKSTATION ROW: LEFT RAIL | CENTER 3D STAGE | RIGHT INSTRUMENT RAIL === */}
+      <div className="relative flex flex-1 min-h-0 overflow-hidden">
+        {/* LEFT CONTROL RAIL (Ordered Scenario / Controls / Controller / Perception) */}
+        {!zenMode && (
+          <aside className="flex h-full w-[228px] shrink-0 flex-col gap-2.5 border-r border-slate-800/90 bg-[#0a0e16] p-2.5 overflow-y-auto">
+            {/* 1. Scenario Selector */}
+            <section className="border border-slate-800/90 bg-[#0b1018] p-2.5">
+              <div className="mb-2 flex items-center gap-1.5 text-[11px] font-semibold text-slate-200">
+                <Mountain className="h-3.5 w-3.5 text-cyan-400" />
+                <span>Scenario</span>
               </div>
-              <button
-                type="button"
-                onClick={handleStopReplay}
-                className="inline-flex items-center gap-1 border border-amber-600/80 bg-amber-950/60 px-2.5 py-1 text-[11px] font-medium text-amber-200 hover:bg-amber-900/60 whitespace-nowrap"
-              >
-                <Square className="h-3 w-3" />
-                Exit Replay
-              </button>
-            </div>
-            <div className="mt-2 flex items-center gap-3">
-              <span className="text-[11px] text-slate-400 whitespace-nowrap">
-                T4/T5 bio13
-              </span>
-              <div className="flex h-7 flex-1 items-center gap-1 bg-[#090d14] px-1.5 border border-slate-800">
-                {replayCursor.frame.bio13.map((val, i) => {
-                  const pct = Math.min(48, Math.max(6, Math.abs(val) * 90));
+              <div className="space-y-1">
+                {SCENARIO_LIST.map((sc) => {
+                  const active = !activeReplay && scenarioId === sc.id;
+                  const meta = SCENARIO_LABELS[sc.id];
                   return (
-                    <div
-                      key={i}
-                      title={`bio13[${i}] = ${val.toFixed(4)}`}
-                      className="relative flex-1 h-full"
+                    <button
+                      key={sc.id}
+                      type="button"
+                      onClick={() => handleSelectScenario(sc.id)}
+                      className={`w-full text-left px-2.5 py-1.5 border transition-colors ${
+                        active
+                          ? 'border-cyan-500/70 bg-cyan-950/50 text-cyan-200'
+                          : 'border-slate-800/70 bg-[#080c13] text-slate-300 hover:border-slate-700 hover:text-white'
+                      }`}
                     >
-                      <div
-                        className={`absolute inset-x-0 ${
-                          val >= 0 ? 'bg-cyan-400/90' : 'bg-amber-400/90'
-                        }`}
-                        style={
-                          val >= 0
-                            ? { bottom: '50%', height: `${pct}%` }
-                            : { top: '50%', height: `${pct}%` }
-                        }
-                      />
-                    </div>
+                      <div className="text-[11px] font-medium leading-tight">{meta.title}</div>
+                      <div className="text-[10px] text-slate-500 leading-tight mt-0.5">
+                        {meta.subtitle}
+                      </div>
+                    </button>
                   );
                 })}
               </div>
-            </div>
-          </div>
-        )}
-
-        {/* Active Secondary Console Overlays */}
-        {activeSection === 'perception' && (
-          <PerceptionDrawer
-            telemetry={telemetry}
-            onClose={() => setActiveSection('simulation')}
-          />
-        )}
-
-        {activeSection === 'telemetry' && (
-          <TelemetryDrawer
-            telemetry={telemetry}
-            history={history}
-            backendPlan={backendPlan}
-            plannerLoading={plannerLoading}
-            neuroInference={neuroInference}
-            activeNeuroModel={activeNeuroModel}
-            benchmarks={benchmarks}
-            onSelectNeuroModel={setActiveNeuroModel}
-            onRequestBackendPlan={handleManualBackendVerify}
-            onClose={() => setActiveSection('simulation')}
-          />
-        )}
-
-        {activeSection === 'missions' && (
-          <MissionsDrawer
-            missions={missions}
-            loading={missionsLoading}
-            error={missionsError}
-            telemetry={telemetry}
-            benchmarks={benchmarks}
-            replays={replays}
-            activeReplayId={activeReplay?.id ?? null}
-            onPlayReplay={handlePlayReplay}
-            onStopReplay={handleStopReplay}
-            onSaveCurrentMission={handleSaveCurrentMission}
-            onDeleteMission={handleDeleteMission}
-            onSelectScenario={handleSelectScenario}
-            onClose={() => setActiveSection('simulation')}
-          />
-        )}
-
-        {/* Unified Collapsible Bottom Control Dock (Zero Viewport Occlusion) */}
-        <div
-          className="fixed bottom-4 left-1/2 z-20 w-[min(1080px,96vw)] -translate-x-1/2 transition-transform duration-200"
-          style={{
-            transform: dockCollapsed
-              ? 'translate3d(-50%, calc(100% - 14px), 0)'
-              : 'translate3d(-50%, 0, 0)',
-          }}
-        >
-          {/* Collapse / Expand Tab */}
-          <div className="flex justify-center">
-            <button
-              type="button"
-              onClick={() => setDockCollapsed((c) => !c)}
-              className="inline-flex items-center gap-1.5 border border-b-0 border-slate-700/90 px-3 py-1 text-[11px] font-medium text-slate-300 transition-colors hover:text-white whitespace-nowrap"
-              style={{ backgroundColor: 'rgba(11, 15, 23, 0.92)' }}
-            >
-              {dockCollapsed ? (
-                <>
-                  <ChevronUp className="h-3.5 w-3.5" />
-                  Show Controls (H)
-                </>
-              ) : (
-                <>
-                  <ChevronDown className="h-3.5 w-3.5" />
-                  Hide Controls (H)
-                </>
+              {replays.length > 0 && (
+                <button
+                  type="button"
+                  onClick={() => setActiveSection('analysis')}
+                  className="mt-2 w-full border border-slate-700/80 bg-slate-900/70 px-2 py-1 text-[10px] font-medium text-cyan-300 hover:border-cyan-500/70 transition-colors"
+                >
+                  Load PyBullet Trace ({replays.length} recorded)
+                </button>
               )}
-            </button>
-          </div>
+            </section>
 
-          {/* Main Dock Bar (No backdrop-blur over WebGL) */}
-          <div
-            className="flex flex-wrap items-center justify-between gap-x-3 gap-y-2 border border-slate-700/90 px-3.5 py-2"
-            style={{ backgroundColor: 'rgba(11, 15, 23, 0.92)' }}
-          >
-            {/* Scenario Selector */}
-            <div className="flex items-center gap-1">
-              {SCENARIO_LIST.map((sc) => {
-                const active = !activeReplay && scenarioId === sc.id;
-                return (
+            {/* 2. Simulation Control */}
+            <section className="border border-slate-800/90 bg-[#0b1018] p-2.5">
+              <div className="mb-2 flex items-center gap-1.5 text-[11px] font-semibold text-slate-200">
+                <SlidersHorizontal className="h-3.5 w-3.5 text-cyan-400" />
+                <span>Simulation Control</span>
+              </div>
+
+              <div className="grid grid-cols-3 gap-1">
+                <button
+                  type="button"
+                  onClick={() => setRunning(true)}
+                  title="Play"
+                  className={`flex items-center justify-center border py-1.5 text-xs ${
+                    running
+                      ? 'border-cyan-500/70 bg-cyan-950/50 text-cyan-300'
+                      : 'border-slate-800 bg-[#080c13] text-slate-400 hover:text-white'
+                  }`}
+                >
+                  <Play className="h-3.5 w-3.5" />
+                </button>
+                <button
+                  type="button"
+                  onClick={() => setRunning(false)}
+                  title="Pause"
+                  className={`flex items-center justify-center border py-1.5 text-xs ${
+                    !running
+                      ? 'border-amber-500/70 bg-amber-950/50 text-amber-300'
+                      : 'border-slate-800 bg-[#080c13] text-slate-400 hover:text-white'
+                  }`}
+                >
+                  <Pause className="h-3.5 w-3.5" />
+                </button>
+                <button
+                  type="button"
+                  onClick={handleResetSimulation}
+                  title="Reset Rover"
+                  className="flex items-center justify-center border border-slate-800 bg-[#080c13] py-1.5 text-slate-300 hover:border-slate-600 hover:text-white"
+                >
+                  <RotateCcw className="h-3.5 w-3.5" />
+                </button>
+              </div>
+
+              {/* Speed Slider */}
+              <div className="mt-2.5">
+                <div className="flex items-center justify-between text-[10px] text-slate-400">
+                  <span>Speed</span>
+                  <span className="font-mono-tabular text-cyan-300">{simSpeed.toFixed(1)}×</span>
+                </div>
+                <input
+                  type="range"
+                  min={0.5}
+                  max={2}
+                  step={0.25}
+                  value={simSpeed}
+                  onChange={(e) => setSimSpeed(Number(e.target.value))}
+                  className="mt-1 w-full accent-cyan-400 cursor-pointer"
+                />
+              </div>
+
+              {/* Drive Mode & Camera */}
+              <div className="mt-2.5 grid grid-cols-2 gap-1 text-[10px]">
+                <button
+                  type="button"
+                  onClick={() => setDriveMode('autonomous')}
+                  className={`border py-1 font-medium ${
+                    driveMode === 'autonomous'
+                      ? 'border-cyan-500/60 bg-cyan-950/50 text-cyan-300'
+                      : 'border-slate-800 bg-[#080c13] text-slate-400 hover:text-white'
+                  }`}
+                >
+                  Autonomous
+                </button>
+                <button
+                  type="button"
+                  onClick={() => setDriveMode('manual')}
+                  className={`border py-1 font-medium ${
+                    driveMode === 'manual'
+                      ? 'border-amber-500/60 bg-amber-950/50 text-amber-300'
+                      : 'border-slate-800 bg-[#080c13] text-slate-400 hover:text-white'
+                  }`}
+                >
+                  Manual (WASD)
+                </button>
+              </div>
+
+              <div className="mt-2 grid grid-cols-4 gap-1 text-[10px]">
+                {(
+                  [
+                    { id: 'chase', label: 'Chase' },
+                    { id: 'orbit', label: 'Orbit' },
+                    { id: 'mast', label: 'Mast' },
+                    { id: 'aerial', label: 'Top' },
+                  ] as const
+                ).map((cam) => (
                   <button
-                    key={sc.id}
+                    key={cam.id}
                     type="button"
-                    onClick={() => handleSelectScenario(sc.id)}
-                    className={`px-2 py-1 text-xs font-medium transition-colors whitespace-nowrap shrink-0 ${
-                      active
-                        ? 'bg-cyan-500/20 text-cyan-300 border border-cyan-500/50'
-                        : 'border border-transparent text-slate-400 hover:bg-slate-800/80 hover:text-slate-100'
+                    onClick={() => setCameraMode(cam.id)}
+                    className={`border py-1 ${
+                      cameraMode === cam.id
+                        ? 'border-slate-500 bg-slate-800 text-slate-100'
+                        : 'border-slate-800 bg-[#080c13] text-slate-400 hover:text-slate-200'
                     }`}
                   >
-                    {SCENARIO_SHORT_NAMES[sc.id]}
-                  </button>
-                );
-              })}
-            </div>
-
-            {/* Trained NeuroAI Model Switcher */}
-            <div className="flex items-center gap-1 bg-slate-900/90 p-0.5 border border-slate-800">
-              <Cpu className="ml-1.5 h-3.5 w-3.5 text-cyan-400 shrink-0" aria-hidden="true" />
-              {(
-                [
-                  { id: 'p710_bio_modular', label: 'P7.10 316n' },
-                  { id: 'e3_relational', label: 'E3 Rel' },
-                  { id: 'e3_conventional', label: 'E3 Conv' },
-                ] as const
-              ).map((m) => (
-                <button
-                  key={m.id}
-                  type="button"
-                  onClick={() => {
-                    if (activeReplay) handleStopReplay();
-                    setActiveNeuroModel(m.id);
-                  }}
-                  className={`px-2 py-1 text-[11px] font-medium transition-colors whitespace-nowrap shrink-0 ${
-                    !activeReplay && activeNeuroModel === m.id
-                      ? 'bg-slate-800 text-cyan-300'
-                      : 'text-slate-400 hover:text-slate-100'
-                  }`}
-                >
-                  {m.label}
-                </button>
-              ))}
-            </div>
-
-            {/* Drive Mode Segmented Control */}
-            <div className="flex items-center gap-1 bg-slate-900/90 p-0.5 border border-slate-800">
-              <button
-                type="button"
-                onClick={() => setDriveMode('autonomous')}
-                className={`inline-flex items-center gap-1 px-2 py-1 text-xs font-medium transition-colors whitespace-nowrap shrink-0 ${
-                  driveMode === 'autonomous'
-                    ? 'bg-slate-800 text-cyan-300'
-                    : 'text-slate-400 hover:text-slate-100'
-                }`}
-              >
-                <Navigation className="h-3 w-3" />
-                Auto
-              </button>
-              <button
-                type="button"
-                onClick={() => setDriveMode('manual')}
-                className={`px-2 py-1 text-xs font-medium transition-colors whitespace-nowrap shrink-0 ${
-                  driveMode === 'manual'
-                    ? 'bg-slate-800 text-amber-300'
-                    : 'text-slate-400 hover:text-slate-100'
-                }`}
-              >
-                Manual
-              </button>
-            </div>
-
-            {/* Camera View Selector */}
-            <div className="flex items-center gap-1 bg-slate-900/90 p-0.5 border border-slate-800">
-              <Camera className="ml-1.5 h-3.5 w-3.5 text-slate-500 shrink-0" aria-hidden="true" />
-              {(
-                [
-                  { id: 'orbit', label: 'Orbit' },
-                  { id: 'chase', label: 'Chase' },
-                  { id: 'mast', label: 'Mast' },
-                  { id: 'aerial', label: 'Aerial' },
-                ] as const
-              ).map((cam) => (
-                <button
-                  key={cam.id}
-                  type="button"
-                  onClick={() => setCameraMode(cam.id)}
-                  className={`px-2 py-1 text-xs font-medium transition-colors whitespace-nowrap shrink-0 ${
-                    cameraMode === cam.id
-                      ? 'bg-slate-800 text-slate-100'
-                      : 'text-slate-400 hover:text-slate-100'
-                  }`}
-                >
-                  {cam.label}
-                </button>
-              ))}
-            </div>
-
-            {/* Perception & Navigation Visual Overlays */}
-            <div className="flex items-center gap-1">
-              <Radar className="mr-0.5 h-3.5 w-3.5 text-slate-500 shrink-0" aria-hidden="true" />
-              {(
-                [
-                  { key: 'lidar', label: 'LiDAR' },
-                  { key: 'detections', label: 'Detect' },
-                  { key: 'path', label: 'Path' },
-                  { key: 'footprint', label: 'Arcs' },
-                ] as const
-              ).map((layer) => (
-                <button
-                  key={layer.key}
-                  type="button"
-                  onClick={() => toggleOverlay(layer.key)}
-                  className={`px-2 py-1 text-xs font-medium border transition-colors whitespace-nowrap shrink-0 ${
-                    overlays[layer.key]
-                      ? 'border-cyan-600/60 bg-cyan-950/50 text-cyan-300'
-                      : 'border-slate-800 bg-slate-900/70 text-slate-500 hover:text-slate-200'
-                  }`}
-                >
-                  {layer.label}
-                </button>
-              ))}
-            </div>
-
-            {/* Speed Multiplier & Reset */}
-            <div className="flex items-center gap-1.5">
-              <div className="flex items-center border border-slate-800 bg-slate-900/90 p-0.5 font-mono-tabular">
-                {[0.5, 1, 2].map((spd) => (
-                  <button
-                    key={spd}
-                    type="button"
-                    onClick={() => setSimSpeed(spd)}
-                    className={`px-1.5 py-1 text-[11px] font-medium transition-colors whitespace-nowrap shrink-0 ${
-                      simSpeed === spd
-                        ? 'bg-slate-800 text-slate-100'
-                        : 'text-slate-400 hover:text-slate-200'
-                    }`}
-                  >
-                    {spd}×
+                    {cam.label}
                   </button>
                 ))}
               </div>
-              <button
-                type="button"
-                onClick={handleResetSimulation}
-                title="Reset rover to start pad"
-                className="inline-flex items-center gap-1 border border-slate-700 bg-slate-900 px-2 py-1.5 text-xs font-medium text-slate-300 transition-colors hover:border-slate-500 hover:text-white whitespace-nowrap shrink-0"
+            </section>
+
+            {/* 3. Lighting & Adverse Visibility Conditions */}
+            <section className="border border-slate-800/90 bg-[#0b1018] p-2.5">
+              <div className="mb-2 flex items-center justify-between text-[11px] font-semibold text-slate-200">
+                <span className="inline-flex items-center gap-1.5">
+                  <Sun className="h-3.5 w-3.5 text-cyan-400" />
+                  <span>Environment</span>
+                </span>
+                <span className="text-[9px] font-normal text-slate-400">Optical Stress</span>
+              </div>
+              <div className="grid grid-cols-2 gap-1 text-[10px]">
+                {(
+                  [
+                    { id: 'daylight', label: 'Daylight', icon: Sun },
+                    { id: 'night', label: 'Night Ops', icon: Moon },
+                    { id: 'glare', label: 'Solar Glare', icon: Sparkles },
+                    { id: 'dust', label: 'Dust Storm', icon: Wind },
+                  ] as const
+                ).map((env) => {
+                  const Icon = env.icon;
+                  const active = environmentCondition === env.id;
+                  return (
+                    <button
+                      key={env.id}
+                      type="button"
+                      onClick={() => setEnvironmentCondition(env.id)}
+                      className={`inline-flex items-center justify-center gap-1 border py-1.5 font-medium transition-colors ${
+                        active
+                          ? 'border-cyan-500/70 bg-cyan-950/50 text-cyan-200'
+                          : 'border-slate-800 bg-[#080c13] text-slate-400 hover:border-slate-700 hover:text-slate-200'
+                      }`}
+                    >
+                      <Icon className="h-3 w-3 shrink-0" />
+                      <span>{env.label}</span>
+                    </button>
+                  );
+                })}
+              </div>
+            </section>
+
+            {/* 4. Interactive Hurdles & Looming Test */}
+            <section className="border border-slate-800/90 bg-[#0b1018] p-2.5">
+              <div className="mb-2 flex items-center justify-between text-[11px] font-semibold text-slate-200">
+                <span className="inline-flex items-center gap-1.5">
+                  <AlertTriangle className="h-3.5 w-3.5 text-amber-400" />
+                  <span>Obstacle Injector</span>
+                </span>
+                {customHurdleCount > 0 && (
+                  <button
+                    type="button"
+                    onClick={() => setClearHurdlesNonce((n) => n + 1)}
+                    className="inline-flex items-center gap-0.5 text-[10px] font-normal text-slate-400 hover:text-red-300"
+                    title="Clear all user-placed obstacles"
+                  >
+                    <Trash2 className="h-2.5 w-2.5" />
+                    Clear ({customHurdleCount})
+                  </button>
+                )}
+              </div>
+
+              {/* Quick 1-click spawn directly in rover path */}
+              <div className="grid grid-cols-1 gap-1.5 text-[10px]">
+                <button
+                  type="button"
+                  onClick={() =>
+                    setSpawnAheadRequest({ tool: 'drop_barrier', nonce: Date.now() })
+                  }
+                  className="inline-flex items-center justify-center gap-1.5 border border-amber-500/60 bg-amber-950/35 py-1.5 font-medium text-amber-200 hover:bg-amber-900/45 transition-colors"
+                >
+                  <Plus className="h-3 w-3" />
+                  Drop Barrier in Path
+                </button>
+                <button
+                  type="button"
+                  onClick={() =>
+                    setSpawnAheadRequest({ tool: 'spawn_looming', nonce: Date.now() })
+                  }
+                  className="inline-flex items-center justify-center gap-1.5 border border-red-500/60 bg-red-950/35 py-1.5 font-medium text-red-200 hover:bg-red-900/45 transition-colors"
+                >
+                  <AlertTriangle className="h-3 w-3" />
+                  Launch Looming Threat
+                </button>
+              </div>
+
+              {/* Terrain Click Tool Selector */}
+              <div className="mt-2">
+                <div className="mb-1 text-[10px] text-slate-400">Terrain Click Action</div>
+                <div className="grid grid-cols-2 gap-1 text-[10px]">
+                  {(
+                    [
+                      { id: 'navigate', label: 'Set Goal' },
+                      { id: 'drop_boulder', label: 'Place Rock' },
+                      { id: 'drop_barrier', label: 'Place Wall' },
+                      { id: 'spawn_looming', label: 'Loom Drone' },
+                    ] as const
+                  ).map((tool) => (
+                    <button
+                      key={tool.id}
+                      type="button"
+                      onClick={() => setInteractionTool(tool.id)}
+                      className={`border py-1 font-medium transition-colors ${
+                        interactionTool === tool.id
+                          ? 'border-cyan-500/70 bg-cyan-950/50 text-cyan-200'
+                          : 'border-slate-800 bg-[#080c13] text-slate-400 hover:text-slate-200'
+                      }`}
+                    >
+                      {tool.label}
+                    </button>
+                  ))}
+                </div>
+              </div>
+            </section>
+
+            {/* 5. Trained Policy Controller */}
+            <section className="border border-slate-800/90 bg-[#0b1018] p-2.5">
+              <div className="mb-1.5 flex items-center gap-1.5 text-[11px] font-semibold text-slate-200">
+                <Cpu className="h-3.5 w-3.5 text-cyan-400" />
+                <span>Policy Controller</span>
+              </div>
+              <select
+                aria-label="Active Policy Controller"
+                value={activeNeuroModel}
+                onChange={(e) => {
+                  if (activeReplay) handleStopReplay();
+                  setActiveNeuroModel(e.target.value as NeuroModelId);
+                }}
+                className="w-full border border-slate-700 bg-[#080c13] px-2 py-1.5 text-[11px] text-slate-100 focus:border-cyan-500 focus:outline-none"
               >
-                <RotateCcw className="h-3.5 w-3.5" />
-                Reset
-              </button>
+                {MODEL_OPTIONS.map((m) => (
+                  <option key={m.id} value={m.id}>
+                    {m.label}
+                  </option>
+                ))}
+              </select>
+              <div className="mt-1.5 font-mono-tabular text-[10px] text-slate-400 truncate">
+                {neuroInference?.weightFile ?? 'runs/p710-gpu/p710_weights.npz'}
+              </div>
+            </section>
+
+            {/* 6. Perception & Sensory Overlays */}
+            <section className="border border-slate-800/90 bg-[#0b1018] p-2.5">
+              <div className="mb-2 flex items-center gap-1.5 text-[11px] font-semibold text-slate-200">
+                <Eye className="h-3.5 w-3.5 text-cyan-400" />
+                <span>Sensory Overlays</span>
+              </div>
+              <div className="space-y-1.5 text-[11px]">
+                {(
+                  [
+                    { key: 'visionCone', label: 'Looming Vision Cone' },
+                    { key: 'whiskers', label: 'Tactile Whiskers (L/R)' },
+                    { key: 'path', label: 'Chevron Trajectory' },
+                    { key: 'detections', label: 'Object Risk Boxes' },
+                    { key: 'lidar', label: '360° LiDAR Rays' },
+                    { key: 'footprint', label: 'Swept-Footprint Arcs' },
+                  ] as const
+                ).map((item) => (
+                  <label
+                    key={item.key}
+                    className="flex items-center gap-2 text-slate-300 hover:text-white cursor-pointer select-none"
+                  >
+                    <input
+                      type="checkbox"
+                      checked={overlays[item.key]}
+                      onChange={() => toggleOverlay(item.key)}
+                      className="h-3.5 w-3.5 accent-cyan-400"
+                    />
+                    <span>{item.label}</span>
+                  </label>
+                ))}
+              </div>
+            </section>
+          </aside>
+        )}
+
+        {/* CENTER 3D VIEWPORT (Clean, Unobstructed, Zero Floating Text Box Clutter) */}
+        <main className="relative flex-1 min-w-0 overflow-hidden bg-[#070a10]">
+          <RoverSimulationCanvas
+            scenarioId={scenarioId}
+            driveMode={driveMode}
+            cameraMode={cameraMode}
+            environmentCondition={environmentCondition}
+            interactionTool={interactionTool}
+            running={running}
+            simSpeed={simSpeed}
+            resetCounter={resetCounter}
+            spawnAheadRequest={spawnAheadRequest}
+            clearHurdlesNonce={clearHurdlesNonce}
+            overlays={overlays}
+            activeNeuroModel={activeNeuroModel}
+            activeReplay={activeReplay}
+            onTelemetry={handleTelemetry}
+            onNeuroInference={setNeuroInference}
+            onCustomHurdleCountChange={setCustomHurdleCount}
+            onReplayFrameUpdate={setReplayCursor}
+            onCustomWaypointSet={setCustomTarget}
+            onBackendPlannerSync={callBackendPlanner}
+          />
+
+          {/* Projected 3D Object Detection & Looming Risk Brackets */}
+          {activeSection === 'simulation' && (
+            <DetectionOverlay
+              detections={telemetry?.detections ?? []}
+              visible={overlays.detections}
+            />
+          )}
+
+          {/* Compact PyBullet Trace Transport Strip (Only shown while replaying a recorded PyBullet run) */}
+          {activeSection === 'simulation' && activeReplay && replayCursor && (
+            <div
+              className="absolute bottom-3 left-1/2 z-20 w-[min(740px,94%)] -translate-x-1/2 border border-cyan-600/80 px-3.5 py-2"
+              style={{ backgroundColor: 'rgba(10, 14, 22, 0.92)' }}
+            >
+              <div className="flex flex-wrap items-center justify-between gap-2 text-[11px]">
+                <div className="flex flex-wrap items-center gap-x-3 gap-y-1 font-mono-tabular">
+                  <span className="font-sans font-semibold text-cyan-300">
+                    PyBullet {activeReplay.summary.family} · Tick {replayCursor.frame.tick} ({replayCursor.index + 1}/{replayCursor.total})
+                  </span>
+                  <span className="text-slate-300">
+                    plan: <strong className="text-white">{replayCursor.frame.plan}</strong>
+                  </span>
+                  <span className="text-slate-300">
+                    act: <strong className="text-emerald-400">{replayCursor.frame.action}</strong>
+                  </span>
+                  <span className="text-slate-300">
+                    u_roi: <strong className="text-amber-300">{replayCursor.frame.u_roi.toFixed(3)}</strong>
+                  </span>
+                </div>
+                <button
+                  type="button"
+                  onClick={handleStopReplay}
+                  className="inline-flex items-center gap-1 border border-amber-600/80 bg-amber-950/60 px-2 py-0.5 text-[10px] font-medium text-amber-200 hover:bg-amber-900/60"
+                >
+                  <Square className="h-2.5 w-2.5" />
+                  Exit Replay
+                </button>
+              </div>
+              <div className="mt-1.5 flex items-center gap-2">
+                <span className="text-[10px] text-slate-400 whitespace-nowrap">T4/T5 bio13</span>
+                <div className="flex h-5 flex-1 items-center gap-0.5 bg-[#070a10] px-1 border border-slate-800">
+                  {replayCursor.frame.bio13.map((val, i) => {
+                    const pct = Math.min(48, Math.max(6, Math.abs(val) * 90));
+                    return (
+                      <div key={i} className="relative flex-1 h-full">
+                        <div
+                          className={`absolute inset-x-0 ${val >= 0 ? 'bg-cyan-400/90' : 'bg-amber-400/90'}`}
+                          style={
+                            val >= 0
+                              ? { bottom: '50%', height: `${pct}%` }
+                              : { top: '50%', height: `${pct}%` }
+                          }
+                        />
+                      </div>
+                    );
+                  })}
+                </div>
+              </div>
             </div>
+          )}
+        </main>
+
+        {/* RIGHT INSTRUMENT RAIL (Occupancy Map | Predicted Trajectories | State & Telemetry) */}
+        {!zenMode && (
+          <RightInstrumentRail
+            telemetry={telemetry}
+            neuroInference={neuroInference}
+            activeNeuroModel={activeNeuroModel}
+            activeReplay={activeReplay}
+          />
+        )}
+      </div>
+
+      {/* === BOTTOM SCIENTIFIC TELEMETRY STRIP: 4 CIRCUIT METERS | MALECNS MODE 3 | SPATIAL MEMORY === */}
+      {!zenMode && (
+        <section className="grid h-[196px] shrink-0 grid-cols-12 gap-2 border-t border-slate-800/90 bg-[#080c13] p-2">
+          <div className="col-span-4 min-h-0">
+            <NeuralActivityPanel history={history} telemetry={telemetry} />
           </div>
-        </div>
-      </main>
+          <div className="col-span-4 min-h-0">
+            <MaleCnsPanel
+              maleCns={maleCns}
+              telemetry={telemetry}
+              onExpandConnectome={() => setActiveSection('connectome')}
+            />
+          </div>
+          <div className="col-span-4 min-h-0">
+            <SpatialMemoryPanel telemetry={telemetry} />
+          </div>
+        </section>
+      )}
+
+      {/* === SECONDARY WORKSPACE OVERLAYS === */}
+      {activeSection === 'neural' && (
+        <TelemetryDrawer
+          telemetry={telemetry}
+          history={history}
+          backendPlan={backendPlan}
+          plannerLoading={plannerLoading}
+          neuroInference={neuroInference}
+          activeNeuroModel={activeNeuroModel}
+          benchmarks={benchmarks}
+          onSelectNeuroModel={setActiveNeuroModel}
+          onRequestBackendPlan={handleManualBackendVerify}
+          onClose={() => setActiveSection('simulation')}
+        />
+      )}
+
+      {activeSection === 'connectome' && (
+        <MaleCnsDrawer
+          maleCns={maleCns}
+          telemetry={telemetry}
+          onClose={() => setActiveSection('simulation')}
+        />
+      )}
+
+      {activeSection === 'analysis' && (
+        <MissionsDrawer
+          missions={missions}
+          loading={missionsLoading}
+          error={missionsError}
+          telemetry={telemetry}
+          benchmarks={benchmarks}
+          replays={replays}
+          activeReplayId={activeReplay?.id ?? null}
+          onPlayReplay={handlePlayReplay}
+          onStopReplay={handleStopReplay}
+          onSaveCurrentMission={handleSaveCurrentMission}
+          onDeleteMission={handleDeleteMission}
+          onSelectScenario={handleSelectScenario}
+          onClose={() => setActiveSection('simulation')}
+        />
+      )}
     </div>
   );
 }

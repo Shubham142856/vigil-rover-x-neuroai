@@ -1,5 +1,6 @@
 import express, { type Request, type Response, type NextFunction } from 'express';
 import crypto from 'node:crypto';
+import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createServer as createViteServer } from 'vite';
@@ -69,7 +70,7 @@ async function createApp() {
   app.get('/api/health', (_req: Request, res: Response) => {
     res.json({
       status: 'ok',
-      service: 'vigil-rover-x-backend',
+      service: 'synapse-rover-backend',
       uptimeSec: Math.round((Date.now() - serverStartTime) / 1000),
       scenarioCount: SCENARIO_LIST.length,
       storedMissions: missionStore.size,
@@ -82,6 +83,11 @@ async function createApp() {
   // 1b. Real Trained NeuroAI Benchmarks, Connectome Audit & Loaded Weights Provenance
   app.get('/api/neuroai/summary', (_req: Request, res: Response) => {
     return res.json(neuroEngine.getBenchmarks());
+  });
+
+  // 1b2. Real MaleCNS v1.0 Mode 3 Connectome Graph (1,674 nodes, 3,000 top synapses) & V2 Ablations
+  app.get('/api/neuroai/malecns', (_req: Request, res: Response) => {
+    return res.json(neuroEngine.getMaleCns());
   });
 
   // 1c. Real Recorded PyBullet Phase E.3 Replay Traces
@@ -377,9 +383,16 @@ async function createApp() {
     app.use(vite.middlewares);
   } else {
     const distDir = path.resolve(__dirname, 'dist');
+    const publicDir = path.resolve(__dirname, 'public');
+    const distIndex = path.join(distDir, 'index.html');
+    if (!fs.existsSync(distIndex)) {
+      console.error('Production bundle not found in dist/. Run "npm run build" first, or use "npm run dev".');
+      process.exit(1);
+    }
     app.use(express.static(distDir));
+    app.use(express.static(publicDir));
     app.use((_req: Request, res: Response) => {
-      res.sendFile(path.join(distDir, 'index.html'));
+      res.sendFile(distIndex);
     });
   }
 
@@ -390,7 +403,7 @@ async function createApp() {
   });
 
   app.listen(PORT, '0.0.0.0', () => {
-    console.log(`VIGIL Rover-X Studio running on http://0.0.0.0:${PORT}`);
+    console.log(`SYNAPSE Rover Simulation running on http://localhost:${PORT}`);
   });
 }
 

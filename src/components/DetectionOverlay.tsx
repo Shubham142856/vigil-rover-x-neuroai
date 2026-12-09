@@ -63,6 +63,14 @@ export const DetectionOverlay: React.FC<DetectionOverlayProps> = ({ detections, 
               transform: `translate3d(${det.screenX}px, ${det.screenY}px, 0)`,
               width: `${det.screenW}px`,
               height: `${det.screenH}px`,
+              border:
+                det.threatLevel === 'critical'
+                  ? '1px solid rgba(239, 68, 68, 0.72)'
+                  : undefined,
+              backgroundColor:
+                det.threatLevel === 'critical'
+                  ? 'rgba(239, 68, 68, 0.08)'
+                  : undefined,
             }}
           >
             {/* Four corner reticle ticks */}
@@ -83,21 +91,22 @@ export const DetectionOverlay: React.FC<DetectionOverlayProps> = ({ detections, 
               style={{ borderColor }}
             />
 
-            {/* Compact unboxed telemetry tag above bracket */}
+            {/* Compact telemetry tag above bracket */}
             <div
-              className="absolute -top-5 left-0 flex items-center gap-1.5 whitespace-nowrap px-1.5 py-0.5 text-[11px] font-mono-tabular leading-none"
-              style={{ backgroundColor: 'rgba(9, 12, 18, 0.84)' }}
+              className="absolute -top-5 left-0 flex items-center gap-1.5 whitespace-nowrap px-1.5 py-0.5 text-[10px] font-mono-tabular leading-none border"
+              style={{
+                backgroundColor: 'rgba(9, 12, 18, 0.88)',
+                borderColor: det.threatLevel === 'critical' ? 'rgba(239,68,68,0.6)' : 'rgba(51,65,85,0.6)',
+              }}
             >
               <span className={`font-semibold ${textColor}`}>{KIND_LABELS[det.kind]}</span>
-              <span className="text-slate-400">·</span>
+              <span className="text-slate-500">·</span>
               <span className="text-slate-100">{det.distanceM.toFixed(1)}m</span>
-              <span className="text-slate-400">·</span>
-              <span className="text-slate-300">{Math.round(det.confidence * 100)}%</span>
-              {det.lplc2Threat >= 0.25 && (
+              {det.lplc2Threat >= 0.2 && (
                 <>
-                  <span className="text-slate-400">·</span>
+                  <span className="text-slate-500">·</span>
                   <span className={det.lplc2Threat >= 0.52 ? 'text-red-400 font-semibold' : 'text-amber-300'}>
-                    LPLC2 {det.lplc2Threat.toFixed(2)}
+                    Risk: {det.lplc2Threat.toFixed(2)}
                   </span>
                 </>
               )}

@@ -14,6 +14,8 @@ import type {
   CameraMode,
   CandidateActionName,
   DriveMode,
+  EnvironmentCondition,
+  InteractionTool,
   NeuroInferResponse,
   NeuroModelId,
   PyBulletReplayDetail,
@@ -27,6 +29,7 @@ import { buildRoverRig } from './buildRover.ts';
 import { buildEnvironment } from './buildEnvironment.ts';
 import { createPerceptionRig, type OverlayVisibility } from './perceptionAndOverlays.ts';
 import { buildFeatV3, buildPhaseE3Inputs } from './neuroFeatures.ts';
+import { createCustomHurdleActor, type CustomHurdleActor } from './customHurdles.ts';
 
 // Module-scope pre-allocated math objects (zero GC in render loop)
 const _normalVec = new THREE.Vector3();
@@ -45,14 +48,22 @@ export interface SimulationControlsProps {
   scenarioId: ScenarioId;
   driveMode: DriveMode;
   cameraMode: CameraMode;
+  environmentCondition: EnvironmentCondition;
+  interactionTool: InteractionTool;
   running: boolean;
   simSpeed: number;
   resetCounter: number;
+  spawnAheadRequest: {
+    tool: 'drop_boulder' | 'drop_barrier' | 'spawn_looming';
+    nonce: number;
+  } | null;
+  clearHurdlesNonce: number;
   overlays: OverlayVisibility;
   activeNeuroModel: NeuroModelId;
   activeReplay: PyBulletReplayDetail | null;
   onTelemetry: (frame: TelemetryFrame) => void;
   onNeuroInference: (resp: NeuroInferResponse) => void;
+  onCustomHurdleCountChange?: (count: number) => void;
   onReplayFrameUpdate?: (info: { index: number; total: number; frame: PyBulletTraceFrame }) => void;
   onCustomWaypointSet?: (pt: Vec2 | null) => void;
   onBackendPlannerSync?: (payload: {
@@ -69,26 +80,34 @@ export const RoverSimulationCanvas: React.FC<SimulationControlsProps> = ({
   scenarioId,
   driveMode,
   cameraMode,
+  environmentCondition,
+  interactionTool,
   running,
   simSpeed,
   resetCounter,
+  spawnAheadRequest,
+  clearHurdlesNonce,
   overlays,
   activeNeuroModel,
   activeReplay,
   onTelemetry,
   onNeuroInference,
+  onCustomHurdleCountChange,
   onReplayFrameUpdate,
   onCustomWaypointSet,
   onBackendPlannerSync,
 }) => {
   const mountRef = useRef<HTMLDivElement | null>(null);
   const [contextLost, setContextLost] = useState(false);
+  const [rendererEpoch, setRendererEpoch] = useState(0);
 
   // Store reactive React props in refs so WebGLRenderer is initialized ONCE and never torn down
   const propsRef = useRef({
     scenarioId,
     driveMode,
     cameraMode,
+    environmentCondition,
+    interactionTool,
     running,
     simSpeed,
     overlays,
@@ -96,6 +115,7 @@ export const RoverSimulationCanvas: React.FC<SimulationControlsProps> = ({
     activeReplay,
     onTelemetry,
     onNeuroInference,
+    onCustomHurdleCountChange,
     onReplayFrameUpdate,
     onCustomWaypointSet,
     onBackendPlannerSync,
@@ -105,6 +125,8 @@ export const RoverSimulationCanvas: React.FC<SimulationControlsProps> = ({
     scenarioId,
     driveMode,
     cameraMode,
+    environmentCondition,
+    interactionTool,
     running,
     simSpeed,
     overlays,
@@ -112,13 +134,19 @@ export const RoverSimulationCanvas: React.FC<SimulationControlsProps> = ({
     activeReplay,
     onTelemetry,
     onNeuroInference,
+    onCustomHurdleCountChange,
     onReplayFrameUpdate,
     onCustomWaypointSet,
     onBackendPlannerSync,
   };
 
-  // Expose scenario/reset trigger to the imperative Three.js engine
+  // Expose imperative actions to React triggers
   const rebuildTriggerRef = useRef<((sid: ScenarioId) => void) | null>(null);
+  const envConditionTriggerRef = useRef<((cond: EnvironmentCondition) => void) | null>(null);
+  const spawnAheadTriggerRef = useRef<
+    ((tool: 'drop_boulder' | 'drop_barrier' | 'spawn_looming') => void) | null
+  >(null);
+  const clearHurdlesTriggerRef = useRef<(() => void) | null>(null);
 
   useEffect(() => {
     if (rebuildTriggerRef.current) {
@@ -127,45 +155,84 @@ export const RoverSimulationCanvas: React.FC<SimulationControlsProps> = ({
   }, [scenarioId, resetCounter]);
 
   useEffect(() => {
+    if (envConditionTriggerRef.current) {
+      envConditionTriggerRef.current(environmentCondition);
+    }
+  }, [environmentCondition]);
+
+  useEffect(() => {
+    if (spawnAheadRequest && spawnAheadTriggerRef.current) {
+      spawnAheadTriggerRef.current(spawnAheadRequest.tool);
+    }
+  }, [spawnAheadRequest]);
+
+  useEffect(() => {
+    if (clearHurdlesNonce > 0 && clearHurdlesTriggerRef.current) {
+      clearHurdlesTriggerRef.current();
+    }
+  }, [clearHurdlesNonce]);
+
+  useEffect(() => {
     const container = mountRef.current;
     if (!container) return;
     const mountEl: HTMLDivElement = container;
+    setContextLost(false);
 
-    // 1. Detect Software WebGL cleanly from GPU renderer string (never user agent)
+    // 1. Create a SINGLE WebGLRenderer (no throwaway probe context or loseContext calls!)
+    let renderer: THREE.WebGLRenderer;
+    try {
+      renderer = new THREE.WebGLRenderer({
+        antialias: true,
+        powerPreference: 'default',
+      });
+    } catch {
+      setContextLost(true);
+      return;
+    }
+
+    // Detect Software WebGL directly from the active context
     const isSoftwareGl = (() => {
-      const probeCanvas = document.createElement('canvas');
-      const gl = probeCanvas.getContext('webgl2');
-      if (!gl) return true;
-      const ext = gl.getExtension('WEBGL_debug_renderer_info');
-      const param = ext ? ext.UNMASKED_RENDERER_WEBGL : gl.RENDERER;
-      const gpu = String(gl.getParameter(param));
-      gl.getExtension('WEBGL_lose_context')?.loseContext();
-      return /SwiftShader|llvmpipe|softpipe|Software|Basic Render/i.test(gpu);
+      try {
+        const gl = renderer.getContext();
+        const ext = gl.getExtension('WEBGL_debug_renderer_info');
+        const param = ext ? ext.UNMASKED_RENDERER_WEBGL : gl.RENDERER;
+        const gpu = String(gl.getParameter(param) ?? '');
+        return /SwiftShader|llvmpipe|softpipe|Software|Basic Render/i.test(gpu);
+      } catch {
+        return false;
+      }
     })();
 
-    // 2. Renderer setup (Three.js r160+ PBR standards)
-    const renderer = new THREE.WebGLRenderer({
-      antialias: !isSoftwareGl,
-      powerPreference: 'high-performance',
-    });
+    // 2. Renderer setup (Three.js r160+ PBR standards, tuned for stable VRAM)
     renderer.outputColorSpace = THREE.SRGBColorSpace;
     renderer.toneMapping = THREE.ACESFilmicToneMapping;
     renderer.toneMappingExposure = 1.08;
-    renderer.setPixelRatio(isSoftwareGl ? 1 : Math.min(window.devicePixelRatio, 2));
+    renderer.setPixelRatio(isSoftwareGl ? 1 : Math.min(window.devicePixelRatio, 1.5));
     renderer.shadowMap.enabled = !isSoftwareGl;
     renderer.shadowMap.type = THREE.PCFSoftShadowMap;
 
-    const width = container.clientWidth || window.innerWidth;
-    const height = container.clientHeight || window.innerHeight;
+    const width = Math.max(100, container.clientWidth || window.innerWidth);
+    const height = Math.max(100, container.clientHeight || window.innerHeight);
     renderer.setSize(width, height);
     container.appendChild(renderer.domElement);
 
-    // WebGL context safety handlers
+    // WebGL context safety & automatic recovery handlers
+    let glLost = false;
+    let recoveryTimer = 0;
     const handleContextLost = (e: Event) => {
       e.preventDefault();
+      glLost = true;
       setContextLost(true);
+      window.clearTimeout(recoveryTimer);
+      recoveryTimer = window.setTimeout(() => {
+        if (!disposed && glLost) {
+          setRendererEpoch((n) => n + 1);
+        }
+      }, 1400);
     };
     const handleContextRestored = () => {
+      window.clearTimeout(recoveryTimer);
+      glLost = false;
       setContextLost(false);
     };
     renderer.domElement.addEventListener('webglcontextlost', handleContextLost);
@@ -204,7 +271,7 @@ export const RoverSimulationCanvas: React.FC<SimulationControlsProps> = ({
     const sunLight = new THREE.DirectionalLight(0xffdfba, 2.35);
     sunLight.position.set(42, 38, 28);
     sunLight.castShadow = !isSoftwareGl;
-    sunLight.shadow.mapSize.set(2048, 2048);
+    sunLight.shadow.mapSize.set(1024, 1024);
     sunLight.shadow.camera.near = 2;
     sunLight.shadow.camera.far = 150;
     const shadowBound = 48;
@@ -251,6 +318,56 @@ export const RoverSimulationCanvas: React.FC<SimulationControlsProps> = ({
     });
     const skyDome = new THREE.Mesh(skyGeo, skyMat);
     scene.add(skyDome);
+
+    // 5B. Procedural Starfield Dome (fades in during Night Ops)
+    const starCount = 650;
+    const starPos = new Float32Array(starCount * 3);
+    for (let i = 0; i < starCount; i++) {
+      const theta = (i * 2.399963) % (Math.PI * 2);
+      const u = 0.08 + ((i * 0.6180339) % 0.92);
+      const r = 195;
+      const sinPhi = Math.sqrt(Math.max(0, 1 - u * u));
+      starPos[i * 3] = r * sinPhi * Math.cos(theta);
+      starPos[i * 3 + 1] = r * u;
+      starPos[i * 3 + 2] = r * sinPhi * Math.sin(theta);
+    }
+    const starGeo = new THREE.BufferGeometry();
+    starGeo.setAttribute('position', new THREE.BufferAttribute(starPos, 3));
+    const starMat = new THREE.PointsMaterial({
+      color: 0xe2e8f0,
+      size: 0.9,
+      transparent: true,
+      opacity: 0,
+      depthWrite: false,
+    });
+    const starField = new THREE.Points(starGeo, starMat);
+    scene.add(starField);
+
+    // 5C. Atmospheric Drifting Planetary Dust Motes (intensifies in Dust Storm)
+    const dustCount = 420;
+    const dustPos = new Float32Array(dustCount * 3);
+    for (let i = 0; i < dustCount; i++) {
+      dustPos[i * 3] = ((i * 73.13) % 90) - 45;
+      dustPos[i * 3 + 1] = 0.3 + ((i * 19.7) % 10);
+      dustPos[i * 3 + 2] = ((i * 41.9) % 90) - 45;
+    }
+    const dustGeo = new THREE.BufferGeometry();
+    dustGeo.setAttribute('position', new THREE.BufferAttribute(dustPos, 3));
+    const dustMat = new THREE.PointsMaterial({
+      color: 0xd99b6c,
+      size: 0.22,
+      transparent: true,
+      opacity: 0.22,
+      depthWrite: false,
+    });
+    const dustField = new THREE.Points(dustGeo, dustMat);
+    scene.add(dustField);
+
+    // 5D. User-Placed Interactive Hurdles & Looming Threats Group
+    const customHurdlesGroup = new THREE.Group();
+    scene.add(customHurdlesGroup);
+    let customHurdles: CustomHurdleActor[] = [];
+    let hurdleIdCounter = 1;
 
     // 6. Rover + Perception Rig + Dynamic Scenario State
     let activeScenario = SCENARIOS[propsRef.current.scenarioId];
@@ -306,9 +423,64 @@ export const RoverSimulationCanvas: React.FC<SimulationControlsProps> = ({
       },
     };
 
+    const clearAllCustomHurdles = () => {
+      for (const h of customHurdles) {
+        customHurdlesGroup.remove(h.mesh);
+        h.dispose();
+      }
+      customHurdles = [];
+      propsRef.current.onCustomHurdleCountChange?.(0);
+    };
+
+    const addCustomHurdleAt = (
+      tool: 'drop_boulder' | 'drop_barrier' | 'spawn_looming',
+      x: number,
+      z: number,
+    ) => {
+      const rDist = Math.hypot(x, z);
+      const maxR = activeScenario.arenaRadius * 0.82;
+      const clampedX = rDist > maxR ? (x / rDist) * maxR : x;
+      const clampedZ = rDist > maxR ? (z / rDist) * maxR : z;
+
+      // Cap at 14 active custom hurdles to keep performance buttery smooth
+      if (customHurdles.length >= 14) {
+        const oldest = customHurdles.shift();
+        if (oldest) {
+          customHurdlesGroup.remove(oldest.mesh);
+          oldest.dispose();
+        }
+      }
+
+      const actor = createCustomHurdleActor({
+        id: `user-hurdle-${hurdleIdCounter++}`,
+        tool,
+        x: clampedX,
+        z: clampedZ,
+        roverX: simState.x,
+        roverZ: simState.z,
+        roverHeadingRad: simState.headingRad,
+        scenario: activeScenario,
+      });
+      customHurdles.push(actor);
+      customHurdlesGroup.add(actor.mesh);
+      propsRef.current.onCustomHurdleCountChange?.(customHurdles.length);
+
+      // Force immediate A* replanning around the newly placed hurdle
+      simState.lastReplanTime = -10;
+    };
+
+    const spawnHurdleAheadOfRover = (
+      tool: 'drop_boulder' | 'drop_barrier' | 'spawn_looming',
+    ) => {
+      const leadDist = tool === 'spawn_looming' ? 11.5 : 7.2;
+      const targetX = simState.x + Math.sin(simState.headingRad) * leadDist;
+      const targetZ = simState.z + Math.cos(simState.headingRad) * leadDist;
+      addCustomHurdleAt(tool, targetX, targetZ);
+    };
+
     const getActiveObstacles = (): ActiveObstacle[] => {
       const moverMap = new Map(envBuild.movingHazards.map((m) => [m.def.id, m]));
-      return activeScenario.obstacles.map((o) => {
+      const base = activeScenario.obstacles.map((o) => {
         const m = moverMap.get(o.id);
         return {
           id: o.id,
@@ -322,10 +494,116 @@ export const RoverSimulationCanvas: React.FC<SimulationControlsProps> = ({
           height: o.height,
         };
       });
+      for (const h of customHurdles) {
+        base.push({
+          id: h.id,
+          label: h.label,
+          kind: h.kind,
+          x: h.x,
+          z: h.z,
+          vx: h.vx,
+          vz: h.vz,
+          radius: h.radius,
+          height: h.height,
+        });
+      }
+      return base;
+    };
+
+    const applyEnvironmentCondition = (cond: EnvironmentCondition) => {
+      const sunDist = 68;
+      if (cond === 'night') {
+        scene.background = new THREE.Color('#040710');
+        scene.fog = new THREE.FogExp2('#050914', 0.015);
+        skyMat.uniforms.topColor.value.set('#02040a');
+        skyMat.uniforms.horizonColor.value.set('#0c172b');
+        sunLight.color.setHex(0x6c8cc7);
+        sunLight.intensity = 0.34;
+        sunLight.position.set(-28, 34, -36);
+        hemiLight.color.setHex(0x1e3a5f);
+        hemiLight.groundColor.setHex(0x0b101a);
+        hemiLight.intensity = 0.24;
+        rimLight.color.setHex(0x38bdf8);
+        rimLight.intensity = 0.28;
+        scene.environmentIntensity = 0.16;
+        renderer.toneMappingExposure = 0.92;
+        starMat.opacity = 0.88;
+        dustMat.color.setHex(0xd99b6c);
+        dustMat.opacity = 0.1;
+        dustMat.size = 0.18;
+      } else if (cond === 'glare') {
+        // Low blinding horizon sun directly testing looming + whisker circuits
+        scene.background = new THREE.Color('#6b4128');
+        scene.fog = new THREE.FogExp2('#8c5736', 0.012);
+        skyMat.uniforms.topColor.value.set('#2a2335');
+        skyMat.uniforms.horizonColor.value.set('#e89954');
+        sunLight.color.setHex(0xffd291);
+        sunLight.intensity = 3.8;
+        const az = simState.headingRad;
+        sunLight.position.set(Math.sin(az) * sunDist, 9.5, Math.cos(az) * sunDist);
+        hemiLight.color.setHex(0xffc994);
+        hemiLight.groundColor.setHex(0x7c4427);
+        hemiLight.intensity = 0.95;
+        rimLight.color.setHex(0xfde68a);
+        rimLight.intensity = 0.85;
+        scene.environmentIntensity = 0.72;
+        renderer.toneMappingExposure = 1.24;
+        starMat.opacity = 0;
+        dustMat.color.setHex(0xd99b6c);
+        dustMat.opacity = 0.32;
+        dustMat.size = 0.26;
+      } else if (cond === 'dust') {
+        // Dense rust-ochre planetary dust storm degrading optical visibility
+        scene.background = new THREE.Color('#472c21');
+        scene.fog = new THREE.FogExp2('#523224', 0.032);
+        skyMat.uniforms.topColor.value.set('#38231b');
+        skyMat.uniforms.horizonColor.value.set('#7a4b34');
+        sunLight.color.setHex(0xdca072);
+        sunLight.intensity = 1.25;
+        sunLight.position.set(34, 24, 28);
+        hemiLight.color.setHex(0x9a6549);
+        hemiLight.groundColor.setHex(0x4a2a1d);
+        hemiLight.intensity = 0.62;
+        rimLight.color.setHex(0xd97706);
+        rimLight.intensity = 0.35;
+        scene.environmentIntensity = 0.32;
+        renderer.toneMappingExposure = 0.98;
+        starMat.opacity = 0;
+        dustMat.color.setHex(0xd99b6c);
+        dustMat.opacity = 0.78;
+        dustMat.size = 0.42;
+      } else {
+        // Clear Planetary Daylight
+        scene.background = new THREE.Color(activeScenario.fogColor);
+        scene.fog = new THREE.FogExp2(activeScenario.fogColor, 0.0085);
+        skyMat.uniforms.topColor.value.set(activeScenario.skyTopColor);
+        skyMat.uniforms.horizonColor.value.set(activeScenario.skyHorizonColor);
+        const elev = THREE.MathUtils.degToRad(activeScenario.sunElevationDeg);
+        const azim = THREE.MathUtils.degToRad(activeScenario.sunAzimuthDeg);
+        sunLight.color.setHex(0xffdfba);
+        sunLight.intensity = 2.35;
+        sunLight.position.set(
+          Math.cos(elev) * Math.sin(azim) * sunDist,
+          Math.sin(elev) * sunDist,
+          Math.cos(elev) * Math.cos(azim) * sunDist,
+        );
+        hemiLight.color.setHex(0x88b4dc);
+        hemiLight.groundColor.setHex(0x6b3a28);
+        hemiLight.intensity = 0.72;
+        rimLight.color.setHex(0x7dd3fc);
+        rimLight.intensity = 0.58;
+        scene.environmentIntensity = 0.55;
+        renderer.toneMappingExposure = 1.08;
+        starMat.opacity = 0;
+        dustMat.color.setHex(0xd99b6c);
+        dustMat.opacity = 0.2;
+        dustMat.size = 0.2;
+      }
     };
 
     const applyScenarioEnvironment = (sid: ScenarioId) => {
-      // Remove previous environment cleanly
+      // Remove previous environment & user hurdles cleanly
+      clearAllCustomHurdles();
       scene.remove(envBuild.group);
       envBuild.dispose();
       textures.dispose();
@@ -337,21 +615,6 @@ export const RoverSimulationCanvas: React.FC<SimulationControlsProps> = ({
       );
       envBuild = buildEnvironment(activeScenario, textures);
       scene.add(envBuild.group);
-
-      // Update atmosphere & sun direction
-      scene.background = new THREE.Color(activeScenario.fogColor);
-      scene.fog = new THREE.FogExp2(activeScenario.fogColor, 0.0085);
-      skyMat.uniforms.topColor.value.set(activeScenario.skyTopColor);
-      skyMat.uniforms.horizonColor.value.set(activeScenario.skyHorizonColor);
-
-      const elev = THREE.MathUtils.degToRad(activeScenario.sunElevationDeg);
-      const azim = THREE.MathUtils.degToRad(activeScenario.sunAzimuthDeg);
-      const sunDist = 68;
-      sunLight.position.set(
-        Math.cos(elev) * Math.sin(azim) * sunDist,
-        Math.sin(elev) * sunDist,
-        Math.cos(elev) * Math.cos(azim) * sunDist,
-      );
 
       // Reset rover physics state
       simState.x = activeScenario.startPosition.x;
@@ -377,6 +640,9 @@ export const RoverSimulationCanvas: React.FC<SimulationControlsProps> = ({
       simState.lastReplayEmitIdx = -1;
       perceptionRig.clearTrail();
 
+      // Apply current lighting condition (Daylight / Night / Glare / Dust)
+      applyEnvironmentCondition(propsRef.current.environmentCondition);
+
       // Compute initial A* path immediately
       const firstWp = activeScenario.waypoints[0];
       if (firstWp) {
@@ -401,6 +667,9 @@ export const RoverSimulationCanvas: React.FC<SimulationControlsProps> = ({
     // Initialize first scenario atmosphere & path
     applyScenarioEnvironment(activeScenario.id);
     rebuildTriggerRef.current = applyScenarioEnvironment;
+    envConditionTriggerRef.current = applyEnvironmentCondition;
+    spawnAheadTriggerRef.current = spawnHurdleAheadOfRover;
+    clearHurdlesTriggerRef.current = clearAllCustomHurdles;
 
     // Pre-warm shaders once on hardware GPUs
     if (!isSoftwareGl) {
@@ -452,39 +721,56 @@ export const RoverSimulationCanvas: React.FC<SimulationControlsProps> = ({
       if (hits.length > 0) {
         const pt = hits[0].point;
         if (Math.hypot(pt.x, pt.z) < activeScenario.arenaRadius * 0.85) {
-          const target = { x: Number(pt.x.toFixed(1)), z: Number(pt.z.toFixed(1)) };
-          simState.customTarget = target;
-          simState.pathPoints = computeAStarPath(
-            { x: simState.x, z: simState.z },
-            target,
-            getActiveObstacles(),
-            activeScenario,
-          );
-          simState.lastReplanTime = simState.simTimeSec;
-          propsRef.current.onCustomWaypointSet?.(target);
-          propsRef.current.onBackendPlannerSync?.({
-            scenarioId: activeScenario.id,
-            roverX: simState.x,
-            roverZ: simState.z,
-            headingRad: simState.headingRad,
-            targetX: target.x,
-            targetZ: target.z,
-          });
+          const tool = propsRef.current.interactionTool;
+          if (tool === 'drop_boulder' || tool === 'drop_barrier' || tool === 'spawn_looming') {
+            addCustomHurdleAt(tool, pt.x, pt.z);
+          } else {
+            const target = { x: Number(pt.x.toFixed(1)), z: Number(pt.z.toFixed(1)) };
+            simState.customTarget = target;
+            simState.pathPoints = computeAStarPath(
+              { x: simState.x, z: simState.z },
+              target,
+              getActiveObstacles(),
+              activeScenario,
+            );
+            simState.lastReplanTime = simState.simTimeSec;
+            propsRef.current.onCustomWaypointSet?.(target);
+            propsRef.current.onBackendPlannerSync?.({
+              scenarioId: activeScenario.id,
+              roverX: simState.x,
+              roverZ: simState.z,
+              headingRad: simState.headingRad,
+              targetX: target.x,
+              targetZ: target.z,
+            });
+          }
         }
       }
     };
     renderer.domElement.addEventListener('pointerdown', onPointerDown);
     renderer.domElement.addEventListener('pointerup', onPointerUp);
 
-    // 9. Resize handling
+    // 9. Resize handling (rAF-debounced & change-checked to avoid WebGL backbuffer thrashing)
+    let lastW = width;
+    let lastH = height;
+    let resizeRaf = 0;
     const onResize = () => {
-      const w = container.clientWidth || window.innerWidth;
-      const h = container.clientHeight || window.innerHeight;
-      camera.aspect = w / h;
-      camera.updateProjectionMatrix();
-      renderer.setSize(w, h);
+      cancelAnimationFrame(resizeRaf);
+      resizeRaf = requestAnimationFrame(() => {
+        if (disposed || glLost) return;
+        const w = Math.max(100, Math.floor(mountEl.clientWidth || window.innerWidth));
+        const h = Math.max(100, Math.floor(mountEl.clientHeight || window.innerHeight));
+        if (w === lastW && h === lastH) return;
+        lastW = w;
+        lastH = h;
+        camera.aspect = w / h;
+        camera.updateProjectionMatrix();
+        renderer.setSize(w, h);
+      });
     };
     window.addEventListener('resize', onResize);
+    const resizeObserver = new ResizeObserver(() => onResize());
+    resizeObserver.observe(mountEl);
 
     // 10. Continuous Physics, Autonomy, Perception & Render Loop (Software-WebGL Paced!)
     let disposed = false;
@@ -521,6 +807,7 @@ export const RoverSimulationCanvas: React.FC<SimulationControlsProps> = ({
       const {
         driveMode: curDriveMode,
         cameraMode: curCamMode,
+        environmentCondition: curEnvCond,
         running: isRunning,
         simSpeed: curSimSpeed,
         overlays: curOverlays,
@@ -531,9 +818,50 @@ export const RoverSimulationCanvas: React.FC<SimulationControlsProps> = ({
       const dt = isRunning ? realDt * curSimSpeed : 0;
       simState.simTimeSec += dt;
 
-      // Update animated world (moving hazards, dishes, beacons)
+      // Update animated world (moving hazards, dishes, beacons, custom looming drones, blowing dust)
       if (dt > 0) {
         envBuild.update(dt, simState.simTimeSec);
+
+        // Animate user-spawned dynamic looming drones
+        for (let i = 0; i < customHurdles.length; i++) {
+          const h = customHurdles[i];
+          if (h.rotor) {
+            h.rotor.rotation.y += dt * 16;
+          }
+          if (h.patrolStart && h.patrolEnd && h.patrolSpeed) {
+            const target = h.patrolForward ? h.patrolEnd : h.patrolStart;
+            const dx = target.x - h.x;
+            const dz = target.z - h.z;
+            const dist = Math.hypot(dx, dz);
+            if (dist < 0.45) {
+              h.patrolForward = !h.patrolForward;
+            } else {
+              const ux = dx / dist;
+              const uz = dz / dist;
+              h.vx = ux * h.patrolSpeed;
+              h.vz = uz * h.patrolSpeed;
+              h.x += h.vx * dt;
+              h.z += h.vz * dt;
+              const hy = groundHeightAt(h.x, h.z, activeScenario);
+              h.mesh.position.set(h.x, hy + Math.sin(simState.simTimeSec * 4 + i) * 0.12, h.z);
+            }
+          }
+        }
+
+        // Animate blowing atmospheric dust motes around the rover
+        const windSpeed = curEnvCond === 'dust' ? 14.5 : curEnvCond === 'glare' ? 4.5 : 2.2;
+        const posArr = (dustGeo.attributes.position as THREE.BufferAttribute).array as Float32Array;
+        for (let i = 0; i < dustCount; i++) {
+          let px = posArr[i * 3] + windSpeed * dt;
+          let pz = posArr[i * 3 + 2] + windSpeed * 0.35 * dt;
+          if (px > simState.x + 42) px -= 84;
+          if (px < simState.x - 42) px += 84;
+          if (pz > simState.z + 42) pz -= 84;
+          if (pz < simState.z - 42) pz += 84;
+          posArr[i * 3] = px;
+          posArr[i * 3 + 2] = pz;
+        }
+        (dustGeo.attributes.position as THREE.BufferAttribute).needsUpdate = true;
       }
 
       const activeObstacles = getActiveObstacles();
@@ -974,7 +1302,8 @@ export const RoverSimulationCanvas: React.FC<SimulationControlsProps> = ({
         pitchRateRad,
         minClearanceM,
         lplc2Peak: perception.peakLplc2Threat,
-        sunElevationDeg: activeScenario.sunElevationDeg,
+        sunElevationDeg: curEnvCond === 'glare' ? 7 : curEnvCond === 'night' ? 2 : activeScenario.sunElevationDeg,
+        environmentCondition: curEnvCond,
         detections: perception.detections,
         lidarSamples: perception.lidarSamples,
         dt: Math.max(0.016, dt || realDt),
@@ -1000,7 +1329,8 @@ export const RoverSimulationCanvas: React.FC<SimulationControlsProps> = ({
           yawRateRad,
           minClearanceM,
           lplc2Peak: perception.peakLplc2Threat,
-          sunElevationDeg: activeScenario.sunElevationDeg,
+          sunElevationDeg: curEnvCond === 'glare' ? 7 : curEnvCond === 'night' ? 2 : activeScenario.sunElevationDeg,
+          environmentCondition: curEnvCond,
           goalBearingRelRad: goalRel,
           goalDistanceM: goalDist,
           detections: perception.detections,
@@ -1070,6 +1400,11 @@ export const RoverSimulationCanvas: React.FC<SimulationControlsProps> = ({
         targetYawLocalRad: mastTargetLocalYaw,
         threatLevel: syncedBioThreat,
         isEvading: simState.navState === 'evading_looming_threat',
+        whiskerLeft: perception.whiskerLeft,
+        whiskerRight: perception.whiskerRight,
+        showWhiskers: curOverlays.whiskers,
+        showVisionCone: curOverlays.visionCone,
+        environmentCondition: curEnvCond,
       });
 
       // Smooth Camera Choreography (releases immediately if user drags OrbitControls)
@@ -1127,8 +1462,10 @@ export const RoverSimulationCanvas: React.FC<SimulationControlsProps> = ({
         controls.update();
       }
 
-      // Render WebGL frame
-      renderer.render(scene, camera);
+      // Render WebGL frame only when context is healthy
+      if (!glLost) {
+        renderer.render(scene, camera);
+      }
 
       // Emit throttled telemetry snapshot (~10 Hz) to React HUD & backend sync
       if (now - simState.lastTelemetryEmit > 100) {
@@ -1139,6 +1476,71 @@ export const RoverSimulationCanvas: React.FC<SimulationControlsProps> = ({
           (94 + Math.abs(simState.speedMps) * 42 + Math.abs(simState.steeringRad) * 28).toFixed(1),
         );
         const headingDeg = ((Math.round(THREE.MathUtils.radToDeg(simState.headingRad)) % 360) + 360) % 360;
+        const goalDistM = goalPoint
+          ? Math.hypot(goalPoint.x - simState.x, goalPoint.z - simState.z)
+          : 0;
+
+        // Compute the 4 real-time Drosophila neural circuit readouts synced with active model/replay:
+        // 1) T4/T5 Directional Motion, 2) LC4/LPLC2 Looming, 3) CX Heading Ring, 4) DN Descending Readout
+        const neuro = simState.latestNeuroResp;
+        const replayFrame =
+          curReplay && curReplay.trace.length > 0
+            ? curReplay.trace[Math.min(curReplay.trace.length - 1, Math.floor(simState.replayIdxFloat))]
+            : null;
+
+        const t4t5MotionActivity = replayFrame
+          ? Number(
+              Math.min(
+                1,
+                replayFrame.bio13.slice(0, 12).reduce((acc, v) => acc + Math.abs(v), 0) / 3.2,
+              ).toFixed(3),
+            )
+          : Number(
+              Math.min(
+                1,
+                Math.abs(simState.speedMps) * 0.14 +
+                  Math.abs(yawRateRad) * 0.22 +
+                  perception.detections.reduce(
+                    (mx, d) => Math.max(mx, Math.abs(d.closingSpeedMps) * 0.18),
+                    0,
+                  ),
+              ).toFixed(3),
+            );
+
+        const loomingActivity = replayFrame
+          ? Number(Math.min(1, Math.abs(replayFrame.bio13[12] ?? 0) + (replayFrame.plan === 'AVOID' ? 0.5 : 0)).toFixed(3))
+          : neuro?.connectomeActivity
+            ? Number(
+                Math.min(
+                  1,
+                  Math.max(
+                    perception.peakLplc2Threat,
+                    (neuro.connectomeActivity.lc4Mean + neuro.connectomeActivity.lplc2Mean) * 1.9,
+                  ),
+                ).toFixed(3),
+              )
+            : syncedBioThreat;
+
+        const cxHeadingActivity = Number(
+          Math.min(
+            1,
+            Math.max(
+              0.08,
+              0.5 + 0.34 * Math.cos(simState.headingRad) + Math.min(0.16, Math.abs(yawRateRad) * 0.12),
+            ),
+          ).toFixed(3),
+        );
+
+        const dnReadoutActivity = replayFrame
+          ? Number(Math.min(1, replayFrame.u_roi + (replayFrame.action === 'brake' ? 0.55 : 0.15)).toFixed(3))
+          : neuro?.connectomeActivity
+            ? Number(
+                Math.min(
+                  1,
+                  Math.max(neuro.connectomeActivity.dnp01Mean * 2.4, syncedBioThreat),
+                ).toFixed(3),
+              )
+            : syncedBioThreat;
 
         propsRef.current.onTelemetry({
           timestampMs: Date.now(),
@@ -1165,13 +1567,33 @@ export const RoverSimulationCanvas: React.FC<SimulationControlsProps> = ({
           activeWaypointLabel,
           detectedCount: perception.detections.length,
           criticalThreatCount: perception.detections.filter((d) => d.threatLevel === 'critical').length,
+          goalDistanceM: Number(goalDistM.toFixed(1)),
+          whiskerLeft: perception.whiskerLeft,
+          whiskerRight: perception.whiskerRight,
+          t4t5MotionActivity,
+          loomingActivity,
+          cxHeadingActivity,
+          dnReadoutActivity,
+          environmentCondition: curEnvCond,
+          opticalConfidence:
+            curEnvCond === 'daylight'
+              ? 0.96
+              : curEnvCond === 'night'
+                ? 0.44
+                : curEnvCond === 'glare'
+                  ? 0.34
+                  : 0.41,
+          customHurdleCount: customHurdles.length,
+          spatialMemoryGrid: perception.spatialMemoryGrid,
           candidates,
           detections: perception.detections,
           lidarSamples: perception.lidarSamples,
         });
       }
 
-      if (isSoftwareGl) {
+      if (glLost) {
+        frameId = window.setTimeout(tick, 250);
+      } else if (isSoftwareGl) {
         afterDraw(tick);
       } else {
         frameId = requestAnimationFrame(tick);
@@ -1182,8 +1604,11 @@ export const RoverSimulationCanvas: React.FC<SimulationControlsProps> = ({
 
     return () => {
       disposed = true;
+      window.clearTimeout(recoveryTimer);
+      cancelAnimationFrame(resizeRaf);
       cancelAnimationFrame(frameId);
       clearTimeout(frameId);
+      resizeObserver.disconnect();
       window.removeEventListener('resize', onResize);
       window.removeEventListener('keydown', onKeyDown);
       window.removeEventListener('keyup', onKeyUp);
@@ -1193,19 +1618,24 @@ export const RoverSimulationCanvas: React.FC<SimulationControlsProps> = ({
       renderer.domElement.removeEventListener('webglcontextrestored', handleContextRestored);
 
       controls.dispose();
+      clearAllCustomHurdles();
       roverRig.dispose();
       envBuild.dispose();
       perceptionRig.dispose();
       textures.dispose();
       skyGeo.dispose();
       skyMat.dispose();
+      starGeo.dispose();
+      starMat.dispose();
+      dustGeo.dispose();
+      dustMat.dispose();
       envRT.dispose();
       renderer.dispose();
       if (renderer.domElement.parentNode === container) {
         container.removeChild(renderer.domElement);
       }
     };
-  }, []);
+  }, [rendererEpoch]);
 
   return (
     <div className="relative w-full h-full overflow-hidden bg-[#090C12]">
@@ -1213,18 +1643,36 @@ export const RoverSimulationCanvas: React.FC<SimulationControlsProps> = ({
       <div
         ref={mountRef}
         className="w-full h-full cursor-crosshair"
-        aria-label="VIGIL Rover-X 3D Planetary Simulation Viewport"
+        aria-label="SYNAPSE 3D Autonomous Rover Simulation Viewport"
       />
+
+      {/* Optical Solar Glare Lens Wash (shown only in Solar Glare stress-test condition) */}
+      {environmentCondition === 'glare' && (
+        <div
+          className="pointer-events-none absolute inset-0 z-10"
+          style={{
+            background:
+              'radial-gradient(ellipse 68% 48% at 50% 18%, rgba(255, 224, 150, 0.42) 0%, rgba(245, 158, 66, 0.16) 44%, rgba(0, 0, 0, 0) 78%)',
+          }}
+        />
+      )}
 
       {contextLost && (
         <div className="absolute inset-0 z-30 flex items-center justify-center bg-[#090C12]/95 text-slate-200">
           <div className="max-w-md border border-slate-700 bg-[#0f141e] p-6 text-center">
             <h2 className="font-display text-lg font-semibold text-slate-100">
-              Graphics Context Paused
+              Restoring 3D Viewport
             </h2>
             <p className="mt-2 text-sm text-slate-400">
-              WebGL rendering context was interrupted. Waiting for automatic restoration.
+              WebGL context was briefly interrupted by the browser GPU process. Reinitializing automatically...
             </p>
+            <button
+              type="button"
+              onClick={() => setRendererEpoch((n) => n + 1)}
+              className="mt-4 bg-cyan-500 px-4 py-1.5 text-xs font-semibold text-slate-950 hover:bg-cyan-400 transition-colors"
+            >
+              Resume 3D Viewport
+            </button>
           </div>
         </div>
       )}

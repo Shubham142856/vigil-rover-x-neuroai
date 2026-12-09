@@ -35,7 +35,12 @@ studio_web/node_modules/
 studio_web/dist/
 studio_web/*.tsbuildinfo
 
-# Keep trained weights, benchmarks, and PyBullet replay traces tracked
+# Workspace & prompt temp artifacts
+.aistudio/
+public/assets/aistudio/
+
+# Keep trained weights, benchmarks, PyBullet replay traces, and real MaleCNS SVG tracked
 !data/neuroai/
 !data/neuroai/**
+!public/assets/malecns_mode3_anatomical.svg
 

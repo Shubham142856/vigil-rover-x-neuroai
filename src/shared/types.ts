@@ -8,6 +8,14 @@ export type DriveMode = 'autonomous' | 'manual';
 
 export type CameraMode = 'orbit' | 'chase' | 'mast' | 'aerial';
 
+export type EnvironmentCondition = 'daylight' | 'night' | 'glare' | 'dust';
+
+export type InteractionTool =
+  | 'navigate'
+  | 'drop_boulder'
+  | 'drop_barrier'
+  | 'spawn_looming';
+
 export type ObstacleKind =
   | 'boulder'
   | 'ridge'
@@ -153,6 +161,18 @@ export interface TelemetryFrame {
   activeWaypointLabel: string;
   detectedCount: number;
   criticalThreatCount: number;
+  goalDistanceM: number;
+  whiskerLeft: boolean;
+  whiskerRight: boolean;
+  t4t5MotionActivity: number;
+  loomingActivity: number;
+  cxHeadingActivity: number;
+  dnReadoutActivity: number;
+  environmentCondition: EnvironmentCondition;
+  opticalConfidence: number;
+  customHurdleCount: number;
+  /** 16x16 flattened ego-centric spatial memory cells: -1=unknown, 0=free, 0..1=occupied, 1..2=threat */
+  spatialMemoryGrid: number[];
   candidates: FootprintCandidateDiagnostic[];
   detections: DetectedObject[];
   lidarSamples: LidarRaySample[];
@@ -164,6 +184,10 @@ export interface TelemetryHistoryPoint {
   clearance: number;
   threat: number;
   powerW: number;
+  t4t5: number;
+  looming: number;
+  cxHeading: number;
+  dnReadout: number;
 }
 
 export interface MissionRunSummary {
@@ -380,4 +404,65 @@ export interface NeuroBenchmarksPayload {
     }>;
   };
 }
+
+export type MaleCnsVariantKey = 'mode3' | 'mode2' | 'relay_restored_3147';
+
+export interface MaleCnsGraphNode {
+  id: number;
+  g: string;
+  p: [number, number, number];
+}
+
+export interface MaleCnsGraphVariant {
+  key: MaleCnsVariantKey;
+  label: string;
+  name: string;
+  n_nodes: number;
+  n_edges: number;
+  n_sensory: number;
+  n_readout: number;
+  min_syn: number;
+  group_counts: Record<string, number>;
+  best_val_loss: number;
+  val_brier_cal: number;
+  val_ece_cal: number;
+  g_ij_mean: number;
+  nodes: MaleCnsGraphNode[];
+  edges_sampled: Array<[number, number, number, number]>;
+}
+
+export interface MaleCnsPayload {
+  source: string;
+  fullTraced: {
+    total_traced_neurons: number;
+    directed_edges_min1: number;
+    pathways: Record<string, { total_traced_nodes: number; known_sign_fraction: number }>;
+    e6_findings: {
+      variant_path_gain_ratio_t4t5: number;
+      variant_path_gain_ratio_lc4: number;
+      directional_readability_variant: number;
+      directional_readability_mode3: number;
+      disclaimer: string;
+    };
+  };
+  groupMeta: Record<string, { label: string; color: string; center: [number, number, number] }>;
+  anatomicalDatasets: Array<{
+    id: string;
+    network: string;
+    neurons: number;
+    directedEdges: number;
+    note: string;
+  }>;
+  mode3: MaleCnsGraphVariant;
+  variants: Record<MaleCnsVariantKey, MaleCnsGraphVariant>;
+  v2Ablations: Array<{
+    arm: string;
+    seed: number;
+    best_epoch: number;
+    train_seconds: number;
+    best_sel_goal_rate: number;
+    best_sel_pair_rate: number;
+  }>;
+}
+
 

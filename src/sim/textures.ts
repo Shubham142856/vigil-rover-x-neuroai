@@ -8,9 +8,6 @@ function makeCanvas(width: number, height: number): [HTMLCanvasElement, CanvasRe
   return [canvas, ctx];
 }
 
-/**
- * Deterministic pseudo-random helper so procedural textures look sharp and consistent.
- */
 function seededRand(seed: number): () => number {
   let s = seed % 2147483647;
   if (s <= 0) s += 2147483646;
@@ -37,7 +34,7 @@ export function createProceduralTextures(
 ): ProceduralTextureSet {
   const aniso = Math.min(8, Math.max(1, maxAnisotropy));
 
-  // 1. Martian Regolith Terrain Albedo + Bump
+  // 1. Martian Regolith Wind-Rippled Sand & Basalt Pebble Albedo + Bump
   const [tCanvas, tCtx] = makeCanvas(512, 512);
   const [tbCanvas, tbCtx] = makeCanvas(512, 512);
   const rand = seededRand(4219);
@@ -47,32 +44,34 @@ export function createProceduralTextures(
   tbCtx.fillStyle = '#808080';
   tbCtx.fillRect(0, 0, 512, 512);
 
-  // Subtle wind-swept sand ripples
-  for (let y = 0; y < 512; y += 3) {
-    const wave = Math.sin((y / 512) * Math.PI * 24) * 0.5 + 0.5;
-    tCtx.fillStyle = `rgba(40, 18, 12, ${0.03 + wave * 0.05})`;
-    tCtx.fillRect(0, y, 512, 2);
-    const bVal = Math.round(112 + wave * 34);
-    tbCtx.fillStyle = `rgb(${bVal},${bVal},${bVal})`;
-    tbCtx.fillRect(0, y, 512, 2);
+  // Wind-carved aeolian sand ripples
+  for (let y = 0; y < 512; y += 6) {
+    const wave = Math.sin((y / 512) * Math.PI * 16) * 0.5 + 0.5;
+    tCtx.fillStyle =
+      wave > 0.5
+        ? `rgba(235, 168, 120, ${0.03 + wave * 0.05})`
+        : `rgba(42, 18, 10, ${0.04 + (1 - wave) * 0.06})`;
+    tCtx.fillRect(0, y, 512, 4);
+
+    const bv = Math.round(112 + wave * 34);
+    tbCtx.fillStyle = `rgb(${bv},${bv},${bv})`;
+    tbCtx.fillRect(0, y, 512, 4);
   }
 
-  // Fine mineral grain & regolith grit
-  for (let i = 0; i < 6500; i++) {
+  // Fine mineral dust & dark basalt pebbles
+  for (let i = 0; i < 9000; i++) {
     const x = rand() * 512;
     const y = rand() * 512;
-    const r = 0.7 + rand() * 2.4;
-    const bright = rand() > 0.5;
+    const r = 0.7 + rand() * 2.2;
+    const bright = rand() > 0.52;
     tCtx.fillStyle = bright
-      ? `rgba(245, 198, 160, ${0.06 + rand() * 0.09})`
-      : `rgba(38, 18, 14, ${0.08 + rand() * 0.12})`;
-    tCtx.beginPath();
-    tCtx.arc(x, y, r, 0, Math.PI * 2);
-    tCtx.fill();
+      ? `rgba(225, 152, 102, ${0.05 + rand() * 0.09})`
+      : `rgba(48, 24, 16, ${0.08 + rand() * 0.14})`;
+    tCtx.fillRect(x, y, r, r);
 
-    const bv = bright ? 165 : 85;
-    tbCtx.fillStyle = `rgba(${bv},${bv},${bv},0.32)`;
-    tbCtx.fillRect(x, y, r * 1.4, r * 1.4);
+    const bv = bright ? 168 : 88;
+    tbCtx.fillStyle = `rgba(${bv},${bv},${bv},0.42)`;
+    tbCtx.fillRect(x, y, r * 1.2, r * 1.2);
   }
 
   const terrainAlbedo = new THREE.CanvasTexture(tCanvas);
@@ -88,10 +87,10 @@ export function createProceduralTextures(
   terrainBump.repeat.set(22, 22);
   terrainBump.anisotropy = aniso;
 
-  // 2. Crinkled Gold Kapton Thermal Foil
+  // 2. Crinkled Gold Kapton MLI Thermal Foil (Rover Warm-Box)
   const [kCanvas, kCtx] = makeCanvas(256, 256);
   const [kbCanvas, kbCtx] = makeCanvas(256, 256);
-  kCtx.fillStyle = '#d4a02c';
+  kCtx.fillStyle = '#c8962e';
   kCtx.fillRect(0, 0, 256, 256);
   kbCtx.fillStyle = '#808080';
   kbCtx.fillRect(0, 0, 256, 256);
@@ -100,25 +99,25 @@ export function createProceduralTextures(
   for (let i = 0; i < 420; i++) {
     const x = kRand() * 256;
     const y = kRand() * 256;
-    const sz = 6 + kRand() * 18;
+    const s = 8 + kRand() * 22;
     const shade = kRand();
     kCtx.fillStyle =
       shade > 0.5
-        ? `rgba(255, 226, 128, ${0.15 + shade * 0.16})`
-        : `rgba(128, 82, 14, ${0.15 + (1 - shade) * 0.2})`;
+        ? `rgba(255, 226, 138, ${0.12 + shade * 0.14})`
+        : `rgba(115, 72, 14, ${0.12 + (1 - shade) * 0.16})`;
     kCtx.beginPath();
     kCtx.moveTo(x, y);
-    kCtx.lineTo(x + sz, y + (kRand() - 0.5) * sz);
-    kCtx.lineTo(x + (kRand() - 0.5) * sz, y + sz);
+    kCtx.lineTo(x + s, y + (kRand() - 0.5) * s);
+    kCtx.lineTo(x + (kRand() - 0.5) * s, y + s);
     kCtx.closePath();
     kCtx.fill();
 
-    const bv = Math.round(80 + shade * 110);
-    kbCtx.fillStyle = `rgba(${bv},${bv},${bv},0.45)`;
+    const bv = Math.round(70 + shade * 120);
+    kbCtx.fillStyle = `rgb(${bv},${bv},${bv})`;
     kbCtx.beginPath();
     kbCtx.moveTo(x, y);
-    kbCtx.lineTo(x + sz, y + (kRand() - 0.5) * sz);
-    kbCtx.lineTo(x + (kRand() - 0.5) * sz, y + sz);
+    kbCtx.lineTo(x + s, y + (kRand() - 0.5) * s);
+    kbCtx.lineTo(x + (kRand() - 0.5) * s, y + s);
     kbCtx.closePath();
     kbCtx.fill();
   }
@@ -134,20 +133,17 @@ export function createProceduralTextures(
   kaptonBump.wrapT = THREE.RepeatWrapping;
   kaptonBump.anisotropy = aniso;
 
-  // 3. Solar Photovoltaic Cell Grid
+  // 3. Solar Photovoltaic Array Cell Grid
   const [sCanvas, sCtx] = makeCanvas(256, 256);
-  sCtx.fillStyle = '#0f1c35';
+  sCtx.fillStyle = '#0f1c38';
   sCtx.fillRect(0, 0, 256, 256);
-
-  // Subtle metallic silicon sheen gradient
   const sGrad = sCtx.createLinearGradient(0, 0, 256, 256);
-  sGrad.addColorStop(0, 'rgba(38, 88, 165, 0.22)');
+  sGrad.addColorStop(0, 'rgba(38, 88, 165, 0.25)');
   sGrad.addColorStop(0.5, 'rgba(14, 30, 62, 0.05)');
-  sGrad.addColorStop(1, 'rgba(56, 128, 210, 0.25)');
+  sGrad.addColorStop(1, 'rgba(56, 128, 210, 0.28)');
   sCtx.fillStyle = sGrad;
   sCtx.fillRect(0, 0, 256, 256);
 
-  // Cell dividers
   sCtx.strokeStyle = 'rgba(176, 206, 238, 0.55)';
   sCtx.lineWidth = 2;
   for (let i = 0; i <= 256; i += 32) {
@@ -160,26 +156,16 @@ export function createProceduralTextures(
     sCtx.lineTo(256, i);
     sCtx.stroke();
   }
-  // Fine horizontal busbars
-  sCtx.strokeStyle = 'rgba(140, 180, 225, 0.22)';
-  sCtx.lineWidth = 1;
-  for (let y = 8; y < 256; y += 8) {
-    sCtx.beginPath();
-    sCtx.moveTo(0, y);
-    sCtx.lineTo(256, y);
-    sCtx.stroke();
-  }
 
   const solarPanelAlbedo = new THREE.CanvasTexture(sCanvas);
   solarPanelAlbedo.colorSpace = THREE.SRGBColorSpace;
   solarPanelAlbedo.anisotropy = aniso;
 
-  // 4. Landing Pad Concrete + Hazard Markings
+  // 4. Planetary Rover Landing Pad (PAD 01)
   const [pCanvas, pCtx] = makeCanvas(512, 512);
-  pCtx.fillStyle = '#2c313a';
+  pCtx.fillStyle = '#252a33';
   pCtx.fillRect(0, 0, 512, 512);
 
-  // Outer warning ring
   pCtx.strokeStyle = '#f59e0b';
   pCtx.lineWidth = 14;
   pCtx.setLineDash([28, 18]);
@@ -187,32 +173,18 @@ export function createProceduralTextures(
   pCtx.arc(256, 256, 212, 0, Math.PI * 2);
   pCtx.stroke();
 
-  // Inner technical ring
   pCtx.setLineDash([]);
-  pCtx.strokeStyle = 'rgba(226, 232, 240, 0.45)';
+  pCtx.strokeStyle = 'rgba(226, 232, 240, 0.55)';
   pCtx.lineWidth = 4;
   pCtx.beginPath();
   pCtx.arc(256, 256, 152, 0, Math.PI * 2);
   pCtx.stroke();
 
-  // Center H / Crosshair
-  pCtx.strokeStyle = '#e2e8f0';
-  pCtx.lineWidth = 12;
-  pCtx.beginPath();
-  pCtx.moveTo(212, 194);
-  pCtx.lineTo(212, 318);
-  pCtx.moveTo(300, 194);
-  pCtx.lineTo(300, 318);
-  pCtx.moveTo(212, 256);
-  pCtx.lineTo(300, 256);
-  pCtx.stroke();
-
-  // Subtle surface scuffing
-  const pRand = seededRand(7741);
-  for (let i = 0; i < 800; i++) {
-    pCtx.fillStyle = `rgba(15, 18, 24, ${pRand() * 0.14})`;
-    pCtx.fillRect(pRand() * 512, pRand() * 512, 4, 4);
-  }
+  pCtx.fillStyle = '#e2e8f0';
+  pCtx.font = 'bold 46px sans-serif';
+  pCtx.textAlign = 'center';
+  pCtx.textBaseline = 'middle';
+  pCtx.fillText('PAD 01', 256, 256);
 
   const landingPadAlbedo = new THREE.CanvasTexture(pCanvas);
   landingPadAlbedo.colorSpace = THREE.SRGBColorSpace;

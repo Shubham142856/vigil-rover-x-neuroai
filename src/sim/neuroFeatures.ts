@@ -1,13 +1,46 @@
 import type {
   DetectedObject,
+  EnvironmentCondition,
   FootprintCandidateDiagnostic,
   LidarRaySample,
 } from '../shared/types.ts';
 
+function computeOpticalMetrics(
+  sunElevationDeg: number,
+  occFrac: number,
+  rangeStd: number,
+  env: EnvironmentCondition,
+) {
+  const solarSin = Math.max(0.15, Math.min(1.0, Math.sin((sunElevationDeg * Math.PI) / 180)));
+  let brightness = Math.max(0.18, Math.min(0.92, 0.25 + solarSin * 0.58 - occFrac * 0.12));
+  let contrast = Math.max(0.08, Math.min(0.85, rangeStd / 14.0));
+  let cameraHealthy = 1.0;
+  let opticalUncertaintyBoost = 0.0;
+
+  if (env === 'night') {
+    brightness = Math.max(0.06, brightness * 0.22);
+    contrast = Math.max(0.07, contrast * 0.45);
+    cameraHealthy = 0.55;
+    opticalUncertaintyBoost = 0.32;
+  } else if (env === 'glare') {
+    brightness = Math.min(0.99, 0.91 + occFrac * 0.05);
+    contrast = Math.max(0.05, contrast * 0.28);
+    cameraHealthy = 0.48;
+    opticalUncertaintyBoost = 0.38;
+  } else if (env === 'dust') {
+    brightness = Math.max(0.24, brightness * 0.58);
+    contrast = Math.max(0.06, contrast * 0.34);
+    cameraHealthy = 0.52;
+    opticalUncertaintyBoost = 0.35;
+  }
+
+  return { brightness, contrast, cameraHealthy, opticalUncertaintyBoost };
+}
+
 /**
  * Constructs the exact 24-dim `feat_v3` sensor observation vector expected by
  * `runs/p710-gpu/p710_weights.npz` (BioModularCUDA 316-neuron FAFB-v783 RNN)
- * strictly from live 3D rover sensors, lighting geometry, and frame timing.
+ * strictly from live 3D rover sensors, lighting/adverse visibility conditions, and frame timing.
  */
 export function buildFeatV3(params: {
   speedMps: number;
@@ -16,6 +49,7 @@ export function buildFeatV3(params: {
   minClearanceM: number;
   lplc2Peak: number;
   sunElevationDeg: number;
+  environmentCondition?: EnvironmentCondition;
   detections: DetectedObject[];
   lidarSamples: LidarRaySample[];
   dt: number;
@@ -28,6 +62,7 @@ export function buildFeatV3(params: {
     minClearanceM,
     lplc2Peak,
     sunElevationDeg,
+    environmentCondition = 'daylight',
     detections,
     lidarSamples,
     dt,
@@ -75,11 +110,14 @@ export function buildFeatV3(params: {
   const occFrac = occupiedCount / total;
   const unknownFrac = Math.max(0, Math.min(1, 1 - freeFrac - occFrac + occFrac * 0.35));
 
-  // Derive scene brightness and depth contrast dynamically from solar elevation & LiDAR range spread
-  const solarSin = Math.max(0.15, Math.min(1.0, Math.sin((sunElevationDeg * Math.PI) / 180)));
-  const brightness = Math.max(0.18, Math.min(0.92, 0.25 + solarSin * 0.58 - occFrac * 0.12));
+  // Derive scene brightness, depth contrast & optical health from live condition (Daylight / Night / Glare / Dust)
   const rangeStd = Math.sqrt(rangeVarianceAcc / total);
-  const contrast = Math.max(0.08, Math.min(0.85, rangeStd / 14.0));
+  const { brightness, contrast, cameraHealthy, opticalUncertaintyBoost } = computeOpticalMetrics(
+    sunElevationDeg,
+    occFrac,
+    rangeStd,
+    environmentCondition,
+  );
 
   // Scale world rover clearance & speed into PyBullet rover kinematics scale
   const scaledClearance = Math.min(4.0, Math.max(0.05, minClearanceM * 0.42));
@@ -97,22 +135,25 @@ export function buildFeatV3(params: {
   const residualLc4 = Math.max(0, lc4Drive - Math.abs(yawRateRad) * 0.15);
   const taskUncertainty = Math.min(
     1.5,
-    unknownFrac * 0.9 + Math.abs(lateralLeft - lateralRight) * 0.08 + Math.min(0.35, Math.abs(yawRateRad) * 0.15),
+    unknownFrac * 0.9 +
+      opticalUncertaintyBoost +
+      Math.abs(lateralLeft - lateralRight) * 0.08 +
+      Math.min(0.35, Math.abs(yawRateRad) * 0.15),
   );
 
   // Exact 24 indices from `scale_dataset.py:extract_features` + `pilot_dataset_v3.py:extract_features_v3`
   return [
     1.0, // 0: frame_valid
     Math.max(0.008, Math.min(0.25, frameAgeSec)), // 1: frame_age_s (measured real frame delta)
-    brightness, // 2: brightness (solar elevation + shadow occlusion)
-    contrast, // 3: contrast (live LiDAR depth spread)
+    brightness, // 2: brightness (live environment lighting / glare / night)
+    contrast, // 3: contrast (live depth spread degraded by glare/dust/night)
     frontObstacle, // 4: obstacle_center
     lplc2Peak, // 5: looming_center
     leftWhisker, // 6: whisker_left
     rightWhisker, // 7: whisker_right
     lplc2Peak, // 8: lplc2_d
     lc4Drive, // 9: lc4_d
-    1.0, // 10: camera_healthy
+    cameraHealthy, // 10: camera_healthy
     freeFrac, // 11: free_fraction
     unknownFrac, // 12: unknown_or_stale_fraction
     occFrac, // 13: occupied_sector_fraction
@@ -139,6 +180,7 @@ export function buildPhaseE3Inputs(params: {
   minClearanceM: number;
   lplc2Peak: number;
   sunElevationDeg: number;
+  environmentCondition?: EnvironmentCondition;
   goalBearingRelRad: number;
   goalDistanceM: number;
   detections: DetectedObject[];
@@ -154,6 +196,7 @@ export function buildPhaseE3Inputs(params: {
     minClearanceM,
     lplc2Peak,
     sunElevationDeg,
+    environmentCondition = 'daylight',
     goalBearingRelRad,
     goalDistanceM,
     detections,
@@ -191,9 +234,13 @@ export function buildPhaseE3Inputs(params: {
     const df = ray.distanceM - meanRange;
     varAcc += df * df;
   }
-  const solarSin = Math.max(0.15, Math.min(1.0, Math.sin((sunElevationDeg * Math.PI) / 180)));
-  const brightness = Math.max(0.18, Math.min(0.92, 0.25 + solarSin * 0.58 - (occRays / totalRays) * 0.12));
-  const contrast = Math.max(0.08, Math.min(0.85, Math.sqrt(varAcc / totalRays) / 14.0));
+  const rangeStd = Math.sqrt(varAcc / totalRays);
+  const { brightness, contrast, cameraHealthy } = computeOpticalMetrics(
+    sunElevationDeg,
+    occRays / totalRays,
+    rangeStd,
+    environmentCondition,
+  );
 
   const frontBlocked = minClearanceM < 2.2 ? Math.max(0, 1 - minClearanceM / 2.2) : 0;
   const vis6 = [
@@ -248,7 +295,7 @@ export function buildPhaseE3Inputs(params: {
     Math.min(1.0, (goalDistanceM * 0.15) / 2.0),
     headingUnc,
     Math.max(-1, Math.min(1.2, (speedMps * 0.11) / 0.35)),
-    1.0,
+    cameraHealthy,
   ];
 
   // 4. D_t (8) = dynamic tracker summary (closest moving hazard kinematics)
